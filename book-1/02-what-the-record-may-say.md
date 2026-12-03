@@ -230,7 +230,7 @@ somebody recorded and a finder who can be named. Helen Nissenbaum's contextual
 integrity names the norm: information should flow by the norms of its
 context.[^context]
 
-The strongest alternative is the integrated case record: a joined account of
+The serious rival is the integrated case record: a joined account of
 what agencies know, used with discretion and risk-based targeting. Governments
 hold it when they build systems such as SyRI, the Dutch state's risk-indication
 system for benefit, allowance and tax fraud. It promises that a person tells
@@ -255,7 +255,7 @@ that price because an open file's errors arrive as conclusions a person must
 disprove, and the closed record makes the office bring a properly made finding
 first.
 
-I would reconsider if integrated records with contest before effect and
+I would reopen this choice if integrated records with contest before effect and
 independent review were shown, for the people least able to contest, to produce
 fewer wrongful adverse decisions than purpose-bound records, or if people whose
 need sat in one office's file were shown to go unfound for want of a joined

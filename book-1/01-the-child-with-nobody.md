@@ -192,8 +192,8 @@ An entry needs somebody who saw the person, and the rules discover nobody for
 themselves. The advocate's duty to begin assistance starts once a person is in
 the record, and the passerby's report can bring in someone no other record
 reaches only once somebody writes it. Whether anyone sees the person, writes
-the entry and then acts on the duties that follow is a question for the second
-book.
+the entry and then acts on the duties that follow lies outside what rules can
+decide.
 
 The next chapter asks what else may enter this limited record about the person.
 

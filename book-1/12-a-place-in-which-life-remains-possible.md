@@ -207,8 +207,8 @@ replacement must meet its own complete conditions for authority.
 
 Ceiling numbers rest with democratic law, causation with adjudication and
 scientific findings with independent review; the rules take each as a recorded
-premise. Measurement, inventories, monitoring and restoration capacity, and
-whether any order was obeyed, belong to the second book.
+premise, while measurement, inventories, monitoring, restoration capacity and
+compliance with orders lie outside the record.
 
 *Run it:* the companion runs this chapter's cases on your own device, at
 [dhilipsiva.dev/rights-nobody-has-to-earn/cases](https://dhilipsiva.dev/rights-nobody-has-to-earn/cases/#chapter-12).
@@ -248,8 +248,8 @@ Rules* (Chapter 22) sets out: a reading that refuses an amendment must name the
 provision, the change and its reasons, an independent final review can answer
 it, and the ceilings themselves are made by law rather than by a ruling.
 
-The strongest alternative, argued most sharply in William Nordhaus's review of
-the Stern Review, is cost-benefit climate economics: one figure that discounts
+Cost-benefit climate economics, argued most sharply in William Nordhaus's review of
+the Stern Review, takes the opposite approach: one figure that discounts
 later welfare and lets a gain on one condition pay for a loss on another.
 Stern, on ethical grounds, used a pure time discount rate of only 0.1 per cent
 a year and put unchecked climate change at the equivalent of losing at least 5
@@ -277,8 +277,8 @@ binding.[^hungary] Advice can arrive after an irreversible step; a bounded
 pause secures review first, and a veto would move democratic ceilings into one
 office.
 
-I would reconsider if separate ceilings were shown repeatedly to stop
-activities that independent review found would have left the commons better
+I would revise these ceilings if separate thresholds were shown repeatedly to
+stop activities that independent review found would have left the commons better
 protected as a whole, or if Guardian pauses were shown to serve delay, most
 reviews lifting them on the same evidence. Evidence that advisory offices alone
 secured review before irreversible commitments would favour removing the pause.

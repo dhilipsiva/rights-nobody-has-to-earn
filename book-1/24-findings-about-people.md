@@ -232,8 +232,8 @@ review. A seating by the electorate or the convocation in this chapter is a
 route to the authority to sign findings, a different thing from a federal office
 or current mandate.
 
-Whether the appeals body holds the reviews it owes, and whether any office obeys
-a restoration, belong to the second book.
+Whether the appeals body holds the reviews it owes, and whether an office obeys
+a restoration, remains outside the record.
 
 The next chapters examine the separate power to restrict movement and the rights
 a confined person retains.
@@ -264,7 +264,7 @@ matter cannot make it. And because a restriction without an exit becomes a
 status by another road, I give it a named way back and a review owed without a
 request.
 
-The strongest alternative keeps a finding narrow in a different way: it
+A sharper rival keeps a finding narrow in a different way: it
 disqualifies its subject from the office or role the dishonesty concerned, so
 that an examiner found to have deceived would stop examining. Its best version
 is written for convictions rather than findings of dishonesty, and Chin was its

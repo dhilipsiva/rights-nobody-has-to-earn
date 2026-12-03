@@ -143,8 +143,8 @@ Whether a threat is real, whether a measure is necessary and whether an attack
 is attributable are judgments the rules take from recorded findings; they
 detect and weigh none of them. Emergency services and a defence force need
 capability, training, procurement, stockpiles, incident command, restoration
-and treaty administration. Operating them, and whether any duty in these cases
-is performed, belongs to the second book.
+and treaty administration—and whether any duty in these cases is performed—lie
+outside what the formal record can settle.
 
 The next chapter, *A Way to Be Heard* (Chapter 21), follows the judicial route
 these cases require: how a person can demand an answer and what must follow
@@ -174,8 +174,8 @@ alternate and substitute reviewer, under the same limits and needing
 ratification, exist so that blocking the ordinary body leaves a lawful route
 open.
 
-The strongest alternative is bounded derogation, as the International Covenant
-on Civil and Political Rights frames it. Its Article 4 permits derogations
+International human-rights law adopts bounded derogation instead, as the
+International Covenant on Civil and Political Rights frames it. Its Article 4 permits derogations
 strictly required by an officially proclaimed emergency that threatens the life
 of the nation, within specified limits, with certain rights non-derogable and
 notification required.[^covenant] Its best evidence is that it is treaty law
@@ -196,13 +196,13 @@ with the crisis. Against Ackerman, a renewal renews the same four powers
 however large its majority; broader consent buys no broader power, and whoever
 a wider measure would have protected bears that.
 
-I would reconsider on evidence that emergencies bring needs that no
-hazard-specific, reviewable measure can meet but an Article 4 derogation can,
-with the derogation ending on time and review correcting its errors rather
-than hardening into what Jeremy Waldron calls a "rule-of-law-*lite*" that
-infects ordinary law.[^rol-emergency] I would add Ackerman's escalator to
-renewals if separately renewed measures hardened into standing power all the
-same.
+I would step back from this absolute bar on evidence that emergencies bring
+needs that no hazard-specific, reviewable measure can meet but an Article 4
+derogation can, with the derogation ending on time and review correcting its
+errors rather than hardening into what Jeremy Waldron calls a
+"rule-of-law-*lite*" that infects ordinary law.[^rol-emergency] I would add
+Ackerman's escalator to renewals if separately renewed measures hardened into
+standing power all the same.
 
 [^weimar]: *Die Verfassung des Deutschen Reichs* ("Weimarer
     Reichsverfassung") of 11 August 1919, Reichsgesetzblatt 1919, p. 1383,

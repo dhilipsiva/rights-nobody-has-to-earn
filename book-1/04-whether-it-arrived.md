@@ -119,9 +119,9 @@ matching entries then yield a conclusion as false as they are.
 
 A delivery that nobody witnesses leaves the record as it would be had nothing
 arrived, and the debt stays open either way. Outreach and a usable challenge
-remain necessary. The receipt route makes the delivery claim testable; the
-service that would make the evidence true, with its meal logistics, care
-provision, facilities, staffing and capacity, belongs to the second book.
+remain necessary: the receipt route makes a delivery claim testable, while the
+meals, clinics, facilities and staffing that make the evidence true lie outside
+the rules.
 
 The next chapter asks what follows when the record holds a positive finding
 of genuine shortage.
@@ -148,7 +148,7 @@ lists be open to public inspection, and later said that village assemblies
 may audit food and employment schemes.[^pucl] These show the idea written
 into law and practised; none of them measures whether it works.
 
-The strongest alternative verifies on the provider's side, at the point of
+Most welfare systems verify on the provider's side instead, at the point of
 delivery: an administrative record, or biometric authentication that the
 entitled person was the one who collected. Governments that condition welfare
 on authentication hold it; India's Aadhaar Act lets a government require
@@ -170,8 +170,8 @@ for witnesses; and on everyone owed an honest record, because a witness who
 colludes with a provider passes, where a presence check would at least demand
 the recipient.
 
-I would reconsider if witnessed receipts proved easy to forge in concert at
-scale, if providers were found holding back delivery until a witness could
+I would revise this route if witnessed receipts proved easy to forge in concert
+at scale, if providers were found holding back delivery until a witness could
 attend, or if authentication with an assured fallback of serving first were
 shown to turn away nobody entitled.
 

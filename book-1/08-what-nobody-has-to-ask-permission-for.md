@@ -147,8 +147,8 @@ membership unregistered, binds a body only through a residual record naming
 that activity. Without one, the ten limits every person holds still apply.
 
 A defect finding corrects the record; a remedy for the person a restriction
-reached needs its own route. Whether any office publishes, hears, corrects or
-holds back is a question for the second book.
+reached needs its own route, and whether an office publishes, hears, corrects
+or holds back lies outside what the rules can decide.
 
 *Run it:* the companion runs this chapter's cases on your own device, at
 [dhilipsiva.dev/rights-nobody-has-to-earn/cases](https://dhilipsiva.dev/rights-nobody-has-to-earn/cases/#chapter-8).
@@ -170,9 +170,9 @@ Commission on Human Rights, state that a limit on a Covenant right that must be
 legitimate aim and be proportionate, use no more restrictive means than
 required, and leave the burden of justification with the State.[^siracusa]
 
-The strongest alternative keeps the burden and the test of means but leaves the
-purpose open to argument in each case. In *R. v. Oakes*, Canada's Supreme Court
-gave proportionality review its classic four-part structure under section 1 of
+Most constitutional courts take a different route: they keep the burden and the
+test of means, but leave the purpose open to argument in each case. In *R. v.
+Oakes*, Canada's Supreme Court gave proportionality review its classic four-part structure under section 1 of
 the Charter: a pressing and substantial objective, a rational connection
 between measure and objective, minimal impairment of the right, and
 proportionality between the measure's deleterious effects and its

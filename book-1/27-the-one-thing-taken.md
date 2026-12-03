@@ -153,8 +153,8 @@ The order comes from someone other than a party or the original trial actors.
 Final merits relief also bars confining the same person for the same incident
 and charged offence under a fresh case name. An unrelated case needs its own
 finding. These conclusions govern Hano's legal custody; a separately evidenced
-breach during an earlier holding stands, and whether Hano physically left
-belongs to the second book.
+breach during an earlier holding stands, and whether Hano physically walked out
+lies outside the record.
 
 Release review examines the lawful ground and end, continuing necessity,
 proportionality and alternatives. It renews nothing by itself, administrative
@@ -276,7 +276,7 @@ whose sentence turned on the judge they drew. It is some reason to keep the
 power, and it shows where the harm lands when custody takes a job along with
 movement.
 
-The strongest alternative is abolition, held by the prison abolition movement.
+The deepest challenge comes from the prison abolition movement.
 Angela Davis argues for decarceration through transformed schools, free
 physical and mental health care and a justice of reparation and reconciliation,
 together meant to crowd the prison out; she rejects prison-like substitutes
@@ -298,13 +298,13 @@ person and the public lose protection, however grave the injury. I accept it,
 because authority that outlives its renewal would put the cost of an office's
 silence on the person held.
 
-I would reconsider on evidence from outside Norway that confinement's
-protective gains vanish or reverse; on evidence that measures short of
-confinement protect people from further grave harm as well, in the cases where
-adjudicators now find them insufficient; on evidence that a bounded power grows
-despite its bounds, as Gilmore describes; and on evidence that lapses recur
-despite the duty to review, which would call for earlier review rather than
-automatic extension.
+I would move toward abolition on evidence from outside Norway that
+confinement's protective gains vanish or reverse; on evidence that measures
+short of confinement protect people from further grave harm as well, in the
+cases where adjudicators now find them insufficient; on evidence that a bounded
+power grows despite its bounds, as Gilmore describes; and on evidence that
+lapses recur despite the duty to review, which would call for earlier review
+rather than automatic extension.
 
 [^hussainara]: *Hussainara Khatoon v. Home Secretary, State of Bihar*,
     Supreme Court of India, 12 February 1979, (1980) 1 SCC 81, [1979] 3 SCR

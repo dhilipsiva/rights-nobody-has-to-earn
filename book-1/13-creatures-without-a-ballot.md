@@ -212,9 +212,9 @@ violation, the applicable proof, defence, independent hearing and appeal.
 Sentience is classified by independent review, causation by adjudication and a
 use's purpose by independent evidence of the conduct, and the rules read each
 from its record. Whether a less harmful alternative is within reach of
-particular people is a matter of evidence about those people, animals and uses.
-Veterinary capacity, the transitions in food and research, and whether any
-order was performed belong to the second book.
+particular people is a matter of evidence about those people, animals and uses,
+and veterinary capacity, transitions in food and research, and compliance with
+orders lie outside the rules.
 
 The next chapter turns to another relation that ownership and usefulness leave
 unmeasured: the roles people hold in one another's lives.
@@ -254,7 +254,7 @@ standards an amendment may raise. The cost falls on animals: a domesticated
 animal gains no say in its society, and a wild population is protected through
 its habitat and the commons rather than as a community of its own.
 
-The strongest alternative in law is a welfare regime, held in versions by the
+In existing law, the dominant alternative is a welfare regime, held in versions by the
 European Union and the United Kingdom: policy must regard animals' welfare,
 weighed with other interests, and the animal holds no claim. Article 13 of the
 Treaty on the Functioning of the European Union requires the Union and the
@@ -272,7 +272,7 @@ satisfactory method without live animals is used wherever possible, that
 numbers are reduced and that methods are refined,[^directive] the three R's
 Russell and Burch set out in 1959.[^three-rs]
 
-On food the strongest alternative is humane farming: raising and killing
+On food, the competing standard is humane farming: raising and killing
 animals for food is acceptable when they live well and die without fear or
 pain, so the wrong lies in how animals are kept and killed rather than in
 keeping and killing them. It keeps farming livelihoods and familiar diets, and
@@ -319,21 +319,21 @@ high-severity use against its alternatives. People whose livelihoods or diets
 rest on animal food bear the food rule. The constitution owes them the floor,
 food that stays continuous while the transition is unready, and source-bound
 support for their livelihoods that they help to shape; the form and size of
-that support belong to ordinary law, and whether it arrives to the second book.
+that support belong to ordinary law, and delivery to actual operation.
 A community whose practice reaches the core gains no exemption. I accept these
 costs because a duty of regard can be outweighed by the interests of whoever
 does the weighing, while a claim the animal holds must be answered on its own
 terms.
 
-I would reconsider if welfare regimes were shown to prevent severe avoidable
-suffering as reliably where owners or industries gain from it, or if a
-separate Advocate were shown to be captured by the uses it watches or to stall
-decisions a single office would make better. Evidence that the food rule left
-people short of adequate food despite the floor, or that humane standards
-reliably spared farmed animals severe suffering in life and at death, would
-favour narrowing the food rule. Evidence that animals fared better where
-institutions gave them a representative voice or a duty to their flourishing
-would favour going beyond the core.
+I would step back from direct subject status if welfare regimes were shown to
+prevent severe avoidable suffering as reliably where owners or industries gain
+from it, or if a separate Advocate were shown to be captured by the uses it
+watches or to stall decisions a single office would make better. Evidence that
+the food rule left people short of adequate food despite the floor, or that
+humane standards reliably spared farmed animals severe suffering in life and at
+death, would favour narrowing the food rule. Evidence that animals fared better
+where institutions gave them a representative voice or a duty to their
+flourishing would favour going beyond the core.
 
 [^korsgaard]: Lori Gruen and Susana Monsó, ["The Moral Status of
     Animals"](https://plato.stanford.edu/entries/moral-animal/), *Stanford

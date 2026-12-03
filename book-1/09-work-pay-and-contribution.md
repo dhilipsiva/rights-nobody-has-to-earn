@@ -254,8 +254,8 @@ examined in *Findings About People* (Chapter 24).
 ## What this cannot settle
 
 These rules distinguish what a person may claim and calculate no amount of
-wage or supplement. Rates, budgets, examination standards, scheme funding and
-administration, and whether anyone is paid, belong to the second book.
+wage or supplement; rates, budgets, examination standards, scheme funding and
+whether anyone is actually paid stay outside the formal record.
 
 Much care and other valuable work goes unentered in any record. Its absence
 from these entries marks the edge of what this account can support and
@@ -298,7 +298,7 @@ that to start from the agreement Uber drafted would reinstate the mischief
 those statutes were enacted to prevent.[^uber] A protection the stronger party
 could remove by relabelling would protect whomever that party chose.
 
-The strongest alternative is reciprocity. Elizabeth Anderson, defending
+The serious counterargument rests on reciprocity. Elizabeth Anderson, defending
 democratic equality, argues that the capabilities people need to stand as
 equals can still tie income-requiring functionings to a willingness to work
 where able.[^anderson-work] Germany's Constitutional Court frames the right to
@@ -322,7 +322,7 @@ as much as claimants' behaviour.[^nao]
 My rule costs what reciprocity would collect. Some people able to work will
 choose otherwise and keep the floor, whoever funds the floor pays for them, and
 the design gives up whatever push into work a sanction brings. I would
-reconsider on evidence that a work condition with a hardship exception moves
+reopen this rule on evidence that a work condition with a hardship exception moves
 people into lasting work without the debt and ill health the Welfare
 Conditionality project recorded, and without the discretion the auditors found;
 and I would narrow the control test if written terms proved to track who

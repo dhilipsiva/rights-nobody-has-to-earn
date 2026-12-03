@@ -659,7 +659,7 @@ optional method. A common term lists the chapters that use it most.
 - advocate for the person: 12, 14, 17, 30
 - alternate, independent: 6, 14, 15, 19
 - amendment: 13, Part III case, 17, 18, 22, 29, method
-- Anderson, Elizabeth: 29
+- Anderson, Elizabeth: 9, 29
 - Animal Protection Advocate: 13, method
 - animals: 3, 6, 12, 13, 15, 22, 29, method
 - answerability, public: 2, 3, 6, 16, 17, 23, 24, 29
@@ -710,7 +710,7 @@ optional method. A common term lists the chapters that use it most.
 - Edo: 24
 - emergency: 5, 10, Part III case, 17, 20
 - entitlement: opening, 1, 3, 5, 7, 18, 29, method
-- equality: 10, 11, 13, 17, 29
+- equality: 9, 10, 11, 13, 17
 - Esa: 2, 14, 16, 18
 - eviction: 6, 7, 10, 18, 26, 29
 - Executive Council: 16, 17, 20
@@ -722,7 +722,7 @@ optional method. A common term lists the chapters that use it most.
 - Faro: 23
 - first contact: opening, 1, 2, 6, 14, 25, 30
 - floor: 1, 3, 6, 9, 10, 25, 29, 30
-- food: 1, 3, 4, 9, 13, 25, 29, method
+- food: 1, 3, 4, 5, 13, 25, 29, method
 - free movement: 6, 7, 9, 15, 18, 24, 25, 27
 - future conditions: 3, 5, 12, 13
 - Future Conditions Guardian: 12, 13
@@ -803,7 +803,7 @@ optional method. A common term lists the chapters that use it most.
 - release: opening, 1, 19, 25, 26, 27, 28, 29
 - remedy: 6, 10, 11, 15, 17, 19, 21, 28
 - requisition: 20
-- residence: 15, 17, 18, 26
+- residence: opening, 14, 15, 17, 18, 25, 26, 28
 - restoration: 9, 12, 13, 16, 20, 21, 24
 - Robodebt: 2
 - Ruk: 21, 26, 28, method
@@ -821,7 +821,7 @@ optional method. A common term lists the chapters that use it most.
 - Shue, Henry: opening, 3, 29
 - signing restriction: 23, 24
 - single-actor route: 13
-- standing: 1, 2, 9, 11, 17, 25, 28, 29
+- standing: 1, 2, 9, 11, 15, 25, 28, 29
 - subsidiarity: 17
 - supplement: 2, 9, 24, 29, method
 - surveillance: 19

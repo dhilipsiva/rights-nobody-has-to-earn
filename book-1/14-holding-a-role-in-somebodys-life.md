@@ -195,9 +195,9 @@ those records.
 
 Best interests, capacity, consent, pregnancy, parentage, age and death are
 likewise determined outside the rules and reach them only as entries. Whether a
-child was heard, a supporter arrived or care continued, and the service
-capacity, clinical practice and family proceedings behind those facts, belong
-to the second book.
+child was heard, a supporter arrived or care continued—along with the service
+capacity, clinical practice and family proceedings behind those facts—lies
+outside what the record settles.
 
 Through every role the boundary is the same: assistance confers no ownership,
 and the absence of a private helper leaves public responsibility in place. The
@@ -235,8 +235,9 @@ to presume that a child can form views.[^crc] Recording the account without
 certifying a preference lets the youngest be heard without their words becoming
 a choice.
 
-The strongest alternative is best-interests substitute decision-making, as the
-Mental Capacity Act 2005 enacts it for England and Wales. Its best case is how
+Most modern legal systems rely instead on best-interests substitute
+decision-making, as the Mental Capacity Act 2005 enacts it for England and
+Wales. Its best case is how
 much support it already demands: it presumes capacity, forbids treating anyone
 as unable to decide until all practicable steps to help have failed, and judges
 capacity one matter at a time. After a finding of incapacity for a decision,
@@ -254,12 +255,12 @@ procedure. A best interpretation of someone's will may choose what a
 best-interests decision-maker would judge worse for them, and the person bears
 that risk, as anyone deciding for themselves bears the risk of an unwise choice.
 
-I would reconsider if people whose will could not be read after support came to
-more harm under a best-interpretation route than comparable people under
-best-interests decisions, or if support-first left needed decisions waiting;
-no study comparing the two in practice is cited here, so the choice rests on
-how each is built. For children, I would
-reconsider if recording a young child's account led offices to treat it as the
+I would move toward best-interests decisions if people whose will could not be
+read after support came to more harm under a best-interpretation route than
+comparable people under best-interests decisions, or if support-first left
+needed decisions waiting; no study comparing the two in practice is cited here,
+so the choice rests on how each is built. For children, I would narrow the
+route if recording a young child's account led offices to treat it as the
 child's own decision.
 
 [^crpd]: *Convention on the Rights of Persons with Disabilities* (New York, 13

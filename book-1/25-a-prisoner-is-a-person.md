@@ -156,7 +156,7 @@ about any prison. The case that opens this Part turned on a like premise: a
 court found a speedy trial within the right to life and liberty of
 people held for years untried.[^khatoon]
 
-The strongest alternative suspends a convicted person's civil standing for the
+A different legal tradition suspends a convicted person's civil standing for the
 length of the sentence and restores it on release. While the sentence runs,
 the prison provides what its own rules set, and the person holds no
 constitutional claim against it. It is held by those who think a grave wrong
@@ -174,11 +174,11 @@ the cost falls on the person held, whose food, care and company become the
 prison's to set, and on everyone else, because once prisoners stand outside
 the class a rule confining anyone for lacking a floor item can be written.
 
-I would reconsider if prisons that owed the people they hold the whole floor
-as a constitutional debt were shown to hold them less safely, or to see more
-reoffending after release, than systems that suspended those claims for the
-sentence; or if the floor owed inside prisons were shown to come out of what
-the people they harmed receive.
+I would reopen this choice if prisons that owed the people they hold the whole
+floor as a constitutional debt were shown to hold them less safely, or to see
+more reoffending after release, than systems that suspended those claims for
+the sentence; or if the floor owed inside prisons were shown to come out of
+what the people they harmed receive.
 
 [^mandela]: United Nations General Assembly, Resolution 70/175, [*United
     Nations Standard Minimum Rules for the Treatment of Prisoners (the Nelson

@@ -65,9 +65,9 @@ failure to respond moves the review duty to an independent alternate, as *Who
 Owes, and What Follows* (Chapter 6) sets out. Correcting a source leaves each
 individual judgment and remedy to its own process.
 
-Whether publication occurred and an institution adopted the replacement belongs
-to the second book. The method's section [*Comparing and selecting an
-amendment*](method.md#comparing-and-selecting-an-amendment) distinguishes the
+Whether publication actually occurred and an institution adopted the
+replacement lies outside the record. The method's section [*Comparing and
+selecting an amendment*](method.md#comparing-and-selecting-an-amendment) distinguishes the
 formal evidence requirements from the separate comparison of exact text and
 version changes.
 
@@ -210,8 +210,9 @@ Constitution, among them alternation in office and the separation of
 powers.[^c141] David Landau reports that the decision was complied with and
 "probably did prevent a significant erosion of democracy".[^landau]
 
-The strongest alternative is a fully revisable constitution. Jeremy Waldron
-argues that where democratic and judicial institutions work and people
+The main philosophical objection calls for a fully revisable constitution.
+Jeremy Waldron argues that where democratic and judicial institutions work and
+people
 committed to rights disagree about them, representatives should settle the
 disagreement, and judges should not strike down their laws.[^waldron] Its best
 evidence comes from Landau himself, who finds the doctrine of unconstitutional
@@ -227,11 +228,11 @@ of the Assembly. Comparative studies of constitutional endurance find that
 amendment ease is a strong predictor of longevity because a constitution too
 rigid for its society risks replacement rather than amendment.[^elkins]
 
-I would reconsider if readings of the core repeatedly blocked reforms that kept
-its protections whole, if the route repeatedly stalled rights-preserving
-reforms with majority support, or if constitutions without a fixed core
-proved as reliable at keeping the losers of a political contest able to live,
-dissent and seek correction.
+I would narrow the unamendable core if readings of it repeatedly blocked
+reforms that kept its protections whole, if the route repeatedly stalled
+rights-preserving reforms with majority support, or if constitutions without a
+fixed core proved as reliable at keeping the losers of a political contest able
+to live, dissent and seek correction.
 
 [^roznai]: Yaniv Roznai, [*Unconstitutional Constitutional Amendments: A Study
     of the Nature and Limits of Constitutional Amendment

@@ -115,8 +115,8 @@ facility.
 
 Confinement authority follows only with a suitable named place. The State still
 owes a lawful least restrictive placement or a noncustodial alternative. A
-housing label is a word where the duty calls for a place; whether anyone finds
-such a place belongs to the second book.
+housing label is a word where the duty calls for a place; finding such a place
+lies outside what the rules can do.
 
 ## Housing with independent evidence
 
@@ -164,7 +164,7 @@ whose status is forfeited by conviction.[^punishment-sep] Restraint resting
 only on political culture or judicial discretion can thin when public mood
 shifts, so the line on the harshest place belongs in the constitution.
 
-The strongest alternative places people by classification: by offence category,
+Most penal systems place people by classification instead: by offence category,
 so that like offences meet like places, or by an actuarial risk score, so that
 secure places go to those predicted to do most harm. It is held by those who
 value consistency and prediction above findings made case by case. Its best
@@ -181,10 +181,10 @@ at a stroke, at public cost. The alternative puts its cost on the person whose
 category or score overstates them: one answers for what others with that label
 did, the other for what they might do.
 
-I would reconsider if people whose harms fell below the line were shown
-repeatedly to cause grave harm from less restrictive places that a secure
-place would have prevented, and if a scored assessment predicted that harm
-accurately and evenly across groups. I would redraw the lines themselves if
+I would move toward scored placement if people whose harms fell below the line
+were shown repeatedly to cause grave harm from less restrictive places that a
+secure place would have prevented, and if a scored assessment predicted that
+harm accurately and evenly across groups. I would redraw the lines themselves if
 serious harms regularly fell outside both definitions.
 
 [^bihar]: *Hussainara Khatoon v. Home Secretary, State of Bihar*, Supreme

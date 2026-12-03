@@ -126,13 +126,13 @@
     "3": {
       "conditions": [
         {
-          "needle": "reconsider the named goods if cash",
+          "needle": "move toward cash in place of named goods",
           "kinds": [
             "alternative"
           ]
         },
         {
-          "needle": "reconsider the unconditional debt only on evidence",
+          "needle": "narrow the unconditional debt only on evidence",
           "kinds": [
             "alternative"
           ]
@@ -190,13 +190,13 @@
           ]
         },
         {
-          "needle": "reconsider the proof requirement",
+          "needle": "rethink the proof requirement",
           "kinds": [
             "costlier"
           ]
         },
         {
-          "needle": "reconsider the refusal to count years",
+          "needle": "step back from refusing to count years",
           "kinds": [
             "line"
           ]
@@ -220,7 +220,7 @@
     "6": {
       "conditions": [
         {
-          "needle": "deferential review reaches people in desperate need",
+          "needle": "move toward deferential review on evidence",
           "kinds": [
             "alternative",
             "failing"
@@ -344,14 +344,14 @@
     "10": {
       "conditions": [
         {
-          "needle": "reconsider requiring a finding",
+          "needle": "move toward size thresholds",
           "kinds": [
             "costlier",
             "alternative"
           ]
         },
         {
-          "needle": "reconsider leaving debt to legislation",
+          "needle": "rethink leaving debt to legislation",
           "kinds": [
             "failing"
           ]
@@ -375,14 +375,14 @@
     "11": {
       "conditions": [
         {
-          "needle": "reconsider the measures if continuation findings",
+          "needle": "drop these measures if continuation findings",
           "kinds": [
             "failing",
             "alternative"
           ]
         },
         {
-          "needle": "reconsider proof by effect",
+          "needle": "narrow proof by effect",
           "kinds": [
             "costlier"
           ]
@@ -401,7 +401,7 @@
     "12": {
       "conditions": [
         {
-          "needle": "separate ceilings were shown repeatedly",
+          "needle": "separate thresholds were shown repeatedly",
           "kinds": [
             "costlier",
             "failing"
@@ -496,7 +496,7 @@
           ]
         },
         {
-          "needle": "For children, I would reconsider",
+          "needle": "For children, I would narrow the route",
           "kinds": [
             "failing"
           ]
@@ -526,7 +526,7 @@
     "15": {
       "conditions": [
         {
-          "needle": "reconsider the firewall",
+          "needle": "redraw the firewall",
           "kinds": [
             "alternative",
             "line"
@@ -557,7 +557,7 @@
     "16": {
       "conditions": [
         {
-          "needle": "hearing-first orders, decided promptly",
+          "needle": "move toward hearing-first orders on evidence",
           "kinds": [
             "alternative"
           ]
@@ -591,7 +591,7 @@
     "17": {
       "conditions": [
         {
-          "needle": "reconsider the council",
+          "needle": "rethink the council",
           "kinds": [
             "costlier",
             "alternative",
@@ -738,7 +738,7 @@
     "21": {
       "conditions": [
         {
-          "needle": "reconsider the open request",
+          "needle": "narrow the open request",
           "kinds": [
             "costlier"
           ]
@@ -781,7 +781,7 @@
     "22": {
       "conditions": [
         {
-          "needle": "readings of the core repeatedly blocked reforms",
+          "needle": "narrow the unamendable core if readings of it repeatedly blocked reforms",
           "kinds": [
             "failing",
             "costlier",

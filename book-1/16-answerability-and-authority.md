@@ -134,9 +134,8 @@ report.
 
 A challenge obliges the appeals body to act on a named route; a certified
 failure to respond moves the duty to an alternate, with continuity and
-individual remedy.
-Whether the appeals body acts and the protection is restored belongs to the
-second book.
+individual remedy, though whether the appeals body acts and protection is
+restored remains outside the record.
 
 The comparison leaves open whether a required entry missing from the new
 version was lawfully retired or unlawfully deleted, and an entry omitted before
@@ -169,7 +168,7 @@ countries surveyed.[^gbes] Those are workplace figures about reporters, with
 public officials and prosecutions outside them, but they show that retaliation
 is an ordinary risk of reporting.
 
-The strongest alternative protects a discloser only through a protective order
+A narrower rival protects a discloser only through a protective order
 for a particular case, granted after a hearing at which the discloser shows
 that the prosecution answers the exposure. Its strength is precision:
 unrelated prosecutions go ahead at once, the prosecution is heard, and
@@ -191,11 +190,11 @@ the office the exposure implicates. The case that opens this Part warns against
 protection that exists only once it is asked for in court: while the order
 stood, the right to ask was itself suspended.
 
-I would reconsider on evidence that hearing-first orders, decided promptly,
-protect people who expose officials from retaliatory prosecution as reliably as
-protection that starts with the exposure, while delaying fewer unrelated cases.
-I would narrow permanence on evidence that retaliation for exposing an official
-ends when the official leaves office. The survey figures leave both questions
+I would move toward hearing-first orders on evidence that, decided promptly,
+they protect people who expose officials from retaliatory prosecution as
+reliably as protection that starts with the exposure, while delaying fewer
+unrelated cases. I would narrow permanence on evidence that retaliation for
+exposing an official ends when the official leaves office. The survey figures leave both questions
 open; a study of prosecutions that follow disclosures about public officials
 could answer them.
 

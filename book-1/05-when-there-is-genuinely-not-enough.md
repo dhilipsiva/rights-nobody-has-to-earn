@@ -181,8 +181,9 @@ challenge whether it weighed them well.
 
 Whether a manager stops administering when authority lapses, whether a unit is
 reassigned after a defect, and whether a shortfall is repaired or withheld
-supply procured belong to the second book, with the inventories, reserves,
-production, capacity and queues they involve.
+supply procured are matters of operation rather than of what the rules
+conclude, along with the inventories, reserves, production, capacity and queues
+they involve.
 
 The constitutional question continues after the finding: who must answer for
 the unmet claim, maintain continuity and pursue remedy? The next chapter
@@ -213,7 +214,7 @@ something earned. Where reasons to choose run out, as between materially equal
 claims, a disclosed lottery gives each an equal chance, the use Jon Elster
 defends.[^elster]
 
-The strongest alternative allocates by expected benefit, counting life-years
+A competing standard allocates by expected benefit, counting life-years
 and instrumental value. Govind Persad, Alan Wertheimer and Ezekiel Emanuel
 proposed a "complete lives system" for very scarce medical interventions,
 combining youngest-first, prognosis in life-years saved, saving the most lives,
@@ -237,12 +238,12 @@ closed it without a finding of liability once the state agreed to remove the
 criteria.[^alabama] Proof also costs time: until a finding is made, an orderly
 ration waits and claimants rely on the floor's ordinary duties.
 
-I would reconsider if the permitted grounds proved to favour the same groups a
-lifespan figure would. I would reconsider the proof requirement if allocation
-repeatedly came too late because the finding took longer than the shortage. And
-I would reconsider the refusal to count years if a recurring shortage showed
-that a prognosis confined to this resource, free of age and disability, would
-save many lives these grounds lose.
+I would redraw these rules if the permitted grounds proved to favour the same
+groups a lifespan figure would. I would rethink the proof requirement if
+allocation repeatedly came too late because the finding took longer than the
+shortage. And I would step back from refusing to count years if a recurring
+shortage showed that a prognosis confined to this resource, free of age and
+disability, would save many lives these grounds lose.
 
 [^sen]: Amartya Sen, [*The Standard of
     Living*](https://tannerlectures.org/documents/the-standard-of-living/)

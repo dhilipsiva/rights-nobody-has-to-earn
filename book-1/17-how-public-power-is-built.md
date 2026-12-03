@@ -273,8 +273,8 @@ independence of their holders in practice still has to be shown.
 
 A complete power record gives the specified legal authority. Seats, selector
 allocations and calendars must then be implemented within the constitutional
-constraints. Whether the institutions are staffed and funded, the Assembly
-convenes and elections are held belongs to the second book.
+constraints; whether the institutions are staffed and funded, the Assembly
+convenes and elections are held lies outside the record.
 
 The structure gives each public act a source, limits, an end and a route to
 challenge. The next chapter turns to the person who helps authorise that
@@ -298,7 +298,7 @@ before it can end what exists. Reviewers come from divided sources for
 staggered, nonrenewable terms, so one government, chamber or coalition cannot
 fill a court with its own.
 
-The strongest alternative is Westminster cabinet government: a prime minister
+The familiar parliamentary rival is Westminster cabinet government: a prime minister
 and cabinet drawn from the majority, beside a second chamber that defers. Its
 defenders value one visible owner of each decision, whom voters can dismiss.
 Their best evidence against my executive is Uruguay, governed from 1952 to 1966
@@ -331,7 +331,7 @@ sources rather than trust either a minister or the judiciary's own choice.
 The price falls on the identifiable people counted above, and on a voter
 seeking whom to punish, who finds a council and an Assembly majority.
 
-I would reconsider the council if collective executives under the same limits
+I would rethink the council if collective executives under the same limits
 missed lawful deadlines more often than cabinets; the Regions Council if
 protected competence and judicial review alone kept regional self-government
 secure; and divided appointments if records showed one coalition directing the

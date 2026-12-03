@@ -175,9 +175,9 @@ described in *Whether It Arrived* (Chapter 4).
 
 ## What this cannot settle
 
-Valuing property and operating payments are tasks the rules leave to others.
-Whether funds, staff and supplies exist, a manager stops, a tax is paid or a
-service continues belongs to the second book.
+Valuing property, collecting taxes and operating payments are tasks the rules
+leave to actual offices; whether funds, staff and supplies exist, or whether a
+manager stops and a service continues, lies outside the record.
 
 The floor follows from personhood rather than purchasing power, and public
 duties bind wealth as they bind everyone. The next chapter asks how equal
@@ -208,7 +208,7 @@ chapter's remedies take that shape. I tie them to one function and to an
 independently reviewed finding, because an enterprise may be a gate in one
 market and one seller among many in the next.
 
-The strongest alternative is designation by size. The European Union's Digital
+A sharper regulatory alternative designates gatekeepers by size. The European Union's Digital
 Markets Act designates as gatekeepers undertakings with a significant impact on
 the internal market, a core platform service that is an important gateway for
 businesses to reach end users, and an entrenched and durable position, presumed
@@ -222,7 +222,7 @@ whose size reflects no control over access and on the users of a small gate
 below it, though the Act can also designate on qualitative grounds such as
 lock-in and network effects.
 
-On public money the strongest alternative is a constitutional limit on
+On public money, the rival approach writes a constitutional limit on
 borrowing. Germany's Basic Law, as amended in 2009, requires budgets to balance
 in principle without borrowing, lets the Federation borrow up to 0.35 per cent
 of GDP in structural terms, and allows the limits to be exceeded in natural
@@ -236,9 +236,9 @@ cost lands on whoever depends on the spending it forces out. My choice costs
 later taxpayers, who pay for debt an earlier majority chose, and the services
 above the floor, which compete with debt service.
 
-I would reconsider requiring a finding if people who depend on a gate
+I would move toward size thresholds if people who depend on a gate
 repeatedly waited longer than the harm lasted, while thresholds reached the
-same gates with few mistaken designations. I would reconsider leaving debt to
+same gates with few mistaken designations. I would rethink leaving debt to
 legislation if disclosed and audited borrowing repeatedly let debt service
 crowd out commons duties or the services above the floor.
 

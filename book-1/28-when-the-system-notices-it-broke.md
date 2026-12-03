@@ -257,8 +257,9 @@ The alarms read reports and findings, so an omitted report or an incorrect rule
 leaves a marker silent or wrong. The constitution gives particular findings a
 path through review, action, non-response, continuity, individual remedy,
 common-cause correction and a check for recurrence, and each step ends in a
-duty on a named office. Whether anyone receives a filing, convenes an
-institution, restores a person or stops a wrong belongs to the second book.
+duty on a named office; whether anyone receives a filing, convenes an
+institution, restores a person or stops a wrong stays outside what the formal
+rules can settle.
 
 This is the last chapter whose account is drawn from the rules, where rules and
 recorded facts make claims that can be run, challenged and compared. The
@@ -298,7 +299,7 @@ recommends, and the authorities must examine its recommendations and enter into
 dialogue; here a finding gives a named office a duty, and certified silence
 passes that duty on.
 
-The strongest alternative is inspection by the institution that holds people: a
+The rival model puts inspection inside the institution that holds people: a
 prison service's own inspectorate, governors' checks and internal complaints
 units. It is held by those who argue that the people who run a place know it
 best and can correct it fastest. Its strength is speed and knowledge: the
@@ -311,11 +312,11 @@ bears most of the waits counted above, beginning with a denial of contact that
 no outsider records. Under the alternative the cost falls on the person held,
 whose conditions are judged by the body that sets them.
 
-I would reconsider on evidence that inspections run by holding institutions
-find and correct denied contact as often and as fast as independent visiting
-bodies, judged by what detained people report, or that independent findings
-come so slowly that people stay isolated longer than internal correction would
-leave them. The two texts I rely on state a standard; a study comparing the two
+I would revise this separation on evidence that inspections run by holding
+institutions find and correct denied contact as often and as fast as
+independent visiting bodies, judged by what detained people report, or that
+independent findings come so slowly that people stay isolated longer than
+internal correction would leave them. The two texts I rely on state a standard; a study comparing the two
 kinds of inspection could settle the question.
 
 [^bihar]: *Hussainara Khatoon v. Home Secretary, State of Bihar*, Supreme Court

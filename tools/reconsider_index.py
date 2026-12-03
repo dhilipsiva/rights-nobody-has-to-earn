@@ -54,7 +54,9 @@ END = "<!-- reconsider:end -->"
 AFTER = "### Where a decision belongs\n"
 COMPANION = "https://dhilipsiva.dev/rights-nobody-has-to-earn/reconsider/"
 ARGUMENT = "## Argument:"
-CONDITION = re.compile(r"\bI would (reconsider|reopen|move toward|add|narrow|redraw)\b")
+CONDITION = re.compile(
+    r"\bI would (reconsider|reopen|move toward|add|narrow|redraw|revise|drop|rethink|step back from|yield)\b"
+)
 COST_SECTION = re.compile(r"^(What (it|the \w+) costs?|Who bears the cost)$")
 COUNTED = "counted above"
 # Abbreviations after which a full stop ends no sentence.

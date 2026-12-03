@@ -214,7 +214,7 @@ premise. Protection for a disclosure made before the charge likewise depends on
 the two temporal witnesses dating it honestly: if both record a false date, the
 disclosure loses its reach into that case. Whether an independent tribunal is
 staffed, whether reviewers act promptly and whether the injured person's remedy
-is performed belong to the second book.
+is performed remain outside what the record settles.
 
 The shield separates protection from approval of the claimant's conduct. The
 next chapter turns to the adverse findings themselves: what a credibility
@@ -244,7 +244,7 @@ eligibility standing, and a conflict found by an authorised office removes it.
 If naming were enough, a defendant who named every available body would hold a
 permanent shield.
 
-The strongest alternative is a blanket immunity from prosecution: nobody who has
+A more sweeping rival grants a blanket immunity from prosecution: nobody who has
 exposed an official may be prosecuted at all. It is the position of those who
 doubt that a reviewer reading a case file can see motive, since a retaliating
 authority can build a charge whose link to the disclosure is hidden, and a

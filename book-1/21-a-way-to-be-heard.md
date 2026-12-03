@@ -146,9 +146,9 @@ leaves its suspension without evidence. Silence alone moves nothing, so until
 someone certifies the failure to answer, the duty stays with the office that is
 silent. A participant record can call a consent to a restorative meeting free
 when it was pressed; the record's independent reviewer and the participant's
-right to withdraw are where that can be caught. Whether a hearing is held,
-assistance reaches the person or a remedy is performed belongs to the second
-book.
+right to withdraw are where that can be caught. Whether a hearing is actually
+held, assistance reaches the person or a remedy is performed lies outside the
+record.
 
 The constitutional route must still specify an effective remedy, the authority
 to provide it and a response when the responsible institution fails. The next
@@ -185,8 +185,8 @@ ran or directed nine of the ten. The findings support offering a meeting where
 both consent and are silent about a victim who declines, so adjudication has
 to stay open for every case a meeting cannot reach.
 
-The strongest alternative is prosecution-centred justice: the State alone
-brings and conducts the case, a public prosecutor screens complaints, the
+Most criminal systems rely instead on prosecution-centred justice: the State
+alone brings and conducts the case, a public prosecutor screens complaints, the
 person harmed takes part as a witness, and a meeting, where one exists, is
 something the prosecutor may offer in place of a case. It is held by those who
 treat a crime as a wrong against the public. Its best argument is consistency:
@@ -200,7 +200,7 @@ public case that survives amends, counted above. The alternative puts its cost
 on the person whose complaint the prosecutor declines, who has no route of
 their own, and on the person harmed who wanted to meet and was never asked.
 
-I would reconsider the open request if requests from anyone were shown to
+I would narrow the open request if requests from anyone were shown to
 crowd review until well-founded ones waited longer than the harm they
 concerned. I would narrow restoration if people offered a meeting were found
 to agree under pressure, or if trials run by independent researchers lost the

@@ -122,7 +122,7 @@ The rules check the recorded premises and the bounded authority they support.
 Authenticating the roster, finding a resident left off it, running a changing
 tally and choosing between competing submissions all fall outside them. A
 ballot entitlement without an accessible ballot is an undelivered right, and
-whether Hano's vote is collected belongs to the second book.
+whether Hano's vote is actually collected remains outside the record.
 
 ## The child with nobody
 
@@ -160,7 +160,7 @@ municipal elections on the same conditions as its nationals.[^eu-municipal] A
 move the person chose earns that effect; a transfer the person never chose
 would let whoever assigns the prison choose the electorate.
 
-The strongest alternative makes disenfranchisement part of a sentence, fitted
+A narrower counter-model makes disenfranchisement part of a sentence, fitted
 to the offence. The United Kingdom, Canada and South Africa each enacted
 broader bans; in striking them down, the European court and South Africa's left
 room for a narrower ban, while Canada's left open only restrictions on standing
@@ -185,7 +185,7 @@ incompatibility with a particular office, which leaves the vote where it was.
 The home rule costs the person held: someone confined for years votes where
 they last chose to live while another place governs their days.
 
-I would reconsider if disenfranchisement fitted by a judge to each offence were
+I would reopen this bar if disenfranchisement fitted by a judge to each offence were
 shown to cut reoffending or protect elections while falling evenly across
 groups. I would reconsider the home rule if long confinement left people so cut
 off from their last home that its decisions stopped reaching them, and then

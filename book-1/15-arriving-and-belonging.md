@@ -152,9 +152,9 @@ sequence marks where permission ends and repair is owed.
 Collective identity belongs to the collective: the findings above concern
 records about membership and consent, and decide nobody's identity. Whether a
 foreign assurance is truthful, and whether another state cooperates, lie
-beyond these records. The institutions of reception, interpretation,
+beyond these records; the institutions of reception, interpretation,
 registration and land administration, and whether any admission, consultation
-or repair takes place, belong to the second book.
+or repair takes place, remain questions of operation.
 
 The next part asks how those institutions become answerable. The rights in
 this chapter need public functions capable of acting, and limits that prevent
@@ -205,16 +205,16 @@ A veto over every material effect would give a spokesperson power over members
 and neighbours alike, and Ayelet Shachar warns that accommodating a group can
 expose its vulnerable members to sanctioned violations within it.[^shachar]
 
-The strongest alternative leaves membership to whoever grants it. Christopher
+The rival view leaves membership to whoever grants it. Christopher
 Heath Wellman argues that a legitimate state's freedom of association gives it
 a presumptive right to exclude outsiders, even people seeking
 asylum;[^wellman] help and the vote could then follow admission. States kept
 control even where they bound themselves: the Refugee Convention lifts its bar
 on return for a refugee reasonably regarded as a danger to the country's
 security, or convicted of a particularly serious crime and a danger to the
-community.[^art33] For collectives the strongest alternative asks more. The
-Inter-American Court required the Saramaka people's free, prior and informed
-consent for large-scale projects with a major impact within their
+community.[^art33] For collectives, a more demanding standard asks for a wider
+veto. The Inter-American Court required the Saramaka people's free, prior and
+informed consent for large-scale projects with a major impact within their
 territory,[^saramaka] whereas ILO Convention 169 makes agreement or consent the
 objective of consultation and lets relocation proceed through national
 procedures when consent cannot be obtained.[^c169]
@@ -227,7 +227,7 @@ and people outside the republic whom its decisions affect gain no vote there. A
 people facing a large but reversible harm receives consultation and reasons
 where the Saramaka standard would let it refuse.
 
-I would reconsider the firewall if people without papers used services as
+I would redraw the firewall if people without papers used services as
 readily where enforcement reads service records as where it cannot; the
 residence line if former residents stayed as bound by a place's decisions as
 the people living there, or if a workable institution gave people affected from

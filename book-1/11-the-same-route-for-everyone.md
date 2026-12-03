@@ -180,9 +180,9 @@ The forms of discrimination and the kinds of barrier are fixed lists. A harm
 outside every listed form and kind completes nothing on this route, however
 real it is, so the people it falls on depend on the lists being wide enough.
 
-Whether the unequal resources that equal standing can require are provided,
-and whether an adjustment reaches the person who needs it, belongs to the
-second book.
+Whether the unequal resources that equal standing can require are actually
+provided, and whether an adjustment reaches the person who needs it, remains
+an operational fact outside the rules.
 
 Equality changes the route to a right when identical treatment leaves a barrier
 in place. The next chapter asks about the conditions of life that no individual
@@ -217,7 +217,7 @@ leave a structural disadvantage standing, I require a positive measure; the
 Convention itself says specific measures to achieve de facto equality are not
 discrimination.
 
-The strongest alternative is equality blind to the ground. In *Students for
+The opposing doctrine insists on equality blind to the ground. In *Students for
 Fair Admissions v. Harvard* six Justices held that the race-conscious
 admissions programmes of Harvard and the University of North Carolina could not
 be reconciled with the Equal Protection Clause: they lacked sufficiently
@@ -240,10 +240,10 @@ place; proof by effect costs providers, whose neutral practices must pass the
 tests for indirect distinctions. Ground-blind equality moves that cost onto the
 people whose disadvantage survives identical treatment.
 
-I would reconsider the measures if continuation findings kept renewing them
+I would drop these measures if continuation findings kept renewing them
 while the disadvantage stayed where it was, or if identical treatment with
 accessibility and accommodation removed a disadvantage as quickly. I would
-reconsider proof by effect if it drove providers out of a domain rather than
+narrow proof by effect if it drove providers out of a domain rather than
 into changing their practices.
 
 [^griggs]: *Griggs v. Duke Power Co.*, 401 U.S. 424 (1971), opinion of Burger

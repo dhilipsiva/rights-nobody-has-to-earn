@@ -269,11 +269,9 @@ rule against rebuilding a file from copies binds the holder, and a copy kept
 where no record names it stays out of the rules' sight.
 
 The statistical rules use the statistics and findings they are given.
-Counting a population, calculating a disparity, authenticating an identity and
-observing a deadline fall outside them.
-
-Whether files are kept securely, data deleted, notices sent, corrections
-published and requests answered belongs to the second book.
+Counting a population, calculating a disparity, authenticating an identity,
+observing a deadline, keeping files secure, deleting data, sending notices and
+answering requests all sit outside what the formal rules can verify.
 
 The permission to keep a record stays bounded by its purpose even when another
 use would be convenient. The next chapter puts that discipline under a more
@@ -306,7 +304,7 @@ then and held to account after. I require that person to be someone other than
 the holder, so the one who checks the machine has no stake in the office's own
 record.
 
-The strongest alternative is the tell-us-once state. It keeps purpose limits
+The most attractive rival is the tell-us-once state. It keeps purpose limits
 but lets facts flow, which makes it narrower than the integrated case record of
 *What the Record May Say* (Chapter 2) and the broader linked record of Part V.
 A person tells the state a fact once, such as a birth, a move or a death, and
@@ -327,9 +325,10 @@ automatically reaches every office the fact reaches, and its effects land
 before anyone contests them; under my rule it reaches one holding and the
 uses resting on it, which one defect withdraws.
 
-I would reconsider on evidence that automatic propagation, with contest before
-effect, produced fewer wrongful adverse decisions and fewer missed entitlements
-than holdings bound to one purpose. I would begin by letting a favourable
+I would revise this restriction on evidence that automatic propagation, with
+contest before effect, produced fewer wrongful adverse decisions and fewer
+missed entitlements than holdings bound to one purpose. I would begin by
+letting a favourable
 automated change take effect on one actor's record, with a reviewer able to
 withdraw it, as a person's own access request already does. And if human
 reviewers were shown to adopt automated recommendations as they came, the

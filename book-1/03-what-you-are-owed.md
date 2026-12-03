@@ -142,7 +142,7 @@ change to its content.
 
 An offer, accessible and adequate provision, a finding reaching the office
 that must act, and completed restoration each need evidence of their own,
-beyond the debt. Whether any of them happens is a question for the second book.
+beyond the debt.
 
 *Run it:* the companion runs this chapter's cases on your own device, at
 [dhilipsiva.dev/rights-nobody-has-to-earn/cases](https://dhilipsiva.dev/rights-nobody-has-to-earn/cases/#chapter-3).
@@ -160,7 +160,7 @@ respect, protect and fulfil the right to food,[^eide] which the UN Committee
 on Economic, Social and Cultural Rights adopted in its General Comment
 12.[^gc12]
 
-The strongest alternative is the Committee's own standard. Under General
+The leading rival is the Committee's own standard. Under General
 Comment 12 the duty to provide food directly arises for people who are unable,
 for reasons beyond their control, to enjoy the right by the means at their
 disposal, and Eide placed fulfilment last, after people's own efforts.
@@ -197,11 +197,11 @@ nothing to rent, and no payment secures company or bodily safety for someone
 who cannot arrange them. Recipients who
 would rather choose for themselves bear that cost.
 
-I would reconsider the named goods if cash brought shelter, care and company
-to people who cannot manage money, a small child or an adult in crisis, as
-reliably as provision does. I would reconsider the unconditional debt only on
-evidence that a test of inability can be run without shutting out the people
-it exists to reach.
+I would move toward cash in place of named goods if cash brought shelter, care
+and company to people who cannot manage money, a small child or an adult in
+crisis, as reliably as provision does. I would narrow the unconditional debt
+only on evidence that a test of inability can be run without shutting out the
+people it exists to reach.
 
 [^shue]: James Nickel and Adam Etinson, ["Human
     Rights"](https://plato.stanford.edu/entries/rights-human/), *Stanford

@@ -155,9 +155,9 @@ record it still lacks.
 The stop record exists because two officers wrote it. A stop that nobody
 records leaves these rules nothing to test. Unrecorded coercion is itself one
 of the kinds of defect the protective rules name, and Selin is protected
-against it; somebody must still notice the missing record and prove the stop.
-Whether the wage was paid, the care was sound and the review took place
-belongs to the second book.
+against it; somebody must still notice the missing record and prove the stop,
+and whether the wage was paid, the care was sound and the review took place
+remain facts outside the record.
 
 *Run it:* the companion runs this chapter's cases on your own device, at
 [dhilipsiva.dev/rights-nobody-has-to-earn/cases](https://dhilipsiva.dev/rights-nobody-has-to-earn/cases/#chapter-7).
@@ -183,7 +183,7 @@ as an intrinsic part of the right to life and personal liberty under Article
 21, and as part of the freedoms guaranteed by Part III of the
 Constitution.[^puttaswamy]
 
-The strongest alternative accepts non-domination and puts the protection
+A different republican model accepts non-domination and puts the protection
 elsewhere: in democratic control over officials, rather than in a record
 required before each act. Officials would then keep broad discretion in
 ordinary encounters, stopping on judgement and checking eligibility when they
@@ -206,10 +206,10 @@ was arbitrary, against an official who never had to write down why. I would
 rather the burden of writing sit with the power than the burden of proof with
 the person.
 
-I would reconsider on two findings together: that requiring a complete record
-before a protective act lets serious harm through that discretion would have
-stopped, and that discretion checked only after the fact falls evenly on the
-people it touches and is corrected when it errs.
+I would reopen this balance on two findings together: that requiring a complete
+record before a protective act lets serious harm through that discretion would
+have stopped, and that discretion checked only after the fact falls evenly on
+the people it touches and is corrected when it errs.
 
 [^pettit-republicanism]: Philip Pettit, ["A Republican Right to Basic
     Income?"](http://hdl.handle.net/1885/27015), *Basic Income Studies* 2(2)

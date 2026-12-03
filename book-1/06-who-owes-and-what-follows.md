@@ -231,8 +231,8 @@ provision and treasury office owes the minimum the first claim on public funds.
 
 The protections hold at every step: Juno keeps standing and free movement. What
 fails is provision. Each office's failure leaves a named duty on the next, and
-at the end the record still lacks any evidence that Juno ate. How quickly any
-office should have acted, and who staffs it, belong to the second book.
+at the end the record still lacks any evidence that Juno ate. How quickly an
+office acts, and who staffs it, lie outside the record.
 
 ## What this cannot settle
 
@@ -240,9 +240,9 @@ A missing legal route is a constitutional gap, and calling it an operating
 problem would leave it open. Each route in this chapter ends in a duty on a
 named office: the advocate's initiation, the alternate's review, the Court's
 decision, the Assembly's plan and the interim measures. Whether an advocate is
-funded, an appointment made, a plan adopted or a remedy performed, and the
-staffing, funding, capacity and facilities that make these routes available,
-belong to the second book.
+funded, an appointment made, a plan adopted or a remedy performed—along with
+the staffing, funding, capacity and facilities that make these routes
+usable—lies outside what the rules can establish.
 
 These public responsibilities serve a life beyond claiming and receiving.
 The next part follows a person through an ordinary week, and then what people
@@ -276,7 +276,7 @@ measures that secure the minimum while the tier keeps the service, so
 adjudication stays apart from execution and somebody remains to review the
 administrator.
 
-The strongest alternative is reasonableness review with deference to the
+The serious counter-model is reasonableness review with deference to the
 legislature, as South Africa's Constitutional Court practises it. In
 Grootboom, the case that opens this Part, it held that the state must take
 reasonable measures within its available resources and that a programme making
@@ -302,10 +302,10 @@ someone outside the majority that sets the budget.
 Charles Sabel and William Simon judged it too early to say how well American
 structural remedies work once they move from judicial decrees to negotiated,
 revisable plans.[^sabel] I rely on what the Colombian and Indian courts
-ordered, not on what followed. I would reconsider on evidence that deferential
-review reaches people in desperate need as reliably as a declared minimum, or
-that declared plans and interim orders secure essentials no faster than
-ordinary budgets.
+ordered, not on what followed. I would move toward deferential review on
+evidence that it reaches people in desperate need as reliably as a declared
+minimum, or that declared plans and interim orders secure essentials no faster
+than ordinary budgets.
 
 [^eide]: Asbjørn Eide, *Report on the right to adequate food as a human
     right*, UN Doc. [E/CN.4/Sub.2/1987/23](https://documents.un.org/api/symbol/access?s=E/CN.4/Sub.2/1987/23&l=en&t=pdf)
