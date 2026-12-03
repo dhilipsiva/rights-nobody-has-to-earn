@@ -271,13 +271,18 @@ would reverse the comparison this choice rests on.
     Benefits and Services) Act, 2016 (No. 18 of 2016),
     [section 7](https://uidai.gov.in/images/targeted_delivery_of_financial_and_other_subsidies_benefits_and_services_13072016.pdf).
 
-[^lost-access]: Muralidharan, Niehaus and Sukhtankar,
+[^lost-access]: Karthik Muralidharan, Paul Niehaus and Sandip Sukhtankar,
     [*Identity Verification Standards in Welfare Programs: Experimental
-    Evidence from India*](https://doi.org/10.1162/rest_a_01296),
-    *Review of Economics and Statistics* 107(2), pp. 372–392 (2025),
-    abstract, also [distributed by the publisher through RePEc](https://ideas.repec.org/a/tpr/restat/v107y2025i2p372-392.html).
-    The range is the authors' estimate of people, as distinct from cards.
+    Evidence from India*](https://www.nber.org/papers/w26744.pdf),
+    NBER Working Paper 26744 (2020), pp. 4–5 (published in *Review of
+    Economics and Statistics* 107(2), pp. 372–392, 2025,
+    [doi:10.1162/rest_a_01296](https://doi.org/10.1162/rest_a_01296)).
+    The range is the authors' estimate of people (0.3 million from
+    authentication and 1.2–1.7 million from reconciliation), as distinct
+    from cards.
 
 [^genuine-cards]: Muralidharan, Niehaus and Sukhtankar, [*Identity
-    Verification Standards in Welfare Programs*](https://doi.org/10.1162/rest_a_01296)
-    (2025). The share covers cancellations in the study's ten districts.
+    Verification Standards in Welfare Programs*](https://www.nber.org/papers/w26744.pdf),
+    NBER Working Paper 26744 (2020), p. 22. The share covers deleted cards
+    in the study's ten districts, which the authors note is purely
+    descriptive.

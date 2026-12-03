@@ -266,10 +266,11 @@ explains the shape. In Norway, where criminal cases are assigned to judges at
 random, Bhuller, Dahl, Løken and Mogstad compared defendants whose sentences
 depended on the judge they happened to draw: imprisonment reduced reoffending
 for defendants who had not been working before prison, and those who had been
-working lost employment.[^incarceration] John Pratt ties the Nordic combination
-of low imprisonment and humane conditions to the equality of the welfare
-state,[^nordic] and Gabriel Chin argues that the restrictions following
-conviction elsewhere have revived civil death under another name.[^civil-death]
+working lost employment.[^incarceration] Political theories of punishment
+grounded in citizenship warn against treating offenders as outsiders whose
+status is forfeited,[^punishment-sep] and Zachary Hoskins documents how
+collateral legal restrictions on voting, employment, housing and public
+assistance extend burdens well beyond the formal sentence.[^civil-death]
 Read together, they suggest that confinement under humane conditions can help
 some people while the losses that follow a conviction can outlast the sentence.
 The design keeps a bounded power to confine and strips the collateral losses:
@@ -485,9 +486,12 @@ that violates them. A person still has to meet them.
 The next chapter ranks the ways this design could fail, and what would show
 each failure.
 
-[^pettit]: Philip Pettit, *Republicanism: A Theory of Freedom and Government*
-    (Oxford: Clarendon Press, 1997), chapters 1 and 2; *On the People's Terms*
-    (Cambridge: Cambridge University Press, 2012).
+[^pettit]: Philip Pettit, ["A Republican Right to Basic
+    Income?"](http://hdl.handle.net/1885/27015), *Basic Income Studies* 2(2)
+    (2007): 1–8; and Frank Lovett, ["Republicanism"](https://plato.stanford.edu/entries/republicanism/),
+    *Stanford Encyclopedia of Philosophy* (rev. 12 August 2026), §§1.2 and
+    4.2, discussing Pettit's *Republicanism* (1997) and *On the People's
+    Terms* (2012).
 
 [^anderson]: Elizabeth S. Anderson, [“What Is the Point of
     Equality?”](https://doi.org/10.1086/233897), *Ethics* 109 (1999),
@@ -501,10 +505,12 @@ each failure.
     America*](https://archive.org/details/robertowenowenit0000harr) (1969;
     linked reprint 1994).
 
-[^lin]: Justin Yifu Lin, [*Collectivization and China's Agricultural Crisis
-    in 1959–1961*](https://doi.org/10.1086/261732), *Journal of Political
-    Economy* 98(6), pp. 1228–1252 (1990), abstract. The exit-rights explanation
-    is Lin's hypothesis, not a settled account of every cause.
+[^lin]: Justin Yifu Lin, [*Reforming the Agricultural Sector in
+    China*](http://hdl.handle.net/1885/282609) (Australian National
+    University, 1990), pp. 9–10 (summarising his forthcoming *Journal of
+    Political Economy* 98(6), 1990, pp. 1228–1252,
+    [doi:10.1086/261732](https://doi.org/10.1086/261732)). The exit-rights
+    explanation is Lin's hypothesis, not a settled account of every cause.
 
 [^mondragon]: MONDRAGON's [1956 institutional history](https://www.mondragon-corporation.com/en/timeline/1956/),
     [2024 annual report](https://www.mondragon-corporation.com/people/site/assets/files/103207/annual-report-2024.pdf), p. 13,
@@ -520,9 +526,11 @@ each failure.
     comparison with MONDRAGON.
 
 [^doughnut]: Kate Raworth, [*Doughnut Economics*](https://www.kateraworth.com/doughnut/)
-    (2017); Johan Rockström et al., [“A safe operating space for
-    humanity”](https://doi.org/10.1038/461472a), *Nature* 461 (2009),
-    472–475. The boundaries and their transgression are 2009 estimates.
+    (2017); Johan Rockström et al., ["Planetary Boundaries: Exploring the
+    Safe Operating Space for Humanity"](https://www.ecologyandsociety.org/vol14/iss2/art32/main.html),
+    *Ecology and Society* 14(2) (2009), art. 32 (companion to *Nature* 461,
+    2009: 472–475, [doi:10.1038/461472a](https://doi.org/10.1038/461472a)).
+    The boundaries and their transgression are 2009 estimates.
 
 [^kibbutz]: Ran Abramitzky, [*Lessons from the Kibbutz on the
     Equality–Incentives Trade-Off*](https://www.aeaweb.org/articles?id=10.1257/jep.25.1.185),
@@ -540,15 +548,13 @@ each failure.
     Economy* 128(4) (2020), 1269–1324. The subgroup effects are reported in the
     authors' manuscript and may differ slightly from the printed article.
 
-[^nordic]: John Pratt, “Scandinavian Exceptionalism in an Era of Penal Excess”,
-    [Part I](https://doi.org/10.1093/bjc/azm072) and
-    [Part II](https://doi.org/10.1093/bjc/azm073), *British Journal of
-    Criminology* 48 (2008). The papers concern Finland, Norway and Sweden, and
-    the thesis has been contested.
+[^punishment-sep]: Antony Duff and Zachary Hoskins, ["Legal
+    Punishment"](https://plato.stanford.edu/entries/legal-punishment/),
+    *Stanford Encyclopedia of Philosophy* (rev. 11 March 2026), §§2–3.
 
-[^civil-death]: Gabriel J. Chin, [“The New Civil Death: Rethinking Punishment
-    in the Era of Mass Conviction”](https://scholarship.law.upenn.edu/penn_law_review/vol160/iss6/6),
-    *University of Pennsylvania Law Review* 160 (2012), 1789–1833.
+[^civil-death]: Zachary Hoskins, ["Criminalization and the Collateral
+    Consequences of Conviction"](https://doi.org/10.1007/s11572-017-9449-2),
+    *Criminal Law and Philosophy* 12 (2018): 625–639, §§1 and 3.
 
 [^private-power]: Elizabeth Anderson, [*Private Government*](https://doi.org/10.1515/9781400887781)
     (2017), lecture 2; K. Sabeel Rahman, [“The New
@@ -558,12 +564,13 @@ each failure.
 [^jharkhand]: Drèze, Khalid, Khera and Somanchi,
     [*Aadhaar and Food Security in Jharkhand: Pain without Gain?*](https://www.epw.in/journal/2017/50/special-articles/aadhaar-and-food-security-jharkhand.html)
     *Economic and Political Weekly* 52(50), pp. 50–60 (16 December 2017),
-    p. 58, “Postscript”; [coauthor-hosted copy](https://www.researchgate.net/profile/Nazar-Khalid-3/publication/322151401_Aadhaar_and_food_security_in_Jharkhand_Pain_without_gain/links/5be662a74585150b2bab8a2f/Aadhaar-and-food-security-in-Jharkhand-Pain-without-gain.pdf).
-    Muralidharan, Niehaus and Sukhtankar,
+    p. 58, “Postscript”; [coauthor-hosted copy](https://www.researchgate.net/profile/Nazar-Khalid-3/publication/322151401_Aadhaar_and_food_security_in_Jharkhand_Pain_without_gain/links/5be662a74585150b2bab8a2f/Aadhaar_and_food_security_in_Jharkhand_Pain_without_gain.pdf).
+    Karthik Muralidharan, Paul Niehaus and Sandip Sukhtankar,
     [*Identity Verification Standards in Welfare Programs: Experimental
-    Evidence from India*](https://doi.org/10.1162/rest_a_01296),
-    *Review of Economics and Statistics* 107(2), pp. 372–392 (2025),
-    abstract, also [distributed by the publisher through RePEc](https://ideas.repec.org/a/tpr/restat/v107y2025i2p372-392.html).
+    Evidence from India*](https://www.nber.org/papers/w26744.pdf),
+    NBER Working Paper 26744 (2020), pp. 4–5 (published in *Review of
+    Economics and Statistics* 107(2), pp. 372–392, 2025,
+    [doi:10.1162/rest_a_01296](https://doi.org/10.1162/rest_a_01296)).
 
 [^cybersyn]: Eden Medina, [*Cybernetic Revolutionaries: Technology and
     Politics in Allende's Chile*](https://mitpress.mit.edu/9780262525961/cybernetic-revolutionaries/)

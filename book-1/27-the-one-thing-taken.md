@@ -281,10 +281,12 @@ Angela Davis argues for decarceration through transformed schools, free
 physical and mental health care and a justice of reparation and reconciliation,
 together meant to crowd the prison out; she rejects prison-like substitutes
 such as electronically monitored house arrest.[^davis] Ruth Wilson Gilmore
-traces California's prison buildup, which went ahead while crime was falling,
-to surpluses of finance capital, labour, land and state capacity.[^gilmore]
+argues that the massive expansion of prisons across the United States shifted
+public investment from schools and hospitals to jails and prisons, and that
+"the proliferation of new prisons in the US was followed by the proliferation
+of laws to guarantee their present size".[^gilmore]
 Their best point is that a power kept for rare necessity grows for other
-reasons. Both books are arguments; neither measures whether abolition protects
+reasons. Both are arguments; neither measures whether abolition protects
 people from further harm.
 
 Against abolition my rule costs the people confined and those who depend on
@@ -325,9 +327,8 @@ automatic extension.
     [excerpt](https://www.bookforum.com/politics/an-excerpt-from-are-prisons-obsolete-24084)
     (Bookforum, 23 June 2020). An argument, not evidence that abolition works.
 
-[^gilmore]: Ruth Wilson Gilmore, [*Golden Gulag: Prisons, Surplus, Crisis,
-    and Opposition in Globalizing
-    California*](https://www.ucpress.edu/books/golden-gulag/paper) (Berkeley:
-    University of California Press, 2007). The argument is given as the
-    publisher's description summarises it; the book's text was not checked
-    for this citation.
+[^gilmore]: Ruth Wilson Gilmore, ["Race, Prisons and War: Scenes from the
+    History of US Violence"](https://socialistregister.com/index.php/srv/article/view/5897),
+    *Socialist Register* 45 (2009): 73–87, at pp. 80–81 and 86, tracing the
+    shift of infrastructural investment to jails and prisons and the laws
+    enacted to sustain their expansion.

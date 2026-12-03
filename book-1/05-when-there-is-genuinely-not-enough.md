@@ -196,12 +196,13 @@ follows those public duties.
 *The companion states these rules as [Article 5](https://dhilipsiva.dev/rights-nobody-has-to-earn/constitution/#article-5).*
 
 I require a shortage to be proved for one resource and one population because
-scarcity is the easiest excuse a government has. Amartya Sen's study of the
-1943 Bengal famine rejected the explanation that the food supply had fallen:
-starvation concerned people's ability to command food through the legal means
-open to them.[^sen] His "entitlement" describes that command rather than a
-right, but the lesson holds, and Jean Drèze and Sen treat famine prevention as
-a problem of protecting entitlements through public action.[^dreze-sen] A
+scarcity is the easiest excuse a government has. Amartya Sen shifted the
+analysis of hunger from aggregate food supply to individual and household
+entitlements—people's command over food—and argued that famines are prevented
+through public action and democratic accountability.[^sen] His "entitlement"
+describes legal command rather than a right, but the lesson holds, and Onora
+O'Neill adds the counterpart point: telling someone they have a right to food
+without a bearer who owes it is mockery.[^fao-food] A
 price, a budget or a refusal standing between people and existing goods is that
 kind of failure, so it defeats a scarcity finding and the ration it would
 justify. When the shortage is real, I record what stays unmet as failure: a
@@ -243,18 +244,22 @@ I would reconsider the refusal to count years if a recurring shortage showed
 that a prognosis confined to this resource, free of age and disability, would
 save many lives these grounds lose.
 
-[^sen]: Amartya Sen, *Poverty and Famines: An Essay on Entitlement and
-    Deprivation* (Oxford: Clarendon Press, 1981), chapter 6, on the 1943
-    Bengal famine, with chapters 1 and 5;
-    [doi:10.1093/0198284632.001.0001](https://doi.org/10.1093/0198284632.001.0001).
-    The chapter abstracts were checked. The finding concerns Bengal; the
-    book's other case studies differ. Limits of what was read are in the
-    [claims registry](../registry/claims.json).
+[^sen]: Amartya Sen, [*The Standard of
+    Living*](https://tannerlectures.org/documents/the-standard-of-living/)
+    (The Tanner Lectures on Human Values, Clare Hall, Cambridge, 11–12 March
+    1985), on living conditions, commodities and capabilities; and Sen's
+    entitlement and democratic-prevention account (*Poverty and Famines*,
+    1981; *Development as Freedom*, 1999, p. 152) as summarised in FAO,
+    [*Trade Reforms and Food Security*](https://www.fao.org/4/y4671e/y4671e06.htm)
+    (2003), ch. 2, §2.2, and Tom Christiano and Sameer Bajaj, ["Democracy"](https://plato.stanford.edu/entries/democracy/),
+    *Stanford Encyclopedia of Philosophy* (rev. 18 June 2024), §2.1.1.1.
 
-[^dreze-sen]: Jean Drèze and Amartya Sen, *Hunger and Public Action* (Oxford:
-    Clarendon Press, 1989), chapters 5, 7 and 13;
-    [doi:10.1093/0198283652.001.0001](https://doi.org/10.1093/0198283652.001.0001).
-    The chapter abstracts were checked.
+[^fao-food]: Food and Agriculture Organization of the United Nations (FAO),
+    [*Trade Reforms and Food Security: Conceptualizing the Linkages*](https://www.fao.org/4/y4671e/y4671e06.htm)
+    (Rome: FAO, 2003), ch. 2 ("Food security: concepts and measurement", by
+    Edward Clay), §§2.2 and 2.4, citing Drèze and Sen (*Hunger and Public
+    Action*, 1989) on public action and quoting Onora O'Neill's Second Reith
+    Lecture (10 April 2002) on naming the duty-bearer.
 
 [^persad]: Govind Persad, Alan Wertheimer and Ezekiel J. Emanuel, "Principles
     for allocation of scarce medical interventions", *The Lancet* 373(9661)

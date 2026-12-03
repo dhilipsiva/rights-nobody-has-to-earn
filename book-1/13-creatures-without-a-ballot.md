@@ -335,22 +335,30 @@ favour narrowing the food rule. Evidence that animals fared better where
 institutions gave them a representative voice or a duty to their flourishing
 would favour going beyond the core.
 
-[^korsgaard]: Christine M. Korsgaard, [*Fellow Creatures: Our Obligations to
-    the Other Animals*](https://doi.org/10.1093/oso/9780198753858.001.0001)
-    (Oxford: Oxford University Press, 2018), Part Two. The thesis and the
-    location of the argument against Kant are taken from Mark H. Bernstein's
-    review in *Notre Dame Philosophical Reviews* (2019.05.02).
+[^korsgaard]: Lori Gruen and Susana Monsó, ["The Moral Status of
+    Animals"](https://plato.stanford.edu/entries/moral-animal/), *Stanford
+    Encyclopedia of Philosophy* (rev. 12 August 2024), §§1.3.1 and 1.4,
+    quoting Kant's indirect-duty view (*Lectures on Ethics*, Ak 27:459) and
+    Christine M. Korsgaard's Kantian argument for direct obligations to
+    animals (*The Sources of Normativity*, 1996, pp. 153–154; and 2007,
+    p. 7).
 
-[^zoopolis]: Sue Donaldson and Will Kymlicka, [*Zoopolis: A Political Theory
-    of Animal Rights*](https://global.oup.com/academic/product/zoopolis-9780199599660)
-    (Oxford: Oxford University Press, 2011), chapters 2 and 5–7. The framework
-    is taken from the authors' own summary and the chapter titles from the
-    Library of Congress table of contents; no page is cited.
+[^zoopolis]: Sue Donaldson and Will Kymlicka, ["Farmed Animal Sanctuaries:
+    The Heart of the Movement? A Socio-Political Perspective"](https://journals.lub.lu.se/pa/article/view/15045),
+    *Politics and Animals* 1(1) (2015): 50–74, at p. 66 (on domesticated
+    animals as co-citizens, referencing *Zoopolis*, 2011); and Lori Gruen
+    and Susana Monsó, ["The Moral Status of
+    Animals"](https://plato.stanford.edu/entries/moral-animal/), *Stanford
+    Encyclopedia of Philosophy* (rev. 12 August 2024), §2.2, setting out
+    *Zoopolis*'s three categories of co-citizens, wild sovereigns and
+    liminal denizens.
 
-[^nussbaum]: Martha C. Nussbaum, [*Justice for Animals: Our Collective
-    Responsibility*](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517)
-    (New York: Simon & Schuster, 2023). The summary follows the *Leonardo*
-    review (2023) and the publisher's description; no chapter or page is cited.
+[^nussbaum]: Martha C. Nussbaum, [*Beyond the Social Contract: Toward Global
+    Justice*](https://tannerlectures.org/documents/636-p-qxd-4/) (The Tanner
+    Lectures on Human Values, Australian National University and Cambridge,
+    2002–2003), Lecture III, "Beyond 'Compassion and Humanity': Justice for
+    Nonhuman Animals", extending her capabilities approach to animal
+    flourishing.
 
 [^tfeu]: [Consolidated version of the Treaty on the Functioning of the European
     Union](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012E/TXT),

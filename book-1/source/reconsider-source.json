@@ -707,10 +707,6 @@
           ]
         },
         {
-          "needle": "is where I would look",
-          "continues": true
-        },
-        {
           "needle": "add Ackerman's escalator",
           "kinds": [
             "failing"

@@ -340,10 +340,13 @@ ordinary budgets.
     The applicants sought a fixed quantity of water per person per day and
     disclaimed calling it a minimum core.
 
-[^tushnet]: Mark Tushnet, [*Weak Courts, Strong Rights: Judicial Review and
-    Social Welfare Rights in Comparative Constitutional Law*](https://press.princeton.edu/books/paperback/9780691143200/weak-courts-strong-rights)
-    (Princeton University Press, 2008), chapter 8. The claim rests on the
-    publisher's description of the book.
+[^tushnet]: Mark Tushnet, ["The Relation Between Political Constitutionalism
+    and Weak-Form Judicial Review"](https://doi.org/10.1017/S2071832200002753),
+    *German Law Journal* 14(12) (2013): 2249–2263, at pp. 2249–2251,
+    [Cambridge Core PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D71369673ABFED09A16809D762875B52/S2071832200002753a.pdf/div-class-title-the-relation-between-political-constitutionalism-and-weak-form-judicial-review-div.pdf).
+    Tushnet notes that in social and economic rights weak-form review has
+    become a prominent practice allowing courts to alert legislatures to
+    constitutional difficulties without issuing final strong-form orders.
 
 [^waldron]: Jeremy Waldron, ["The Core of the Case Against Judicial
     Review"](https://doi.org/10.2307/20455656), *Yale Law Journal* 115 (2006),

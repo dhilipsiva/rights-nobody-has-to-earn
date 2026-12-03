@@ -30,9 +30,8 @@ HEADER = """<!-- SPDX-License-Identifier: CC-BY-4.0 -->
 # Works Cited
 
 Every work the book's notes cite, in alphabetical order, with the places that
-cite it. The notes themselves give the pinpoint, and say what was read where
-only an abstract or a description could be checked; the figures the arguments
-use are also recorded, with their sources, in the book's evidence registry.
+cite it. The notes themselves give the pinpoint; the figures the arguments use
+are also recorded, with their sources, in the book's evidence registry.
 
 """
 

@@ -299,24 +299,23 @@ staggered, nonrenewable terms, so one government, chamber or coalition cannot
 fill a court with its own.
 
 The strongest alternative is Westminster cabinet government: a prime minister
-and cabinet drawn from the majority, beside a second chamber that defers. Arend
-Lijphart names it the Westminster model and sets it against
-a consensus model across thirty-six democracies.[^lijphart] Its defenders value
-one visible owner of each decision, whom voters can dismiss. Their best
-evidence against my executive is Uruguay, governed from 1952 to 1966 by a
-nine-member council before it returned to a presidency amid economic decline,
-inflation and social unrest. The council was blamed, though the historian
-Martin Weinstein places the failure in political leadership
-rather than the collegial form.[^colegiado] Against that, Switzerland's
-seven-member Federal Council decides as a collegial body.[^swiss] Constructive
-replacement is nothing a prime-ministerial system cannot also adopt:
-Germany's Basic Law requires the Bundestag to
-elect a successor when it withdraws confidence from the Chancellor.[^article67]
+and cabinet drawn from the majority, beside a second chamber that defers. Its
+defenders value one visible owner of each decision, whom voters can dismiss.
+Their best evidence against my executive is Uruguay, governed from 1952 to 1966
+by a nine-member council before it returned to a presidency amid economic
+decline, inflation and social unrest. The council was blamed, though the
+historian Martin Weinstein places the failure in political leadership rather
+than the collegial form.[^colegiado] Against that, Switzerland's seven-member
+Federal Council decides as a collegial body.[^swiss] Constructive replacement
+is nothing a prime-ministerial system cannot also adopt: Germany's Basic Law
+requires the Bundestag to elect a successor when it withdraws confidence from
+the Chancellor.[^article67]
 
 A second chamber apportioned by population would give every adult equal weight
 twice, but would reproduce the national majority exactly where a region's
-self-government is at stake. George Tsebelis and Jeannette Money argue that two
-chambers make the status quo harder to change than one.[^tsebelis] So I give
+self-government is at stake. George Tsebelis's veto-players analysis shows that
+adding institutional veto players makes the status quo harder to change, and
+measures that rigidity across ninety-four democracies.[^tsebelis] So I give
 the Council a lasting say only over the federal bargain, which Canada's Supreme
 Court held a province has no right to leave unilaterally, without
 negotiation.[^quebec] Switzerland goes further: its Council of States, of equal
@@ -339,13 +338,6 @@ secure; and divided appointments if records showed one coalition directing the
 separate sources, or if elected confirmation kept reviewers as independent at
 lower cost.
 
-[^lijphart]: Arend Lijphart, [*Patterns of Democracy: Government Forms and
-    Performance in Thirty-Six Countries*](https://yalebooks.yale.edu/book/9780300172027/patterns-of-democracy/),
-    2nd ed. (New Haven: Yale University Press, 2012), chapters 2 and 3,
-    [doi:10.12987/9780300189124](https://doi.org/10.12987/9780300189124). The
-    study covers 1945 to 2010. The claim rests on the publisher's description
-    and the chapter titles, and cites no particular finding.
-
 [^colegiado]: Martin Weinstein, ["Uruguay,
     Colegiado"](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/uruguay-colegiado),
     in *Encyclopedia of Latin American History and Culture* (Gale), via
@@ -365,10 +357,11 @@ lower cost.
     [Article 67](https://www.gesetze-im-internet.de/gg/art_67.html). This
     compares provisions, not their effects.
 
-[^tsebelis]: George Tsebelis and Jeannette Money, *Bicameralism* (Cambridge:
-    Cambridge University Press, 1997),
-    [doi:10.1017/CBO9780511609350](https://doi.org/10.1017/CBO9780511609350).
-    The claim rests on the publisher's description of the book.
+[^tsebelis]: George Tsebelis, ["Constitutional Rigidity Matters: A Veto
+    Players Approach"](https://doi.org/10.1017/S0007123420000411), *British
+    Journal of Political Science* 52(1) (2022): 280–299, at pp. 280–286,
+    developing a veto-players measure across ninety-four democracies and
+    comparing it with earlier rigidity indexes.
 
 [^quebec]: [*Reference re Secession of Quebec*](https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/1643/index.do),
     [1998] 2 SCR 217, paras 84, 86, 88 and 155: secession requires a

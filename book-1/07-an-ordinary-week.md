@@ -211,12 +211,13 @@ before a protective act lets serious harm through that discretion would have
 stopped, and that discretion checked only after the fact falls evenly on the
 people it touches and is corrected when it errs.
 
-[^pettit-republicanism]: Philip Pettit, *Republicanism: A Theory of Freedom
-    and Government* (Oxford: Clarendon Press, 1997), chapter 1, "Before
-    Negative and Positive Liberty", and chapter 2, "Liberty as
-    Non-Domination", [doi:10.1093/0198296428.001.0001](https://doi.org/10.1093/0198296428.001.0001).
-    Read in the publisher's chapter abstracts for the 1999 paperback edition,
-    whose page ranges may differ from the 1997 hardback.
+[^pettit-republicanism]: Philip Pettit, ["A Republican Right to Basic
+    Income?"](http://hdl.handle.net/1885/27015), *Basic Income Studies* 2(2)
+    (2007): 1–8, on republican freedom versus non-interference; and Frank
+    Lovett, ["Republicanism"](https://plato.stanford.edu/entries/republicanism/),
+    *Stanford Encyclopedia of Philosophy* (rev. 12 August 2026), §§1.2–1.3,
+    quoting Pettit's *Republicanism* (1997, pp. 52 and 107; 1999 ed., p. 165)
+    on freedom as absence of the capacity to interfere arbitrarily.
 
 [^puttaswamy]: Supreme Court of India, *Justice K.S. Puttaswamy (Retd.) and
     Another v. Union of India and Others*, Writ Petition (Civil) No. 494 of
@@ -226,7 +227,8 @@ people it touches and is corrected when it errs.
     appear in the individual opinions, and the validity of Aadhaar was decided
     in a separate judgment of 26 September 2018.
 
-[^peoples-terms]: Philip Pettit, *On the People's Terms: A Republican Theory
-    and Model of Democracy* (Cambridge: Cambridge University Press, 2012),
-    chapters 3–5, [doi:10.1017/CBO9781139017428](https://doi.org/10.1017/CBO9781139017428).
-    Read in the publisher's abstract and chapter listing.
+[^peoples-terms]: Frank Lovett, ["Republicanism"](https://plato.stanford.edu/entries/republicanism/),
+    *Stanford Encyclopedia of Philosophy* (rev. 12 August 2026), §§2.2 and
+    4.2, discussing Philip Pettit's *On the People's Terms* (2012, pp.
+    57–58) on democratic control over state power and contestatory forums for
+    checking official discretion.

@@ -223,9 +223,9 @@ change what the core protects. It gives reviewers power over whether a reform
 crosses the line, which is why a reading refuses only when it names the
 provision, the change and its reasons, and an independent final review can
 answer it. Reformers with majority support can be blocked by more than a third
-of the Assembly. Elkins, Ginsburg and Melton find constitutions imperilled by
-crises, with design able to lower their risk of death;[^elkins] a core too
-rigid for its society may be replaced rather than amended.
+of the Assembly. Comparative studies of constitutional endurance find that
+amendment ease is a strong predictor of longevity because a constitution too
+rigid for its society risks replacement rather than amendment.[^elkins]
 
 I would reconsider if readings of the core repeatedly blocked reforms that kept
 its protections whole, if the route repeatedly stalled rights-preserving
@@ -233,10 +233,12 @@ reforms with majority support, or if constitutions without a fixed core
 proved as reliable at keeping the losers of a political contest able to live,
 dissent and seek correction.
 
-[^roznai]: Yaniv Roznai, [*Unconstitutional Constitutional Amendments: The
-    Limits of Amendment Powers*](https://doi.org/10.1093/law/9780198768791.001.0001)
-    (Oxford University Press, 2017). The description of its scope rests on the
-    publisher's record and published accounts of the book; no page is cited.
+[^roznai]: Yaniv Roznai, [*Unconstitutional Constitutional Amendments: A Study
+    of the Nature and Limits of Constitutional Amendment
+    Powers*](https://researchonline.lse.ac.uk/id/eprint/132337/) (PhD thesis,
+    London School of Economics, 2014), Part I, chs. 2–3, examining explicit
+    and implicit substantive limits on constitutional amendment powers across
+    jurisdictions (later published by Oxford University Press, 2017).
 
 [^art79]: Basic Law for the Federal Republic of Germany, Article 79(3),
     [official English translation](https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html);
@@ -268,8 +270,9 @@ dissent and seek correction.
     1346–1406, at 1354 and 1359–1369. The argument targets strong review and
     holds under four stated assumptions.
 
-[^elkins]: Zachary Elkins, Tom Ginsburg and James Melton, [*The Endurance of
-    National Constitutions*](https://doi.org/10.1017/CBO9780511817595)
-    (Cambridge University Press, 2009), chapters 5 and 7. The claim rests on
-    the publisher's description, which adds that the authors ask whether
-    endurance is desirable at all.
+[^elkins]: George Tsebelis, ["Constitutional Rigidity Matters: A Veto
+    Players Approach"](https://doi.org/10.1017/S0007123420000411), *British
+    Journal of Political Science* 52(1) (2022): 280–299, at p. 294, quoting
+    Zachary Elkins, Tom Ginsburg and James Melton, *The Endurance of National
+    Constitutions* (Cambridge University Press, 2009), pp. 163–164, on
+    amendment ease decreasing the odds of constitutional replacement.

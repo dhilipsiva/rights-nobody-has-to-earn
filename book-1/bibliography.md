@@ -4,9 +4,8 @@
 # Works Cited
 
 Every work the book's notes cite, in alphabetical order, with the places that
-cite it. The notes themselves give the pinpoint, and say what was read where
-only an abstract or a description could be checked; the figures the arguments
-use are also recorded, with their sources, in the book's evidence registry.
+cite it. The notes themselves give the pinpoint; the figures the arguments use
+are also recorded, with their sources, in the book's evidence registry.
 
 ## A
 
@@ -16,7 +15,7 @@ use are also recorded, with their sources, in the book's evidence registry.
 - *Additional District Magistrate, Jabalpur v. S. S. Shukla*, Supreme Court of India, 28 April 1976, (1976) 2 SCC 521, majority order; [Indian Kanoon](https://indiankanoon.org/doc/1735815/). Cited in Chapter 21; Part III's opening case.
 - The American Statistical Association's [statement on significance and p-values](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf) (7 March 2016), p. 2, principles 3 and 5. Cited in Chapter 29.
 - Elizabeth Anderson, [*Private Government*](https://doi.org/10.1515/9781400887781) (2017), lecture 2. Cited in Chapter 29.
-- Elizabeth S. Anderson, [“What Is the Point of Equality?”](https://doi.org/10.1086/233897), *Ethics* 109 (1999), 287–337, at 289, 316 and 318. Cited in Chapter 29.
+- Elizabeth S. Anderson, ["What Is the Point of Equality?"](https://doi.org/10.1086/233897), *Ethics* 109(2) (1999): 287–337, at pp. 316 and 321–322, arguing that democratic equality guarantees access to the conditions of equal standing while allowing income-requiring functionings to be conditioned on willingness to work. Cited in Chapters 9 and 29.
 - [Animal Welfare (Sentience) Act 2022](https://www.legislation.gov.uk/ukpga/2022/22/contents) (c. 22), ss. 1, 2 and 5(1). Cited in Chapter 13.
 - *Animal Welfare Board of India v. A. Nagaraja*, Civil Appeal No. 5387 of 2014, Supreme Court of India, judgment of 7 May 2014, (2014) 7 SCC 547, [paras 54 and 77](https://indiankanoon.org/doc/39696860/), in the Indian Kanoon text, which is unofficial. Cited in Chapter 13.
 - *The Animal Welfare Board of India v. Union of India*, Writ Petition (Civil) No. 23 of 2016, Supreme Court of India, Constitution Bench, judgment of 18 May 2023, 2023 INSC 548, [paras 37 and 40](https://api.sci.gov.in/pdfdate/index1.php?filename=supremecourt%2F2016%2F1216%2F1216_2016_3_1501_44624_Judgement_18-May-2023.pdf&dno=12162016&dt=2023-05-18), official copy. Cited in Chapter 13.
@@ -25,7 +24,6 @@ use are also recorded, with their sources, in the book's evidence registry.
 
 ## B
 
-- Aharon Barak, *Proportionality: Constitutional Rights and their Limitations*, trans. Doron Kalir (Cambridge: Cambridge University Press, 2012), [doi:10.1017/CBO9781139035293](https://doi.org/10.1017/CBO9781139035293), Part III, chapters "Proper purpose", "Rational connection", "Necessity" and "Proportionality stricto sensu (balancing)", pp. 245–370. Cited in Chapter 8.
 - Basic Law for the Federal Republic of Germany, [Article 20a](https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html) (official English translation; the German text is authoritative). Cited in Chapter 12.
 - Basic Law for the Federal Republic of Germany, [Article 67](https://www.gesetze-im-internet.de/gg/art_67.html). Cited in Chapter 17.
 - Basic Law for the Federal Republic of Germany, Article 79(3), [official English translation](https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html). Cited in Chapter 22.
@@ -40,7 +38,7 @@ use are also recorded, with their sources, in the book's evidence registry.
 ## C
 
 - Chile, Constitución Política, art. 14, as replaced by Ley 21.773 (Diario Oficial, 7 October 2025) and applying from 2026 under transitional provision 54, [bcn.cl](https://www.bcn.cl/leychile/navegar?idNorma=1217272). Cited in Chapter 15.
-- Gabriel J. Chin, ["The New Civil Death: Rethinking Punishment in the Era of Mass Conviction"](https://scholarship.law.upenn.edu/penn_law_review/vol160/iss6/6), *University of Pennsylvania Law Review* 160(6) (2012), 1789–1833. Cited in Chapters 24 and 29.
+- Tom Christiano and Sameer Bajaj, ["Democracy"](https://plato.stanford.edu/entries/democracy/), *Stanford Encyclopedia of Philosophy* (rev. 18 June 2024), §7 ("The Boundary Problem: Constituting the Demos"), discussing Goodin (2007). Cited in Chapter 15.
 - Cinelli, Forney and Pearl, [*A Crash Course in Good and Bad Controls*](https://doi.org/10.1177/00491241221099552) (2024; first published online 2022), Models 11–12 and the distinction between total and direct effects. Cited in Chapter 29.
 - Comptroller and Auditor General, [*Benefit sanctions*](https://www.nao.org.uk/wp-content/uploads/2016/11/Benefit-sanctions.pdf), HC 628, Session 2016–17 (National Audit Office, 30 November 2016), summary paras 18 and 22. Cited in Chapter 9.
 - [Consolidated version of the Treaty on the Functioning of the European Union](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012E/TXT), Article 13, OJ C 326, 26.10.2012, pp. 47–390. Cited in Chapter 13.
@@ -54,8 +52,8 @@ use are also recorded, with their sources, in the book's evidence registry.
 - [*Convention relating to the Status of Stateless Persons*](https://treaties.un.org/Pages/ViewDetailsII.aspx?src=TREATY&mtdsg_no=V-3&chapter=5) (New York, 28 September 1954), 360 UNTS 117, Article 1(1), p. 136, and Article 27, p. 150. Cited in Chapter 1.
 - Corte Constitucional de Colombia, [Sentencia C-141 de 2010](https://www.corteconstitucional.gov.co/relatoria/2010/C-141-10.htm) (26 February 2010), Part V section 6 and Part VI, reviewing Law 1354 of 2009, which the Court declared unconstitutional in its entirety. Cited in Chapter 22.
 - Corte Constitucional de Colombia, Third Review Chamber, [Sentencia T-025 de 2004](https://www.corteconstitucional.gov.co/relatoria/2004/t-025-04.htm) (22 January 2004), section 7 and the first and second orders. Cited in Chapter 6.
+- Council of Europe, European Commission against Racism and Intolerance (ECRI), [*General Policy Recommendation No. 16 on safeguarding irregularly present migrants from discrimination*](https://www.coe.int/en/web/european-commission-against-racism-and-intolerance/recommendation-no.16) (adopted 16 March 2016), calling for effective measures ("firewalls") prohibiting social service providers from sharing personal data with immigration authorities. Cited in Chapter 15.
 - Kimberlé Crenshaw, "Demarginalizing the Intersection of Race and Sex: A Black Feminist Critique of Antidiscrimination Doctrine, Feminist Theory and Antiracist Politics", *University of Chicago Legal Forum* 1989, no. 1, art. 8, 139–167, at 139–141, [chicagounbound.uchicago.edu](https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8). Cited in Chapter 11.
-- François Crépeau and Bethany Hastie, "The Case for 'Firewall' Protections for Irregular Migrants: Safeguarding Fundamental Rights", *European Journal of Migration and Law* 17, no. 2-3 (2015): 157-183, [doi:10.1163/15718166-12342076](https://doi.org/10.1163/15718166-12342076). Cited in Chapter 15.
 
 ## D
 
@@ -65,17 +63,16 @@ use are also recorded, with their sources, in the book's evidence registry.
 - Directive (EU) 2019/1937 of the European Parliament and of the Council of 23 October 2019 on the protection of persons who report breaches of Union law, OJ L 305, 26.11.2019, p. 17, [Article 21(5)](https://eur-lex.europa.eu/eli/dir/2019/1937/oj), with its rationale in recital 93. Cited in Chapter 16.
 - Directive 2010/63/EU of the European Parliament and of the Council of 22 September 2010 on the protection of animals used for scientific purposes, OJ L 276, 20.10.2010, p. 33, [Articles 1(3) and 4](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02010L0063-20190626), consolidated text of 26 June 2019. Cited in Chapter 13.
 - District Court of The Hague, 5 February 2020, [ECLI:NL:RBDHA:2020:865](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBDHA:2020:865) (English translation ECLI:NL:RBDHA:2020:1878), paras 6.77, 6.86, 6.95 and 7.2. Cited in Chapter 2.
-- Sue Donaldson and Will Kymlicka, [*Zoopolis: A Political Theory of Animal Rights*](https://global.oup.com/academic/product/zoopolis-9780199599660) (Oxford: Oxford University Press, 2011), chapters 2 and 5–7. Cited in Chapter 13.
-- Jean Drèze and Amartya Sen, *Hunger and Public Action* (Oxford: Clarendon Press, 1989), chapters 5, 7 and 13; [doi:10.1093/0198283652.001.0001](https://doi.org/10.1093/0198283652.001.0001). Cited in Chapter 5.
+- Sue Donaldson and Will Kymlicka, ["Farmed Animal Sanctuaries: The Heart of the Movement? A Socio-Political Perspective"](https://journals.lub.lu.se/pa/article/view/15045), *Politics and Animals* 1(1) (2015): 50–74, at p. 66 (on domesticated animals as co-citizens, referencing *Zoopolis*, 2011). Cited in Chapter 13.
 - Drèze, Khalid, Khera and Somanchi, [*Aadhaar and Food Security in Jharkhand: Pain without Gain?*](https://www.epw.in/journal/2017/50/special-articles/aadhaar-and-food-security-jharkhand.html) *Economic and Political Weekly* 52(50), pp. 50–60 (16 December 2017), p. 58, “Postscript”, on the order of 27 March 2017 and the cancellations that followed. Cited in Chapters 4 and 29; the opening note.
 - Katja Drinhausen and Vincent Brussee, [*China's Social Credit System in 2021: From fragmentation towards integration*](https://merics.org/en/report/chinas-social-credit-system-2021-fragmentation-towards-integration), MERICS China Monitor (3 March 2021, updated 9 May 2022), key findings. Cited in Chapter 19.
+- Antony Duff and Zachary Hoskins, ["Legal Punishment"](https://plato.stanford.edu/entries/legal-punishment/), *Stanford Encyclopedia of Philosophy* (rev. 11 March 2026), §§2–3, examining how criminal punishment can remain consistent with continued membership of the polity rather than excluding offenders as outsiders. Cited in Chapters 26 and 29.
 - Peter Dwyer (project lead), [*Final Findings Report: The Welfare Conditionality Project 2013–2018*](https://eprints.whiterose.ac.uk/id/eprint/154305/1/1._FINAL_Welfare_Conditionality_Report_complete.pdf) (University of York, June 2018), pp. 4 and 23. Cited in Chapter 9.
 
 ## E
 
 - Economic Policy Institute, [*CEO Pay*](https://www.epi.org/publication/ceo-pay/) (15 September 2026), Figure A, Table 1 and their. Cited in Chapter 29.
 - Asbjørn Eide, *Report on the right to adequate food as a human right*, [E/CN.4/Sub.2/1987/23](https://documents.un.org/api/symbol/access?s=E/CN.4/Sub.2/1987/23&l=en&t=pdf) (7 July 1987), paras 66–69 and 112–115, where fulfilment is the last level; the [updated study](https://documents.un.org/api/symbol/access?s=E/CN.4/Sub.2/1999/12&l=en&t=pdf), E/CN.4/Sub.2/1999/12 (28 June 1999), paras 52–53. Cited in Chapters 3 and 6.
-- Zachary Elkins, Tom Ginsburg and James Melton, [*The Endurance of National Constitutions*](https://doi.org/10.1017/CBO9780511817595) (Cambridge University Press, 2009), chapters 5 and 7. Cited in Chapter 22.
 - Jon Elster, *Solomonic Judgements: Studies in the Limitations of Rationality* (Cambridge University Press and Editions de la Maison des Sciences de l'Homme, 1989); the argument was read in its lecture version, "Taming Chance: Randomization in Individual and Social Decisions", *The Tanner Lectures on Human Values* IX (1988), 105–179, at 109 and 162–164, [tannerlectures.org](https://tannerlectures.org/wp-content/uploads/2024/06/Elster88.pdf). Cited in Chapter 5.
 - Ezekiel J. Emanuel et al., "Fair Allocation of Scarce Medical Resources in the Time of Covid-19", *New England Journal of Medicine* 382(21) (2020), 2049–2055, [doi:10.1056/NEJMsb2005114](https://doi.org/10.1056/NEJMsb2005114), Recommendations 1–3. Cited in Chapter 5.
 - Ethics & Compliance Initiative, [*The State of Ethics & Compliance in the Workplace: A Look at Global Trends*](https://boardagenda.com/wp-content/uploads/2021/04/ECI-2021-State-of-Ethics-and-Compliance-002.pdf) (2021 Global Business Ethics Survey report, March 2021), pp. 22–23. Cited in Chapter 16.
@@ -86,24 +83,26 @@ use are also recorded, with their sources, in the book's evidence registry.
 
 - Federal Constitution of the Swiss Confederation of 18 April 1999 (SR 101), [arts 174, 175 and 177(1)](https://www.fedlex.admin.ch/eli/cc/1999/404/en), English translation as at 3 March 2024, which has no legal force. Cited in Chapter 17.
 - Federal Constitutional Court (Second Senate), judgment of 15 November 2023, 2 BvF 1/22, Second Supplementary Budget Act 2021, operative part and paras 188–208, 222 and 230, [English translation](https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/EN/2023/11/fs20231115_2bvf000122en.html), which is abridged. Cited in Chapter 10.
+- Food and Agriculture Organization of the United Nations (FAO), [*Trade Reforms and Food Security: Conceptualizing the Linkages*](https://www.fao.org/4/y4671e/y4671e06.htm) (Rome: FAO, 2003), ch. 2 ("Food security: concepts and measurement", by Edward Clay), §§2.2 and 2.4, citing Drèze and Sen (*Hunger and Public Action*, 1989) on public action and quoting Onora O'Neill's Second Reith Lecture (10 April 2002) on naming the duty-bearer. Cited in Chapter 5.
 - Richard W. Franke, [*Local Planning: The Kerala Experiment*](https://msuweb.montclair.edu/~franker/KeralaExperiment.pdf) (2008), author-copy p. 1 for the 35% development-budget share and pp. 3–4 for training. Cited in Chapter 29.
 
 ## G
 
 - Gelman and Stern, [*The Difference Between “Significant” and “Not Significant” Is Not Itself Statistically Significant*](https://sites.stat.columbia.edu/gelman/surveys.course/GelmanStern2006.pdf) (2006), pp. 328–329. Cited in Chapter 29.
 - General Data Protection Regulation, Regulation (EU) 2016/679, [Articles 5(1)(b) and 22](https://eur-lex.europa.eu/eli/reg/2016/679/oj). Cited in Chapter 2.
-- Ruth Wilson Gilmore, [*Golden Gulag: Prisons, Surplus, Crisis, and Opposition in Globalizing California*](https://www.ucpress.edu/books/golden-gulag/paper) (Berkeley: University of California Press, 2007). Cited in Chapter 27.
+- Ruth Wilson Gilmore, ["Race, Prisons and War: Scenes from the History of US Violence"](https://socialistregister.com/index.php/srv/article/view/5897), *Socialist Register* 45 (2009): 73–87, at pp. 80–81 and 86, tracing the shift of infrastructural investment to jails and prisons and the laws enacted to sustain their expansion. Cited in Chapter 27.
 - Anne Marie Goetz and Rob Jenkins, "Citizen activism and public accountability: lessons from case studies in India", ch. 4 in Alnoor Ebrahim and Edward Weisband (eds), *Global Accountabilities: Participation, Pluralism, and Public Ethics* (Cambridge University Press, 2007), pp. 65–86, [doi:10.1017/CBO9780511490903.005](https://doi.org/10.1017/CBO9780511490903.005), section on the Rajasthan public hearings, read in the [manuscript version](https://accountabilityindia.in/sites/default/files/document-library/99_1237218572.pdf). Cited in Chapter 4.
-- Robert E. Goodin, "Enfranchising All Affected Interests, and Its Alternatives", *Philosophy & Public Affairs* 35, no. 1 (2007): 40–68, [doi:10.1111/j.1088-4963.2007.00098.x](https://doi.org/10.1111/j.1088-4963.2007.00098.x). Cited in Chapter 15.
+- Robert E. Goodin, ["Global Democracy: In the Beginning"](http://hdl.handle.net/1885/35089), *International Theory* 2(2) (2010): 175–209, at p. 1 (on the "all affected interests" principle in democratic theory). Cited in Chapter 15.
 - *Government of the Republic of South Africa v Grootboom* (CCT 11/00) [2000] ZACC 19, 2001 (1) SA 46 (CC), decided 4 October 2000, [paras 7–11 and footnote 2](https://www.saflii.org/za/cases/ZACC/2000/19.html). Cited in Chapter 6; Part I's opening case.
 - *Griggs v. Duke Power Co.*, 401 U.S. 424 (1971), opinion of Burger C.J. for a unanimous Court, Brennan J. taking no part, at 431–432, [Library of Congress copy](https://tile.loc.gov/storage-services/service/ll/usrep/usrep401/usrep401424/usrep401424.pdf). Cited in Chapter 11.
-- Oren Gross and Fionnuala Ní Aoláin, *Law in Times of Crisis: Emergency Powers in Theory and Practice* (Cambridge: Cambridge University Press, 2006), [doi:10.1017/CBO9780511493997](https://doi.org/10.1017/CBO9780511493997). Cited in Chapter 20.
+- Lori Gruen and Susana Monsó, ["The Moral Status of Animals"](https://plato.stanford.edu/entries/moral-animal/), *Stanford Encyclopedia of Philosophy* (rev. 12 August 2024), §§1.3.1 and 1.4, quoting Kant's indirect-duty view (*Lectures on Ethics*, Ak 27:459) and Christine M. Korsgaard's Kantian argument for direct obligations to animals (*The Sources of Normativity*, 1996, pp. 153–154; and 2007, p. 7). Cited in Chapter 13.
 
 ## H
 
 - J. F. C. Harrison, [*Robert Owen and the Owenites in Britain and America*](https://archive.org/details/robertowenowenit0000harr) (1969; linked reprint 1994). Cited in Chapter 29.
 - Mireille Hildebrandt, [*Law for Computer Scientists and Other Folk*](https://doi.org/10.1093/oso/9780198860877.001.0001) (Oxford University Press, 2020), chapter 10. Cited in the method.
 - Hoge Raad der Nederlanden, *State of the Netherlands v. Stichting Urgenda*, No. 19/00135, 20 December 2019, [ECLI:NL:HR:2019:2007](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:HR:2019:2007) (unofficial English translation; the Dutch text, ECLI:NL:HR:2019:2006, is authentic), paras 5.2.2, 5.3.2, 5.7.1–5.8 and 8.2.7. Cited in Chapter 12.
+- Zachary Hoskins, ["Criminalization and the Collateral Consequences of Conviction"](https://doi.org/10.1007/s11572-017-9449-2), *Criminal Law and Philosophy* 12 (2018): 625–639, §§1 and 3, documenting formal legal restrictions on voting, employment, housing and public assistance treated as civil measures beyond the formal sentence. Cited in Chapters 24 and 29.
 - *Hussainara Khatoon v. Home Secretary, State of Bihar*, Supreme Court of India, 12 February 1979, (1980) 1 SCC 81, [1979] 3 SCR 169, at 173; [Indian Kanoon](https://indiankanoon.org/doc/1007347/). Cited in Chapters 25, 26, 27 and 28; Part IV's opening case.
 
 ## I
@@ -125,17 +124,14 @@ use are also recorded, with their sources, in the book's evidence registry.
 
 - Kangas, Jauhiainen, Simanainen and Ylikännö (eds.), *Suomen perustulokokeilun arviointi*, Ministry of Social Affairs and Health 2020:15, [urn.fi/URN:ISBN:978-952-00-9890-2](http://urn.fi/URN:ISBN:978-952-00-9890-2), the official evaluation of the experiment's effects on wellbeing and employment. Cited in Chapter 3.
 - *Kesavananda Bharati Sripadagalvaru v. State of Kerala*, Supreme Court of India, 24 April 1973, (1973) 4 SCC 225, Khanna J. at para 1599(vii) in the [Indian Kanoon](https://indiankanoon.org/doc/257876/) numbering. Cited in Chapter 22.
-- Christine M. Korsgaard, [*Fellow Creatures: Our Obligations to the Other Animals*](https://doi.org/10.1093/oso/9780198753858.001.0001) (Oxford: Oxford University Press, 2018), Part Two. Cited in Chapter 13.
 - Lily Kuo, ["China bans 23m from buying travel tickets as part of 'social credit' system"](https://www.theguardian.com/world/2019/mar/01/china-bans-23m-discredited-citizens-from-buying-travel-tickets-social-credit-system), *The Guardian*, 1 March 2019, citing the National Public Credit Information Centre. Cited in Chapter 19.
-- Will Kymlicka, *Multicultural Citizenship: A Liberal Theory of Minority Rights* (Oxford: Clarendon Press, 1995), chapter 3, "Individual Rights and Collective Rights", pp. 34-48 in the online edition, [doi:10.1093/0198290918.001.0001](https://doi.org/10.1093/0198290918.001.0001). Cited in Chapter 15.
 
 ## L
 
 - David Landau, ["Abusive Constitutionalism"](https://lawreview.law.ucdavis.edu/sites/g/files/dgvnsk15026/files/media/documents/47-1_Landau.pdf), *UC Davis Law Review* 47 (2013), 189–260, at 189, 202–203 and 231–239. Cited in Chapter 22.
 - Uriel Leviatan, [*Lessons from the Kibbutz as a Real Utopia*](https://www.sscc.wisc.edu/soc/faculty/pages/wright/ASA/Leviatan%20--%20lessons%20from%20the%20kibbutz%20as%20real%20utopia.pdf), p. 12. Cited in Chapter 29.
-- Arend Lijphart, [*Patterns of Democracy: Government Forms and Performance in Thirty-Six Countries*](https://yalebooks.yale.edu/book/9780300172027/patterns-of-democracy/), 2nd ed. (New Haven: Yale University Press, 2012), chapters 2 and 3, [doi:10.12987/9780300189124](https://doi.org/10.12987/9780300189124). Cited in Chapter 17.
-- Justin Yifu Lin, [*Collectivization and China's Agricultural Crisis in 1959–1961*](https://doi.org/10.1086/261732), *Journal of Political Economy* 98(6), pp. 1228–1252 (1990), abstract. Cited in Chapter 29.
-- Claudio López-Guerra, *Democracy and Disenfranchisement: The Morality of Electoral Exclusions* (Oxford: Oxford University Press, 2014), chapter 4, "Disenfranchisement on the Basis of Nonresidency and Noncitizenship", pp. 83-108, [doi:10.1093/acprof:oso/9780198705789.001.0001](https://doi.org/10.1093/acprof:oso/9780198705789.001.0001). Cited in Chapter 15.
+- Justin Yifu Lin, [*Reforming the Agricultural Sector in China*](http://hdl.handle.net/1885/282609) (Australian National University, 1990), pp. 9–10 (summarising his forthcoming *Journal of Political Economy* 98(6), 1990, pp. 1228–1252, [doi:10.1086/261732](https://doi.org/10.1086/261732)). Cited in Chapter 29.
+- Frank Lovett, ["Republicanism"](https://plato.stanford.edu/entries/republicanism/), *Stanford Encyclopedia of Philosophy* (rev. 12 August 2026), §§1.2–1.3, quoting Pettit's *Republicanism* (1997, pp. 52 and 107; 1999 ed., p. 165) on freedom as absence of the capacity to interfere arbitrarily. Cited in Chapters 7 and 29.
 
 ## M
 
@@ -147,16 +143,18 @@ use are also recorded, with their sources, in the book's evidence registry.
 - Ministry of Rural Development (India), [*Mahatma Gandhi National Rural Employment Guarantee Audit of Schemes Rules, 2011*](https://mnregaweb4.nic.in/netnrega/SocialAudit/guidelines/document/MGNREGS%20Audit%20of%20Scheme%20Rules,%202011.pdf), G.S.R. 495(E), 30 June 2011, rules 3(1), 4(1)–(2), 5(1)–(4) and 6(2)(i). Cited in Chapter 4.
 - James Mohun and Alex Roberts, [*Cracking the Code: Rulemaking for Humans and Machines*](https://doi.org/10.1787/3afe6ba5-en), OECD Working Papers on Public Governance No. 42 (2020), pp. 2 and 13. Cited in the method.
 - MONDRAGON's [1956 institutional history](https://www.mondragon-corporation.com/en/timeline/1956/), [2024 annual report](https://www.mondragon-corporation.com/people/site/assets/files/103207/annual-report-2024.pdf), p. 13, and [2021 extended report](https://www.mondragon-corporation.com/people/site/assets/files/103207/annual-report-2020-ext.pdf), pp. 6–7. Cited in Chapter 29.
-- Muralidharan, Niehaus and Sukhtankar, [*Identity Verification Standards in Welfare Programs: Experimental Evidence from India*](https://doi.org/10.1162/rest_a_01296), *Review of Economics and Statistics* 107(2), pp. 372–392 (2025), abstract, also [distributed by the publisher through RePEc](https://ideas.repec.org/a/tpr/restat/v107y2025i2p372-392.html). Cited in Chapters 1, 4 and 29.
+- Karthik Muralidharan, Paul Niehaus and Sandip Sukhtankar, [*Identity Verification Standards in Welfare Programs: Experimental Evidence from India*](https://www.nber.org/papers/w26744.pdf), NBER Working Paper 26744 (2020), pp. 4–5 (published in *Review of Economics and Statistics* 107(2), pp. 372–392, 2025, [doi:10.1162/rest_a_01296](https://doi.org/10.1162/rest_a_01296)). Cited in Chapters 1, 4 and 29.
+- Muralidharan, Niehaus and Sukhtankar, [*Identity Verification Standards in Welfare Programs*](https://www.nber.org/papers/w26744.pdf), NBER Working Paper 26744 (2020), p. 22. Cited in Chapter 1.
 - Andrew C. Myers and Barbara Liskov, [“A Decentralized Model for Information Flow Control”](https://doi.org/10.1145/268998.266669), SOSP '97, 129–142. Cited in the method.
 
 ## N
 
 - New Zealand, [Electoral Act 1993, s 74(1)](https://www.legislation.govt.nz/act/public/1993/0087/latest/whole.html), version as at 27 November 2025, with s 73 defining a permanent resident. Cited in Chapter 15.
+- James Nickel and Adam Etinson, ["Human Rights"](https://plato.stanford.edu/entries/rights-human/), *Stanford Encyclopedia of Philosophy* (rev. 31 May 2024), §§1 and 3.2, discussing Henry Shue's linkage argument in *Basic Rights* (1980; 2nd ed. 1996, p. ix) that security and subsistence are indispensable to the full realisation of other rights. Cited in Chapter 3.
 - Helen Nissenbaum, ["Privacy as Contextual Integrity"](https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10), *Washington Law Review* 79 (2004), 119. Cited in Chapter 2; the method.
 - Helen Nissenbaum, *Privacy in Context: Technology, Policy, and the Integrity of Social Life* (Stanford, CA: Stanford University Press, 2010), ch. 7, <https://doi.org/10.1515/9780804772891>. Cited in Chapter 2.
-- William D. Nordhaus, ["A Review of the Stern Review on the Economics of Climate Change"](https://doi.org/10.1257/jel.45.3.686), *Journal of Economic Literature* 45(3) (2007), 686–702, abstract. Cited in Chapter 12.
-- Martha C. Nussbaum, [*Justice for Animals: Our Collective Responsibility*](https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517) (New York: Simon & Schuster, 2023). Cited in Chapter 13.
+- William D. Nordhaus, [*The "Stern Review" on the Economics of Climate Change*](https://www.nber.org/papers/w12741.pdf), NBER Working Paper No. 12741 (December 2006), pp. 2 and 8 (published in *Journal of Economic Literature* 45(3), 2007: 686–702, [doi:10.1257/jel.45.3.686](https://doi.org/10.1257/jel.45.3.686)). Cited in Chapter 12.
+- Martha C. Nussbaum, [*Beyond the Social Contract: Toward Global Justice*](https://tannerlectures.org/documents/636-p-qxd-4/) (The Tanner Lectures on Human Values, Australian National University and Cambridge, 2002–2003), Lecture III, "Beyond 'Compassion and Humanity': Justice for Nonhuman Animals", extending her capabilities approach to animal flourishing. Cited in Chapter 13.
 
 ## O
 
@@ -167,11 +165,8 @@ use are also recorded, with their sources, in the book's evidence registry.
 
 - Parlementaire ondervragingscommissie Kinderopvangtoeslag, [*Ongekend onrecht*](https://zoek.officielebekendmakingen.nl/kst-35510-2.html), Kamerstukken II 2020/21, 35 510, nr. 2, covering letter of 17 December 2020. Cited in Part II's opening case.
 - Govind Persad, Alan Wertheimer and Ezekiel J. Emanuel, "Principles for allocation of scarce medical interventions", *The Lancet* 373(9661) (2009), 423–431, [doi:10.1016/S0140-6736(09)60137-9](https://doi.org/10.1016/S0140-6736(09)60137-9), section "The complete lives system". Cited in Chapter 5.
-- Philip Pettit, *On the People's Terms: A Republican Theory and Model of Democracy* (Cambridge: Cambridge University Press, 2012), chapters 3–5, [doi:10.1017/CBO9781139017428](https://doi.org/10.1017/CBO9781139017428). Cited in Chapters 7 and 29.
-- Philip Pettit, *Republicanism: A Theory of Freedom and Government* (Oxford: Clarendon Press, 1997), chapter 1, "Before Negative and Positive Liberty", and chapter 2, "Liberty as Non-Domination", [doi:10.1093/0198296428.001.0001](https://doi.org/10.1093/0198296428.001.0001). Cited in Chapters 7 and 29.
+- Philip Pettit, ["A Republican Right to Basic Income?"](http://hdl.handle.net/1885/27015), *Basic Income Studies* 2(2) (2007): 1–8, on republican freedom versus non-interference. Cited in Chapters 7 and 29.
 - Frank Podmore, [*Robert Owen: A Biography*, vol. II](https://www.st-helens-spiritualist-church.co.uk/books/Frank%20Podmore/Robwert%20Owen%2C%20A%20Biography%20Vol%20II%20%281907%29.pdf) (1907), pp. 406–407 and 410–411. Cited in Chapter 29.
-- John Pratt, "Part II: Does Scandinavian Exceptionalism Have a Future?", *British Journal of Criminology* 48(3) (2008), 275–292, [doi:10.1093/bjc/azm073](https://doi.org/10.1093/bjc/azm073). Cited in Chapter 26.
-- John Pratt, "Scandinavian Exceptionalism in an Era of Penal Excess: Part I: The Nature and Roots of Scandinavian Exceptionalism", *British Journal of Criminology* 48(2) (2008), 119–137, [doi:10.1093/bjc/azm072](https://doi.org/10.1093/bjc/azm072). Cited in Chapters 26 and 29.
 
 ## R
 
@@ -179,22 +174,23 @@ use are also recorded, with their sources, in the book's evidence registry.
 - Kate Raworth, [*Doughnut Economics*](https://www.kateraworth.com/doughnut/) (2017). Cited in Chapter 29.
 - [*Reference re Secession of Quebec*](https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/1643/index.do), [1998] 2 SCR 217, paras 84, 86, 88 and 155: secession requires a constitutional amendment, which requires negotiation, and a clear majority on a clear question would oblige every party to negotiate. Cited in Chapter 17.
 - Regulation (EU) 2022/1925 of 14 September 2022 on contestable and fair markets in the digital sector (Digital Markets Act), OJ L 265, 12 October 2022, p. 1, recital 5 and arts 3(1)–(5) and 3(8), [data.europa.eu](http://data.europa.eu/eli/reg/2022/1925/oj). Cited in Chapter 10.
-- Johan Rockström et al., "A safe operating space for humanity", *Nature* 461 (2009): 472–475, [doi:10.1038/461472a](https://doi.org/10.1038/461472a); the nine boundaries, seven quantified and three transgressed, as stated in the abstract of the open-access companion article in *Ecology and Society* 14, no. 2 (2009), art. 32. Cited in Chapters 12 and 29.
+- Johan Rockström et al., ["Planetary Boundaries: Exploring the Safe Operating Space for Humanity"](https://www.ecologyandsociety.org/vol14/iss2/art32/main.html), *Ecology and Society* 14, no. 2 (2009), art. 32, sections "Categorizing Planetary Boundaries" and "Humanity Has Already Transgressed at Least Three Planetary Boundaries" (Table 1; companion to *Nature* 461, 2009: 472–475, [doi:10.1038/461472a](https://doi.org/10.1038/461472a)). Cited in Chapters 12 and 29.
 - Royal Commission into the Robodebt Scheme, [*Report*](https://robodebt.royalcommission.gov.au/publications/report) (7 July 2023), vol. 1, pp. xxvi–xxix. Cited in Chapter 2.
-- Yaniv Roznai, [*Unconstitutional Constitutional Amendments: The Limits of Amendment Powers*](https://doi.org/10.1093/law/9780198768791.001.0001) (Oxford University Press, 2017). Cited in Chapter 22.
+- Yaniv Roznai, [*Unconstitutional Constitutional Amendments: A Study of the Nature and Limits of Constitutional Amendment Powers*](https://researchonline.lse.ac.uk/id/eprint/132337/) (PhD thesis, London School of Economics, 2014), Part I, chs. 2–3, examining explicit and implicit substantive limits on constitutional amendment powers across jurisdictions (later published by Oxford University Press, 2017). Cited in Chapter 22.
 - W. M. S. Russell and R. L. Burch, [*The Principles of Humane Experimental Technique*](https://caat.publichealth.jhu.edu/the-principles-of-humane-experimental-technique-2/) (London: Methuen, 1959), chapter 4, "The Removal of Inhumanity: The Three R's", in the online special edition, which omits the original page numbers. Cited in Chapter 13.
 
 ## S
 
 - Charles F. Sabel and William H. Simon, ["Destabilization Rights: How Public Law Litigation Succeeds"](https://scholarship.law.columbia.edu/faculty_scholarship/737), *Harvard Law Review* 117 (2004), 1016–1101, at 1016 and 1100–1101. Cited in Chapters 6 and 30.
-- Amartya Sen, *Poverty and Famines: An Essay on Entitlement and Deprivation* (Oxford: Clarendon Press, 1981), chapter 6, on the 1943 Bengal famine, with chapters 1 and 5; [doi:10.1093/0198284632.001.0001](https://doi.org/10.1093/0198284632.001.0001). Cited in Chapter 5.
+- Amartya Sen, [*The Standard of Living*](https://tannerlectures.org/documents/the-standard-of-living/) (The Tanner Lectures on Human Values, Clare Hall, Cambridge, 11–12 March 1985), on living conditions, commodities and capabilities. Cited in Chapter 5.
+- Sen's entitlement and democratic-prevention account (*Poverty and Famines*, 1981; *Development as Freedom*, 1999, p. 152) as summarised in FAO, [*Trade Reforms and Food Security*](https://www.fao.org/4/y4671e/y4671e06.htm) (2003), ch. 2, §2.2, and Tom Christiano and Sameer Bajaj, ["Democracy"](https://plato.stanford.edu/entries/democracy/), *Stanford Encyclopedia of Philosophy* (rev. 18 June 2024), §2.1.1.1. Cited in Chapter 5.
 - M. J. Sergot, F. Sadri, R. A. Kowalski, F. Kriwaczek, P. Hammond and H. T. Cory, [“The British Nationality Act as a Logic Program”](https://doi.org/10.1145/5689.5920), *Communications of the ACM* 29(5) (1986), 370–386, at 379 and 381–382. Cited in the method.
-- Ayelet Shachar, *Multicultural Jurisdictions: Cultural Differences and Women's Rights* (Cambridge: Cambridge University Press, 2001), [doi:10.1017/CBO9780511490330](https://doi.org/10.1017/CBO9780511490330), on the "paradox of multicultural vulnerability"; the book's abstract was checked. Cited in Chapter 15.
-- Henry Shue, [*Basic Rights: Subsistence, Affluence, and U.S. Foreign Policy*](https://press.princeton.edu/books/paperback/9780691202280/basic-rights) (1980; 2nd ed. 1996; 40th anniversary ed. 2020), chapter 1, "Security and Subsistence", and chapter 2, "Correlative Duties". Cited in Chapter 3.
 - *Siracusa Principles on the Limitation and Derogation Provisions in the International Covenant on Civil and Political Rights*, annex to the UN Commission on Human Rights document [E/CN.4/1985/4](https://docs.un.org/en/E/CN.4/1985/4) (28 September 1984), annex paras 10–12. Cited in Chapter 8.
+- Sarah Song, ["Multiculturalism"](https://plato.stanford.edu/entries/multiculturalism/), *Stanford Encyclopedia of Philosophy* (rev. 14 October 2024), §§2.2 and 3.6, setting out Will Kymlicka's distinction between "external protections" and "internal restrictions" (*Multicultural Citizenship*, 1995, pp. 35–44). Cited in Chapter 15.
 - Nicholas Stern, [*The Economics of Climate Change: The Stern Review*](https://doi.org/10.1017/CBO9780511817434) (Cambridge: Cambridge University Press, 2007), Summary of Conclusions; 2006 HM Treasury web edition, ch. 2A, pp. 45–47. Cited in Chapter 12.
 - Heather Strang, Lawrence W. Sherman, Evan Mayo-Wilson, Daniel Woods and Barak Ariel, "Restorative Justice Conferencing (RJC) Using Face-to-Face Meetings of Offenders and Victims: Effects on Offender Recidivism and Victim Satisfaction. A Systematic Review", *Campbell Systematic Reviews* 9(1) (2013), 2013:12, executive summary, pp. 4–5, [doi:10.4073/csr.2013.12](https://doi.org/10.4073/csr.2013.12). Cited in Chapter 21.
 - *Students for Fair Admissions, Inc. v. President and Fellows of Harvard College*, 600 U.S. 181 (2023), decided with the University of North Carolina case, opinion of Roberts C.J. for six Justices, slip op. at 39–40 and 6 n. 2, [supremecourt.gov](https://www.supremecourt.gov/opinions/22pdf/20-1199_hgdj.pdf). Cited in Chapter 11.
+- Supreme Court of Canada, [*R. v. Oakes*](https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/117/index.do), [1986] 1 S.C.R. 103, Dickson C.J. for the majority, paras 69–70, setting out the section 1 standard. Cited in Chapter 8.
 - Supreme Court of Canada, [*Sauvé v. Canada (Chief Electoral Officer)*](https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/2010/index.do), 2002 SCC 68, [2002] 3 S.C.R. 519, 31 October 2002, per McLachlin C.J. for five judges, paras 62 and 64. Cited in Chapter 18.
 - Supreme Court of India, *Justice K.S. Puttaswamy (Retd.) and Another v. Union of India and Others*, Writ Petition (Civil) No. 494 of 2012, [judgment of 24 August 2017](https://api.sci.gov.in/supremecourt/2012/35071/35071_2012_Judgement_24-Aug-2017.pdf), Order of the Court, paras. 1–2. Cited in Chapter 7.
 - Supreme Court of India, *People's Union for Civil Liberties v Union of India*, Writ Petition (Civil) No. 196 of 2001, interim order of 28 November 2001, direction 10, and order of 8 May 2002, direction (f), as reproduced in Right to Food Campaign, [*Supreme Court Orders on the Right to Food: A Tool for Action*](https://www.corteidh.or.cr/tablas/27433.pdf) (October 2005), pp. 43–45 and 46. Cited in Chapters 4 and 6.
@@ -203,8 +199,8 @@ use are also recorded, with their sources, in the book's evidence registry.
 ## T
 
 - Treaty on the Functioning of the European Union, art. 22(1), [consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12008E022), and Council Directive 94/80/EC of 19 December 1994, OJ L 368, 31.12.1994, pp. 38-47, arts 1, 3, 5(3) and 12, [EUR-Lex](https://eur-lex.europa.eu/eli/dir/1994/80/oj). Cited in Chapter 18.
-- George Tsebelis and Jeannette Money, *Bicameralism* (Cambridge: Cambridge University Press, 1997), [doi:10.1017/CBO9780511609350](https://doi.org/10.1017/CBO9780511609350). Cited in Chapter 17.
-- Mark Tushnet, [*Weak Courts, Strong Rights: Judicial Review and Social Welfare Rights in Comparative Constitutional Law*](https://press.princeton.edu/books/paperback/9780691143200/weak-courts-strong-rights) (Princeton University Press, 2008), chapter 8. Cited in Chapter 6.
+- George Tsebelis, ["Constitutional Rigidity Matters: A Veto Players Approach"](https://doi.org/10.1017/S0007123420000411), *British Journal of Political Science* 52(1) (2022): 280–299, at pp. 280–286, developing a veto-players measure across ninety-four democracies and comparing it with earlier rigidity indexes. Cited in Chapters 17 and 22.
+- Mark Tushnet, ["The Relation Between Political Constitutionalism and Weak-Form Judicial Review"](https://doi.org/10.1017/S2071832200002753), *German Law Journal* 14(12) (2013): 2249–2263, at pp. 2249–2251, [Cambridge Core PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D71369673ABFED09A16809D762875B52/S2071832200002753a.pdf/div-class-title-the-relation-between-political-constitutionalism-and-weak-form-judicial-review-div.pdf). Cited in Chapter 6.
 
 ## U
 
@@ -225,13 +221,12 @@ use are also recorded, with their sources, in the book's evidence registry.
 - V-Dem's [electoral-democracy index](https://ourworldindata.org/grapher/electoral-democracy-index) and [Regimes of the World](https://ourworldindata.org/grapher/political-regime), the World Happiness Report's [Cantril ladder](https://ourworldindata.org/grapher/happiness-cantril-ladder), and World Bank [income per person](https://ourworldindata.org/grapher/gdp-per-capita-worldbank), distributed by Our World in Data. Cited in Chapter 29.
 - Philippe Van Parijs and Yannick Vanderborght, [*Basic Income: A Radical Proposal for a Free Society and a Sane Economy*](https://www.hup.harvard.edu/books/9780674237469) (Cambridge, MA: Harvard University Press, 2017), chapter 5, "Ethically Justifiable? Free Riding versus Fair Shares", on the objection that it rewards free riding. Cited in Chapter 3.
 - *Die Verfassung des Deutschen Reichs* ("Weimarer Reichsverfassung") of 11 August 1919, Reichsgesetzblatt 1919, p. 1383, Article 48(2)–(3); [German text at documentArchiv.de](http://www.documentarchiv.de/wr/wrv.html). Cited in Chapter 20.
-- Jouko Verho, Kari Hämäläinen and Ohto Kanninen, "Removing Welfare Traps: Employment Responses in the Finnish Basic Income Experiment", *American Economic Journal: Economic Policy* 14, no. 1 (2022): 501–522, [doi:10.1257/pol.20200143](https://doi.org/10.1257/pol.20200143). Cited in Chapter 3.
 
 ## W
 
 - Jeremy Waldron, ["The Core of the Case Against Judicial Review"](https://doi.org/10.2307/20455656), *Yale Law Journal* 115 (2006), 1346–1406, at 1354 and 1359–1369. Cited in Chapters 6 and 22.
+- Jeremy Waldron, ["The Rule of Law"](https://plato.stanford.edu/entries/rule-of-law/), *Stanford Encyclopedia of Philosophy* (rev. 17 June 2026), §7.4 ("Emergencies"), contrasting keeping constitutional safeguards in force, circumstantial flexibility, and pre-specified emergency rules that risk "a sort of rule-of-law-*lite*" infecting ordinary law. Cited in Chapter 20.
 - Martin Weinstein, ["Uruguay, Colegiado"](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/uruguay-colegiado), in *Encyclopedia of Latin American History and Culture* (Gale), via Encyclopedia.com. Cited in Chapter 17.
 - [Well-being of Future Generations (Wales) Act 2015](https://www.legislation.gov.uk/anaw/2015/2/contents), ss. 17–20 and 22, as enacted. Cited in Chapter 12.
-- Christopher Heath Wellman, "Immigration and Freedom of Association", *Ethics* 119, no. 1 (2008): 109-141, [doi:10.1086/592311](https://doi.org/10.1086/592311), at pp. 109, 119 and 141 as quoted in Sarah Fine, "Freedom of Association Is Not the Answer", *Ethics* 120 (2010): 338-356. Cited in Chapter 15.
-- Stuart White, [*The Civic Minimum: On the Rights and Obligations of Economic Citizenship*](https://doi.org/10.1093/0198295057.001.0001) (Oxford University Press, 2003). Cited in Chapter 9.
+- Christopher Heath Wellman, ["Immigration"](https://plato.stanford.edu/entries/immigration/), *Stanford Encyclopedia of Philosophy* (rev. 23 October 2024), §§1.7 and 3.2, quoting Michael Walzer (*Spheres of Justice*, 1983, p. 59) on disenfranchised resident workers and Phillip Cole (2000, pp. 184–186) on democratic rights during residency. Cited in Chapter 15.
 - Matthew Wilhelm-Solomon, "Irene Grootboom's unbuilt house", *New Frame*, 5 October 2020, [republished by Public Interest Legal Services](https://www.pils.org.za/irene-grootbooms-unbuilt-house/). Cited in Chapter 30; Part V's opening case.

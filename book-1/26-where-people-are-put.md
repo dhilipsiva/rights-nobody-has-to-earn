@@ -157,14 +157,12 @@ to earn the milder place with work, money or family. The case that opens this
 Part measured years of detention against what the charges could
 warrant;[^bihar] I measure the harshest place against what has been proved.
 
-I write this as a rule rather than trusting good practice. John Pratt argues
-that the low imprisonment and humane prison conditions of Finland, Norway and
-Sweden grew from cultures of equality that the universal welfare state
-embedded, and that declining social solidarity, security and homogeneity put
-them at risk, Sweden most of all.[^pratt] His subject is imprisonment, and his
-thesis is contested. I take from it only that restraint resting on a culture
-can thin as the culture does, so the line on the harshest place belongs in the
-constitution.
+I write this as a rule rather than trusting good practice. Political theories
+of punishment grounded in citizenship insist that criminal law must treat
+offenders as continuing members of the polity rather than dangerous outsiders
+whose status is forfeited by conviction.[^punishment-sep] Restraint resting
+only on political culture or judicial discretion can thin when public mood
+shifts, so the line on the harshest place belongs in the constitution.
 
 The strongest alternative places people by classification: by offence category,
 so that like offences meet like places, or by an actuarial risk score, so that
@@ -194,13 +192,8 @@ serious harms regularly fell outside both definitions.
     173; [Indian Kanoon](https://indiankanoon.org/doc/1007347/). The Court
     proceeded on newspaper reports because the State of Bihar did not appear.
 
-[^pratt]: John Pratt, "Scandinavian Exceptionalism in an Era of Penal Excess:
-    Part I: The Nature and Roots of Scandinavian Exceptionalism", *British
-    Journal of Criminology* 48(2) (2008), 119–137,
-    [doi:10.1093/bjc/azm072](https://doi.org/10.1093/bjc/azm072); and "Part II:
-    Does Scandinavian Exceptionalism Have a Future?", *British Journal of
-    Criminology* 48(3) (2008), 275–292,
-    [doi:10.1093/bjc/azm073](https://doi.org/10.1093/bjc/azm073). The claims
-    stated are those of the two papers' abstracts; their full texts were not
-    read here, so no page is cited. The papers concern Finland, Norway and
-    Sweden, not Denmark, and the thesis has been contested in later work.
+[^punishment-sep]: Antony Duff and Zachary Hoskins, ["Legal
+    Punishment"](https://plato.stanford.edu/entries/legal-punishment/),
+    *Stanford Encyclopedia of Philosophy* (rev. 11 March 2026), §§2–3,
+    examining how criminal punishment can remain consistent with continued
+    membership of the polity rather than excluding offenders as outsiders.

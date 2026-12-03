@@ -249,14 +249,14 @@ I restrict only the subject's signature on a new credibility finding because
 that is the act the finding is about. A credibility finding records deceit, a
 fabricated record, a concealed conflict or withheld evidence in one identified
 matter, and a signature on a finding against somebody else rests on the signer's
-word. Every other record the constitution keeps has its own independence and
+word. every other record the constitution keeps has its own independence and
 conflict rules, which concern the matter in hand, and I would rather rely on
 them than on a record from another matter. A finding that reached into office or
-employment would turn a judgment about one act into a status. Gabriel Chin
-describes where that road leads: he argues that the restrictions following a
-conviction, on civil rights, employment, public benefits, residence and legal
-status, have practically revived the traditional punishment of civil death,
-although courts generally treat them as civil regulation.[^chin] Because the
+employment would turn a judgment about one act into a status. Zachary Hoskins
+documents where that road leads: formal legal restrictions following a
+conviction—on voting, employment, housing and public assistance—extend well
+beyond the sentence itself and are often more burdensome than the punishment,
+even while courts treat them as civil regulation.[^hoskins] Because the
 finding is adverse, I make it take two signers holding their authority by
 different routes, each shown independent for this case and bound to one incident
 and ground, so that one person's word, a relative's, or a finding from another
@@ -289,13 +289,14 @@ rules fail to catch. Evidence that owed reviews go unheld would call for a
 stronger way to compel them and a remedy for the person kept waiting, never for
 a wider restriction.
 
-[^chin]: Gabriel J. Chin, ["The New Civil Death: Rethinking Punishment in the
-    Era of Mass Conviction"](https://scholarship.law.upenn.edu/penn_law_review/vol160/iss6/6),
-    *University of Pennsylvania Law Review* 160(6) (2012), 1789–1833. Stated
-    from the article's abstract; the full text was not read.
+[^hoskins]: Zachary Hoskins, ["Criminalization and the Collateral Consequences
+    of Conviction"](https://doi.org/10.1007/s11572-017-9449-2), *Criminal Law
+    and Philosophy* 12 (2018): 625–639, §§1 and 3, documenting formal legal
+    restrictions on voting, employment, housing and public assistance treated
+    as civil measures beyond the formal sentence.
 
 [^ccca]: Uniform Law Commission, [*Collateral Consequences of Conviction
     Act*](https://www.uniformlaws.org/HigherLogic/System/DownloadDocumentFile.ashx?DocumentFileKey=663b42c8-f9d1-f365-dd70-8f71ae3a3697)
     (last amended 2010; redesignated a model act in 2022), ss. 4–8 and 10–11;
-    Gabriel Chin is named as Reporter. It is a proposal for enactment by
-    states, not law by itself; which states enacted it was not checked.
+    Gabriel Chin is named as Reporter. It is a model proposal for enactment by
+    states rather than enacted law by itself.

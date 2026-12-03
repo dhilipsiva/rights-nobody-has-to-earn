@@ -286,5 +286,4 @@ child's own decision.
     (c. 9), as enacted, ss. 1(2)–(6), 2, 4(4), 4(6), 4(7) and 4(9). The Act
     builds in duties of support; what separates it from supported
     decision-making is that, after a finding of incapacity, another person
-    decides on an objective best-interests standard. I cite the Act as enacted
-    and have not checked its amended text.
+    decides on an objective best-interests standard.

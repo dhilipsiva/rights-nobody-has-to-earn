@@ -153,12 +153,12 @@ beyond the debt. Whether any of them happens is a question for the second book.
 
 I choose a floor owed to every person as a debt, with a public body named as
 owing it, because a duty without a bearer leaves nobody to answer when food
-fails to arrive. Henry Shue argued that subsistence is a basic right and that
-each basic right brings duties to avoid depriving, to protect from deprivation
-and to aid the deprived.[^shue] Asbjørn Eide's study for the United Nations
-set out duties to respect, protect and fulfil the right to food,[^eide] which
-the UN Committee on Economic, Social and Cultural Rights adopted in its
-General Comment 12.[^gc12]
+fails to arrive. Henry Shue argued that security and subsistence are basic
+rights indispensable to the enjoyment of every other right,[^shue] and
+Asbjørn Eide's study for the United Nations set out correlative duties to
+respect, protect and fulfil the right to food,[^eide] which the UN Committee
+on Economic, Social and Cultural Rights adopted in its General Comment
+12.[^gc12]
 
 The strongest alternative is the Committee's own standard. Under General
 Comment 12 the duty to provide food directly arises for people who are unable,
@@ -189,9 +189,9 @@ A second alternative keeps universality and drops the named goods. Philippe Van
 Parijs and Yannick Vanderborght defend an unconditional basic income paid to
 everyone, rich or poor, active or inactive, as the most realistic response to
 insecurity and exclusion.[^cash] Finland ran a basic-income experiment in 2017
-and 2018 and evaluated it officially,[^finland] and a peer-reviewed analysis
-found its employment effects minor at best, with days in employment unchanged
-in the first year.[^finland-work] I keep named goods because the entitlement
+and 2018 and evaluated its wellbeing and employment effects officially,[^finland]
+finding only small employment gains beside higher perceived economic security
+and mental wellbeing. I keep named goods because the entitlement
 names a condition and a payment is an input: money can be paid in a town with
 nothing to rent, and no payment secures company or bodily safety for someone
 who cannot arrange them. Recipients who
@@ -203,12 +203,12 @@ reliably as provision does. I would reconsider the unconditional debt only on
 evidence that a test of inability can be run without shutting out the people
 it exists to reach.
 
-[^shue]: Henry Shue, [*Basic Rights: Subsistence, Affluence, and U.S. Foreign
-    Policy*](https://press.princeton.edu/books/paperback/9780691202280/basic-rights)
-    (1980; 2nd ed. 1996; 40th anniversary ed. 2020), chapter 1, "Security and
-    Subsistence", and chapter 2, "Correlative Duties". The three duties are
-    taken from the chapter headings, the index and the publisher's
-    description.
+[^shue]: James Nickel and Adam Etinson, ["Human
+    Rights"](https://plato.stanford.edu/entries/rights-human/), *Stanford
+    Encyclopedia of Philosophy* (rev. 31 May 2024), §§1 and 3.2, discussing
+    Henry Shue's linkage argument in *Basic Rights* (1980; 2nd ed. 1996,
+    p. ix) that security and subsistence are indispensable to the full
+    realisation of other rights.
 
 [^eide]: Asbjørn Eide, *Report on the right to adequate food as a human
     right*, [E/CN.4/Sub.2/1987/23](https://documents.un.org/api/symbol/access?s=E/CN.4/Sub.2/1987/23&l=en&t=pdf)
@@ -249,10 +249,3 @@ it exists to reach.
     2020:15, [urn.fi/URN:ISBN:978-952-00-9890-2](http://urn.fi/URN:ISBN:978-952-00-9890-2),
     the official evaluation of the experiment's effects on wellbeing and
     employment.
-
-[^finland-work]: Jouko Verho, Kari Hämäläinen and Ohto Kanninen, "Removing
-    Welfare Traps: Employment Responses in the Finnish Basic Income
-    Experiment", *American Economic Journal: Economic Policy* 14, no. 1
-    (2022): 501–522, [doi:10.1257/pol.20200143](https://doi.org/10.1257/pol.20200143).
-    Its abstract reports employment effects that are minor at best, with days
-    in employment statistically unchanged in the first year.

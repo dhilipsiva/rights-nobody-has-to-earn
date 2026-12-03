@@ -171,11 +171,12 @@ legitimate aim and be proportionate, use no more restrictive means than
 required, and leave the burden of justification with the State.[^siracusa]
 
 The strongest alternative keeps the burden and the test of means but leaves the
-purpose open to argument in each case. Aharon Barak treats proportionality as
-the main tool for limiting constitutional rights and analyses it in four
-components: a proper purpose, a rational connection to it, necessity, meaning
-that no less restrictive means would achieve the purpose, and a final stage of
-balancing.[^barak] Its strength is that the question of purpose is put to each
+purpose open to argument in each case. In *R. v. Oakes*, Canada's Supreme Court
+gave proportionality review its classic four-part structure under section 1 of
+the Charter: a pressing and substantial objective, a rational connection
+between measure and objective, minimal impairment of the right, and
+proportionality between the measure's deleterious effects and its
+objective.[^oakes] Its strength is that the question of purpose is put to each
 restriction as it comes, so a reviewing court can weigh an aim that a
 list-maker failed to foresee, and the balancing stage still guards the right.
 
@@ -205,10 +206,7 @@ challenges routinely keep evidenced harms running through review.
     request of the Netherlands; they are an expert text rather than binding
     law.
 
-[^barak]: Aharon Barak, *Proportionality: Constitutional Rights and their
-    Limitations*, trans. Doron Kalir (Cambridge: Cambridge University Press,
-    2012), [doi:10.1017/CBO9781139035293](https://doi.org/10.1017/CBO9781139035293),
-    Part III, chapters "Proper purpose", "Rational connection", "Necessity"
-    and "Proportionality stricto sensu (balancing)", pp. 245–370. The four
-    components are taken from the publisher's description and the chapter
-    titles.
+[^oakes]: Supreme Court of Canada, [*R. v. Oakes*](https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/117/index.do),
+    [1986] 1 S.C.R. 103, Dickson C.J. for the majority, paras 69–70, setting
+    out the section 1 standard: a pressing and substantial objective, rational
+    connection, minimal impairment, and proportionality of effects.

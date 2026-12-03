@@ -206,11 +206,12 @@ shown to turn away nobody entitled.
     The power is permissive, and a person never assigned a number must be
     offered other means of identification.
 
-[^identity-study]: Muralidharan, Niehaus and Sukhtankar,
+[^identity-study]: Karthik Muralidharan, Paul Niehaus and Sandip Sukhtankar,
     [*Identity Verification Standards in Welfare Programs: Experimental
-    Evidence from India*](https://doi.org/10.1162/rest_a_01296),
-    *Review of Economics and Statistics* 107(2), pp. 372–392 (2025),
-    abstract, also [distributed by the publisher through RePEc](https://ideas.repec.org/a/tpr/restat/v107y2025i2p372-392.html).
+    Evidence from India*](https://www.nber.org/papers/w26744.pdf),
+    NBER Working Paper 26744 (2020), pp. 4–5 (published in *Review of
+    Economics and Statistics* 107(2), pp. 372–392, 2025,
+    [doi:10.1162/rest_a_01296](https://doi.org/10.1162/rest_a_01296)).
 
 [^dreze]: Drèze, Khalid, Khera and Somanchi,
     [*Aadhaar and Food Security in Jharkhand: Pain without Gain?*](https://www.epw.in/journal/2017/50/special-articles/aadhaar-and-food-security-jharkhand.html)

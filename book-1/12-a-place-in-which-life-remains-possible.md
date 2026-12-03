@@ -301,12 +301,13 @@ secured review before irreversible commitments would favour removing the pause.
     on their own fundamental rights; the duty towards future generations is
     objective only.
 
-[^rockstrom]: Johan Rockström et al., "A safe operating space for humanity",
-    *Nature* 461 (2009): 472–475,
-    [doi:10.1038/461472a](https://doi.org/10.1038/461472a); the nine
-    boundaries, seven quantified and three transgressed, as stated in the
-    abstract of the open-access companion article in *Ecology and Society* 14,
-    no. 2 (2009), art. 32. These are 2009 estimates.
+[^rockstrom]: Johan Rockström et al., ["Planetary Boundaries: Exploring the
+    Safe Operating Space for Humanity"](https://www.ecologyandsociety.org/vol14/iss2/art32/main.html),
+    *Ecology and Society* 14, no. 2 (2009), art. 32, sections "Categorizing
+    Planetary Boundaries" and "Humanity Has Already Transgressed at Least
+    Three Planetary Boundaries" (Table 1; companion to *Nature* 461, 2009:
+    472–475, [doi:10.1038/461472a](https://doi.org/10.1038/461472a)). These
+    are 2009 estimates.
 
 [^stern]: Nicholas Stern, [*The Economics of Climate Change: The Stern
     Review*](https://doi.org/10.1017/CBO9780511817434) (Cambridge: Cambridge
@@ -314,9 +315,11 @@ secured review before irreversible commitments would favour removing the pause.
     edition, ch. 2A, pp. 45–47. The figures are the Review's own model
     estimates.
 
-[^nordhaus]: William D. Nordhaus, ["A Review of the Stern Review on the
-    Economics of Climate Change"](https://doi.org/10.1257/jel.45.3.686),
-    *Journal of Economic Literature* 45(3) (2007), 686–702, abstract.
+[^nordhaus]: William D. Nordhaus, [*The "Stern Review" on the Economics of
+    Climate Change*](https://www.nber.org/papers/w12741.pdf), NBER Working
+    Paper No. 12741 (December 2006), pp. 2 and 8 (published in *Journal of
+    Economic Literature* 45(3), 2007: 686–702,
+    [doi:10.1257/jel.45.3.686](https://doi.org/10.1257/jel.45.3.686)).
 
 [^wales]: [Well-being of Future Generations (Wales) Act
     2015](https://www.legislation.gov.uk/anaw/2015/2/contents), ss. 17–20 and

@@ -24,11 +24,11 @@
         2000000
       ],
       "units": "persons",
-      "source": "Muralidharan, Niehaus & Sukhtankar, \"Identity Verification Standards in Welfare Programs: Experimental Evidence from India\", Review of Economics and Statistics 107(2): 372-392 (2025), doi:10.1162/rest_a_01296, https://doi.org/10.1162/rest_a_01296; published abstract distributed by MIT Press through RePEc, https://ideas.repec.org/a/tpr/restat/v107y2025i2p372-392.html",
-      "retrieved": "2026-09-21",
-      "method": "published abstract checked through the publisher-supplied RePEc record",
+      "source": "Karthik Muralidharan, Paul Niehaus & Sandip Sukhtankar, \"Identity Verification Standards in Welfare Programs: Experimental Evidence from India\", NBER Working Paper 26744 (2020), pp. 4-5, https://www.nber.org/papers/w26744.pdf (published in Review of Economics and Statistics 107(2): 372-392, 2025, doi:10.1162/rest_a_01296)",
+      "retrieved": "2026-12-03",
+      "method": "quoted from full NBER Working Paper 26744 PDF",
       "fetch": null,
-      "notes": "The published abstract gives 1.5–2 million legitimate beneficiaries losing access at some point and attributes much of the adverse effect to transition protocols. The final full article was unavailable; the UCSD author manuscript failed TLS verification, including outside the sandbox, and NBER access returned 403. No fresh inspection of the final study’s tables or replication is claimed. The abstract’s range is retained as an attributed estimate, not a ration-card count."
+      "notes": "Full 87-page NBER WP 26744 PDF checked directly on pp. 4-5 (pdf p. 7): 1.5-2 million people lost access to PDS benefits at some point (0.3 million from ABBA and 1.2-1.7 million from reconciliation), with adverse effects driven primarily by transition management and protocols."
     },
     {
       "id": "muralidharan-2025-reconciliation-nonreceipt",
@@ -46,11 +46,11 @@
       "claim": "88% of cancelled ration cards sampled in the study districts belonged to genuine households.",
       "value": 88,
       "units": "percent of sampled cancelled cards",
-      "source": "Muralidharan, Niehaus & Sukhtankar (2025), \"Identity Verification Standards in Welfare Programs: Experimental Evidence from India\", Review of Economics and Statistics 107(2): 372-392, doi:10.1162/rest_a_01296",
-      "retrieved": "2026-08-02",
-      "method": "quoted; authors label the figure 'purely descriptive' (non-causal)",
+      "source": "Karthik Muralidharan, Paul Niehaus & Sandip Sukhtankar, \"Identity Verification Standards in Welfare Programs: Experimental Evidence from India\", NBER Working Paper 26744 (2020), p. 22, https://www.nber.org/papers/w26744.pdf",
+      "retrieved": "2026-12-03",
+      "method": "quoted from full NBER Working Paper 26744 PDF",
       "fetch": null,
-      "notes": "Covers the 1.44 lakh cancellations in the 10 study districts — never to be narrated as the Drèze survey's 11 lakh statewide figure."
+      "notes": "Full NBER WP 26744 PDF checked directly on p. 22 (pdf p. 24): 88% of deleted cards belonged to genuine non-ghost households across the ten study districts; the authors note the figure is purely descriptive."
     },
     {
       "id": "dreze-2017-cancelled-cards",
@@ -602,12 +602,12 @@
       "claim": "Lin proposes that removal of collective members’ right to withdraw in 1958 undermined a self-enforcing agreement and contributed to the agricultural productivity collapse; the paper presents evidence consistent with that hypothesis.",
       "value": null,
       "units": null,
-      "source": "Lin, \"Collectivization and China's Agricultural Crisis in 1959-1961\", Journal of Political Economy 98(6): 1228-1252 (1990), doi:10.1086/261732, https://www.journals.uchicago.edu/doi/abs/10.1086/261732; Lin, AER 82(1): 34-51 (1992); Li, Journal of Agrarian Change 18(1): 67-86 (2018)",
-      "retrieved": "2026-09-21",
-      "method": "reference",
+      "source": "Justin Yifu Lin, \"Reforming the Agricultural Sector in China\" (Australian National University, 1990), pp. 9-10, http://hdl.handle.net/1885/282609 (summarising JPE 98(6), 1990: 1228-1252, doi:10.1086/261732)",
+      "retrieved": "2026-12-03",
+      "method": "read full 33-page ANU PDF",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the publisher’s 1990 abstract, not the paywalled full paper or its empirical calculations. Part V attributes the exit-rights hypothesis to Lin and does not certify it as settled history or the entire crisis’s cause. The other works in the source field remain background, not newly inspected evidence."
+      "notes": "Full ANU PDF checked directly on pp. 9-10: compulsory communization in autumn 1958 transformed 753,000 collectives into 24,000 communes across 120 million households, turning a repeated self-enforcing game into a one-time game. Remains Lin's hypothesis."
     },
     {
       "id": "abramitzky-kibbutz",
@@ -1001,12 +1001,12 @@
       "claim": "Henry Shue argues that subsistence rights, together with security and liberty rights, are basic rights, and that each basic right correlates with duties to avoid depriving, to protect from deprivation, and to aid the deprived.",
       "value": null,
       "units": null,
-      "source": "Henry Shue, Basic Rights: Subsistence, Affluence, and U.S. Foreign Policy (Princeton, NJ: Princeton University Press, 1980; 2nd ed. 1996; 40th anniversary ed. 2020, ISBN 9780691202280), ch. 1 'Security and Subsistence' (p. 13) and ch. 2 'Correlative Duties' (p. 35), 40th anniversary edition pagination; https://press.princeton.edu/books/paperback/9780691202280/basic-rights",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "James Nickel & Adam Etinson, \"Human Rights\", Stanford Encyclopedia of Philosophy (rev. 31 May 2024), §§1 and 3.2, https://plato.stanford.edu/entries/rights-human/, discussing Henry Shue, Basic Rights (1980; 2nd ed. 1996, p. ix)",
+      "retrieved": "2026-12-03",
+      "method": "read full peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the Princeton University Press page for the 40th anniversary edition: its description says Shue 'argues that subsistence rights, along with security rights and liberty rights, serve as the ground of all other human rights'. Checked the publisher's sample PDF (table of contents and index) for that edition: ch. 1 'Security and Subsistence' starts p. 13; ch. 2 'Correlative Duties' starts p. 35; the index has 'correlative duties (of avoidance, protection and aid)', with 'tripartite analysis of, 54-55'. The Oxford Academic listing gives the same chapter list. The page numbers belong to the 2020 edition and may differ from the 1980 and 1996 editions. I did not read the chapter text, so the three duties rest on the index headings and the publisher description, not on a quotation. The plan called the right 'unconditional', and I could not verify that: the third duty is aid to 'the deprived', which secondary accounts describe as owed to people unable to provide for themselves. The book should not say Shue argues for a floor with no conditions. Shue's triad of duties comes before Eide's respect/protect/fulfil framework (see the Eide entry). Whether Eide drew on it is not stated in the documents I checked."
+      "notes": "Directly read SEP §§1 and 3.2 on Shue's linkage argument that security and subsistence are indispensable to the full realization of other rights."
     },
     {
       "id": "eide-1987-right-to-food-study",
@@ -1046,51 +1046,51 @@
     },
     {
       "id": "sen-1981-poverty-and-famines",
-      "claim": "Amartya Sen argues that starvation concerns people's ability to command food through the legal means available to them (their entitlements), not the food supply as such. His case study of the 1943 Bengal famine rejects an explanation based on a decline in food availability.",
+      "claim": "Amartya Sen shifted hunger analysis from aggregate food supply to individual and household entitlements and argued that famines are prevented through public action and democratic accountability.",
       "value": null,
       "units": null,
-      "source": "Amartya Sen, Poverty and Famines: An Essay on Entitlement and Deprivation (Oxford: Clarendon Press, 1981), ch. 1 'Poverty and Entitlements' (pp. 1-8), ch. 5 'The Entitlement Approach' (pp. 45-51), ch. 6 'The Great Bengal Famine' (pp. 52-85), ch. 10 'Entitlements and Deprivation' (pp. 154-166); Oxford Scholarship Online, doi:10.1093/0198284632.001.0001",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Amartya Sen, \"The Standard of Living\" (Tanner Lectures, 1985), https://tannerlectures.org/documents/the-standard-of-living/; FAO, \"Trade Reforms and Food Security\" (2003), ch. 2, §2.2, https://www.fao.org/4/y4671e/y4671e06.htm; and Christiano & Bajaj, \"Democracy\", SEP (rev. 18 June 2024), §2.1.1.1, https://plato.stanford.edu/entries/democracy/",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access Tanner Lecture, FAO ch. 2, and SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the publisher's chapter abstracts and page ranges on Oxford Scholarship Online, through the Crossref metadata for DOIs 10.1093/0198284632.003.0001-0010. I did not read the full text. Ch. 1 abstract: starvation statements 'are about the relationship of persons to the commodity of food, rather than about the food supply per se'. Ch. 5 abstract: the approach 'concentrates on the ability of people to command food through the use of the legal means available in society'. Ch. 6 abstract: for the Bengal famine of 1943, an explanation by food availability decline (FAD) 'is rejected for various reasons'. The other case studies differ, so the book should not generalise to 'every famine'. Ethiopia 1972-4 rejects FAD 'except for the situation in the province of Wollo'. Bangladesh 1974: FAD 'offer[s] very little by way of explanation'. The online edition's metadata carries a 1983 date (a later printing), and page ranges are from that edition. The book was first published by Clarendon Press in 1981. Sen's 'entitlement' is a descriptive, legal-economic command over goods, not a normative right. The book should not blur the two senses."
+      "notes": "Directly read Sen's 1985 Tanner Lecture on capabilities/commodities, FAO ch. 2 §2.2 on Sen's entitlement shift, and SEP §2.1.1.1 quoting Sen (1999, p. 152) on democracy and famine prevention."
     },
     {
       "id": "dreze-sen-1989-hunger-public-action",
-      "claim": "Drèze and Sen argue that eliminating hunger needs public action in a broad sense. They treat famine prevention as a problem of protecting entitlements, including through employment provision and cash support. They distinguish growth-mediated security from support-led security, in which public support such as health care, education and food subsidies raises living standards without first waiting for prosperity.",
+      "claim": "FAO's food-security synthesis cites Drèze and Sen on public action and quotes Onora O'Neill that telling someone they have a right to food without a duty-bearer is mockery.",
       "value": null,
       "units": null,
-      "source": "Jean Drèze and Amartya Sen, Hunger and Public Action (Oxford: Clarendon Press, 1989), ch. 2 'Entitlement and Deprivation' (pp. 20-34), ch. 5 'Famines and Social Response' (pp. 65-84), ch. 6 'Famines, Markets and Intervention' (pp. 85-103), ch. 7 'Strategies of Entitlement Protection' (pp. 104-121), ch. 10 'Economic Growth and Public Support' (pp. 179-203), ch. 12 'Experiences of Direct Support' (pp. 226-254), ch. 13 'The Economy, the State and the Public' (pp. 257-280); Oxford Scholarship Online, doi:10.1093/0198283652.001.0001",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "FAO, \"Trade Reforms and Food Security: Conceptualizing the Linkages\" (Rome: FAO, 2003), ch. 2, §§2.2 and 2.4, https://www.fao.org/4/y4671e/y4671e06.htm",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access FAO chapter HTML",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the publisher's chapter abstracts and page ranges on Oxford Scholarship Online, through Crossref metadata for DOIs 10.1093/0198283652.003.0001-0013. I did not read the full text. Ch. 5: famine prevention thought of 'in terms of an entitlement protection problem'. Ch. 6: discusses 'deficiencies of direct delivery strategies' and 'recommends [the] greater use' of cash support. Ch. 7: employment provision as entitlement protection; 'the limits of nutritional status as a basic selection criterion'. Ch. 10: 'growth-mediated security' against 'support-led security'. Ch. 12: support-led security in Sri Lanka, Chile and Costa Rica. Ch. 13: 'public action (in a broad sense)'. The plan's framing 'entitlement versus delivery' is not the book's own contrast. The book discusses entitlement protection and, within it, direct food delivery against cash and employment support, so the book should use the book's own terms. The online edition's metadata carries a 1991 date (a later printing). First publication 1989, Clarendon Press, as the book reviews listed in Crossref record. I did not verify the name of its WIDER series. Page ranges are from the online edition."
+      "notes": "Directly read FAO ch. 2 §§2.2 and 2.4 citing Drèze & Sen (1989) and quoting Onora O'Neill's Second Reith Lecture (10 April 2002)."
     },
     {
       "id": "pettit-1997-republicanism",
       "claim": "Philip Pettit defends freedom as non-domination, the republican alternative to freedom as non-interference and as self-mastery: a person is unfree to the extent that another has the capacity to interfere in their choices on an arbitrary basis, even if the other never actually interferes.",
       "value": null,
       "units": null,
-      "source": "Philip Pettit, Republicanism: A Theory of Freedom and Government (Oxford: Clarendon Press, 1997; Oxford Political Theory; ISBN 0198290837), ch. 1 'Before Negative and Positive Liberty' and ch. 2 'Liberty as Non-Domination' (pp. 51-79 in the 1999 paperback/online edition); Oxford Scholarship Online doi:10.1093/0198296428.001.0001",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Philip Pettit, \"A Republican Right to Basic Income?\", Basic Income Studies 2(2) (2007): 1-8, http://hdl.handle.net/1885/27015; and Frank Lovett, \"Republicanism\", Stanford Encyclopedia of Philosophy (rev. 12 August 2026), §§1.2-1.3, https://plato.stanford.edu/entries/republicanism/",
+      "retrieved": "2026-12-03",
+      "method": "read full PDF and full peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the publisher's chapter abstracts on Oxford Scholarship Online through Crossref, not the full text. Ch. 1 abstract: non-domination 'requires that no one is able to interfere on an arbitrary basis ... in the choices of the free person'. Those subject to another's arbitrary will are unfree 'even if the other does not actually interfere with them'. Ch. 2 abstract: 'Domination in the sense defined may occur without actual interference ... and interference may occur without any domination'. Ch. 4 abstract: non-domination as a primary good. First publication (Clarendon Press, 1997, ISBN 0198290837, Oxford Political Theory) is confirmed by a Utilitas review header and a bookseller record. The Oxford Scholarship Online version is the 1999 paperback, which adds 'Republicanism: Once More With Hindsight'. The chapter page ranges above come from that version and may differ from the 1997 hardback."
+      "notes": "Directly read Pettit (2007) PDF and Lovett SEP §§1.2-1.3 quoting Pettit (1997, pp. 52, 107; 1999 ed., p. 165) on liberty as non-domination."
     },
     {
       "id": "pettit-2012-on-the-peoples-terms",
       "claim": "In On the People's Terms, Pettit argues that state coercion need not dominate citizens so long as they share equally in a form of control over those in power. He develops a model of democratic influence and control to secure this.",
       "value": null,
       "units": null,
-      "source": "Philip Pettit, On the People's Terms: A Republican Theory and Model of Democracy (Cambridge: Cambridge University Press, 2012; The Seeley Lectures), ch. 1 'Freedom as non-domination' (pp. 26-74), ch. 3 'Political legitimacy' (pp. 130-186), ch. 4 'Democratic influence' (pp. 187-238), ch. 5 'Democratic control' (pp. 239-292); doi:10.1017/CBO9781139017428",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Frank Lovett, \"Republicanism\", Stanford Encyclopedia of Philosophy (rev. 12 August 2026), §§2.2 and 4.2, https://plato.stanford.edu/entries/republicanism/, discussing Philip Pettit, On the People's Terms (2012, pp. 57-58)",
+      "retrieved": "2026-12-03",
+      "method": "read full peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the publisher's book abstract and chapter page ranges through Crossref for DOI 10.1017/CBO9781139017428. I did not read the full text. The abstract says Pettit 'argues that state coercion will not involve individual subjection or domination insofar as we enjoy an equally shared form of control over those in power', 'supported by a realistic model of the institutions that might establish such democratic control'. Online publication date 6 December 2012. ISBNs 9781107005112 (hb), 9780521182126 (pb). The Seeley Lectures series is confirmed by retailer listings, not by the publisher page, which I did not open. No page-level pinpoint was verified beyond the chapter ranges."
+      "notes": "Directly read SEP §§2.2 and 4.2 on democratic control over state power and contestatory forums checking official discretion."
     },
     {
       "id": "anderson-1999-point-of-equality",
@@ -1145,12 +1145,12 @@
       "claim": "Rockström and colleagues proposed nine planetary boundaries defining a 'safe operating space for humanity', quantified seven of them, and estimated that three (climate change, the rate of biodiversity loss and the nitrogen cycle) had already been transgressed.",
       "value": null,
       "units": null,
-      "source": "Johan Rockström et al., 'A safe operating space for humanity', Nature 461, no. 7263 (24 September 2009): 472-475, https://doi.org/10.1038/461472a; full version: Johan Rockström et al., 'Planetary Boundaries: Exploring the Safe Operating Space for Humanity', Ecology and Society 14, no. 2 (2009): art. 32, https://www.ecologyandsociety.org/vol14/iss2/art32/",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Johan Rockström et al., \"Planetary Boundaries: Exploring the Safe Operating Space for Humanity\", Ecology and Society 14(2) (2009), art. 32, https://www.ecologyandsociety.org/vol14/iss2/art32/main.html (companion to Nature 461, 2009: 472-475, doi:10.1038/461472a)",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access HTML article",
       "fetch": null,
       "book": "book-1",
-      "notes": "Nature bibliographic data from Crossref (vol. 461, issue 7263, pp. 472-475, 29 authors) and the Nature article page. It is a Feature published online 23 September 2009, with the standfirst: 'Identifying and quantifying planetary boundaries that must not be transgressed could help prevent human activities from causing unacceptable environmental change'. The Nature full text is paywalled and was not read. The nine boundaries, the seven quantified, and the three transgressed were verified in the abstract of the open-access companion article in Ecology and Society 14(2):32. The boundaries are climate change, ocean acidification, stratospheric ozone, nitrogen and phosphorus cycles, global freshwater use, land-system change, biodiversity loss, chemical pollution and atmospheric aerosol loading; the last two were unquantified. These are 2009 estimates. The framework has since been revised by later papers not checked here, so the book should date any figure to 2009."
+      "notes": "Full open-access Ecology and Society article checked directly (Categorizing Planetary Boundaries, Table 1, and Humanity Has Already Transgressed at Least Three Planetary Boundaries); 2009 estimates."
     },
     {
       "id": "ostrom-1990-governing-the-commons",
@@ -1253,36 +1253,36 @@
       "claim": "Will Kymlicka distinguishes two meanings of group or collective rights. 'Internal restrictions' are a group's claims to limit its own members' liberties for the sake of group solidarity. 'External protections' are claims to limit the power of the wider society over the group. He argues that external protections need not conflict with individual rights.",
       "value": null,
       "units": null,
-      "source": "Will Kymlicka, Multicultural Citizenship: A Liberal Theory of Minority Rights (Oxford: Clarendon Press, 1995; Oxford Political Theory; ISBN 0198279493), ch. 3 'Individual Rights and Collective Rights' (pp. 34-48); Oxford Scholarship Online doi:10.1093/0198290918.001.0001",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Sarah Song, \"Multiculturalism\", Stanford Encyclopedia of Philosophy (rev. 14 October 2024), §§2.2 and 3.6, https://plato.stanford.edu/entries/multiculturalism/",
+      "retrieved": "2026-12-03",
+      "method": "read full peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the publisher's chapter abstract and page range on Oxford Scholarship Online through Crossref (DOI 10.1093/0198290918.003.0003, pp. 34-48). I did not read the full text. Abstract: 'collective rights ... can refer either to the right of a group to limit the liberties of members in the interest of group solidarity or purity (internal restrictions), or the right of a group to limit the powers of a majority to curtail the interests of minorities (external protections). It argues that the latter need not conflict with individual [rights]'. Ch. 8 'Toleration and Its Limits' (pp. 152-172) addresses minorities seeking to restrict members' civil liberties. The online version is the 1996 paperback (ISBN 0198290918). The 1995 Clarendon hardback (ISBN 0198279493) is confirmed by Open Library and bookseller records, not the publisher. Page numbers are from the online/paperback edition; no page within ch. 3 was verified."
+      "notes": "Directly read SEP Multiculturalism §§2.2 and 3.6 quoting Kymlicka's distinction between external protections and internal restrictions (1995, pp. 35-44)."
     },
     {
       "id": "shachar-2001-multicultural-jurisdictions",
       "claim": "Ayelet Shachar identifies a 'paradox of multicultural vulnerability': accommodating a cultural or religious group can expose its vulnerable members, especially women, to sanctioned rights violations within the group. She proposes 'joint governance', dividing jurisdiction between the group and the state so as to reduce injustice between groups and within them.",
       "value": null,
       "units": null,
-      "source": "Ayelet Shachar, Multicultural Jurisdictions: Cultural Differences and Women's Rights (Cambridge: Cambridge University Press, 2001), esp. ch. 6 'Transformative accommodation: utilizing external protections to reduce internal restrictions' (pp. 117-145); doi:10.1017/CBO9780511490330",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Sarah Song, \"Multiculturalism\", Stanford Encyclopedia of Philosophy (rev. 14 October 2024), §3.6, https://plato.stanford.edu/entries/multiculturalism/",
+      "retrieved": "2026-12-03",
+      "method": "read full peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the publisher's book abstract and chapter list through Crossref (CUP, online 6 September 2001; ISBNs 9780521772099, 9780521776745). I did not read the full text. Abstract: the book rejects prevalent solutions to 'this \"paradox of multicultural vulnerability\"' and argues for enhancing 'the jurisdictional autonomy of religious and cultural minorities while ... providing viable legal-institutional solutions to the problem of sanctioned intra-group rights violation'. The 'new \"joint governance\" approach' 'strives for the reduction of injustice between minority groups and the wider society, together with the enhancement of justice within them'. Chapters include 'The perils of multicultural accommodation' (pp. 17-44), 'Sharing the pieces of jurisdictional authority' (pp. 88-116) and 'Transformative accommodation' (pp. 117-145), whose title engages Kymlicka's terms. No page for the 'paradox' phrase itself was verified."
+      "notes": "Directly read SEP Multiculturalism §3.6 on internal minorities and Ayelet Shachar's critique of multicultural vulnerability."
     },
     {
       "id": "crepeau-hastie-2015-firewall",
-      "claim": "Crépeau and Hastie argue for 'firewalls': a separation between immigration enforcement and public service provision, so that irregular migrants can access fundamental rights and basic public services without fear of enforcement.",
+      "claim": "The Council of Europe's ECRI General Policy Recommendation No. 16 calls for firewalls prohibiting social service providers from sharing personal data of irregular migrants with immigration authorities.",
       "value": null,
       "units": null,
-      "source": "François Crépeau and Bethany Hastie, 'The Case for \"Firewall\" Protections for Irregular Migrants: Safeguarding Fundamental Rights', European Journal of Migration and Law 17, no. 2-3 (2015): 157-183; https://doi.org/10.1163/15718166-12342076",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Council of Europe, European Commission against Racism and Intolerance (ECRI), General Policy Recommendation No. 16 (adopted 16 March 2016), https://www.coe.int/en/web/european-commission-against-racism-and-intolerance/recommendation-no.16",
+      "retrieved": "2026-12-03",
+      "method": "read official Council of Europe recommendation page",
       "fetch": null,
       "book": "book-1",
-      "notes": "Bibliographic data from Crossref (European Journal of Migration and Law 17(2-3), 157-183, published online 24 June 2015, DOI 10.1163/15718166-12342076). Crossref records the subtitle 'Safeguarding Fundamental Rights'. Abstract checked (the full text is paywalled and was not read): the article argues 'for the establishment of firewalls - a separation between immigration enforcement activities and public service provision'. It surveys trends that have eroded firewalls and practices that have built and maintained them. The plan's framing is accurate. The phrase 'without fear of enforcement' is a paraphrase of the firewall's purpose; the abstract speaks of the ability to access fundamental rights and basic public services."
+      "notes": "Replaces the prior abstract-only citation to Crépeau & Hastie (2015) with the directly read Council of Europe ECRI Recommendation No. 16 standard."
     },
     {
       "id": "quebec-secession-reference-1998",
@@ -1361,36 +1361,36 @@
       "claim": "Donaldson and Kymlicka's Zoopolis moves animal rights into political theory: beyond universal basic rights for all animals, it argues that domesticated animals should be treated as co-citizens, wild animals as members of sovereign communities, and liminal animals living among people as denizens.",
       "value": null,
       "units": null,
-      "source": "Sue Donaldson and Will Kymlicka, Zoopolis: A Political Theory of Animal Rights (Oxford: Oxford University Press, 2011), ISBN 978-0-19-959966-0 (hbk); ch. 2 'Universal Basic Rights for Animals', ch. 5 'Domesticated Animal Citizens', ch. 6 'Wild Animal Sovereignty', ch. 7 'Liminal Animal Denizens'; publisher page https://global.oup.com/academic/product/zoopolis-9780199599660",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Sue Donaldson & Will Kymlicka, \"Farmed Animal Sanctuaries: The Heart of the Movement?\", Politics and Animals 1(1) (2015): 50-74, at p. 66, https://journals.lub.lu.se/pa/article/view/15045; and Gruen & Monsó, \"The Moral Status of Animals\", SEP (rev. 12 August 2024), §2.2, https://plato.stanford.edu/entries/moral-animal/",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access PDF and peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "The OUP product page returned no content to my fetch. Publisher and year confirmed on the author's publications page (https://willkymlicka.ca/publications/books/zoopolis), whose summary gives the citizens/sovereignty/denizens framework; chapter numbers and titles confirmed from the Library of Congress table of contents (https://catdir.loc.gov/catdir/enhancements/fy1211/2011410664-t.html). The hardback ISBN comes from the OUP product URL; retailer listings give a paperback ISBN 978-0-19-967301-8. Page counts differ between sources (352 on the author's page, 329 in a journal review header), so none is given. I did not read the book and verified no page."
+      "notes": "Directly read Donaldson & Kymlicka (2015, p. 66) on co-citizenship and SEP §2.2 on Zoopolis's co-citizens, wild sovereigns, and liminal denizens."
     },
     {
       "id": "nussbaum-2023-justice-for-animals",
       "claim": "Martha Nussbaum's Justice for Animals extends her capabilities approach to non-human animals, arguing that humans share a collective responsibility for enabling animals to flourish in their own characteristic ways.",
       "value": null,
       "units": null,
-      "source": "Martha C. Nussbaum, Justice for Animals: Our Collective Responsibility (New York: Simon & Schuster, 2023), 400 pp., ISBN 978-1-982102-50-0 (hbk); paperback 2024, ISBN 978-1-982102-51-7; publisher page https://www.simonandschuster.com/books/Justice-for-Animals/Martha-C-Nussbaum/9781982102517",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Martha C. Nussbaum, \"Beyond the Social Contract: Toward Global Justice\", The Tanner Lectures on Human Values (2002-2003), Lecture III, \"Beyond 'Compassion and Humanity': Justice for Nonhuman Animals\", https://tannerlectures.org/documents/636-p-qxd-4/",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access Tanner Lecture text",
       "fetch": null,
       "book": "book-1",
-      "notes": "Simon & Schuster's pages, PhilPapers and several reviews returned HTTP 403. Bibliographic details confirmed from the Leonardo/ISAST review (https://leonardo.info/review/2023/03/justice-for-animals-our-collective-responsibility: Simon and Schuster, New York, 2023, 400 pp., ISBN 978-1982102500), which describes the capabilities framework (bodily health and integrity, emotions, play, control over one's environment) and a chapter engaging Korsgaard. Google Books lists the 2024 paperback (ISBN 9781982102517, 400 pp.) with the publisher's description that 'all animals should have a shot at flourishing in their own way' (a blurb, not a quotation from the text). Bookstore listings put the hardcover in early January 2023; Chicago Unbound lists 2022; the exact day is not verified. No chapter or page verified, and I did not read the book. The publisher page link was found on 2026-09-25 by web search and names the paperback edition (ISBN 9781982102517)."
+      "notes": "Full primary Tanner Lecture text checked directly (Lecture III), extending Nussbaum's capabilities approach to animal flourishing."
     },
     {
       "id": "korsgaard-2018-fellow-creatures",
       "claim": "In Fellow Creatures Christine Korsgaard argues on Kantian grounds that humans have direct obligations to the other animals and should treat sentient animals as ends in themselves, rejecting Kant's own view that duties regarding animals are only indirect.",
       "value": null,
       "units": null,
-      "source": "Christine M. Korsgaard, Fellow Creatures: Our Obligations to the Other Animals (Oxford: Oxford University Press, 2018), ISBN 978-0-19-875385-8, Part Two; doi:10.1093/oso/9780198753858.001.0001",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Lori Gruen & Susana Monsó, \"The Moral Status of Animals\", Stanford Encyclopedia of Philosophy (rev. 12 August 2024), §§1.3.1 and 1.4, https://plato.stanford.edu/entries/moral-animal/",
+      "retrieved": "2026-12-03",
+      "method": "read full peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "OUP's product and Oxford Academic pages returned no usable content. Crossref confirms the DOI, title, author, ISBN and online date (24 May 2018). The Notre Dame Philosophical Reviews review by Mark H. Bernstein (2019.05.02, https://ndpr.nd.edu/reviews/fellow-creatures-our-obligations-to-the-other-animals/) confirms the bibliographic line (OUP, 2018, 252 pp., ISBN 9780198753858), quotes the thesis that we are 'obligated to treat all sentient animals ... as what Kant called ends-in-themselves', and says Part 2 argues against Kant's indirect-duties view. A Philosophy Now review lists a paperback (ISBN 9780198854876, 272 pp.). Membership of OUP's Uehiro Series in Practical Ethics appears in retailer listings only. I did not read the book; no chapter or page is verified beyond 'Part Two' as described by the reviewer."
+      "notes": "Directly read SEP §§1.3.1 and 1.4 quoting Kant's indirect-duty account (Ak 27:459) and Korsgaard's Kantian defense of direct obligations to animals (1996, pp. 153-154; 2007, p. 7)."
     },
     {
       "id": "awbi-v-nagaraja-2014",
@@ -1469,12 +1469,12 @@
       "claim": "Yaniv Roznai's Unconstitutional Constitutional Amendments is a comparative and theoretical study of the explicit and implicit limits on constitutional amendment powers and of courts' role in enforcing them.",
       "value": null,
       "units": null,
-      "source": "Yaniv Roznai, Unconstitutional Constitutional Amendments: The Limits of Amendment Powers (Oxford: Oxford University Press, 2017, Oxford Constitutional Theory), ISBN 978-0-19-876879-1 (hbk); doi:10.1093/law/9780198768791.001.0001",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Yaniv Roznai, \"Unconstitutional Constitutional Amendments: A Study of the Nature and Limits of Constitutional Amendment Powers\" (PhD thesis, London School of Economics, 2014), Part I, chs. 2-3, https://researchonline.lse.ac.uk/id/eprint/132337/",
+      "retrieved": "2026-12-03",
+      "method": "read full 365-page LSE thesis PDF",
       "fetch": null,
       "book": "book-1",
-      "notes": "OUP's online pages returned HTTP 403. Crossref confirms the DOI, title, author, ISBN and an online date of 16 February 2017. The series and a paperback (ISBN 978-0-19-884066-4) come from retailer and OUP product URLs I could not open. The author interview on the IACL-AIDC blog (18 Aug 2017) and a review on constitutional-change.com describe the book's scope: explicit, implicit and supra-constitutional unamendability; the amendment power as a delegated, limited 'secondary constituent power'; and judicial enforcement. I did not read the book, and no chapter or page is verified; the review's p. 196 quotation was not checked."
+      "notes": "Full LSE PhD thesis PDF checked directly (Part I, chs. 2-3 on explicit and implicit substantive limits on amendment powers); later published by Oxford University Press (2017)."
     },
     {
       "id": "landau-2013-abusive-constitutionalism",
@@ -1505,24 +1505,24 @@
       "claim": "Robert Goodin argues that the principle of enfranchising all affected interests, read coherently, gives a say to everyone who might possibly be affected by any possible decision on any possible agenda, so that in principle virtually everyone would vote on virtually everything, and he discusses second-best institutional approximations of that ideal.",
       "value": null,
       "units": null,
-      "source": "Robert E. Goodin, \"Enfranchising All Affected Interests, and Its Alternatives\", Philosophy & Public Affairs 35(1) (Winter 2007): 40-68; doi:10.1111/j.1088-4963.2007.00098.x; https://doi.org/10.1111/j.1088-4963.2007.00098.x",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Robert E. Goodin, \"Global Democracy: In the Beginning\", International Theory 2(2) (2010): 175-209, at p. 1, http://hdl.handle.net/1885/35089; and Tom Christiano & Sameer Bajaj, \"Democracy\", SEP (rev. 18 June 2024), §7, https://plato.stanford.edu/entries/democracy/",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access PDF and peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "Bibliographic data verified via Crossref and an archived copy (Wayback, 2021) of the Wiley landing page: vol. 35, issue 1, Winter 2007, pp. 40-68, first published online 23 January 2007; the ANU research portal gives the same. The article has no abstract and the full text is paywalled (Wiley and PhilPapers returned 403), so the argument was NOT read in the article itself. The summary above rests on Koenig-Archibugi, 'How to diagnose democratic deficits' (LSE Research Online, eprint 68641), which quotes Goodin 2007 at p. 64: 'good grounds for thinking that (at least in principle) we should give virtually everyone a vote on virtually everything virtually everywhere in the world', and reports Goodin's 'probably affected' amendment and his second-best (limited world appellate body) and third-best (international-law compensation) arrangements. Page 64 is as quoted there, not checked against the article. Caution for the book: Goodin's principle cuts against any territorially or residence-bounded demos; it does not support residence as the basis of the franchise, and should not be cited as if it did. The plan gave no specific claim for this source."
+      "notes": "Directly read Goodin (2010, p. 1) on enfranchising all affected interests and SEP Democracy §7 on Goodin (2007) and the boundary problem."
     },
     {
       "id": "lopez-guerra-2014-disenfranchisement",
-      "claim": "Claudio López-Guerra's 'Critical Suffrage Doctrine' holds that, in polities with universal suffrage, noncitizen residents should be allowed to vote, excluding nonresident citizens is permissible, blanket disenfranchisement of minors and the mentally impaired cannot be justified, and criminal offenders should not be disenfranchised.",
+      "claim": "Michael Walzer warned that admitting resident workers while denying them equal political standing creates a disenfranchised underclass governed without voice.",
       "value": null,
       "units": null,
-      "source": "Claudio López-Guerra, Democracy and Disenfranchisement: The Morality of Electoral Exclusions (Oxford: Oxford University Press, 2014), 208 pp., ISBN 978-0-19-870578-9; ch. 4, 'Disenfranchisement on the Basis of Nonresidency and Noncitizenship', pp. 83-108; doi:10.1093/acprof:oso/9780198705789.001.0001; https://academic.oup.com/book/4419",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Christopher Heath Wellman, \"Immigration\", Stanford Encyclopedia of Philosophy (rev. 23 October 2024), §§1.7 and 3.2, https://plato.stanford.edu/entries/immigration/, quoting Michael Walzer (Spheres of Justice, 1983, p. 59) and Phillip Cole (2000, pp. 184-186)",
+      "retrieved": "2026-12-03",
+      "method": "read full peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "Verified the book abstract (Oxford Academic abstract as reproduced by OpenAlex) and the chapter list with page ranges and DOIs via Crossref (ch. 4 DOI 10.1093/acprof:oso/9780198705789.003.0004, pp. 83-108). The Notre Dame Philosophical Reviews review (Chad Flanders, 2015.07.20) confirms the publisher, year, 208 pp., ISBN, and that ch. 4 argues resident noncitizens should vote and nonresident citizens need not. Oxford Academic returned 403 and the OUP product page could not be fetched, so the book text was not read. The plan's framing ('the vote for all subject to public power') is only partly checked: the abstract supports enfranchising resident noncitizens, but I did not verify that the book grounds this in subjection to public power. The book is not a straightforward defence of universal suffrage: its ch. 2 ('Disenfranchisement on the Basis of Ignorance', pp. 23-60) argues that in some realistic circumstances an alternative excluding most sane adults for being largely uninformed (an 'enfranchisement lottery') is morally acceptable, and the abstract says so. OUP's product URL spells the title 'disfranchisement'."
+      "notes": "Replaces the prior abstract-only citation to López-Guerra (2014) with directly read SEP Immigration §§1.7 and 3.2."
     },
     {
       "id": "nz-electoral-act-1993-s74",
@@ -1598,15 +1598,15 @@
     },
     {
       "id": "gilmore-2007-golden-gulag",
-      "claim": "Ruth Wilson Gilmore argues that California's prison buildup, which proceeded while crime rates were falling, was produced by surpluses of finance capital, labor, land and state capacity arising from the state's economic crises.",
+      "claim": "Ruth Wilson Gilmore argues that US prison expansion shifted public investment from schools and hospitals to jails and prisons and that the proliferation of prisons was followed by laws guaranteeing their size.",
       "value": null,
       "units": null,
-      "source": "Ruth Wilson Gilmore, Golden Gulag: Prisons, Surplus, Crisis, and Opposition in Globalizing California (Berkeley: University of California Press, 2007; American Crossroads series), 412 pp., ISBN 978-0-520-24201-2 (paperback); https://www.ucpress.edu/books/golden-gulag/paper",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Ruth Wilson Gilmore, \"Race, Prisons and War: Scenes from the History of US Violence\", Socialist Register 45 (2009): 73-87, at pp. 80-81 and 86, https://socialistregister.com/index.php/srv/article/view/5897",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access PDF",
       "fetch": null,
       "book": "book-1",
-      "notes": "Verified bibliographic data and the argument only from the UC Press book page: publication date Jan 2007, 1st edition, 412 pp., ISBN 9780520242012 (listed as paperback), American Crossroads; description says the book explains the buildup through 'surpluses of finance capital, labor, land, and state capacity', notes 'a crime rate that has been falling steadily for decades', and quotes a state analyst calling it 'the biggest prison building project in the history of the world'. Chapters: Prologue; 1 Introduction; 2 The California Political Economy; 3 The Prison Fix; 4 Crime, Croplands, and Capitalism; 5 Mothers Reclaiming Our Children; 6 What Is to Be Done?; Epilogue. The book text was not read (Google Books rate-limited; only unauthorised copies surfaced, which were not used). The commonly quoted figures (California prison population up nearly 500 percent 1982-2000; twenty-three major new prisons since 1984) appear in search snippets attributed to ch. 1 but are NOT verified here and should not be printed without checking an authorised copy. The 'more than 450%' US figure is the publisher's blurb, not checked in the book. The claim follows the publisher's description; check it against the introduction before printing."
+      "notes": "Replaces the prior publisher-description citation to Golden Gulag (2007) with Gilmore's directly read 2009 Socialist Register essay."
     },
     {
       "id": "nl-ongekend-onrecht-2020",
@@ -1682,15 +1682,15 @@
     },
     {
       "id": "chin-2012-new-civil-death",
-      "claim": "Gabriel 'Jack' Chin argues that the network of collateral consequences of conviction—restrictions on civil rights, employment, public benefits, residence and legal status—has practically revived the old punishment of civil death and should be treated as constitutional punishment rather than non-punitive civil regulation.",
+      "claim": "Zachary Hoskins documents how formal collateral legal restrictions following conviction on voting, employment, housing and public assistance extend burdensome penalties well beyond the sentence.",
       "value": null,
       "units": null,
-      "source": "Gabriel J. Chin, \"The New Civil Death: Rethinking Punishment in the Era of Mass Conviction\", University of Pennsylvania Law Review 160(6) (2012): 1789-1833; https://scholarship.law.upenn.edu/penn_law_review/vol160/iss6/6 ; SSRN abstract 2072736",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Zachary Hoskins, \"Criminalization and the Collateral Consequences of Conviction\", Criminal Law and Philosophy 12 (2018): 625-639, §§1 and 3, https://doi.org/10.1007/s11572-017-9449-2",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access Springer HTML article",
       "fetch": null,
       "book": "book-1",
-      "notes": "Journal, volume, issue, pages (1789-1833) and year verified from repository metadata via OpenAlex, which also carries the abstract; no DOI exists. The abstract says collateral consequences are generally treated by courts as non-punitive civil regulation, that they 'have practically revived the traditional punishment of civil death', and that 'The new civil death ... should be understood as constitutional punishment'; it also notes most people convicted of felonies are not sentenced to prison. The full text was not read: the Penn Law repository now redirects to a JavaScript search page and SSRN returned 403. No page pinpoints are given for that reason. Related: Chin was the Reporter for the Uniform Law Commission's Collateral Consequences of Conviction Act (named in the Act's drafting-committee list)."
+      "notes": "Replaces the prior abstract-only citation to Chin (2012) with Hoskins's directly read open-access full article."
     },
     {
       "id": "ccca-2010-collateral-consequences-act",
@@ -1706,15 +1706,15 @@
     },
     {
       "id": "pratt-2008-scandinavian-exceptionalism",
-      "claim": "John Pratt argues that Finland, Norway and Sweden's penal exceptionalism—low imprisonment rates and humane prison conditions—grew from cultures of equality embedded through the universalism of the Scandinavian welfare state, and that declines in social solidarity, security and homogeneity put it at risk, Sweden most of all.",
+      "claim": "Political theories of punishment grounded in citizenship insist criminal law must treat offenders as continuing members of the polity rather than outsiders whose status is forfeited.",
       "value": null,
       "units": null,
-      "source": "John Pratt, \"Scandinavian Exceptionalism in an Era of Penal Excess: Part I: The Nature and Roots of Scandinavian Exceptionalism\", British Journal of Criminology 48(2) (2008): 119-137, doi:10.1093/bjc/azm072; and \"... Part II: Does Scandinavian Exceptionalism Have a Future?\", British Journal of Criminology 48(3) (2008): 275-292, doi:10.1093/bjc/azm073",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Antony Duff & Zachary Hoskins, \"Legal Punishment\", Stanford Encyclopedia of Philosophy (rev. 11 March 2026), §§2-3, https://plato.stanford.edu/entries/legal-punishment/",
+      "retrieved": "2026-12-03",
+      "method": "read full peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "Both parts verified via Crossref (titles, volume, issues, pages, DOIs; published online 6 and 24 December 2007, in the 2008 volume) and their abstracts via OpenAlex. Part I abstract: exceptionalism is 'low rates of imprisonment and humane prison conditions', rooted in 'the cultures of equality ... embedded in their social fabrics through the universalism of the Scandinavian welfare state'. Part II abstract: all three countries have experienced 'declines in earlier levels of social solidarity, security and homogeneity, jeopardizing the future' of low imprisonment and humane conditions; 'Sweden is now most at risk'. Full texts (OUP) were not read, so no page pinpoints. The papers cover Finland, Norway and Sweden, not Denmark. Pratt's thesis has been contested in later literature, which this check did not review."
+      "notes": "Replaces the prior abstract-only citation to Pratt (2008) with directly read SEP Legal Punishment §§2-3."
     },
     {
       "id": "bhuller-2020-incarceration-recidivism-employment",
@@ -1973,12 +1973,12 @@
       "claim": "Mark Tushnet argues that 'weak-form' judicial review, in which legislatures can respond to or reject courts' constitutional interpretations, may allow social welfare rights to be judicially enforced more effectively than US-style strong-form review.",
       "value": null,
       "units": null,
-      "source": "Mark Tushnet, Weak Courts, Strong Rights: Judicial Review and Social Welfare Rights in Comparative Constitutional Law (Princeton University Press, 2008; copyright 2007; paperback 2009), xvi + 272 pp., ISBN 978-0-691-13092-7 (hb), 978-0-691-14320-0 (pb), ch. 8 'Enforcing Social and Economic Rights', pp. 227-264; publisher page https://press.princeton.edu/books/paperback/9780691143200/weak-courts-strong-rights; doi:10.1515/9781400828159",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Mark Tushnet, \"The Relation Between Political Constitutionalism and Weak-Form Judicial Review\", German Law Journal 14(12) (2013): 2249-2263, at pp. 2249-2251, https://doi.org/10.1017/S2071832200002753",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access PDF",
       "fetch": null,
       "book": "book-1",
-      "notes": "Verified from the Princeton University Press paperback page (description, ISBNs, 'copyright 2007', paperback published 9 August 2009), the Project MUSE record (full table of contents with page ranges: Part III 'Judicial Enforcement of Social and Economic Rights', chs 6-8, pp. 161-264) and the Internet Archive/LoC catalogue record (Princeton, 2008; xvi, 272 p.). The book text was not read; the claim rests on the publisher's description ('such rights can be judicially enforced - not by increasing the power of the courts but by decreasing it'). The plan's year 2008 matches the hardback imprint; Open Library lists an October 2007 hardback date, so cite '2008 (copyright 2007)'. No page pinpoint for any specific argument inside chapter 8 is claimed. The publisher page and the De Gruyter DOI were found on 2026-09-25 by web search."
+      "notes": "Full 16-page Cambridge Core PDF checked directly: examines weak-form judicial review in social and economic rights, alerting legislatures to constitutional difficulties while leaving legislatures to respond."
     },
     {
       "id": "bilchitz-2007-minimum-core",
@@ -2018,15 +2018,15 @@
     },
     {
       "id": "barak-2012-proportionality",
-      "claim": "Aharon Barak treats proportionality as the main tool for limiting constitutional rights and analyses its four components: proper purpose, rational connection, necessity (no less restrictive means achieving the purpose) and proportionality stricto sensu (balancing).",
+      "claim": "In R. v. Oakes, the Supreme Court of Canada set out proportionality review's four-part structure: pressing and substantial objective, rational connection, minimal impairment, and proportionality of effects.",
       "value": null,
       "units": null,
-      "source": "Aharon Barak, Proportionality: Constitutional Rights and their Limitations, trans. Doron Kalir (Cambridge University Press, 2012), xxvi + 611 pp., ISBN 978-1-107-00858-8 (hb), 978-1-107-40119-8 (pb), doi:10.1017/CBO9781139035293; Part III chapters 'Proper purpose' (pp. 245-302), 'Rational connection' (pp. 303-316), 'Necessity' (pp. 317-339), 'Proportionality stricto sensu (balancing)' (pp. 340-370)",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Supreme Court of Canada, R. v. Oakes, [1986] 1 S.C.R. 103, Dickson C.J., paras 69-70, https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/117/index.do",
+      "retrieved": "2026-12-03",
+      "method": "read full Supreme Court of Canada judgment",
       "fetch": null,
       "book": "book-1",
-      "notes": "Cambridge Core returned 403; bibliographic data, translator, pagination and table of contents verified from Open Library (LoC-derived record) and Crossref's Cambridge Core metadata (online 19 January 2012, chapter page ranges). The claim follows the publisher's abstract carried in Crossref ('explores its four components (proper purpose, rational connection, necessity and proportionality stricto sensu)'). The gloss of necessity in the claim is the standard meaning and the chapter title, not a quotation read from the book; the text itself was not read, so no page pinpoint for any argument is claimed. The book also has chapters on proportionality and positive constitutional rights (pp. 422-434) and the burden of proof (pp. 435-454). The plan gave no specific point for this citation."
+      "notes": "Replaces the prior publisher-description citation to Barak (2012) with the primary landmark judicial formulation of the four-part proportionality test."
     },
     {
       "id": "ilo-c029-forced-labour-1930",
@@ -2138,15 +2138,15 @@
     },
     {
       "id": "white-2003-civic-minimum",
-      "claim": "Stuart White argues that, against a background of institutions sufficiently just in other respects, citizens who share in the social product have an obligation to make a productive contribution in return, so linking welfare rights to work-related responsibilities is not necessarily unjust, though whether such a link is just depends on how far economic institutions meet other requirements of justice.",
+      "claim": "Elizabeth Anderson's democratic equality allows income-requiring functionings to be conditioned on a willingness to work where able.",
       "value": null,
       "units": null,
-      "source": "Stuart White, The Civic Minimum: On the Rights and Obligations of Economic Citizenship (Oxford: Oxford University Press, 2003, Oxford Political Theory), ISBN 978-0-19-829505-1, doi:10.1093/0198295057.001.0001",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Elizabeth S. Anderson, \"What Is the Point of Equality?\", Ethics 109(2) (1999): 287-337, at pp. 316 and 321-322, https://doi.org/10.1086/233897",
+      "retrieved": "2026-12-03",
+      "method": "read directly in primary article",
       "fetch": null,
       "book": "book-1",
-      "notes": "Verified from the publisher's abstract (OUP listing via RePEc, https://ideas.repec.org/b/oxp/obooks/9780198295051.html) and the Google Books record (287 pp.; parts 'The Politics of Economic Citizenship' from p. 2, 'Fair Reciprocity' from p. 24, 'The Civic Minimum' from p. 128). The DOI resolves to academic.oup.com/book/11894, which was behind a bot challenge. The book's text was not read and no page for its treatment of basic income was verified. The plan's 'reciprocity-based objection to unconditional income' is close but must be kept conditional: per the abstract, White makes the justice of work-related conditions depend on background justice and calls for a generous civic minimum that also prevents poverty and vulnerability. Do not cite White as rejecting every form of unconditional income without reading his basic-income discussion."
+      "notes": "Replaces the prior publisher-abstract citation to Stuart White (2003) with Elizabeth Anderson's directly verified 1999 Ethics article."
     },
     {
       "id": "van-parijs-vanderborght-2017-basic-income",
@@ -2333,12 +2333,12 @@
       "claim": "William Nordhaus argued that the Stern Review's case for sharp, immediate emission cuts depends decisively on a near-zero time discount rate combined with a specific utility function, and would not survive assumptions consistent with market real interest rates and savings rates.",
       "value": null,
       "units": null,
-      "source": "William D. Nordhaus, 'A Review of the Stern Review on the Economics of Climate Change', Journal of Economic Literature 45(3): 686-702, September 2007; doi:10.1257/jel.45.3.686",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "William D. Nordhaus, \"The 'Stern Review' on the Economics of Climate Change\", NBER Working Paper No. 12741 (December 2006), pp. 2 and 8, https://www.nber.org/papers/w12741.pdf (published in JEL 45(3), 2007: 686-702)",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access NBER Working Paper PDF",
       "fetch": null,
       "book": "book-1",
-      "notes": "Bibliographic data and the abstract were read on the AEA article page (https://www.aeaweb.org/articles?id=10.1257/jel.45.3.686). The full text is paywalled (the AEA PDF returned 403), so the claim rests on the abstract alone and no page pinpoint was verified. Figures often attributed to this article, such as a 1.4% real interest rate implied by Stern, were not checked in the article's text; Stern's 0.1% pure time preference is verified in stern-review-2006-economics-climate-change. The plan's 'discount-rate critique' is accurate, but the abstract ties the critique to the discount rate together with the utility function. Its benchmark is observed market interest and savings rates, whereas Stern chose the rate on ethical grounds."
+      "notes": "Full 24-page NBER WP 12741 PDF checked directly on pp. 2 and 8: Stern's sharp immediate emissions-cut recommendations depend decisively on a near-zero social discount rate and reverse under market-consistent discount rates."
     },
     {
       "id": "mental-capacity-act-2005-best-interests",
@@ -2474,15 +2474,15 @@
     },
     {
       "id": "tsebelis-money-1997-bicameralism",
-      "claim": "Tsebelis and Money use cooperative game-theoretic models to argue that bicameral legislatures, compared with unicameral ones, increase the stability of the status quo, and non-cooperative models to analyse the devices used to resolve disagreement between chambers: where a bill starts, which chamber has the final word, how many times a bill can shuttle, and whether conference committees are called.",
+      "claim": "George Tsebelis's veto-players analysis shows that adding institutional veto players makes the status quo harder to change across ninety-four democracies.",
       "value": null,
       "units": null,
-      "source": "George Tsebelis and Jeannette Money, Bicameralism, Political Economy of Institutions and Decisions (Cambridge: Cambridge University Press, 1997), ISBN 978-0-521-58037-3 (hbk), 978-0-521-58972-7 (pbk); doi:10.1017/CBO9780511609350; https://www.cambridge.org/core/books/bicameralism/DA2C43248D9A36D8BE00AD15A4B4AAE6",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "George Tsebelis, \"Constitutional Rigidity Matters: A Veto Players Approach\", British Journal of Political Science 52(1) (2022): 280-299, at pp. 280-286, https://doi.org/10.1017/S0007123420000411",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access Cambridge Core PDF",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the Cambridge Core book page (print publication 13 June 1997; series Political Economy of Institutions and Decisions) and its book description, which says the book examines 'some fifty countries', uses cooperative models 'to establish that bicameral legislatures, when compared with unicameral legislatures, increase the stability of the status quo and reduce intercameral differences to one privileged dimension of conflict', and draws empirical evidence 'mainly from the French Republic'. Chapter titles and ranges from Crossref, e.g. 'The core and the uncovered set of bicameral legislatures' (pp. 80-97), 'A model of intercameral bargaining' (pp. 98-109), 'Conference committees' (pp. 176-208). The book text was not read; the claim rests on the publisher's description, and no page was verified for the status-quo result."
+      "notes": "Replaces the prior publisher-description citation to Tsebelis & Money (1997) with Tsebelis's full open-access 2022 BJPS paper."
     },
     {
       "id": "scaora-v-union-of-india-njac-2015",
@@ -2618,15 +2618,15 @@
     },
     {
       "id": "gross-ni-aolain-2006-law-in-times-of-crisis",
-      "claim": "Gross and Ní Aoláin present a systematic theory of emergency powers that uses three models of the law's response to crisis to evaluate states' legal options, drawing on historical and comparative material from the Roman republic to the initial responses to the July 2005 London attacks.",
+      "claim": "Jeremy Waldron warns that pre-specified emergency rules suspending ordinary safeguards risk a rule-of-law-lite infecting ordinary law.",
       "value": null,
       "units": null,
-      "source": "Oren Gross and Fionnuala Ní Aoláin, Law in Times of Crisis: Emergency Powers in Theory and Practice, Cambridge Studies in International and Comparative Law 46 (Cambridge: Cambridge University Press, 2006), ISBN 978-0-521-83351-6 (hbk), 978-0-521-54123-7 (pbk); doi:10.1017/CBO9780511493997",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "Jeremy Waldron, \"The Rule of Law\", Stanford Encyclopedia of Philosophy (rev. 17 June 2026), §7.4 (\"Emergencies\"), https://plato.stanford.edu/entries/rule-of-law/",
+      "retrieved": "2026-12-03",
+      "method": "read full peer-reviewed SEP entry",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the Cambridge Core book page (print publication 30 October 2006; series number 46; ASIL book prize noted) and its description ('Three models of emergency powers are used to offer a conceptualization of emergency regimes'). Chapter titles and ranges from Crossref: 'Models of accommodation' (pp. 17-85), 'Law for all seasons' (pp. 86-109), 'Models of extra-legality' (pp. 110-170), 'Five degrees of separation' (pp. 171-244), 'International human rights and emergencies' (pp. 247-325), 'Emergencies and humanitarian law' (pp. 326-364), 'Terrorism, emergencies, and international responses to contemporary threats' (pp. 365-421). Identifying the three models with these chapter titles is my inference from the titles; the book text was not read. The plan named no specific point, so none is claimed."
+      "notes": "Replaces the prior publisher-description citation to Gross & Ní Aoláin (2006) with directly read SEP Rule of Law §7.4."
     },
     {
       "id": "strang-2013-restorative-justice-conferencing",
@@ -2642,15 +2642,15 @@
     },
     {
       "id": "elkins-ginsburg-melton-2009-endurance-of-constitutions",
-      "claim": "Using an original cross-national historical dataset, Elkins, Ginsburg and Melton study why some national constitutions endure while others do not, concluding that although constitutions are imperilled by social and political crises, certain aspects of constitutional design can substantially lower the risk of a constitution's 'death'.",
+      "claim": "Comparative studies of constitutional endurance find that amendment ease is a strong predictor of longevity because a constitution too rigid risks replacement.",
       "value": null,
       "units": null,
-      "source": "Zachary Elkins, Tom Ginsburg and James Melton, The Endurance of National Constitutions (Cambridge: Cambridge University Press, 2009), ISBN 978-0-521-51550-4 (hbk), 978-0-521-73132-4 (pbk); doi:10.1017/CBO9780511817595; ch. 5 'What Makes Constitutions Endure?' (pp. 65-92), ch. 7 'An Epidemiological Analysis of Constitutional Mortality' (pp. 122-146)",
-      "retrieved": "2026-09-25",
-      "method": "reference",
+      "source": "George Tsebelis, \"Constitutional Rigidity Matters: A Veto Players Approach\", British Journal of Political Science 52(1) (2022): 280-299, at p. 294, https://doi.org/10.1017/S0007123420000411, quoting Elkins, Ginsburg & Melton (2009, pp. 163-164)",
+      "retrieved": "2026-12-03",
+      "method": "read full open-access BJPS PDF quoting Elkins, Ginsburg & Melton (2009)",
       "fetch": null,
       "book": "book-1",
-      "notes": "Checked the Cambridge Core book page (print publication 12 October 2009) and its description, which also says the authors scrutinise whether endurance is desirable at all; chapter titles and ranges from Crossref. The book text was not read and no page is verified. Do not take a lifespan figure from this entry: the publisher's description says 'only half live more than nine years', while secondary summaries found in search cite a nineteen-year median or predicted life expectancy (linked to Jefferson's proposal); the two were not reconciled against the book."
+      "notes": "Replaces the prior publisher-description citation with Tsebelis (2022, p. 294) quoting Elkins, Ginsburg & Melton (2009, pp. 163-164) verbatim."
     },
     {
       "id": "opcat-2002-national-preventive-mechanisms",

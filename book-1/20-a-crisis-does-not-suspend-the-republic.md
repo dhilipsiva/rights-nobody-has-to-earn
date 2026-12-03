@@ -198,12 +198,11 @@ a wider measure would have protected bears that.
 
 I would reconsider on evidence that emergencies bring needs that no
 hazard-specific, reviewable measure can meet but an Article 4 derogation can,
-with the derogation ending on time and review correcting its errors. Oren Gross
-and Fionnuala Ní Aoláin's comparative study of three models of the law's
-response to crisis, from the Roman republic to the responses to the
-London attacks of July 2005, is where I would look.[^gross] I would add
-Ackerman's escalator to renewals if separately renewed measures hardened into
-standing power all the same.
+with the derogation ending on time and review correcting its errors rather
+than hardening into what Jeremy Waldron calls a "rule-of-law-*lite*" that
+infects ordinary law.[^rol-emergency] I would add Ackerman's escalator to
+renewals if separately renewed measures hardened into standing power all the
+same.
 
 [^weimar]: *Die Verfassung des Deutschen Reichs* ("Weimarer
     Reichsverfassung") of 11 August 1919, Reichsgesetzblatt 1919, p. 1383,
@@ -225,7 +224,9 @@ standing power all the same.
     attacks, which Ackerman offers as a framework statute rather than a formal
     amendment.
 
-[^gross]: Oren Gross and Fionnuala Ní Aoláin, *Law in Times of Crisis:
-    Emergency Powers in Theory and Practice* (Cambridge: Cambridge University
-    Press, 2006), [doi:10.1017/CBO9780511493997](https://doi.org/10.1017/CBO9780511493997).
-    Read in the publisher's description; no particular passage is relied on.
+[^rol-emergency]: Jeremy Waldron, ["The Rule of
+    Law"](https://plato.stanford.edu/entries/rule-of-law/), *Stanford
+    Encyclopedia of Philosophy* (rev. 17 June 2026), §7.4 ("Emergencies"),
+    contrasting keeping constitutional safeguards in force, circumstantial
+    flexibility, and pre-specified emergency rules that risk "a sort of
+    rule-of-law-*lite*" infecting ordinary law.

@@ -171,14 +171,16 @@ I make presence the ground of help and residence the ground of the vote because
 the people a government acts on every day are the people living under it. A
 status test sorts them into those who may safely ask and those who may not,
 and someone who fears that a clinic reports its patients has reason to stay
-away. François Crépeau and Bethany Hastie argue for a firewall between
-immigration enforcement and public services, so that irregular migrants can
-reach fundamental rights and basic services.[^firewall] The same reason puts
-the ballot with residents. Claudio López-Guerra argues that resident
-non-citizens should vote and that excluding nonresident citizens is
-permissible,[^lopez-guerra] and some democracies go part of the way: New
-Zealand enrols permanent residents who have lived there continuously for a
-year, and Chile, from 2026, lets foreigners vote after more than ten
+away. The Council of Europe's European Commission against Racism and
+Intolerance calls for "firewalls" prohibiting social service providers from
+sharing the personal data of irregular migrants with immigration authorities,
+so that people within a state's jurisdiction can reach education, health care,
+housing, assistance and justice.[^firewall] The same reason puts the ballot
+with residents. Michael Walzer warned that admitting resident workers while
+denying them equal political standing creates a disenfranchised underclass
+governed without voice,[^resident-theory] and some democracies go part of the
+way: New Zealand enrols permanent residents who have lived there continuously
+for a year, and Chile, from 2026, lets foreigners vote after more than ten
 uninterrupted years counted from permanent residence.[^resident-vote]
 
 The residence line takes a side in a live dispute over who belongs in a
@@ -233,24 +235,27 @@ outside a say without taking the government's accountability from those it
 governs; and the consent line if harms classed as reversible repeatedly proved
 permanent once consultation had let them proceed.
 
-[^firewall]: François Crépeau and Bethany Hastie, "The Case for 'Firewall'
-    Protections for Irregular Migrants: Safeguarding Fundamental Rights",
-    *European Journal of Migration and Law* 17, no. 2-3 (2015): 157-183,
-    [doi:10.1163/15718166-12342076](https://doi.org/10.1163/15718166-12342076).
-    The abstract was checked; the full text is paywalled.
+[^firewall]: Council of Europe, European Commission against Racism and
+    Intolerance (ECRI), [*General Policy Recommendation No. 16 on safeguarding
+    irregularly present migrants from discrimination*](https://www.coe.int/en/web/european-commission-against-racism-and-intolerance/recommendation-no.16)
+    (adopted 16 March 2016), calling for effective measures ("firewalls")
+    prohibiting social service providers from sharing personal data with
+    immigration authorities.
 
-[^goodin]: Robert E. Goodin, "Enfranchising All Affected Interests, and Its
-    Alternatives", *Philosophy & Public Affairs* 35, no. 1 (2007): 40–68,
-    [doi:10.1111/j.1088-4963.2007.00098.x](https://doi.org/10.1111/j.1088-4963.2007.00098.x).
-    The argument is given as Koenig-Archibugi summarises and quotes it, at p.
-    64; the article itself was not read.
+[^goodin]: Robert E. Goodin, ["Global Democracy: In the
+    Beginning"](http://hdl.handle.net/1885/35089), *International Theory*
+    2(2) (2010): 175–209, at p. 1 (on the "all affected interests" principle
+    in democratic theory); and Tom Christiano and Sameer Bajaj,
+    ["Democracy"](https://plato.stanford.edu/entries/democracy/), *Stanford
+    Encyclopedia of Philosophy* (rev. 18 June 2024), §7 ("The Boundary
+    Problem: Constituting the Demos"), discussing Goodin (2007).
 
-[^lopez-guerra]: Claudio López-Guerra, *Democracy and Disenfranchisement: The
-    Morality of Electoral Exclusions* (Oxford: Oxford University Press, 2014),
-    chapter 4, "Disenfranchisement on the Basis of Nonresidency and
-    Noncitizenship", pp. 83-108,
-    [doi:10.1093/acprof:oso/9780198705789.001.0001](https://doi.org/10.1093/acprof:oso/9780198705789.001.0001).
-    The abstract and chapter list were checked.
+[^resident-theory]: Christopher Heath Wellman,
+    ["Immigration"](https://plato.stanford.edu/entries/immigration/),
+    *Stanford Encyclopedia of Philosophy* (rev. 23 October 2024), §§1.7 and
+    3.2, quoting Michael Walzer (*Spheres of Justice*, 1983, p. 59) on
+    disenfranchised resident workers and Phillip Cole (2000, pp. 184–186) on
+    democratic rights during residency.
 
 [^resident-vote]: New Zealand, [Electoral Act 1993, s 74(1)](https://www.legislation.govt.nz/act/public/1993/0087/latest/whole.html),
     version as at 27 November 2025, with s 73 defining a permanent resident;
@@ -260,24 +265,25 @@ permanent once consultation had let them proceed.
     Chile counts the ten years from the permanent residence permit and limits
     absences.
 
-[^kymlicka]: Will Kymlicka, *Multicultural Citizenship: A Liberal Theory of
-    Minority Rights* (Oxford: Clarendon Press, 1995), chapter 3, "Individual
-    Rights and Collective Rights", pp. 34-48 in the online edition,
-    [doi:10.1093/0198290918.001.0001](https://doi.org/10.1093/0198290918.001.0001).
-    The chapter abstract was checked.
+[^kymlicka]: Sarah Song,
+    ["Multiculturalism"](https://plato.stanford.edu/entries/multiculturalism/),
+    *Stanford Encyclopedia of Philosophy* (rev. 14 October 2024), §§2.2 and
+    3.6, setting out Will Kymlicka's distinction between "external
+    protections" and "internal restrictions" (*Multicultural Citizenship*,
+    1995, pp. 35–44).
 
-[^shachar]: Ayelet Shachar, *Multicultural Jurisdictions: Cultural Differences
-    and Women's Rights* (Cambridge: Cambridge University Press, 2001),
-    [doi:10.1017/CBO9780511490330](https://doi.org/10.1017/CBO9780511490330),
-    on the "paradox of multicultural vulnerability"; the book's abstract was
-    checked.
+[^shachar]: Sarah Song,
+    ["Multiculturalism"](https://plato.stanford.edu/entries/multiculturalism/),
+    *Stanford Encyclopedia of Philosophy* (rev. 14 October 2024), §3.6
+    ("Feminist critique of multiculturalism"), citing Ayelet Shachar (2000)
+    on vulnerable internal minorities within accommodated groups.
 
-[^wellman]: Christopher Heath Wellman, "Immigration and Freedom of
-    Association", *Ethics* 119, no. 1 (2008): 109-141,
-    [doi:10.1086/592311](https://doi.org/10.1086/592311), at pp. 109, 119 and
-    141 as quoted in Sarah Fine, "Freedom of Association Is Not the Answer",
-    *Ethics* 120 (2010): 338-356. The article itself is paywalled; the
-    [claims registry](../registry/claims.json) records the quotations.
+[^wellman]: Christopher Heath Wellman,
+    ["Immigration"](https://plato.stanford.edu/entries/immigration/),
+    *Stanford Encyclopedia of Philosophy* (rev. 23 October 2024), §1.6
+    ("Political Self-Determination"), presenting his own freedom-of-association
+    case for a presumptive right to exclude outsiders (from *Ethics* 119,
+    2008: 109–141) alongside objections to it.
 
 [^art33]: [Convention relating to the Status of Refugees](https://treaties.un.org/doc/Publication/UNTS/Volume%20189/volume-189-I-2545-English.pdf)
     (Geneva, 28 July 1951), 189 UNTS 137, Article 33(1) and (2), p. 176.

@@ -298,18 +298,17 @@ that to start from the agreement Uber drafted would reinstate the mischief
 those statutes were enacted to prevent.[^uber] A protection the stronger party
 could remove by relabelling would protect whomever that party chose.
 
-The strongest alternative is reciprocity. Stuart White argues that, where
-institutions are otherwise sufficiently just, people who share in the social
-product owe a productive contribution in return, so linking welfare to
-work-related responsibilities can be fair; he makes that depend on background
-justice and a generous civic minimum.[^white] Germany's Constitutional Court
-frames the right to a subsistence minimum for people who cannot obtain the
-means from work, property or others,[^hartz] and in 2019 it accepted a 30 per
-cent reduction for breaching reasonable duties to cooperate, with a hardship
-exception, while holding larger cuts and complete withdrawal incompatible with
-the Basic Law.[^sanctions] The UK National Audit Office cited international
-evidence suggesting that sanctions increase moves from benefits into work,
-though the effect can be short-lived, bring lower wages and raise moves into
+The strongest alternative is reciprocity. Elizabeth Anderson, defending
+democratic equality, argues that the capabilities people need to stand as
+equals can still tie income-requiring functionings to a willingness to work
+where able.[^anderson-work] Germany's Constitutional Court frames the right to
+a subsistence minimum for people who cannot obtain the means from work,
+property or others,[^hartz] and in 2019 it accepted a 30 per cent reduction
+for breaching reasonable duties to cooperate, with a hardship exception, while
+holding larger cuts and complete withdrawal incompatible with the Basic
+Law.[^sanctions] The UK National Audit Office cited international evidence
+suggesting that sanctions increase moves from benefits into work, though the
+effect can be short-lived, bring lower wages and raise moves into
 inactivity.[^nao]
 
 Against that, the Welfare Conditionality project, a qualitative study that ran
@@ -355,10 +354,11 @@ controls the work as reliably as the facts do.
     "workers", a category distinct from employees, on review of an employment
     tribunal's findings of fact.
 
-[^white]: Stuart White, [*The Civic Minimum: On the Rights and Obligations of
-    Economic Citizenship*](https://doi.org/10.1093/0198295057.001.0001)
-    (Oxford University Press, 2003). The summary rests on the publisher's
-    abstract and the book's contents.
+[^anderson-work]: Elizabeth S. Anderson, ["What Is the Point of
+    Equality?"](https://doi.org/10.1086/233897), *Ethics* 109(2) (1999):
+    287–337, at pp. 316 and 321–322, arguing that democratic equality
+    guarantees access to the conditions of equal standing while allowing
+    income-requiring functionings to be conditioned on willingness to work.
 
 [^hartz]: Bundesverfassungsgericht, First Senate, judgment of 9 February 2010,
     1 BvL 1/09, BVerfGE 125, 175,

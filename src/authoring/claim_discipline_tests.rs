@@ -57,7 +57,7 @@ fn argued_text(context: &Context) -> String {
 /// leans on it. One source may carry several figures — Tanzania's relocation
 /// count and Mondragon's headcount are not one claim each — so the rows are
 /// keyed by case, not by entry.
-const TRACED: [(&str, &str, &str); 179] = [
+const TRACED: [(&str, &str, &str); 177] = [
     (
         "the aftermath of a structural order, in Chapter 30",
         "grootboom-2020-unbuilt-house",
@@ -136,14 +136,14 @@ const TRACED: [(&str, &str, &str); 179] = [
         "judge they happened",
     ),
     (
-        "Nordic penal exceptionalism",
+        "punishment and continued polity membership",
         "pratt-2008-scandinavian-exceptionalism",
-        "low imprisonment",
+        "continuing members of the polity",
     ),
     (
-        "the new civil death",
+        "collateral legal restrictions after conviction",
         "chin-2012-new-civil-death",
-        "civil death",
+        "collateral legal restrictions on voting, employment, housing and public assistance",
     ),
     (
         "the Bihar undertrials",
@@ -363,12 +363,7 @@ const TRACED: [(&str, &str, &str); 179] = [
     (
         "Finland's experiment",
         "kangas-2020-finnish-bi",
-        "evaluated it officially",
-    ),
-    (
-        "Finland's employment effects",
-        "verho-2022-welfare-traps",
-        "minor at best",
+        "evaluated its wellbeing and employment effects officially",
     ),
     (
         "the Rajasthan public hearings",
@@ -391,14 +386,14 @@ const TRACED: [(&str, &str, &str); 179] = [
         "eight food and social-security schemes",
     ),
     (
-        "the Bengal famine",
+        "Sen's entitlement shift",
         "sen-1981-poverty-and-famines",
-        "1943 Bengal famine",
+        "individual and household entitlements",
     ),
     (
-        "famine prevention",
+        "O'Neill and public action on food",
         "dreze-sen-1989-hunger-public-action",
-        "famine prevention",
+        "without a bearer who owes it is mockery",
     ),
     (
         "the complete lives system",
@@ -474,7 +469,7 @@ const TRACED: [(&str, &str, &str); 179] = [
     (
         "proportionality's four stages",
         "barak-2012-proportionality",
-        "a final stage of balancing",
+        "minimal impairment of the right",
     ),
     (
         "the forced-labour definition",
@@ -497,9 +492,9 @@ const TRACED: [(&str, &str, &str); 179] = [
         "the agreement Uber drafted",
     ),
     (
-        "the civic minimum",
+        "reciprocity and work conditions",
         "white-2003-civic-minimum",
-        "a generous civic minimum",
+        "tie income-requiring functionings to a willingness to work",
     ),
     (
         "Germany's subsistence minimum",
@@ -654,12 +649,12 @@ const TRACED: [(&str, &str, &str); 179] = [
     (
         "the enforcement firewall",
         "crepeau-hastie-2015-firewall",
-        "irregular migrants can reach fundamental rights and basic services",
+        "prohibiting social service providers from sharing the personal data",
     ),
     (
-        "votes for resident non-citizens",
+        "disenfranchised resident workers",
         "lopez-guerra-2014-disenfranchisement",
-        "resident non-citizens should vote",
+        "disenfranchised underclass governed without voice",
     ),
     (
         "Chile's ten-year residence vote",
@@ -707,11 +702,6 @@ const TRACED: [(&str, &str, &str); 179] = [
         "rested on duly justified grounds",
     ),
     (
-        "the Westminster and consensus models",
-        "lijphart-2012-patterns-of-democracy",
-        "a consensus model across thirty-six democracies",
-    ),
-    (
         "Uruguay's collegial executive, in the public-power chapter",
         "uruguay-colegiado-1952",
         "rather than the collegial form",
@@ -727,9 +717,9 @@ const TRACED: [(&str, &str, &str); 179] = [
         "elect a successor when it withdraws confidence",
     ),
     (
-        "bicameralism and the status quo",
+        "veto players and the status quo",
         "tsebelis-money-1997-bicameralism",
-        "make the status quo harder to change",
+        "makes the status quo harder to change",
     ),
     (
         "leaving without negotiation",
@@ -792,9 +782,9 @@ const TRACED: [(&str, &str, &str); 179] = [
         "prevent normalisation",
     ),
     (
-        "models of emergency law",
+        "rule-of-law-lite emergency risk",
         "gross-ni-aolain-2006-law-in-times-of-crisis",
-        "London attacks of July 2005",
+        "rule-of-law-*lite*",
     ),
     (
         "the writ in the opening case",
@@ -839,7 +829,7 @@ const TRACED: [(&str, &str, &str); 179] = [
     (
         "the endurance of constitutions",
         "elkins-ginsburg-melton-2009-endurance-of-constitutions",
-        "imperilled by crises",
+        "amendment ease is a strong predictor of longevity",
     ),
     (
         "collateral consequences reformed",
@@ -857,9 +847,9 @@ const TRACED: [(&str, &str, &str); 179] = [
         "people held for years untried",
     ),
     (
-        "the risk to Nordic exceptionalism",
+        "punishment and polity membership in Ch 26",
         "pratt-2008-scandinavian-exceptionalism",
-        "Sweden most of all",
+        "dangerous outsiders whose status is forfeited",
     ),
     (
         "Norway's random judges, in the confinement chapter",
@@ -872,9 +862,9 @@ const TRACED: [(&str, &str, &str); 179] = [
         "electronically monitored house arrest",
     ),
     (
-        "California's prison buildup",
+        "US prison expansion and laws guaranteeing their size",
         "gilmore-2007-golden-gulag",
-        "surpluses of finance capital, labour, land and state capacity",
+        "proliferation of laws to guarantee their present size",
     ),
     (
         "national preventive mechanisms",
