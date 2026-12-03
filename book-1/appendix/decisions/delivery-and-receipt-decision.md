@@ -371,10 +371,10 @@ its consequences. What would reopen this: evidence that holders ignore restore
 duties while review bodies fail to act, in which case the finding should reach
 the placement's lawful-conditions premise. The companion's conviction fork
 gains the delivery duty on its second move and a third move in which the food
-is withheld and two authorised actors record it. The obligations family's
-per-kind finding-route case was not generated for the new kind; its reader
-rule is generic over the marker kind, so the typed reader duty still follows,
-and the generated case is a follow-up.
+is withheld and two authorised actors record it. On 2026-12-03, `./generate.sh
+obligations` was extended to emit the per-kind finding-route case for
+`Deprivation` (`CustodyDeprivationFinding`, `obligations/case-142`) and its
+ablation pair in `obligations/no-reader`, both passing under `./verify.sh --only`.
 
 Measured: Chapter 25's pins pass 41, Chapter 27's 48, Chapter 28's 40 and the
 custody condition case 80, the last with the fused, holder-as-witness,

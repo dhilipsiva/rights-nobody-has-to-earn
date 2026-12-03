@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 # Obligations and non-reciprocity family - executable coverage pins
-:expect-pins 176
+:expect-pins 178
 
 # Supplied records establish bounded legal effects only.
 # They prove no receipt, action, delivery, remedy, recurrence control, or institutional liveness.
@@ -24480,4 +24480,222 @@ cite(Court, TemporalDisputeCase, TemporalDisputeAffected).
 
 # The wrong recipient gains no TemporalDispute reader duty.
 ? obliged(WrongTemporalDisputeReader, ReadTemporalDisputeFindingDuty, ReadTemporalDisputeFindingStandard).
+# => FALSE
+
+authorized(OblFinding15Source, ObligationsSourceAuthority, OblFinding15Record).
+authorized(OblFinding15Temporal, ObligationsTemporalAuthority, OblFinding15TemporalRecord).
+authorized(OblFinding15TemporalReview, ObligationsTemporalReviewAuthority, OblFinding15TemporalRecord).
+authorized(OblFinding15RecordReview, ObligationsRecordReviewAuthority, OblFinding15Record).
+observe(OblFinding15Source, OblFinding15Record, Constitution_Obligations, SourceFamilyScope).
+observe(OblFinding15Source, OblFinding15Record, OblFinding15Version, SourceVersionScope).
+observe(OblFinding15Source, OblFinding15Record, OblFinding15Epoch, SourceEpochScope).
+observe(OblFinding15Source, OblFinding15Record, OblFinding15Jurisdiction, JurisdictionScope).
+observe(OblFinding15Source, OblFinding15Record, OblFinding15LegalScope, AuthorityScope).
+observe(OblFinding15Source, OblFinding15Record, OblFinding15Origin, ObligationOriginScope).
+observe(OblFinding15Source, OblFinding15Record, OblFinding15Start, DutyStartScope).
+observe(OblFinding15Source, OblFinding15Record, OblFinding15End, DutyEndScope).
+observe(OblFinding15Source, OblFinding15Record, ObligationsCurrentSelection, EffectiveSelectionScope).
+observe(OblFinding15Source, OblFinding15Record, OblFinding15Reconciliation, ReconciliationRecordScope).
+observe(OblFinding15RecordReview, OblFinding15Record, Constitution_Obligations, SourceFamilyScope).
+observe(OblFinding15RecordReview, OblFinding15Record, OblFinding15Version, SourceVersionScope).
+observe(OblFinding15RecordReview, OblFinding15Record, OblFinding15Epoch, SourceEpochScope).
+observe(OblFinding15RecordReview, OblFinding15Record, OblFinding15Jurisdiction, JurisdictionScope).
+observe(OblFinding15RecordReview, OblFinding15Record, OblFinding15LegalScope, AuthorityScope).
+observe(OblFinding15RecordReview, OblFinding15Record, OblFinding15Origin, ObligationOriginScope).
+observe(OblFinding15RecordReview, OblFinding15Record, OblFinding15Start, DutyStartScope).
+observe(OblFinding15RecordReview, OblFinding15Record, OblFinding15End, DutyEndScope).
+observe(OblFinding15RecordReview, OblFinding15Record, ObligationsCurrentSelection, EffectiveSelectionScope).
+observe(OblFinding15RecordReview, OblFinding15Record, OblFinding15Reconciliation, ReconciliationRecordScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, Constitution_Obligations, SourceFamilyScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, OblFinding15Version, SourceVersionScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, OblFinding15Epoch, SourceEpochScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, OblFinding15Jurisdiction, JurisdictionScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, OblFinding15LegalScope, AuthorityScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, OblFinding15Origin, ObligationOriginScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, OblFinding15Start, DutyStartScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, OblFinding15End, DutyEndScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, ObligationsCurrentSelection, EffectiveSelectionScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, OblFinding15Reconciliation, ReconciliationRecordScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, Constitution_Obligations, SourceFamilyScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, OblFinding15Version, SourceVersionScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, OblFinding15Epoch, SourceEpochScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, OblFinding15Jurisdiction, JurisdictionScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, OblFinding15LegalScope, AuthorityScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, OblFinding15Origin, ObligationOriginScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, OblFinding15Start, DutyStartScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, OblFinding15End, DutyEndScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, ObligationsCurrentSelection, EffectiveSelectionScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, OblFinding15Reconciliation, ReconciliationRecordScope).
+observe(OblFinding15Source, OblFinding15Record, OblFinding15TemporalRecord, TemporalRecordScope).
+observe(OblFinding15RecordReview, OblFinding15Record, OblFinding15TemporalRecord, TemporalRecordScope).
+observe(OblFinding15Temporal, OblFinding15TemporalRecord, OblFinding15Record, ObligationsRecordScope).
+observe(OblFinding15TemporalReview, OblFinding15TemporalRecord, OblFinding15Record, ObligationsRecordScope).
+observe(OblFinding15Source, OblFinding15Reconciliation, ObligationsRecordReconciled, ReconciliationStatusScope).
+observe(OblFinding15RecordReview, OblFinding15Reconciliation, ObligationsRecordReconciled, ReconciliationStatusScope).
+observe(OblFinding15Source, OblFinding15Reconciliation, OblFinding15Record, ObligationsRecordScope).
+observe(OblFinding15RecordReview, OblFinding15Reconciliation, OblFinding15Record, ObligationsRecordScope).
+observe(OblFinding15Source, OblFinding15Reconciliation, OblFinding15Version, SourceVersionScope).
+observe(OblFinding15RecordReview, OblFinding15Reconciliation, OblFinding15Version, SourceVersionScope).
+authorized(OblFinding15Evidence, ObligationsEvidenceAuthority, OblFinding15Record).
+authorized(OblFinding15Review, IndependentObligationsReviewAuthority, OblFinding15Record).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15Record, ObligationsRecordScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15Record, ObligationsRecordScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15Record, ObligationsRecordScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15Version, SourceVersionScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15Version, SourceVersionScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15Version, SourceVersionScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15Epoch, SourceEpochScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15Epoch, SourceEpochScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15Epoch, SourceEpochScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15Jurisdiction, JurisdictionScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15Jurisdiction, JurisdictionScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15Jurisdiction, JurisdictionScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15LegalScope, AuthorityScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15LegalScope, AuthorityScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15LegalScope, AuthorityScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15TemporalRecord, TemporalRecordScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15TemporalRecord, TemporalRecordScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15TemporalRecord, TemporalRecordScope).
+observe(OblFinding15Source, OblFinding15Origin, State, DutyBearerScope).
+observe(OblFinding15Evidence, OblFinding15Origin, State, DutyBearerScope).
+observe(OblFinding15Review, OblFinding15Origin, State, DutyBearerScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15Duty, DutyScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15Duty, DutyScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15Duty, DutyScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15Standard, DutyStandardScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15Standard, DutyStandardScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15Standard, DutyStandardScope).
+observe(OblFinding15Source, OblFinding15Origin, DeprivationAffected, DutyBeneficiaryOrObjectScope).
+observe(OblFinding15Evidence, OblFinding15Origin, DeprivationAffected, DutyBeneficiaryOrObjectScope).
+observe(OblFinding15Review, OblFinding15Origin, DeprivationAffected, DutyBeneficiaryOrObjectScope).
+observe(OblFinding15Source, OblFinding15Origin, FindingReaderActionDutyKind, DutyKindScope).
+observe(OblFinding15Evidence, OblFinding15Origin, FindingReaderActionDutyKind, DutyKindScope).
+observe(OblFinding15Review, OblFinding15Origin, FindingReaderActionDutyKind, DutyKindScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15FunctionOrCommitment, DutyFunctionOrCommitmentScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15FunctionOrCommitment, DutyFunctionOrCommitmentScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15FunctionOrCommitment, DutyFunctionOrCommitmentScope).
+observe(OblFinding15Source, OblFinding15Origin, PublicObligationBearerMode, DutyBearerModeScope).
+observe(OblFinding15Evidence, OblFinding15Origin, PublicObligationBearerMode, DutyBearerModeScope).
+observe(OblFinding15Review, OblFinding15Origin, PublicObligationBearerMode, DutyBearerModeScope).
+observe(OblFinding15Source, OblFinding15Origin, RoleDutyClass, DutyClassScope).
+observe(OblFinding15Evidence, OblFinding15Origin, RoleDutyClass, DutyClassScope).
+observe(OblFinding15Review, OblFinding15Origin, RoleDutyClass, DutyClassScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15Start, DutyStartScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15Start, DutyStartScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15Start, DutyStartScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15End, DutyEndScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15End, DutyEndScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15End, DutyEndScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15ChallengeRecord, ChallengeScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15ChallengeRecord, ChallengeScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15ChallengeRecord, ChallengeScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15CorrectionRecord, CorrectionScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15CorrectionRecord, CorrectionScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15CorrectionRecord, CorrectionScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15RemedyRecord, RemedyScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15RemedyRecord, RemedyScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15RemedyRecord, RemedyScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15BreachEffect, DutyBreachScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15BreachEffect, DutyBreachScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15BreachEffect, DutyBreachScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15ContinuityEffect, DutyContinuityScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15ContinuityEffect, DutyContinuityScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15ContinuityEffect, DutyContinuityScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15PriorityEffect, DutyPriorityScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15PriorityEffect, DutyPriorityScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15PriorityEffect, DutyPriorityScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15ExcuseEffect, DutyExcuseScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15ExcuseEffect, DutyExcuseScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15ExcuseEffect, DutyExcuseScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15PrincipalRetention, PublicPrincipalRetentionScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15PrincipalRetention, PublicPrincipalRetentionScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15PrincipalRetention, PublicPrincipalRetentionScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15PrivateReach, ExpressPrivateReachScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15PrivateReach, ExpressPrivateReachScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15PrivateReach, ExpressPrivateReachScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15NonWaiver, DutyNonWaiverScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15NonWaiver, DutyNonWaiverScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15NonWaiver, DutyNonWaiverScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15FailurePolarity, FailurePolarityScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15FailurePolarity, FailurePolarityScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15FailurePolarity, FailurePolarityScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15ModeCertificate, DutyBearerModeCertificateScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15ModeCertificate, DutyBearerModeCertificateScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15ModeCertificate, DutyBearerModeCertificateScope).
+observe(OblFinding15Source, OblFinding15Origin, OblFinding15ClassCertificate, DutyClassCertificateScope).
+observe(OblFinding15Evidence, OblFinding15Origin, OblFinding15ClassCertificate, DutyClassCertificateScope).
+observe(OblFinding15Review, OblFinding15Origin, OblFinding15ClassCertificate, DutyClassCertificateScope).
+observe(OblFinding15Source, OblFinding15Record, FSCCE_213, ObligationEffectScope).
+observe(OblFinding15Evidence, OblFinding15Record, FSCCE_213, ObligationEffectScope).
+observe(OblFinding15Review, OblFinding15Record, FSCCE_213, ObligationEffectScope).
+observe(OblFinding15Source, OblFinding15EffectResult, FSCCE_213ObligationBranch, ObligationBranchScope).
+observe(OblFinding15Evidence, OblFinding15EffectResult, FSCCE_213ObligationBranch, ObligationBranchScope).
+observe(OblFinding15Review, OblFinding15EffectResult, FSCCE_213ObligationBranch, ObligationBranchScope).
+observe(OblFinding15Source, OblFinding15EffectResult, FSCCE_213FailureWithholdsOnly, FailurePolarityScope).
+observe(OblFinding15Evidence, OblFinding15EffectResult, FSCCE_213FailureWithholdsOnly, FailurePolarityScope).
+observe(OblFinding15Review, OblFinding15EffectResult, FSCCE_213FailureWithholdsOnly, FailurePolarityScope).
+public(State).
+observe(OblFinding15Source, OblFinding15Route, Deprivation, FindingKindScope).
+observe(OblFinding15Evidence, OblFinding15Route, Deprivation, FindingKindScope).
+observe(OblFinding15Review, OblFinding15Route, Deprivation, FindingKindScope).
+observe(OblFinding15Source, OblFinding15Route, DeprivationAffected, FindingSubjectScope).
+observe(OblFinding15Evidence, OblFinding15Route, DeprivationAffected, FindingSubjectScope).
+observe(OblFinding15Review, OblFinding15Route, DeprivationAffected, FindingSubjectScope).
+observe(OblFinding15Source, OblFinding15Route, DeprivationAffected, FindingAffectedSubjectScope).
+observe(OblFinding15Evidence, OblFinding15Route, DeprivationAffected, FindingAffectedSubjectScope).
+observe(OblFinding15Review, OblFinding15Route, DeprivationAffected, FindingAffectedSubjectScope).
+observe(OblFinding15Source, OblFinding15Route, OblFinding15Case, FindingCaseScope).
+observe(OblFinding15Evidence, OblFinding15Route, OblFinding15Case, FindingCaseScope).
+observe(OblFinding15Review, OblFinding15Route, OblFinding15Case, FindingCaseScope).
+observe(OblFinding15Source, OblFinding15Route, Review, FindingReaderScope).
+observe(OblFinding15Evidence, OblFinding15Route, Review, FindingReaderScope).
+observe(OblFinding15Review, OblFinding15Route, Review, FindingReaderScope).
+observe(OblFinding15Source, OblFinding15Route, OblFinding15Route, FindingRouteScope).
+observe(OblFinding15Evidence, OblFinding15Route, OblFinding15Route, FindingRouteScope).
+observe(OblFinding15Review, OblFinding15Route, OblFinding15Route, FindingRouteScope).
+observe(OblFinding15Source, OblFinding15EffectResult, OblFinding15Receipt, FindingReceiptEvidenceScope).
+observe(OblFinding15Evidence, OblFinding15EffectResult, OblFinding15Receipt, FindingReceiptEvidenceScope).
+observe(OblFinding15Review, OblFinding15EffectResult, OblFinding15Receipt, FindingReceiptEvidenceScope).
+observe(OblFinding15Source, OblFinding15EffectResult, OblFinding15PermittedAction, FindingPermittedActionScope).
+observe(OblFinding15Evidence, OblFinding15EffectResult, OblFinding15PermittedAction, FindingPermittedActionScope).
+observe(OblFinding15Review, OblFinding15EffectResult, OblFinding15PermittedAction, FindingPermittedActionScope).
+observe(OblFinding15Source, OblFinding15EffectResult, OblFinding15Reasons, FindingReasonsScope).
+observe(OblFinding15Evidence, OblFinding15EffectResult, OblFinding15Reasons, FindingReasonsScope).
+observe(OblFinding15Review, OblFinding15EffectResult, OblFinding15Reasons, FindingReasonsScope).
+observe(OblFinding15Source, OblFinding15EffectResult, OblFinding15ActionReview, FindingActionReviewScope).
+observe(OblFinding15Evidence, OblFinding15EffectResult, OblFinding15ActionReview, FindingActionReviewScope).
+observe(OblFinding15Review, OblFinding15EffectResult, OblFinding15ActionReview, FindingActionReviewScope).
+observe(OblFinding15Source, OblFinding15EffectResult, ReadDeprivationFindingDuty, FindingReaderDutyScope).
+observe(OblFinding15Evidence, OblFinding15EffectResult, ReadDeprivationFindingDuty, FindingReaderDutyScope).
+observe(OblFinding15Review, OblFinding15EffectResult, ReadDeprivationFindingDuty, FindingReaderDutyScope).
+observe(OblFinding15Source, OblFinding15EffectResult, ReadDeprivationFindingStandard, FindingReaderStandardScope).
+observe(OblFinding15Evidence, OblFinding15EffectResult, ReadDeprivationFindingStandard, FindingReaderStandardScope).
+observe(OblFinding15Review, OblFinding15EffectResult, ReadDeprivationFindingStandard, FindingReaderStandardScope).
+list(ObligationsDeprivationFinding, DeprivationAffected, ObligationsDeprivationHolding, CustodyDeprivationFinding).
+list(ObligationsDeprivationFinding, ObligationsDeprivationHolder, ObligationsDeprivationPlace, CustodyConditionLocation).
+list(ObligationsDeprivationFinding, ObligationsDeprivationPeriod, ObligationsDeprivationEvidence, CustodyConditionEvidenceWindow).
+authorized(ObligationsDeprivationWitness, CustodyConditionWitness, ObligationsDeprivationFinding).
+authorized(ObligationsDeprivationReview, IndependentCustodyConditionReviewer, ObligationsDeprivationFinding).
+observe(ObligationsDeprivationWitness, ObligationsDeprivationFinding, DeprivationAffected, CustodyConditionSubjectScope).
+observe(ObligationsDeprivationWitness, ObligationsDeprivationFinding, ObligationsDeprivationHolding, CustodyConditionHoldingScope).
+observe(ObligationsDeprivationWitness, ObligationsDeprivationFinding, ObligationsDeprivationHolder, CustodyConditionHolderScope).
+observe(ObligationsDeprivationWitness, ObligationsDeprivationFinding, ObligationsDeprivationPlace, CustodyConditionPlaceScope).
+observe(ObligationsDeprivationWitness, ObligationsDeprivationFinding, ObligationsDeprivationPeriod, CustodyConditionPeriodScope).
+observe(ObligationsDeprivationWitness, ObligationsDeprivationFinding, ObligationsDeprivationEvidence, CustodyConditionEvidenceScope).
+observe(ObligationsDeprivationWitness, ObligationsDeprivationFinding, Eats, CustodyDeprivationItemScope).
+observe(ObligationsDeprivationWitness, ObligationsDeprivationFinding, PositiveEvidenceNoticeReasonsAndIndependentContest, CustodyConditionProcedureScope).
+observe(ObligationsDeprivationReview, ObligationsDeprivationFinding, DeprivationAffected, CustodyConditionSubjectScope).
+observe(ObligationsDeprivationReview, ObligationsDeprivationFinding, ObligationsDeprivationHolding, CustodyConditionHoldingScope).
+observe(ObligationsDeprivationReview, ObligationsDeprivationFinding, ObligationsDeprivationHolder, CustodyConditionHolderScope).
+observe(ObligationsDeprivationReview, ObligationsDeprivationFinding, ObligationsDeprivationPlace, CustodyConditionPlaceScope).
+observe(ObligationsDeprivationReview, ObligationsDeprivationFinding, ObligationsDeprivationPeriod, CustodyConditionPeriodScope).
+observe(ObligationsDeprivationReview, ObligationsDeprivationFinding, ObligationsDeprivationEvidence, CustodyConditionEvidenceScope).
+observe(ObligationsDeprivationReview, ObligationsDeprivationFinding, Eats, CustodyDeprivationItemScope).
+observe(ObligationsDeprivationReview, ObligationsDeprivationFinding, PositiveEvidenceNoticeReasonsAndIndependentContest, CustodyConditionProcedureScope).
+# The exact Deprivation finding route reaches its typed reader duty.
+? obliged(Review, ReadDeprivationFindingDuty, ReadDeprivationFindingStandard).
+# => TRUE
+
+# The wrong recipient gains no Deprivation reader duty.
+? obliged(WrongDeprivationReader, ReadDeprivationFindingDuty, ReadDeprivationFindingStandard).
 # => FALSE

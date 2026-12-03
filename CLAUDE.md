@@ -278,14 +278,20 @@ and its absence for Nell (41), Chapter 27 pins it for Hano (48), Chapter 28
 pins the new marker silent without a finding (40), and the custody condition
 case runs the finding with its fused, holder-as-witness, wrong-item and
 mismatched-item controls and a later witnessed meal (80). Rules move from
-7,583 to 7,599; predicates, derived predicates and strata are unchanged. The
-obligations generator's per-kind finding-route case was not added for the new
-kind: extending that generator was refused by the session's tooling, the
-family's reader rule is generic over the marker kind, and the case is a
-follow-up. The exact prose is `session-drafted, author-approved under delegated
+7,583 to 7,599; predicates, derived predicates and strata are unchanged. On
+2026-12-03, `./generate.sh obligations` was extended to emit the per-kind
+finding-route case for `Deprivation` (`CustodyDeprivationFinding`,
+`obligations/case-142`, plus its ablation pair in `obligations/no-reader`).
+The exact prose is `session-drafted, author-approved under delegated
 approval (2026-09-13)`.
 
-VERIFY-PLACEHOLDER
+Verified in full on 2026-10-26 against engine `89dd6b7` (90,227 pins across
+16,353 cases, 1,179.08s, no contradiction findings); focused rechecks on
+2026-12-03 against engine `1a83825` passed Chapter 25 (41 pins, 14.28s),
+Chapter 27 (48 pins, 16.74s), Chapter 28 (40 pins, 10.44s),
+`custody/positive-isolation-findings` (80 pins, 11.34s), `obligations/case-142`
+(2 pins, 8.73s) and `obligations/no-reader` (30 pins, 10.38s), alongside
+`obligations_generation_needs_no_assurance_ledger_and_is_repeatable`.
 
 ### Item 87 — what would change each choice, and who bears it, 2026-09-29
 

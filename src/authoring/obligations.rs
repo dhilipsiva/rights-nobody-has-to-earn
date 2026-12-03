@@ -41,7 +41,7 @@ const CLASSES: [&str; 4] = [
     "VoluntaryDutyClass",
 ];
 
-const FINDING_KINDS: [&str; 14] = [
+const FINDING_KINDS: [&str; 15] = [
     "Placement",
     "Isolation",
     "StatusConflict",
@@ -56,6 +56,7 @@ const FINDING_KINDS: [&str; 14] = [
     "TemporalRecord",
     "TemporalAuthority",
     "TemporalDispute",
+    "Deprivation",
 ];
 
 #[derive(Clone, Copy, Debug)]
@@ -1156,7 +1157,7 @@ fn effect_by_number(number: u16) -> Effect {
 
 fn legacy_reader(kind: &str) -> &'static str {
     match kind {
-        "Placement" | "Isolation" => "Review",
+        "Placement" | "Isolation" | "Deprivation" => "Review",
         _ => "Appeals",
     }
 }
@@ -1363,6 +1364,60 @@ fn finding_fixture_facts(
                         "HumanPersonPhysicallyHeldAndDeniedAccessibleHumanContact",
                         "CustodyIsolationConditionScope",
                     ),
+                    (
+                        "PositiveEvidenceNoticeReasonsAndIndependentContest",
+                        "CustodyConditionProcedureScope",
+                    ),
+                ] {
+                    facts.push(format!("observe({actor}, {record}, {value}, {scope})"));
+                }
+            }
+            facts
+        }
+        "Deprivation" => {
+            // A missing floor receipt is silence; deprivation requires a reviewed finding.
+            let record = "ObligationsDeprivationFinding";
+            let mut facts = vec![
+                format!(
+                    "list({record}, {finding_subject}, ObligationsDeprivationHolding, CustodyDeprivationFinding)"
+                ),
+                format!(
+                    "list({record}, ObligationsDeprivationHolder, ObligationsDeprivationPlace, CustodyConditionLocation)"
+                ),
+                format!(
+                    "list({record}, ObligationsDeprivationPeriod, ObligationsDeprivationEvidence, CustodyConditionEvidenceWindow)"
+                ),
+                format!(
+                    "authorized(ObligationsDeprivationWitness, CustodyConditionWitness, {record})"
+                ),
+                format!(
+                    "authorized(ObligationsDeprivationReview, IndependentCustodyConditionReviewer, {record})"
+                ),
+            ];
+            for actor in [
+                "ObligationsDeprivationWitness",
+                "ObligationsDeprivationReview",
+            ] {
+                for (value, scope) in [
+                    (finding_subject, "CustodyConditionSubjectScope"),
+                    (
+                        "ObligationsDeprivationHolding",
+                        "CustodyConditionHoldingScope",
+                    ),
+                    (
+                        "ObligationsDeprivationHolder",
+                        "CustodyConditionHolderScope",
+                    ),
+                    ("ObligationsDeprivationPlace", "CustodyConditionPlaceScope"),
+                    (
+                        "ObligationsDeprivationPeriod",
+                        "CustodyConditionPeriodScope",
+                    ),
+                    (
+                        "ObligationsDeprivationEvidence",
+                        "CustodyConditionEvidenceScope",
+                    ),
+                    ("Eats", "CustodyDeprivationItemScope"),
                     (
                         "PositiveEvidenceNoticeReasonsAndIndependentContest",
                         "CustodyConditionProcedureScope",

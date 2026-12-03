@@ -8338,6 +8338,18 @@
       "scan": true
     },
     {
+      "base": "live",
+      "edits": [],
+      "fixtures": [
+        "tests/pins/obligations/case-142/fixture.nibli"
+      ],
+      "id": "obligations/case-142",
+      "pins": [
+        "tests/pins/obligations/case-142/expect.pins.nibli"
+      ],
+      "scan": true
+    },
+    {
       "base": "obligations-no-independent-review",
       "edits": [],
       "fixtures": [],

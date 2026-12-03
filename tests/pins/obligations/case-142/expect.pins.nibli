@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: MIT OR Apache-2.0
+# Deprivation finding route
+:expect-pins 2
+
+# The exact Deprivation finding route reaches its typed reader duty.
+? obliged(Review, ReadDeprivationFindingDuty, ReadDeprivationFindingStandard).
+# => TRUE
+
+# The wrong recipient gains no Deprivation reader duty.
+? obliged(WrongDeprivationReader, ReadDeprivationFindingDuty, ReadDeprivationFindingStandard).
+# => FALSE
