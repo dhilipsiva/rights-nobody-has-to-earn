@@ -156,16 +156,20 @@ the first build compiles the bundled C library using a C compiler and Make
 (available in the Nibli development shell). Other targets retain Rust's default
 allocator. The explicit authoring executable is unchanged.
 
-Latest full run measured on 2026-10-26 with four workers and the release binary
-against engine `89dd6b7`: all 90,227 pins across
-16,353 cases passed, with complete formal contradiction scans and no findings,
-in **1,179.08 seconds (19m 39.08s)**, excluding compilation. No active
+Latest full run measured on 2026-12-04 with four workers and the release binary
+against the published pin, engine `1faf82c`: all 90,231 pins across
+16,354 cases passed, with complete formal contradiction scans and no findings,
+in **1,097.29 seconds (18m 17.29s)**, excluding compilation. No active
 known-defect expectations remain; explicitly weakened counterfactuals still
 demonstrate their harmful results.
-The published pin is `a490996`, whose only change from that measured revision
-is a smoke-test expectation in Nibli's `Justfile`; the engine source is identical.
-The previous 2026-09-21 run against `b707dad` passed 88,815 pins across
-16,137 cases in 1,188.54 seconds. These native results do not certify browser
+The pin moved from `a490996` to `1faf82c` for the iterative materializer join,
+which keeps the browser worker within its call stack on the deepest ecology
+records; the same range brings linear grounded-witness counts and the
+`refuse` lexicon word, while the intervening nibli-db crate is not used here.
+The previous 2026-10-26 run against `89dd6b7` passed 90,227 pins across
+16,353 cases in 1,179.08 seconds; the 2026-09-21 run against `b707dad`
+passed 88,815 pins across 16,137 cases in 1,188.54 seconds. These native
+results do not certify browser
 resource limits; the companion's checks are described in
 [ui/README.md](ui/README.md).
 
