@@ -653,7 +653,7 @@ optional method. A common term lists the chapters that use it most.
 ### A
 
 - Aadhaar: opening, 1, 4, 29
-- accommodation: 2, 5, 11, 13, 15, 21, 27
+- accommodation: 2, 5, 11, 13, 15, 21, 27, 30
 - Adam: 2, 8, 9, 10, 11, 26, 27, method
 - adulthood: 1, 2, 7, 9, 14, 15, 18, 28
 - advocate for the person: 12, 14, 17, 30
@@ -688,7 +688,7 @@ optional method. A common term lists the chapters that use it most.
 - compensation: 9, 10, 20, method
 - competence certificate: 9, method
 - confinement: 18, 21, 23, 25, 26, 27, 28, 29
-- Constitutional Court: 6, 11, 17, 20, 21, 22, 24, 30
+- Constitutional Court: 6, 17, 20, 30
 - continuity: 5, 6, 10, 12, 14, 17, 28, 29
 - contradiction check: method
 - contribution: 6, 9, 22, 29, method
@@ -766,7 +766,7 @@ optional method. A common term lists the chapters that use it most.
 - Mael: 16, 24
 - Marisol: 4
 - material security: 1, 3, 4, 27
-- membership: 8, 15, 18, 27, 28
+- membership: 8, 15, 18, 22, 27, 28
 
 ### N
 

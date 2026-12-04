@@ -85,8 +85,8 @@ severe avoidable suffering. The second tier is an intergenerational route
 requiring two distinct consecutive Assemblies separated by a general election,
 each voting by two-thirds of full membership, a national referendum, an
 independent impact review and positive preservation of every first-tier
-protection; it governs the closed list of dispensable animal-killing purposes
-and narrowly bounded emergency-power adjustments outside the first tier. The
+protection; it governs the closed list of dispensable purposes for killing
+animals and narrowly bounded emergency-power adjustments outside the first tier. The
 third tier is the standard two-thirds Assembly and national referendum route,
 which governs everything else, including economic instruments above the floor
 and the animal food-alternative standard, where a food purpose still authorises
