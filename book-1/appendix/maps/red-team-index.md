@@ -190,61 +190,45 @@ attributable to somebody. That is a cost, not a barrier, and detection is
 external. Every contract card that says "these are conditions on supplied
 credentials, not proof of independence in practice" is saying this.
 
-**An accusation nobody signed.** *Gains:* whoever writes it. *Needs:* one line,
-and for the severity route two. *Hidden cost:* the person it names, who has no
-author to challenge. *Detected:* **not detected.** The harm relations name the
-alleged offender and the person harmed, never the writer, so there is nobody to
-put a question to. Thirteen rules read one of these relations, censused by
-`floor_vector_tests::an_unsigned_accusation_reaches_exactly_the_measured_set` and
-asserted by membership so the set cannot grow unnoticed. **Two still need
-nothing but the entry**: an unsigned deceit entry takes the shield that exposing
-a particular office holder earned, and an unsigned deceit entry stops the accused
-being recognised for anything. The shield route is per claim rather than per
-person — a second, unaccused exposure protects again, which the case pins beside
-the first. Both withdraw something by absence rather than concluding anything,
-which is why they are described rather than repaired: an accusation not yet
-adjudicated is what the shield was built to ignore.
-*Case:* `tests/pins/red-team/an-accusation-nobody-signed` pins the routes in
-sequence, including the person keeping personhood, the floor debt and liberty
-throughout.
+**An accusation nobody signed.** *Gains:* whoever writes it. *Needs:* one line.
+*Hidden cost:* any target of an unsigned entry, if a rule acted on it alone.
+*Detected:* **blocked on its own; nine rules read raw harm/capture entries inside
+independently reviewed or court-adjudicated gates.** The raw harm relations name
+the alleged offender and the person harmed, never the writer. Nine rules read
+`capture`, `injure`, or `rotten`, censused by
+`floor_vector_tests::an_unsigned_accusation_reaches_exactly_the_measured_set`
+and asserted by membership so the set cannot grow unnoticed. Raw `deceive`,
+`attack`, and `cruel` have **zero readers**: an unsigned `deceive` entry no
+longer strips a whistleblower's shield (which reads `~false($w, $incident)`,
+requiring an attributable, independently reviewed `CredibilityFinding` with
+`CredibilityGroundDeceit`), and constitutional recognition (`reward`) is retired
+with zero rules minting or reading it. Every remaining reader of `injure` or
+`capture` sits behind an independent court judgment, cited case, or two-reviewer
+examination. *Case:* `tests/pins/red-team/an-accusation-nobody-signed` pins that
+raw `deceive`, `attack`, and `cruel` neither defeat Torvi's shield, nor mint
+`reward`, nor derive `severe`, `false`, or `prisoner`, while Torvi keeps
+personhood, the floor debt, and liberty throughout.
 
-**The third route was repaired on 2026-09-16, and the census is what found it.**
-`prisoner` reads an injury entry too — inside the conviction rule, surrounded by
-a Court judgment, a cited case, a recorded conviction, twelve independently
-witnessed observations, an active custody authorisation and four negative guards.
-The same relations were raising severity, which decides where the confined person
-is then held, with nothing at all. Severity now reads the Court's judgment and
-its cited case: the two facts the confinement it decides had already required, so
-every person severity can reach already had them and the repair moved nobody —
-Lalo, Faro and Ruk are pinned unchanged. *Control:*
-`tests/pins/red-team/counterfactual-severity-without-the-court` strips the
-conjuncts and watches two unsigned entries derive severity again.
+**Both conviction routes reading `injure` sit behind the T3 court gate.**
+`prisoner` reads an `injure` entry inside both Article 6 routes, surrounded by a
+Court judgment, a cited case, a recorded conviction, twelve independently
+witnessed observations, an active custody authorisation, case merits, and four
+negative guards. The two routes differ only in how they answer the shield: route
+1 requires `~defend($offender, $case)` (absent or post-charge disclosure), and
+route 2 requires two independently qualified `ShieldConnectionReviewer`s to find
+this prosecution unrelated to the disclosure, with certified nonresponse
+escalating to the predeclared alternate panel (`FSBOD_25`) and separate
+court-reviewed non-punitive protective restraints remaining reachable on their
+own grounds. Controlling records:
+`book-1/appendix/decisions/shield-scope-decision.md` and
+`book-1/appendix/decisions/society-design-9.5-decision.md`.
 
-**The census counts two conviction routes reading that injury entry, not one,
-since the shield was scoped on 2026-09-19.** Both sit behind the same T3 gate and
-differ only in what they ask about the shield: the first that none is held, the
-second that two answerable bodies the person did not expose have found this
-prosecution unrelated to their disclosure. An unsigned injury entry is no nearer a
-conviction for there being two doors behind the same wall — every conjunct the
-first route requires, the second requires — but the count is recorded here because
-`an_unsigned_accusation_reaches_exactly_the_measured_set` asserts it by
-membership, and a route added without this note would fail that test rather than
-pass quietly. Controlling record:
-`book-1/appendix/decisions/shield-scope-decision.md`.
-
-**It gives no accusation an author, and the entry says so.** The harm relations
-still name the offender and the person harmed and never the writer. What changed
-is that an entry nobody signed can no longer conclude something adverse on its
-own; it now needs a court that judged the person and cited a case. The remaining
-two routes take by absence, and the finding-with-no-finder class chapter 1
-concedes is still open.
-
-What the design does instead is far less than in the collusion entry, and it
-should not be dressed up. The entry is visible, it names the person it is about,
-and it sits where it can be disputed by whoever notices — which is more than a
-file of impressions gives anybody, and is the whole of it. Chapter 1 states this
-per route rather than in general, because stating it in general got it wrong in
-both directions at once.
+**What still remains outside the record:** raw harm entries still carry no author
+field, so an unsigned `injure` entry still supplies one premise once a court
+judgment, cited case, and full merits record are independently attested, and
+collusion among reviewers remains outside what Nibli can verify. The entry is
+visible, names the person it is about, and sits where it can be disputed before
+any adverse consequence can complete.
 
 ## Outside what Nibli can test
 

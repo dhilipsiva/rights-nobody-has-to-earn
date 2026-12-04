@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 # Revision item 39: custody authority that lapses through an administrative
 # failure. The fixture is the severe placement case without its current renewal.
-:expect-pins 12
+:expect-pins 16
 ? responsible(Case_LapsedCustodyAuthority, CustodyMerits).
 # => TRUE
 ? correct(Case_LapsedCustodyAuthority, ActivePower).
@@ -15,6 +15,10 @@
 ? obliged(State, ArrangeIndependentReleaseReviewAndDoNotDelayLawfulRelease, LapsedCustodyAuthority).
 # => FALSE
 ? obliged(FSBOD_17, ReviewTheCustodyAuthorityBeforeItsSourceBoundEnd, Case_LapsedCustodyAuthority).
+# => FALSE
+? permits(FSBOD_25, IssueOrRefusePreCloseCustodyRenewal, Case_LapsedCustodyAuthority).
+# => FALSE
+? obliged(FSBOD_25, DecideCustodyRenewalBeforePeriodClose, Case_LapsedCustodyAuthority).
 # => FALSE
 # A person still held after authority ends is owed humane care, voice and an
 # independent review of the holding.
@@ -36,13 +40,18 @@ endorses(TemporalReview, Case_LapsedCustodyAuthority).
 # => TRUE
 ? obliged(FSBOD_25, ReviewTheCustodyAuthorityInPlaceOfTheOrdinaryReviewer, Case_LapsedCustodyAuthority).
 # => FALSE
-# A certified nonresponse of the ordinary reviewer moves the review to the
-# predeclared alternate; the ordinary reviewer cannot certify its own silence.
+# A certified nonresponse of the ordinary reviewer moves the review and pre-close
+# renewal authority to the predeclared alternate; the ordinary reviewer cannot
+# certify its own silence.
 authorized(CustodyAudit, CustodyReviewNonresponseSourceAuthority, Case_LapsedCustodyAuthority).
 authorized(CustodyAuditReview, IndependentCustodyReviewNonresponseReviewAuthority, Case_LapsedCustodyAuthority).
 observe(CustodyAudit, Case_LapsedCustodyAuthority, FSBOD_17, CustodyReviewNonresponseScope).
 observe(CustodyAuditReview, Case_LapsedCustodyAuthority, FSBOD_17, CustodyReviewNonresponseScope).
 ? obliged(FSBOD_25, ReviewTheCustodyAuthorityInPlaceOfTheOrdinaryReviewer, Case_LapsedCustodyAuthority).
+# => TRUE
+? permits(FSBOD_25, IssueOrRefusePreCloseCustodyRenewal, Case_LapsedCustodyAuthority).
+# => TRUE
+? obliged(FSBOD_25, DecideCustodyRenewalBeforePeriodClose, Case_LapsedCustodyAuthority).
 # => TRUE
 ? obliged(FSBOD_17, ReviewTheCustodyAuthorityBeforeItsSourceBoundEnd, Case_LapsedCustodyAuthority).
 # => TRUE

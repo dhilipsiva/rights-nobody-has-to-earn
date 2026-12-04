@@ -1,0 +1,49 @@
+# SPDX-License-Identifier: MIT OR Apache-2.0
+# Workstream 2 (2026-12-04): Two distinct adjudicated IntentionalInjury cases
+# alone do NOT derive severity without an independently reviewed court finding
+# of ContinuingAdjudicatedHarm. Once that finding is made on Case Two, severity
+# permits HighSec consideration while Homestay and SupportedResidence stay fit.
+:expect-pins 10
+
+? attribute(Sev_CumHarmOne_Intentional, IntentionalInjury).
+# => TRUE
+? attribute(Sev_CumHarmTwo_Intentional, IntentionalInjury).
+# => TRUE
+? severe(CumHarmSubject, CumHarmCaseTwo).
+# => FALSE
+? fit(CumHarmSubject, HighSec, CumHarmCaseTwo).
+# => FALSE
+
+# Add court + independently reviewed ContinuingAdjudicatedHarm finding on Case Two.
+list(Sev_CumHarmTwo_Pattern, CumHarmSubject, CumHarmCaseTwo, CustodySeverityFinding).
+list(Sev_CumHarmTwo_Pattern, ContinuingAdjudicatedHarm, Ev_Sev_CumHarmTwo_Pattern, CustodySeverityDimensionEvidence).
+list(Sev_CumHarmTwo_Pattern, Victim_CumHarmTwo, Incident_CumHarmTwo, CustodySeverityVictimIncident).
+authorized(Court, CustodySeverityAdjudicator, Sev_CumHarmTwo_Pattern).
+authorized(CustodyMeritsReview, IndependentSeverityReviewer, Sev_CumHarmTwo_Pattern).
+observe(Court, Sev_CumHarmTwo_Pattern, CumHarmCaseTwo, SeverityCaseScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Pattern, CumHarmCaseTwo, SeverityCaseScope).
+observe(Court, Sev_CumHarmTwo_Pattern, CumHarmSubject, SeveritySubjectScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Pattern, CumHarmSubject, SeveritySubjectScope).
+observe(Court, Sev_CumHarmTwo_Pattern, Incident_CumHarmTwo, SeverityIncidentScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Pattern, Incident_CumHarmTwo, SeverityIncidentScope).
+observe(Court, Sev_CumHarmTwo_Pattern, Victim_CumHarmTwo, SeverityVictimScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Pattern, Victim_CumHarmTwo, SeverityVictimScope).
+observe(Court, Sev_CumHarmTwo_Pattern, ContinuingAdjudicatedHarm, SeverityDimensionScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Pattern, ContinuingAdjudicatedHarm, SeverityDimensionScope).
+observe(Court, Sev_CumHarmTwo_Pattern, Ev_Sev_CumHarmTwo_Pattern, SeverityEvidenceScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Pattern, Ev_Sev_CumHarmTwo_Pattern, SeverityEvidenceScope).
+observe(Court, Sev_CumHarmTwo_Pattern, AdjudicatedHarmAndMentalElementWithNoticeCounselChallengeAndReasons, SeverityProcedureScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Pattern, AdjudicatedHarmAndMentalElementWithNoticeCounselChallengeAndReasons, SeverityProcedureScope).
+
+? attribute(Sev_CumHarmTwo_Pattern, ContinuingAdjudicatedHarm).
+# => TRUE
+? severe(CumHarmSubject, CumHarmCaseTwo).
+# => TRUE
+? severe(CumHarmSubject, CumHarmCaseOne).
+# => FALSE
+? fit(CumHarmSubject, HighSec, CumHarmCaseTwo).
+# => TRUE
+? fit(CumHarmSubject, Homestay, CumHarmCaseTwo).
+# => TRUE
+? fit(CumHarmSubject, SupportedResidence, CumHarmCaseTwo).
+# => TRUE

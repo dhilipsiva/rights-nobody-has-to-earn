@@ -33,12 +33,17 @@ custody, placement, severity or a restraint reads a missing one.
 
 ## What makes an offence severe
 
-Severity requires an adjudicated finding of grave injury or aggravated cruelty.
-Grave injury means death, life-threatening injury, or serious enduring physical
-or psychological harm. Aggravated cruelty means deliberately inflicting severe
-physical or psychological suffering. Duration can serve as evidence of that
+Severity requires an adjudicated finding of grave injury, aggravated cruelty,
+or continuing adjudicated harm across distinct active cases. Grave injury means
+death, life-threatening injury, or serious enduring physical or psychological
+harm. Aggravated cruelty means deliberately inflicting severe physical or
+psychological suffering. Continuing adjudicated harm requires a court-adjudicated
+and independently reviewed finding on the current case backed by two distinct
+active cases of intentional injury for separate incidents, with no predictive
+score or offence-category shortcut. Duration can serve as evidence of that
 suffering, and it counts only as evidence: the cruelty must still be found.
-Intentional injury alone is insufficient, as is the number of people injured.
+Intentional injury in one case alone is insufficient, as is the number of
+people injured.
 
 Each finding identifies the subject, case, incident, person harmed, dimension,
 evidence and procedure. The adjudicator and independent merits reviewer must be

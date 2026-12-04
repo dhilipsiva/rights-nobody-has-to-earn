@@ -1,0 +1,136 @@
+# SPDX-License-Identifier: MIT OR Apache-2.0
+# Workstream 2 (2026-12-04): Cumulative adjudicated severe harm across two
+# distinct active IntentionalInjury cases (zero predictive risk scores).
+# Case 1 (CumHarmCaseOne): complete CustodyMerits + IntentionalInjury severity finding.
+list(CumHarmCaseOne, CumHarmSubject, Incident_CumHarmOne, CustodyMatter).
+list(CumHarmCaseOne, PublicInjuryOffence, Evidence_CumHarmOne, CustodyOffenceEvidence).
+list(CumHarmCaseOne, Victim_CumHarmOne, Prosecution, CustodyParties).
+list(CumHarmCaseOne, Court, CustodyMeritsReview, CustodyDecisionActors).
+judge(Court, CumHarmCaseOne).
+judge(CustodyMeritsReview, CumHarmCaseOne).
+authorized(Court, CustodyTrialAdjudicator, CumHarmCaseOne).
+authorized(CustodyMeritsReview, IndependentCustodyMeritsReviewer, CumHarmCaseOne).
+observe(Court, CumHarmCaseOne, CumHarmSubject, CustodySubjectScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, CumHarmSubject, CustodySubjectScope).
+observe(Court, CumHarmCaseOne, Incident_CumHarmOne, CustodyIncidentScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, Incident_CumHarmOne, CustodyIncidentScope).
+observe(Court, CumHarmCaseOne, PublicInjuryOffence, CustodyOffenceScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, PublicInjuryOffence, CustodyOffenceScope).
+observe(Court, CumHarmCaseOne, Evidence_CumHarmOne, CustodyEvidenceScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, Evidence_CumHarmOne, CustodyEvidenceScope).
+observe(Court, CumHarmCaseOne, Victim_CumHarmOne, CustodyVictimScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, Victim_CumHarmOne, CustodyVictimScope).
+observe(Court, CumHarmCaseOne, Prosecution, CustodyProsecutorScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, Prosecution, CustodyProsecutorScope).
+observe(Court, CumHarmCaseOne, PublicLawInForceBeforeTheAct, CustodyPriorLawScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, PublicLawInForceBeforeTheAct, CustodyPriorLawScope).
+observe(Court, CumHarmCaseOne, IdentityActCausationAndRequiredMentalElementProvedBeyondReasonableDoubt, CustodyProofScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, IdentityActCausationAndRequiredMentalElementProvedBeyondReasonableDoubt, CustodyProofScope).
+observe(Court, CumHarmCaseOne, NoPunishmentForStatusOrProtectedConduct, CustodyConductScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, NoPunishmentForStatusOrProtectedConduct, CustodyConductScope).
+observe(Court, CumHarmCaseOne, AdmissibleDisclosedEvidenceNoCoercionOrDecisiveSecretEvidence, CustodyAdmissibilityScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, AdmissibleDisclosedEvidenceNoCoercionOrDecisiveSecretEvidence, CustodyAdmissibilityScope).
+observe(Court, CumHarmCaseOne, NoticeCounselAccessibleHearingAndPublicReasons, CustodyProcedureScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, NoticeCounselAccessibleHearingAndPublicReasons, CustodyProcedureScope).
+observe(Court, CumHarmCaseOne, IndependentlyAdjudicatedDefencesAndExculpatoryEvidence, CustodyDefencesScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, IndependentlyAdjudicatedDefencesAndExculpatoryEvidence, CustodyDefencesScope).
+observe(Court, CumHarmCaseOne, IndividualNecessaryProportionateLeastRestrictiveCustodialSentence, CustodySentenceScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, IndividualNecessaryProportionateLeastRestrictiveCustodialSentence, CustodySentenceScope).
+observe(Court, CumHarmCaseOne, NoDoubleJeopardyOrUnexpiredBar, CustodyFinalityScope).
+observe(CustodyMeritsReview, CumHarmCaseOne, NoDoubleJeopardyOrUnexpiredBar, CustodyFinalityScope).
+observe(Chronicle, CumHarmCaseOne, Court, CustodyTrialActorEligibleAtDecisionScope).
+observe(TemporalReview, CumHarmCaseOne, Court, CustodyTrialActorEligibleAtDecisionScope).
+observe(Chronicle, CumHarmCaseOne, CustodyMeritsReview, CustodyMeritsReviewerEligibleAtDecisionScope).
+observe(TemporalReview, CumHarmCaseOne, CustodyMeritsReview, CustodyMeritsReviewerEligibleAtDecisionScope).
+list(Merits_Order_CumHarmCaseOne, CumHarmCaseOne, Epoch_Current, RecordSequence).
+observe(Chronicle, Merits_Order_CumHarmCaseOne, CumHarmCaseOne, RecordStartScope).
+observe(Chronicle, Merits_Order_CumHarmCaseOne, Epoch_Current, RecordEndScope).
+observe(TemporalReview, Merits_Order_CumHarmCaseOne, CumHarmCaseOne, RecordStartScope).
+observe(TemporalReview, Merits_Order_CumHarmCaseOne, Epoch_Current, RecordEndScope).
+
+list(Sev_CumHarmOne_Intentional, CumHarmSubject, CumHarmCaseOne, CustodySeverityFinding).
+list(Sev_CumHarmOne_Intentional, IntentionalInjury, Ev_Sev_CumHarmOne_Int, CustodySeverityDimensionEvidence).
+list(Sev_CumHarmOne_Intentional, Victim_CumHarmOne, Incident_CumHarmOne, CustodySeverityVictimIncident).
+authorized(Court, CustodySeverityAdjudicator, Sev_CumHarmOne_Intentional).
+authorized(CustodyMeritsReview, IndependentSeverityReviewer, Sev_CumHarmOne_Intentional).
+observe(Court, Sev_CumHarmOne_Intentional, CumHarmCaseOne, SeverityCaseScope).
+observe(CustodyMeritsReview, Sev_CumHarmOne_Intentional, CumHarmCaseOne, SeverityCaseScope).
+observe(Court, Sev_CumHarmOne_Intentional, CumHarmSubject, SeveritySubjectScope).
+observe(CustodyMeritsReview, Sev_CumHarmOne_Intentional, CumHarmSubject, SeveritySubjectScope).
+observe(Court, Sev_CumHarmOne_Intentional, Incident_CumHarmOne, SeverityIncidentScope).
+observe(CustodyMeritsReview, Sev_CumHarmOne_Intentional, Incident_CumHarmOne, SeverityIncidentScope).
+observe(Court, Sev_CumHarmOne_Intentional, Victim_CumHarmOne, SeverityVictimScope).
+observe(CustodyMeritsReview, Sev_CumHarmOne_Intentional, Victim_CumHarmOne, SeverityVictimScope).
+observe(Court, Sev_CumHarmOne_Intentional, IntentionalInjury, SeverityDimensionScope).
+observe(CustodyMeritsReview, Sev_CumHarmOne_Intentional, IntentionalInjury, SeverityDimensionScope).
+observe(Court, Sev_CumHarmOne_Intentional, Ev_Sev_CumHarmOne_Int, SeverityEvidenceScope).
+observe(CustodyMeritsReview, Sev_CumHarmOne_Intentional, Ev_Sev_CumHarmOne_Int, SeverityEvidenceScope).
+observe(Court, Sev_CumHarmOne_Intentional, AdjudicatedHarmAndMentalElementWithNoticeCounselChallengeAndReasons, SeverityProcedureScope).
+observe(CustodyMeritsReview, Sev_CumHarmOne_Intentional, AdjudicatedHarmAndMentalElementWithNoticeCounselChallengeAndReasons, SeverityProcedureScope).
+
+# Case 2 (CumHarmCaseTwo): distinct incident, complete CustodyMerits + IntentionalInjury.
+list(CumHarmCaseTwo, CumHarmSubject, Incident_CumHarmTwo, CustodyMatter).
+list(CumHarmCaseTwo, PublicInjuryOffence, Evidence_CumHarmTwo, CustodyOffenceEvidence).
+list(CumHarmCaseTwo, Victim_CumHarmTwo, Prosecution, CustodyParties).
+list(CumHarmCaseTwo, Court, CustodyMeritsReview, CustodyDecisionActors).
+judge(Court, CumHarmCaseTwo).
+judge(CustodyMeritsReview, CumHarmCaseTwo).
+authorized(Court, CustodyTrialAdjudicator, CumHarmCaseTwo).
+authorized(CustodyMeritsReview, IndependentCustodyMeritsReviewer, CumHarmCaseTwo).
+observe(Court, CumHarmCaseTwo, CumHarmSubject, CustodySubjectScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, CumHarmSubject, CustodySubjectScope).
+observe(Court, CumHarmCaseTwo, Incident_CumHarmTwo, CustodyIncidentScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, Incident_CumHarmTwo, CustodyIncidentScope).
+observe(Court, CumHarmCaseTwo, PublicInjuryOffence, CustodyOffenceScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, PublicInjuryOffence, CustodyOffenceScope).
+observe(Court, CumHarmCaseTwo, Evidence_CumHarmTwo, CustodyEvidenceScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, Evidence_CumHarmTwo, CustodyEvidenceScope).
+observe(Court, CumHarmCaseTwo, Victim_CumHarmTwo, CustodyVictimScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, Victim_CumHarmTwo, CustodyVictimScope).
+observe(Court, CumHarmCaseTwo, Prosecution, CustodyProsecutorScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, Prosecution, CustodyProsecutorScope).
+observe(Court, CumHarmCaseTwo, PublicLawInForceBeforeTheAct, CustodyPriorLawScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, PublicLawInForceBeforeTheAct, CustodyPriorLawScope).
+observe(Court, CumHarmCaseTwo, IdentityActCausationAndRequiredMentalElementProvedBeyondReasonableDoubt, CustodyProofScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, IdentityActCausationAndRequiredMentalElementProvedBeyondReasonableDoubt, CustodyProofScope).
+observe(Court, CumHarmCaseTwo, NoPunishmentForStatusOrProtectedConduct, CustodyConductScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, NoPunishmentForStatusOrProtectedConduct, CustodyConductScope).
+observe(Court, CumHarmCaseTwo, AdmissibleDisclosedEvidenceNoCoercionOrDecisiveSecretEvidence, CustodyAdmissibilityScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, AdmissibleDisclosedEvidenceNoCoercionOrDecisiveSecretEvidence, CustodyAdmissibilityScope).
+observe(Court, CumHarmCaseTwo, NoticeCounselAccessibleHearingAndPublicReasons, CustodyProcedureScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, NoticeCounselAccessibleHearingAndPublicReasons, CustodyProcedureScope).
+observe(Court, CumHarmCaseTwo, IndependentlyAdjudicatedDefencesAndExculpatoryEvidence, CustodyDefencesScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, IndependentlyAdjudicatedDefencesAndExculpatoryEvidence, CustodyDefencesScope).
+observe(Court, CumHarmCaseTwo, IndividualNecessaryProportionateLeastRestrictiveCustodialSentence, CustodySentenceScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, IndividualNecessaryProportionateLeastRestrictiveCustodialSentence, CustodySentenceScope).
+observe(Court, CumHarmCaseTwo, NoDoubleJeopardyOrUnexpiredBar, CustodyFinalityScope).
+observe(CustodyMeritsReview, CumHarmCaseTwo, NoDoubleJeopardyOrUnexpiredBar, CustodyFinalityScope).
+observe(Chronicle, CumHarmCaseTwo, Court, CustodyTrialActorEligibleAtDecisionScope).
+observe(TemporalReview, CumHarmCaseTwo, Court, CustodyTrialActorEligibleAtDecisionScope).
+observe(Chronicle, CumHarmCaseTwo, CustodyMeritsReview, CustodyMeritsReviewerEligibleAtDecisionScope).
+observe(TemporalReview, CumHarmCaseTwo, CustodyMeritsReview, CustodyMeritsReviewerEligibleAtDecisionScope).
+list(Merits_Order_CumHarmCaseTwo, CumHarmCaseTwo, Epoch_Current, RecordSequence).
+observe(Chronicle, Merits_Order_CumHarmCaseTwo, CumHarmCaseTwo, RecordStartScope).
+observe(Chronicle, Merits_Order_CumHarmCaseTwo, Epoch_Current, RecordEndScope).
+observe(TemporalReview, Merits_Order_CumHarmCaseTwo, CumHarmCaseTwo, RecordStartScope).
+observe(TemporalReview, Merits_Order_CumHarmCaseTwo, Epoch_Current, RecordEndScope).
+
+list(Sev_CumHarmTwo_Intentional, CumHarmSubject, CumHarmCaseTwo, CustodySeverityFinding).
+list(Sev_CumHarmTwo_Intentional, IntentionalInjury, Ev_Sev_CumHarmTwo_Int, CustodySeverityDimensionEvidence).
+list(Sev_CumHarmTwo_Intentional, Victim_CumHarmTwo, Incident_CumHarmTwo, CustodySeverityVictimIncident).
+authorized(Court, CustodySeverityAdjudicator, Sev_CumHarmTwo_Intentional).
+authorized(CustodyMeritsReview, IndependentSeverityReviewer, Sev_CumHarmTwo_Intentional).
+observe(Court, Sev_CumHarmTwo_Intentional, CumHarmCaseTwo, SeverityCaseScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Intentional, CumHarmCaseTwo, SeverityCaseScope).
+observe(Court, Sev_CumHarmTwo_Intentional, CumHarmSubject, SeveritySubjectScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Intentional, CumHarmSubject, SeveritySubjectScope).
+observe(Court, Sev_CumHarmTwo_Intentional, Incident_CumHarmTwo, SeverityIncidentScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Intentional, Incident_CumHarmTwo, SeverityIncidentScope).
+observe(Court, Sev_CumHarmTwo_Intentional, Victim_CumHarmTwo, SeverityVictimScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Intentional, Victim_CumHarmTwo, SeverityVictimScope).
+observe(Court, Sev_CumHarmTwo_Intentional, IntentionalInjury, SeverityDimensionScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Intentional, IntentionalInjury, SeverityDimensionScope).
+observe(Court, Sev_CumHarmTwo_Intentional, Ev_Sev_CumHarmTwo_Int, SeverityEvidenceScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Intentional, Ev_Sev_CumHarmTwo_Int, SeverityEvidenceScope).
+observe(Court, Sev_CumHarmTwo_Intentional, AdjudicatedHarmAndMentalElementWithNoticeCounselChallengeAndReasons, SeverityProcedureScope).
+observe(CustodyMeritsReview, Sev_CumHarmTwo_Intentional, AdjudicatedHarmAndMentalElementWithNoticeCounselChallengeAndReasons, SeverityProcedureScope).

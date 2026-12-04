@@ -93,9 +93,11 @@ review of the holding.
 The design guards against a lapse caused by administrative failure. The justice
 body must review each current custody authority before the end its source sets.
 When a source and a separate independent reviewer, both outside the justice
-body, certify that it has failed to review, the predeclared alternate panel
-must review in its place. Each duty is a review; renewing the authority remains
-a separate act.
+body, certify while custody is still current that it has failed to review, the
+predeclared alternate panel gains both the duty to decide before the period
+closes and the authority to issue or refuse a pre-close renewal. Once a period
+expires without renewal, those pre-close powers end with it; nothing extends
+lapsed authority.
 
 A lapse has a cost on each side. If the person leaves custody, the injured
 person and the public lose the protection that confinement under that case gave

@@ -20,11 +20,15 @@ order. A finding missing an element is incomplete, and its consequences follow
 only once it is complete.
 
 The case finding needs authorised reviewers whose eligibility is independently
-confirmed. The defendant, the injured person and the prosecuting court are each
-excluded from deciding it. An actual conflict, found by an authorised office,
-defeats the affected decision; merely naming a reviewer in a disclosure does
-not. The sequence of Dara, a defendant who has exposed officials, tests that
-distinction below.
+confirmed. Each authorised, unconflicted reviewer owes a decision on whether the
+prosecution is unrelated to the disclosure; when an independent source and a
+separate reviewer certify that a designated reviewer has stayed silent, that
+review duty passes to the predeclared alternate constitutional panel. The
+defendant, the injured person and the prosecuting court are each excluded from
+deciding it or certifying silence. An actual conflict, found by an authorised
+office, defeats the affected decision; merely naming a reviewer in a disclosure
+does not. The sequence of Dara, a defendant who has exposed officials, tests
+that distinction below.
 
 The cases show what follows when those conditions are present, absent or
 disputed.
@@ -66,9 +70,10 @@ rests on the record here too.
 
 The shield blocks confinement under a conviction while the judgment itself
 stands; it acquits nobody. Other protective measures keep their own rules:
-arrest, search and hazard restrictions each need their own individual grounds,
-current authority, evidence, review and remedy, and the shield grants none of
-them. These cases concern confinement alone.
+arrest, search, protective exclusion orders and hazard restrictions each need
+their own individual grounds, current authority, evidence, review and remedy,
+remain reachable on those independent grounds while a shield holds, and grant
+no shortcut to punitive confinement. These cases concern confinement alone.
 
 Confinement also needs the custody case's own merits: adjudicated defences and
 exculpatory evidence, criminal proof, disclosed lawful evidence, counsel and a

@@ -3214,6 +3214,13 @@
       "key": "ParticipateInTheAffectedLifeCourseDecision",
       "class": "beneficial",
       "because": "access"
+    },
+    {
+      "family": "ARTICLES",
+      "head": "permits",
+      "key": "IssueOrRefusePreCloseCustodyRenewal",
+      "class": "oversight",
+      "because": "nonresponse"
     }
   ]
 }

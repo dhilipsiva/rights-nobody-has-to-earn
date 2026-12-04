@@ -1,0 +1,49 @@
+# SPDX-License-Identifier: MIT OR Apache-2.0
+# Workstream 2 (2026-12-04): Whistleblower shield nonresponse escalation and
+# independent non-punitive protective exclusion bridge.
+#
+# Lior holds an active pre-charge disclosure shield in Case_Lior.
+# 1. A designated ShieldConnectionReviewer owes a timely unrelatedness decision.
+# 2. Neither the silent reviewer nor the prosecuting Court can certify silence.
+# 3. Independent certified nonresponse escalates review to FSBOD_25.
+# 4. Separate court-reviewed non-punitive protective exclusion remains reachable
+#    on its own individual grounds while punitive custody stays blocked.
+:expect-pins 10
+
+? defend(Lior, Case_Lior).
+# => TRUE
+? prisoner(Lior, Case_Lior).
+# => FALSE
+
+# Designating an unconflicted ShieldConnectionReviewer creates a duty to decide.
+authorized(SilentShieldReviewer, ShieldConnectionReviewer, Case_Lior).
+? obliged(SilentShieldReviewer, DecideWhetherProsecutionIsUnrelatedToDisclosure, Case_Lior).
+# => TRUE
+? obliged(FSBOD_25, ReviewShieldConnectionInPlaceOfSilentReviewer, Case_Lior).
+# => FALSE
+
+# Prosecuting Court cannot certify the reviewer's silence.
+authorized(Court, ShieldNonresponseSourceAuthority, Case_Lior).
+authorized(ShieldSilenceReview, IndependentShieldNonresponseReviewAuthority, Case_Lior).
+observe(Court, Case_Lior, SilentShieldReviewer, ShieldConnectionNonresponseScope).
+observe(ShieldSilenceReview, Case_Lior, SilentShieldReviewer, ShieldConnectionNonresponseScope).
+? obliged(FSBOD_25, ReviewShieldConnectionInPlaceOfSilentReviewer, Case_Lior).
+# => FALSE
+
+# Distinct independent source and reviewer certifying silence escalates to FSBOD_25.
+authorized(ShieldSilenceSource, ShieldNonresponseSourceAuthority, Case_Lior).
+observe(ShieldSilenceSource, Case_Lior, SilentShieldReviewer, ShieldConnectionNonresponseScope).
+? obliged(FSBOD_25, ReviewShieldConnectionInPlaceOfSilentReviewer, Case_Lior).
+# => TRUE
+
+# Meanwhile, a separate non-punitive protective exclusion order (supplied via
+# the fixture) restrains Lior on its own court-reviewed grounds while punitive
+# conviction confinement stays blocked by the shield and standing/floor hold.
+? complete(PSCoreexclusionRecord, PSIndividualProtectiveExclusionOrder, Lior).
+# => TRUE
+? restrain(Lior, PSCoreexclusionRecord, FreeMovement).
+# => TRUE
+? prisoner(Lior, Case_Lior).
+# => FALSE
+? owe(State, Eats, Lior).
+# => TRUE

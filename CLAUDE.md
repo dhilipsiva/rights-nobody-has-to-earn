@@ -10,6 +10,7 @@ where the two diverge. `python3 tools/rulings_index.py --check` confirms the ind
 - Current design throughout — author decision, 2026-09-18
 - Resolve design failures before defending them — author decision, 2026-09-18
 - Verification and authoring — author decision, 2026-09-12
+- Society design upgrade — 2026-12-04 → `book-1/appendix/decisions/society-design-9.5-decision.md`
 - Issue 1 — the body that holds a person owes delivery there, 2026-10-02
 - Item 87 — what would change each choice, and who bears it, 2026-09-29
 - Item 86 — the design in ten minutes, 2026-09-29
@@ -232,6 +233,38 @@ reinstate the retired tooling or workflow.
 
 Grouped by kind. Dates in each heading are the ratification dates; a ruling
 that was later implemented or narrowed carries that supersession inline.
+
+### Society design upgrade — 2026-12-04
+
+Ratified on 2026-12-04 across six workstreams covering Track A (Book 1 formal
+rules and prose) and Track B (Book 2 quantitative and liveness assurance).
+Controlling record: `book-1/appendix/decisions/society-design-9.5-decision.md`.
+Preserves the zero-numeric-literal, no-clock, no-scoring, and
+resolve-before-defending invariants. Ratified choices:
+
+- **Option 2A (preserves Item 39):** pre-close alternate-court renewal
+  escalation when the primary renewing authority is certified silent before a
+  custody period closes; expired authority stays strictly expired. Plus a
+  narrow clarification that multiple separately adjudicated severe harms in
+  active cases may stand as court-proved evidence on a secure-placement
+  necessity record, with zero predictive risk scores.
+- **Option 4A (preserves Ruling D8 and the book's thesis):** retain the full
+  unconditional nine-item floor for everyone present from day one, backed by a
+  ring-fenced Floor Continuity Trust separated from above-floor capital
+  borrowing, a Certified Macroeconomic-Shock Provisioning Order (full floor
+  undiminished as legal debt, survival-critical first-claim priority, mandatory
+  carry-forward remediation), provider-level continuity and automatic public
+  receivership (zero worker conscription), and Book 2 open-economy modeling.
+- **Option 5B (updates Chapter 22's closed core):** reconcile the amendment
+  corridor and emergency non-derogability map, and formalize the Three-Tier
+  Intergenerational Amendment Ladder (Tier 1 forever unamendable core including
+  standing, the floor, habeas, free elections, Assembly/Court capacity,
+  categorical force/torture/non-refoulement/collective-expulsion refusals,
+  commons axes, and sentient animals' direct standing and severe-suffering
+  ban; Tier 2 two consecutive Assemblies separated by a general election, 2/3
+  in each, national referendum, and independent impact review for the closed
+  dispensable-purpose animal list and narrowly bounded emergency-power
+  adjustments outside Tier 1; Tier 3 standard amendment).
 
 ### Issue 1 — the body that holds a person owes delivery there, 2026-10-02
 

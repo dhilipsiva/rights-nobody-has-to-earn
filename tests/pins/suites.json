@@ -207630,6 +207630,18 @@
       "base": "live",
       "edits": [],
       "fixtures": [
+        "tests/pins/custody/severity-cumulative-adjudicated-harm/fixture.nibli"
+      ],
+      "id": "custody/severity-cumulative-adjudicated-harm",
+      "pins": [
+        "tests/pins/custody/severity-cumulative-adjudicated-harm/expect.pins.nibli"
+      ],
+      "scan": true
+    },
+    {
+      "base": "live",
+      "edits": [],
+      "fixtures": [
         "tests/pins/custody/placement-nonsevere-in-highsec/fixture.nibli"
       ],
       "id": "custody/placement-nonsevere-in-highsec",
@@ -207798,6 +207810,18 @@
       "id": "stress/never-recorded-person",
       "pins": [
         "tests/pins/stress/never-recorded-person/expect.pins.nibli"
+      ],
+      "scan": true
+    },
+    {
+      "base": "live",
+      "edits": [],
+      "fixtures": [
+        "tests/pins/stress/shield-escalation-and-protective-bridge/fixture.nibli"
+      ],
+      "id": "stress/shield-escalation-and-protective-bridge",
+      "pins": [
+        "tests/pins/stress/shield-escalation-and-protective-bridge/expect.pins.nibli"
       ],
       "scan": true
     },
