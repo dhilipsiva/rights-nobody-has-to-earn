@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $fallback_configuration, ECExternalSelectionFallbackConfigurationScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECExternalSelectionJurisdictionScope).
 ? complete(ECOmitF0Record, ECGuardianAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $fallback_configuration, ECFallbackConfigurationScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
 ? complete(ECOmitF1Record, ECGuardianAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECExternalQualificationJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF2Record, ECGuardianAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECExternalSeatJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $office, ECAppointedInstitutionScope).
 ? complete(ECOmitF3Record, ECGuardianAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECExternalSelectionJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $office, ECExternalQualificationOfficeScope).
 ? complete(ECOmitF4Record, ECGuardianAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $office, ECExternalSeatInstitutionScope).
 ? complete(ECOmitF5Record, ECGuardianAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $office, ECExternalSelectionInstitutionScope).
 ? complete(ECOmitF6Record, ECGuardianAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $office, ECAppointedInstitutionScope).
+# Withhold one required observation: observe($source, $record, $office, ECExternalSelectionOfficeScope).
 ? complete(ECOmitF7Record, ECGuardianAlternateAppointment, ECOmitSharedV111).
 # => FALSE

@@ -12,7 +12,6 @@ observe(EqualityDistrictEvidence, EqualityDistrictRecord, EqualityDistrictVersio
 observe(EqualityDistrictReview, EqualityDistrictRecord, EqualityDistrictVersion, IntegritySourceVersionScope).
 observe(EqualityDistrictSource, EqualityDistrictRecord, EqualityDistrictJurisdiction, IntegrityJurisdictionScope).
 observe(EqualityDistrictEvidence, EqualityDistrictRecord, EqualityDistrictJurisdiction, IntegrityJurisdictionScope).
-observe(EqualityDistrictReview, EqualityDistrictRecord, EqualityDistrictJurisdiction, IntegrityJurisdictionScope).
 observe(EqualityDistrictSource, EqualityDistrictRecord, EqualityDistrictLegalScope, IntegrityLegalScope).
 observe(EqualityDistrictEvidence, EqualityDistrictRecord, EqualityDistrictLegalScope, IntegrityLegalScope).
 observe(EqualityDistrictReview, EqualityDistrictRecord, EqualityDistrictLegalScope, IntegrityLegalScope).
@@ -26,10 +25,8 @@ observe(EqualityDistrictSource, EqualityDistrictRecord, IndependentlyReviewedEvi
 observe(EqualityDistrictEvidence, EqualityDistrictRecord, IndependentlyReviewedEvidence, IntegrityEvidenceDispositionScope).
 observe(EqualityDistrictReview, EqualityDistrictRecord, IndependentlyReviewedEvidence, IntegrityEvidenceDispositionScope).
 observe(EqualityDistrictSource, EqualityDistrictRecord, EqualityDistrictReader, IntegrityReaderScope).
-observe(EqualityDistrictEvidence, EqualityDistrictRecord, EqualityDistrictReader, IntegrityReaderScope).
 observe(EqualityDistrictReview, EqualityDistrictRecord, EqualityDistrictReader, IntegrityReaderScope).
 observe(EqualityDistrictSource, EqualityDistrictRecord, EqualityDistrictAlternate, IntegrityIndependentAlternateScope).
-observe(EqualityDistrictEvidence, EqualityDistrictRecord, EqualityDistrictAlternate, IntegrityIndependentAlternateScope).
 observe(EqualityDistrictReview, EqualityDistrictRecord, EqualityDistrictAlternate, IntegrityIndependentAlternateScope).
 observe(EqualityDistrictSource, EqualityDistrictRecord, EqualityDistrictChallenge, IntegrityChallengeScope).
 observe(EqualityDistrictEvidence, EqualityDistrictRecord, EqualityDistrictChallenge, IntegrityChallengeScope).

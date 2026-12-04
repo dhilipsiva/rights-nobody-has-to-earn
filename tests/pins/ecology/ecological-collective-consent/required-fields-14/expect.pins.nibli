@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, ECMeaningfulIndigenousSubsistenceReligiousAndConscienceAccommodationWithoutSevereAvoidableSufferingWaiver, ECCollectiveAccommodationBoundaryScope).
+# Withhold one required observation: observe($source, $record, ECNeitherConsentNorConsultationAuthorizesCeilingBreachAnimalCoreViolationOrUnrelatedCoercion, ECCollectiveNoCoreWaiverScope).
 ? complete(ECOmitF0Record, ECActualCollectiveConsentForEcologicalEffect, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNecessaryProcessNotSufficientActivityPermissionEnactmentOrPerformedOperation, ECCollectiveNoExecutionInferenceScope).
+# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF1Record, ECActualCollectiveConsentForEcologicalEffect, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNeitherConsentNorConsultationAuthorizesCeilingBreachAnimalCoreViolationOrUnrelatedCoercion, ECCollectiveNoCoreWaiverScope).
+# Withhold one required observation: observe($source, $record, ECOwnershipCustomaryOrIndigenousTitleNotLostByEcologicalLimitOrAnimalProtection, ECCollectiveNoDispossessionScope).
 ? complete(ECOmitF2Record, ECActualCollectiveConsentForEcologicalEffect, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF3Record, ECActualCollectiveConsentForEcologicalEffect, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECOwnershipCustomaryOrIndigenousTitleNotLostByEcologicalLimitOrAnimalProtection, ECCollectiveNoDispossessionScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF4Record, ECActualCollectiveConsentForEcologicalEffect, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF5Record, ECActualCollectiveConsentForEcologicalEffect, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF6Record, ECActualCollectiveConsentForEcologicalEffect, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
 ? complete(ECOmitF7Record, ECActualCollectiveConsentForEcologicalEffect, ECOmitSharedV45).
 # => FALSE

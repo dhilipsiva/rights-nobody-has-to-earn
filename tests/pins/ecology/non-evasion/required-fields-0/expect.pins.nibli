@@ -21,6 +21,6 @@
 # Withhold one required observation: observe($review, $record, $correction, ECCorrectionRouteScope).
 ? complete(ECOmitF6Record, ECEcologicalNonEvasionProtection, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $destination, ECDestinationJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $end, ECEndScope).
 ? complete(ECOmitF7Record, ECEcologicalNonEvasionProtection, ECOmitSharedV27).
 # => FALSE

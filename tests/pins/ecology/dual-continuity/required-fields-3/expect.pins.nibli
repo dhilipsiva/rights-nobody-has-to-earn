@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $start, ECStartScope).
+# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
 ? complete(ECOmitF0Record, ECDualFloorAndCeilingContinuity, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
+# Withhold one required observation: observe($review, $record, $territory, ECTerritoryScope).
 ? complete(ECOmitF1Record, ECDualFloorAndCeilingContinuity, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $territory, ECTerritoryScope).
+# Withhold one required observation: observe($review, $record, $transition, ECSourceBoundTransitionScope).
 ? complete(ECOmitF2Record, ECDualFloorAndCeilingContinuity, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $transition, ECSourceBoundTransitionScope).
+# Withhold one required observation: observe($review, $record, $version, ECConstitutionVersionScope).
 ? complete(ECOmitF3Record, ECDualFloorAndCeilingContinuity, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $version, ECConstitutionVersionScope).
+# Withhold one required observation: observe($review, $record, $window, ECWindowScope).
 ? complete(ECOmitF4Record, ECDualFloorAndCeilingContinuity, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $window, ECWindowScope).
+# Withhold one required observation: observe($review, $record, Class6LeastHarmDualContinuity, ECDirectEffectClassScope).
 ? complete(ECOmitF5Record, ECDualFloorAndCeilingContinuity, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($review, $record, Class6LeastHarmDualContinuity, ECDirectEffectClassScope).
+# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 ? complete(ECOmitF6Record, ECDualFloorAndCeilingContinuity, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($review, $record, ECActualFeasibleAlternativesAndProcurementEffortExamined, ECDualAlternativesScope).
 ? complete(ECOmitF7Record, ECDualFloorAndCeilingContinuity, ECOmitSharedV27).
 # => FALSE

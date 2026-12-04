@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
+# Withhold one required observation: observe($review, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
 ? complete(ECOmitF0Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
+# Withhold one required observation: observe($source, $record, $activity, ECAnimalActivityScope).
 ? complete(ECOmitF1Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $activity, ECAnimalActivityScope).
+# Withhold one required observation: observe($source, $record, $alternate, ECAlternateReaderScope).
 ? complete(ECOmitF2Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $alternate, ECAlternateReaderScope).
+# Withhold one required observation: observe($source, $record, $animal_coverage_end, ECDependencyAnimalCoverageEndScope).
 ? complete(ECOmitF3Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_coverage_end, ECDependencyAnimalCoverageEndScope).
+# Withhold one required observation: observe($source, $record, $animal_coverage_evaluation, ECDependencyAnimalCoverageEvaluationScope).
 ? complete(ECOmitF4Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_coverage_evaluation, ECDependencyAnimalCoverageEvaluationScope).
+# Withhold one required observation: observe($source, $record, $animal_coverage_evidence_record, ECDependencyAnimalCoverageEvidenceRecordScope).
 ? complete(ECOmitF5Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_coverage_evidence_record, ECDependencyAnimalCoverageEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $animal_coverage_evidence_version, ECDependencyAnimalCoverageEvidenceVersionScope).
 ? complete(ECOmitF6Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_coverage_evidence_version, ECDependencyAnimalCoverageEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $animal_coverage_method, ECDependencyAnimalCoverageMethodVersionScope).
 ? complete(ECOmitF7Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE

@@ -10,8 +10,6 @@ authorized(JDefectReader, JChallengeReaderAuthority, JDefectRecord).
 authorized(JDefectReview, JIndependentReviewAuthority, JDefectRecord).
 authorized(JDefectSource, JSourceAuthority, JDefectRecord).
 authorized(JEnforceCaseReliefSource, JSourceAuthority, JEnforceCaseReliefRecord).
-observe(JDefectEvidence, JDefectRecord, JDefectAlternate, JAlternateReaderScope).
-observe(JDefectEvidence, JDefectRecord, JDefectAuditor, JAuditReaderScope).
 observe(JDefectEvidence, JDefectRecord, JDefectBasis, JEvidenceRecordScope).
 observe(JDefectEvidence, JDefectRecord, JEnforceCase, JCaseScope).
 observe(JDefectEvidence, JDefectRecord, JDefectChallenge, JChallengeScope).
@@ -23,7 +21,6 @@ observe(JDefectEvidence, JDefectRecord, JEnforceEpoch, JEpochScope).
 observe(JDefectEvidence, JDefectRecord, JEnforceJurisdiction, JJurisdictionScope).
 observe(JDefectEvidence, JDefectRecord, JDefectOperator, JOperatorScope).
 observe(JDefectEvidence, JDefectRecord, JEnforceOtherParty, JOtherPartyScope).
-observe(JDefectEvidence, JDefectRecord, JDefectReader, JChallengeReaderScope).
 observe(JDefectEvidence, JDefectRecord, JDefectRemedy, JRemedyScope).
 observe(JDefectEvidence, JDefectRecord, JEnforceScope, JLegalScopeScope).
 observe(JDefectEvidence, JDefectRecord, JEnforceSubject, JSubjectScope).
@@ -49,7 +46,6 @@ observe(JDefectReview, JDefectRecord, UnfairProcess, JDefectKindScope).
 observe(JDefectReview, JDefectRecord, CivilJustice, JDomainScope).
 observe(JDefectReview, JDefectRecord, JEnforceEnd, JSourceBoundEndScope).
 observe(JDefectReview, JDefectRecord, JEnforceEpoch, JEpochScope).
-observe(JDefectReview, JDefectRecord, JEnforceJurisdiction, JJurisdictionScope).
 observe(JDefectReview, JDefectRecord, JDefectOperator, JOperatorScope).
 observe(JDefectReview, JDefectRecord, JEnforceOtherParty, JOtherPartyScope).
 observe(JDefectReview, JDefectRecord, JDefectReader, JChallengeReaderScope).
@@ -123,8 +119,6 @@ authorized(JFreshReader, JChallengeReaderAuthority, JFreshRecord).
 authorized(JFreshReview, JIndependentReviewAuthority, JFreshRecord).
 authorized(JFreshSource, JSourceAuthority, JFreshRecord).
 observe(JFreshEvidence, JFreshRecord, JFreshAdjudicator, JAdjudicatorScope).
-observe(JFreshEvidence, JFreshRecord, JFreshAlternate, JAlternateReaderScope).
-observe(JFreshEvidence, JFreshRecord, JFreshAuditor, JAuditReaderScope).
 observe(JFreshEvidence, JFreshRecord, JFreshBasis, JEvidenceRecordScope).
 observe(JFreshEvidence, JFreshRecord, JFreshCase, JCaseScope).
 observe(JFreshEvidence, JFreshRecord, JFreshChallenge, JChallengeScope).
@@ -137,7 +131,6 @@ observe(JFreshEvidence, JFreshRecord, JFreshJurisdiction, JJurisdictionScope).
 observe(JFreshEvidence, JFreshRecord, JFreshObligor, JObligorScope).
 observe(JFreshEvidence, JFreshRecord, JFreshOperator, JOperatorScope).
 observe(JFreshEvidence, JFreshRecord, JFreshOtherParty, JOtherPartyScope).
-observe(JFreshEvidence, JFreshRecord, JFreshReader, JChallengeReaderScope).
 observe(JFreshEvidence, JFreshRecord, Restitution, JReliefKindScope).
 observe(JFreshEvidence, JFreshRecord, JFreshRemedy, JRemedyScope).
 observe(JFreshEvidence, JFreshRecord, JFreshScope, JLegalScopeScope).
@@ -166,7 +159,6 @@ observe(JFreshReview, JFreshRecord, CivilJustice, JDomainScope).
 observe(JFreshReview, JFreshRecord, JFreshEnd, JSourceBoundEndScope).
 observe(JFreshReview, JFreshRecord, JFreshEpoch, JEpochScope).
 observe(JFreshReview, JFreshRecord, JFreshOperator, JExecutorScope).
-observe(JFreshReview, JFreshRecord, JFreshJurisdiction, JJurisdictionScope).
 observe(JFreshReview, JFreshRecord, JFreshObligor, JObligorScope).
 observe(JFreshReview, JFreshRecord, JFreshOperator, JOperatorScope).
 observe(JFreshReview, JFreshRecord, JFreshOtherParty, JOtherPartyScope).
@@ -251,8 +243,6 @@ observe(JFreshRecordDepcasereliefCourtTemporal, JFreshRecordDepcasereliefCourtTe
 observe(JFreshRecordDepcasereliefCourtTemporalReview, JFreshRecordDepcasereliefCourtTemporalRecord, JFreshJurisdiction, JurisdictionScope).
 observe(JFreshRecordDepcasereliefCourtTemporalReview, JFreshRecordDepcasereliefCourtTemporalRecord, FSPOW_022ExactCaseJurisdictionKind, JurisdictionKindScope).
 observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshAdjudicator, JAdjudicatorScope).
-observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshRecordDepcasereliefAlternate, JAlternateReaderScope).
-observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshRecordDepcasereliefAuditor, JAuditReaderScope).
 observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshRecordDepcasereliefBasis, JEvidenceRecordScope).
 observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshCase, JCaseScope).
 observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshRecordDepcasereliefChallenge, JChallengeScope).
@@ -266,7 +256,6 @@ observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshJurisdi
 observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshObligor, JObligorScope).
 observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshRecordDepcasereliefOperator, JOperatorScope).
 observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshOtherParty, JOtherPartyScope).
-observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshRecordDepcasereliefReader, JChallengeReaderScope).
 observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, Restitution, JReliefKindScope).
 observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshRecordDepcasereliefRemedy, JRemedyScope).
 observe(JFreshRecordDepcasereliefEvidence, JFreshCaseReliefRecord, JFreshScope, JLegalScopeScope).
@@ -295,7 +284,6 @@ observe(JFreshRecordDepcasereliefReview, JFreshCaseReliefRecord, CivilJustice, J
 observe(JFreshRecordDepcasereliefReview, JFreshCaseReliefRecord, JFreshEnd, JSourceBoundEndScope).
 observe(JFreshRecordDepcasereliefReview, JFreshCaseReliefRecord, JFreshEpoch, JEpochScope).
 observe(JFreshRecordDepcasereliefReview, JFreshCaseReliefRecord, JFreshOperator, JExecutorScope).
-observe(JFreshRecordDepcasereliefReview, JFreshCaseReliefRecord, JFreshJurisdiction, JJurisdictionScope).
 observe(JFreshRecordDepcasereliefReview, JFreshCaseReliefRecord, JFreshObligor, JObligorScope).
 observe(JFreshRecordDepcasereliefReview, JFreshCaseReliefRecord, JFreshRecordDepcasereliefOperator, JOperatorScope).
 observe(JFreshRecordDepcasereliefReview, JFreshCaseReliefRecord, JFreshOtherParty, JOtherPartyScope).
@@ -616,8 +604,6 @@ authorized(JFreshCaseReliefRecordDephearingReader, JChallengeReaderAuthority, JF
 authorized(JFreshCaseReliefRecordDephearingReview, JIndependentReviewAuthority, JFreshRecordDepcasereliefHearingRecord).
 authorized(JFreshRecordDepcasereliefHearingSource, JSourceAuthority, JFreshRecordDepcasereliefHearingRecord).
 observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshAdjudicator, JAdjudicatorScope).
-observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshCaseReliefRecordDephearingAlternate, JAlternateReaderScope).
-observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshCaseReliefRecordDephearingAuditor, JAuditReaderScope).
 observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshCaseReliefRecordDephearingBasis, JEvidenceRecordScope).
 observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshCase, JCaseScope).
 observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshCaseReliefRecordDephearingChallenge, JChallengeScope).
@@ -628,7 +614,6 @@ observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHeari
 observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshJurisdiction, JJurisdictionScope).
 observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshCaseReliefRecordDephearingOperator, JOperatorScope).
 observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshOtherParty, JOtherPartyScope).
-observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshCaseReliefRecordDephearingReader, JChallengeReaderScope).
 observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshCaseReliefRecordDephearingRemedy, JRemedyScope).
 observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshScope, JLegalScopeScope).
 observe(JFreshCaseReliefRecordDephearingEvidence, JFreshRecordDepcasereliefHearingRecord, JFreshSubject, JSubjectScope).
@@ -657,7 +642,6 @@ observe(JFreshCaseReliefRecordDephearingReview, JFreshRecordDepcasereliefHearing
 observe(JFreshCaseReliefRecordDephearingReview, JFreshRecordDepcasereliefHearingRecord, CivilJustice, JDomainScope).
 observe(JFreshCaseReliefRecordDephearingReview, JFreshRecordDepcasereliefHearingRecord, JFreshEnd, JSourceBoundEndScope).
 observe(JFreshCaseReliefRecordDephearingReview, JFreshRecordDepcasereliefHearingRecord, JFreshEpoch, JEpochScope).
-observe(JFreshCaseReliefRecordDephearingReview, JFreshRecordDepcasereliefHearingRecord, JFreshJurisdiction, JJurisdictionScope).
 observe(JFreshCaseReliefRecordDephearingReview, JFreshRecordDepcasereliefHearingRecord, JFreshCaseReliefRecordDephearingOperator, JOperatorScope).
 observe(JFreshCaseReliefRecordDephearingReview, JFreshRecordDepcasereliefHearingRecord, JFreshOtherParty, JOtherPartyScope).
 observe(JFreshCaseReliefRecordDephearingReview, JFreshRecordDepcasereliefHearingRecord, JFreshCaseReliefRecordDephearingReader, JChallengeReaderScope).

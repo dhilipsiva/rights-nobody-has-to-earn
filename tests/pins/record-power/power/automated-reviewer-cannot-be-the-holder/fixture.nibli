@@ -24,7 +24,6 @@ observe(RecordAuthorizationEvidence, RecordSequenceAuthorization, RecordSequence
 observe(RecordAuthorizationReview, RecordSequenceAuthorization, RecordSequencePeriod, RecordEvidencePeriodScope).
 observe(RecordSequenceAuthorizationSource, RecordSequenceAuthorization, RecordSequenceJurisdiction, RecordJurisdictionScope).
 observe(RecordAuthorizationEvidence, RecordSequenceAuthorization, RecordSequenceJurisdiction, RecordJurisdictionScope).
-observe(RecordAuthorizationReview, RecordSequenceAuthorization, RecordSequenceJurisdiction, RecordJurisdictionScope).
 observe(RecordSequenceAuthorizationSource, RecordSequenceAuthorization, RecordSequenceScope, RecordLegalScope).
 observe(RecordAuthorizationEvidence, RecordSequenceAuthorization, RecordSequenceScope, RecordLegalScope).
 observe(RecordAuthorizationReview, RecordSequenceAuthorization, RecordSequenceScope, RecordLegalScope).
@@ -35,10 +34,8 @@ observe(RecordSequenceAuthorizationSource, RecordSequenceAuthorization, CurrentR
 observe(RecordAuthorizationEvidence, RecordSequenceAuthorization, CurrentReconciledRecordEntry, RecordCurrentDispositionScope).
 observe(RecordAuthorizationReview, RecordSequenceAuthorization, CurrentReconciledRecordEntry, RecordCurrentDispositionScope).
 observe(RecordSequenceAuthorizationSource, RecordSequenceAuthorization, RecordAuthorizationReader, RecordChallengeReaderScope).
-observe(RecordAuthorizationEvidence, RecordSequenceAuthorization, RecordAuthorizationReader, RecordChallengeReaderScope).
 observe(RecordAuthorizationReview, RecordSequenceAuthorization, RecordAuthorizationReader, RecordChallengeReaderScope).
 observe(RecordSequenceAuthorizationSource, RecordSequenceAuthorization, RecordAuthorizationAlternate, RecordIndependentAlternateScope).
-observe(RecordAuthorizationEvidence, RecordSequenceAuthorization, RecordAuthorizationAlternate, RecordIndependentAlternateScope).
 observe(RecordAuthorizationReview, RecordSequenceAuthorization, RecordAuthorizationAlternate, RecordIndependentAlternateScope).
 observe(RecordSequenceAuthorizationSource, RecordSequenceAuthorization, RecordAuthorizationChallenge, RecordChallengeScope).
 observe(RecordAuthorizationEvidence, RecordSequenceAuthorization, RecordAuthorizationChallenge, RecordChallengeScope).
@@ -107,7 +104,6 @@ observe(RecordSupportEvidence, RecordSupportRecord, RecordSequencePeriod, Record
 observe(RecordSupportReview, RecordSupportRecord, RecordSequencePeriod, RecordEvidencePeriodScope).
 observe(RecordSupportSource, RecordSupportRecord, RecordSequenceJurisdiction, RecordJurisdictionScope).
 observe(RecordSupportEvidence, RecordSupportRecord, RecordSequenceJurisdiction, RecordJurisdictionScope).
-observe(RecordSupportReview, RecordSupportRecord, RecordSequenceJurisdiction, RecordJurisdictionScope).
 observe(RecordSupportSource, RecordSupportRecord, RecordSequenceScope, RecordLegalScope).
 observe(RecordSupportEvidence, RecordSupportRecord, RecordSequenceScope, RecordLegalScope).
 observe(RecordSupportReview, RecordSupportRecord, RecordSequenceScope, RecordLegalScope).
@@ -118,10 +114,8 @@ observe(RecordSupportSource, RecordSupportRecord, CurrentReconciledRecordEntry, 
 observe(RecordSupportEvidence, RecordSupportRecord, CurrentReconciledRecordEntry, RecordCurrentDispositionScope).
 observe(RecordSupportReview, RecordSupportRecord, CurrentReconciledRecordEntry, RecordCurrentDispositionScope).
 observe(RecordSupportSource, RecordSupportRecord, RecordSupportReader, RecordChallengeReaderScope).
-observe(RecordSupportEvidence, RecordSupportRecord, RecordSupportReader, RecordChallengeReaderScope).
 observe(RecordSupportReview, RecordSupportRecord, RecordSupportReader, RecordChallengeReaderScope).
 observe(RecordSupportSource, RecordSupportRecord, RecordSupportAlternate, RecordIndependentAlternateScope).
-observe(RecordSupportEvidence, RecordSupportRecord, RecordSupportAlternate, RecordIndependentAlternateScope).
 observe(RecordSupportReview, RecordSupportRecord, RecordSupportAlternate, RecordIndependentAlternateScope).
 observe(RecordSupportSource, RecordSupportRecord, RecordSupportChallenge, RecordChallengeScope).
 observe(RecordSupportEvidence, RecordSupportRecord, RecordSupportChallenge, RecordChallengeScope).

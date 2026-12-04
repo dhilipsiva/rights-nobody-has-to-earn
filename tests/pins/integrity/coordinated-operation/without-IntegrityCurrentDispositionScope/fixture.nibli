@@ -438,7 +438,6 @@ observe(IntegrityCaseEvidence, IntegrityCaseRecord, IntegrityCaseVersion, Integr
 observe(IntegrityCaseReview, IntegrityCaseRecord, IntegrityCaseVersion, IntegritySourceVersionScope).
 observe(IntegrityCaseSource, IntegrityCaseRecord, IntegrityCaseJurisdiction, IntegrityJurisdictionScope).
 observe(IntegrityCaseEvidence, IntegrityCaseRecord, IntegrityCaseJurisdiction, IntegrityJurisdictionScope).
-observe(IntegrityCaseReview, IntegrityCaseRecord, IntegrityCaseJurisdiction, IntegrityJurisdictionScope).
 observe(IntegrityCaseSource, IntegrityCaseRecord, IntegrityCaseLegalScope, IntegrityLegalScope).
 observe(IntegrityCaseEvidence, IntegrityCaseRecord, IntegrityCaseLegalScope, IntegrityLegalScope).
 observe(IntegrityCaseReview, IntegrityCaseRecord, IntegrityCaseLegalScope, IntegrityLegalScope).
@@ -449,10 +448,8 @@ observe(IntegrityCaseSource, IntegrityCaseRecord, IndependentlyReviewedEvidence,
 observe(IntegrityCaseEvidence, IntegrityCaseRecord, IndependentlyReviewedEvidence, IntegrityEvidenceDispositionScope).
 observe(IntegrityCaseReview, IntegrityCaseRecord, IndependentlyReviewedEvidence, IntegrityEvidenceDispositionScope).
 observe(IntegrityCaseSource, IntegrityCaseRecord, IntegrityCaseReader, IntegrityReaderScope).
-observe(IntegrityCaseEvidence, IntegrityCaseRecord, IntegrityCaseReader, IntegrityReaderScope).
 observe(IntegrityCaseReview, IntegrityCaseRecord, IntegrityCaseReader, IntegrityReaderScope).
 observe(IntegrityCaseSource, IntegrityCaseRecord, IntegrityCaseAlternate, IntegrityIndependentAlternateScope).
-observe(IntegrityCaseEvidence, IntegrityCaseRecord, IntegrityCaseAlternate, IntegrityIndependentAlternateScope).
 observe(IntegrityCaseReview, IntegrityCaseRecord, IntegrityCaseAlternate, IntegrityIndependentAlternateScope).
 observe(IntegrityCaseSource, IntegrityCaseRecord, IntegrityCaseChallenge, IntegrityChallengeScope).
 observe(IntegrityCaseEvidence, IntegrityCaseRecord, IntegrityCaseChallenge, IntegrityChallengeScope).

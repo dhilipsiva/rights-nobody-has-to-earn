@@ -6,21 +6,21 @@
 # Withhold one required observation: observe($review, $record, $evidence_version, ECEvidenceVersionScope).
 ? complete(ECOmitF1Record, ECIndependentEcologicalAnimalEndFinding, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF2Record, ECIndependentEcologicalAnimalEndFinding, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF3Record, ECIndependentEcologicalAnimalEndFinding, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF4Record, ECIndependentEcologicalAnimalEndFinding, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF5Record, ECIndependentEcologicalAnimalEndFinding, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
 ? complete(ECOmitF6Record, ECIndependentEcologicalAnimalEndFinding, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
+# Withhold one required observation: observe($review, $record, $reason, ECPublicReasonsScope).
 ? complete(ECOmitF7Record, ECIndependentEcologicalAnimalEndFinding, ECOmitSharedV24).
 # => FALSE

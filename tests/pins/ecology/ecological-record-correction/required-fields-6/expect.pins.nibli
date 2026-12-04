@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECNoLostHumanStandingFloorBallotLibertyCollectiveRightOrAnimalCare, ECRecordFailureRightsWallScope).
+# Withhold one required observation: observe($review, $record, ECOnlyExactAffectedRelianceWithdrawnNoSafetyGuiltExecutionOrRepairedOutcomeInference, ECWithdrawalPolarityScope).
 ? complete(ECOmitF0Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECOnlyExactAffectedRelianceWithdrawnNoSafetyGuiltExecutionOrRepairedOutcomeInference, ECWithdrawalPolarityScope).
+# Withhold one required observation: observe($review, $record, ECOriginalWriterOrControllerAcknowledgementNotRequiredForFindingOrUrgentRemedy, ECNoOriginalActorVetoScope).
 ? complete(ECOmitF1Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECOriginalWriterOrControllerAcknowledgementNotRequiredForFindingOrUrgentRemedy, ECNoOriginalActorVetoScope).
+# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF2Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($review, $record, ECPreserveLawfulHistoryPrivateEvidenceReasonsChallengeAndIndependentRemedy, ECRecordHistoryProtectionScope).
 ? complete(ECOmitF3Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPreserveLawfulHistoryPrivateEvidenceReasonsChallengeAndIndependentRemedy, ECRecordHistoryProtectionScope).
+# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF4Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF5Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($review, $record, ECReasonedExactCorrectionWithIndependentAccessAndPublishedRelianceConsequences, ECCorrectionFindingScope).
 ? complete(ECOmitF6Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECReasonedExactCorrectionWithIndependentAccessAndPublishedRelianceConsequences, ECCorrectionFindingScope).
+# Withhold one required observation: observe($review, $record, ECReplacementHasNoForceUntilItsOwnCompleteFreshSubstantiveContractDerives, ECReplacementNonEnactmentScope).
 ? complete(ECOmitF7Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE

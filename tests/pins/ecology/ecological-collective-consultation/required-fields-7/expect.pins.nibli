@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($review, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
 ? complete(ECOmitF0Record, ECActualPriorCollectiveEcologicalConsultation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
+# Withhold one required observation: observe($review, $record, OtherMaterialNonexistentialEffect, ECIndependentlyClassifiedConsultationEffectScope).
 ? complete(ECOmitF1Record, ECActualPriorCollectiveEcologicalConsultation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
+# Withhold one required observation: observe($source, $record, $alternate, ECAlternateReaderScope).
 ? complete(ECOmitF2Record, ECActualPriorCollectiveEcologicalConsultation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, OtherMaterialNonexistentialEffect, ECIndependentlyClassifiedConsultationEffectScope).
+# Withhold one required observation: observe($source, $record, $auditor, ECAuditReaderScope).
 ? complete(ECOmitF3Record, ECActualPriorCollectiveEcologicalConsultation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $alternate, ECAlternateReaderScope).
+# Withhold one required observation: observe($source, $record, $authorization_version, ECExactEcologicalProjectVersionScope).
 ? complete(ECOmitF4Record, ECActualPriorCollectiveEcologicalConsultation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $auditor, ECAuditReaderScope).
+# Withhold one required observation: observe($source, $record, $authorization_version, ECExternalCollectiveProjectVersionScope).
 ? complete(ECOmitF5Record, ECActualPriorCollectiveEcologicalConsultation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $authorization_version, ECExactEcologicalProjectVersionScope).
+# Withhold one required observation: observe($source, $record, $case, ECCaseScope).
 ? complete(ECOmitF6Record, ECActualPriorCollectiveEcologicalConsultation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $authorization_version, ECExternalCollectiveProjectVersionScope).
+# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
 ? complete(ECOmitF7Record, ECActualPriorCollectiveEcologicalConsultation, ECOmitSharedV46).
 # => FALSE

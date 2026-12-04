@@ -399,10 +399,6 @@ observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V114, ECExternalSelectionReviewSc
 observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V115, ECExternalSelectionSelectionCertificateScope).
 observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V118, ECExternalSelectionSourceScope).
 observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V119, ECExternalSelectionTemporalScope).
-observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V12, ECExternalQualificationJurisdictionScope).
-observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V12, ECExternalSeatJurisdictionScope).
-observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V12, ECExternalSelectionJurisdictionScope).
-observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V12, ECJurisdictionScope).
 observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V120, ECExternalSelectionTemporalRecordScope).
 observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V121, ECExternalSelectionTemporalReviewScope).
 observe(ECFusedR0V133, ECFusedR0V131, ECFusedR0V122, ECExternalSeatFallbackConfigurationScope).
@@ -1570,10 +1566,6 @@ observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V114, ECExternalSelectionReviewSc
 observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V115, ECExternalSelectionSelectionCertificateScope).
 observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V118, ECExternalSelectionSourceScope).
 observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V119, ECExternalSelectionTemporalScope).
-observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V12, ECExternalQualificationJurisdictionScope).
-observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V12, ECExternalSeatJurisdictionScope).
-observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V12, ECExternalSelectionJurisdictionScope).
-observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V12, ECJurisdictionScope).
 observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V120, ECExternalSelectionTemporalRecordScope).
 observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V121, ECExternalSelectionTemporalReviewScope).
 observe(ECFusedR1V133, ECFusedR1V131, ECFusedR1V122, ECExternalSeatFallbackConfigurationScope).
@@ -2739,10 +2731,6 @@ observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V114, ECExternalSelectionReviewSc
 observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V115, ECExternalSelectionSelectionCertificateScope).
 observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V118, ECExternalSelectionSourceScope).
 observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V119, ECExternalSelectionTemporalScope).
-observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V12, ECExternalQualificationJurisdictionScope).
-observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V12, ECExternalSeatJurisdictionScope).
-observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V12, ECExternalSelectionJurisdictionScope).
-observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V12, ECJurisdictionScope).
 observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V120, ECExternalSelectionTemporalRecordScope).
 observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V121, ECExternalSelectionTemporalReviewScope).
 observe(ECFusedR2V133, ECFusedR2V131, ECFusedR2V122, ECExternalSeatFallbackConfigurationScope).
@@ -3896,10 +3884,6 @@ observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V114, ECExternalSelectionReviewSc
 observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V115, ECExternalSelectionSelectionCertificateScope).
 observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V118, ECExternalSelectionSourceScope).
 observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V119, ECExternalSelectionTemporalScope).
-observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V12, ECExternalQualificationJurisdictionScope).
-observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V12, ECExternalSeatJurisdictionScope).
-observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V12, ECExternalSelectionJurisdictionScope).
-observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V12, ECJurisdictionScope).
 observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V120, ECExternalSelectionTemporalRecordScope).
 observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V121, ECExternalSelectionTemporalReviewScope).
 observe(ECFusedR3V133, ECFusedR3V131, ECFusedR3V122, ECExternalSeatFallbackConfigurationScope).

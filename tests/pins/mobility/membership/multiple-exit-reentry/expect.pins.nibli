@@ -27,8 +27,6 @@ observe(MPReentryEvidence, MPReentryRecord, IndividualStandingFloorLibertyEquali
 observe(MPReentryEvidence, MPReentryRecord, KnowableLawfulAcceptanceWithContinuityAndNondiscrimination, MPAcceptanceScope).
 observe(MPReentryEvidence, MPReentryRecord, MPMemberHolder, MPHolderScope).
 observe(MPReentryEvidence, MPReentryRecord, MPMemberObject, MPObjectScope).
-observe(MPReentryEvidence, MPReentryRecord, MPReentryAlternate, MPAlternateReaderScope).
-observe(MPReentryEvidence, MPReentryRecord, MPReentryAuditor, MPAuditReaderScope).
 observe(MPReentryEvidence, MPReentryRecord, MPReentryBasis, MPEvidenceRecordScope).
 observe(MPReentryEvidence, MPReentryRecord, MPReentryChallenge, MPChallengeScope).
 observe(MPReentryEvidence, MPReentryRecord, MPReentryCorrection, MPCorrectionScope).
@@ -36,7 +34,6 @@ observe(MPReentryEvidence, MPReentryRecord, MPReentryEnd, MPSourceBoundEndScope)
 observe(MPReentryEvidence, MPReentryRecord, MPReentryEpoch, MPEpochScope).
 observe(MPReentryEvidence, MPReentryRecord, MPReentryJurisdiction, MPJurisdictionScope).
 observe(MPReentryEvidence, MPReentryRecord, MPReentryOperator, MPOperatorScope).
-observe(MPReentryEvidence, MPReentryRecord, MPReentryReader, MPChallengeReaderScope).
 observe(MPReentryEvidence, MPReentryRecord, MPReentryRemedy, MPRemedyScope).
 observe(MPReentryEvidence, MPReentryRecord, MPReentryScope, MPLegalScopeScope).
 observe(MPReentryEvidence, MPReentryRecord, MPReentrySelfRecord, MPSelfIdentificationRecordScope).
@@ -61,7 +58,6 @@ observe(MPReentryReview, MPReentryRecord, MPReentryChallenge, MPChallengeScope).
 observe(MPReentryReview, MPReentryRecord, MPReentryCorrection, MPCorrectionScope).
 observe(MPReentryReview, MPReentryRecord, MPReentryEnd, MPSourceBoundEndScope).
 observe(MPReentryReview, MPReentryRecord, MPReentryEpoch, MPEpochScope).
-observe(MPReentryReview, MPReentryRecord, MPReentryJurisdiction, MPJurisdictionScope).
 observe(MPReentryReview, MPReentryRecord, MPReentryOperator, MPOperatorScope).
 observe(MPReentryReview, MPReentryRecord, MPReentryReader, MPChallengeReaderScope).
 observe(MPReentryReview, MPReentryRecord, MPReentryRemedy, MPRemedyScope).

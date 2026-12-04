@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECNoZeroRiskRuleOrFloorWithholding, ECOrdinaryLifeAndFloorScope).
+# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF0Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF1Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($review, $record, ECProponentDisclosesEvidenceAndMaterialLimits, ECProponentEvidenceScope).
 ? complete(ECOmitF2Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECProponentDisclosesEvidenceAndMaterialLimits, ECProponentEvidenceScope).
+# Withhold one required observation: observe($review, $record, ECProportionatePrecaution, ECKindScope).
 ? complete(ECOmitF3Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECProportionatePrecaution, ECKindScope).
+# Withhold one required observation: observe($review, $record, ECProportionatePrecautionTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF4Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECProportionatePrecautionTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($review, $record, ECProportionateToConsequenceReversibilityExposureAndControl, ECProportionalityScope).
 ? complete(ECOmitF5Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECProportionateToConsequenceReversibilityExposureAndControl, ECProportionalityScope).
+# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF6Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($review, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF7Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE

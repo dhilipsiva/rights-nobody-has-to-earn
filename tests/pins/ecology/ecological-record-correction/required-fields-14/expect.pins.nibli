@@ -1,20 +1,17 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-:expect-pins 6
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+:expect-pins 5
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF0Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($source, $record, ECReasonedExactCorrectionWithIndependentAccessAndPublishedRelianceConsequences, ECCorrectionFindingScope).
 ? complete(ECOmitF1Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECReasonedExactCorrectionWithIndependentAccessAndPublishedRelianceConsequences, ECCorrectionFindingScope).
+# Withhold one required observation: observe($source, $record, ECReplacementHasNoForceUntilItsOwnCompleteFreshSubstantiveContractDerives, ECReplacementNonEnactmentScope).
 ? complete(ECOmitF2Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECReplacementHasNoForceUntilItsOwnCompleteFreshSubstantiveContractDerives, ECReplacementNonEnactmentScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF3Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
-? complete(ECOmitF4Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
-# => FALSE
 # Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
-? complete(ECOmitF5Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
+? complete(ECOmitF4Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE

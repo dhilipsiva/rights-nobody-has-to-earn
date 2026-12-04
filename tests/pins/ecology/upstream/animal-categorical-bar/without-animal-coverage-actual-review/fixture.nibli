@@ -25,7 +25,6 @@ observe(ECActualUpstreamProofV16, ECActualUpstreamProofV14, ECActualUpstreamProo
 observe(ECActualUpstreamProofV18, ECActualUpstreamProofV14, ECActualUpstreamProofV39, ECAffectedPopulationScope).
 observe(ECActualUpstreamProofV16, ECActualUpstreamProofV14, ECActualUpstreamProofV39, ECAffectedPopulationScope).
 observe(ECActualUpstreamProofV18, ECActualUpstreamProofV14, ECActualUpstreamProofV35, ECJurisdictionScope).
-observe(ECActualUpstreamProofV16, ECActualUpstreamProofV14, ECActualUpstreamProofV35, ECJurisdictionScope).
 observe(ECActualUpstreamProofV18, ECActualUpstreamProofV14, ECActualUpstreamProofV46, ECLegalScopeScope).
 observe(ECActualUpstreamProofV16, ECActualUpstreamProofV14, ECActualUpstreamProofV46, ECLegalScopeScope).
 observe(ECActualUpstreamProofV18, ECActualUpstreamProofV14, ECActualUpstreamProofV11, ECResponsibleActorScope).
@@ -125,7 +124,6 @@ observe(ECActualUpstreamProofV44, ECActualUpstreamProofV42, ECActualUpstreamProo
 observe(ECActualUpstreamProofV47, ECActualUpstreamProofV42, ECActualUpstreamProofV39, ECAffectedPopulationScope).
 observe(ECActualUpstreamProofV44, ECActualUpstreamProofV42, ECActualUpstreamProofV39, ECAffectedPopulationScope).
 observe(ECActualUpstreamProofV47, ECActualUpstreamProofV42, ECActualUpstreamProofV35, ECJurisdictionScope).
-observe(ECActualUpstreamProofV44, ECActualUpstreamProofV42, ECActualUpstreamProofV35, ECJurisdictionScope).
 observe(ECActualUpstreamProofV47, ECActualUpstreamProofV42, ECActualUpstreamProofV46, ECLegalScopeScope).
 observe(ECActualUpstreamProofV44, ECActualUpstreamProofV42, ECActualUpstreamProofV46, ECLegalScopeScope).
 observe(ECActualUpstreamProofV47, ECActualUpstreamProofV42, ECActualUpstreamProofV37, ECResponsibleActorScope).

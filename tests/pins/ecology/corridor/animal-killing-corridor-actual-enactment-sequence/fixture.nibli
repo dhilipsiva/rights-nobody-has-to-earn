@@ -572,7 +572,6 @@ observe(ECActualCorridorV24, ECActualCorridorV22, EnactBinder, ECExactAmendmentB
 observe(ECActualCorridorV24, ECActualCorridorV22, EnactCandidate, ECExactAmendmentCandidateVersionScope).
 observe(ECActualCorridorV24, ECActualCorridorV22, EnactConsentProposal, ECExactAmendmentProposalScope).
 observe(ECActualCorridorV24, ECActualCorridorV22, EnactEffects, ECExactAmendmentEffectReviewScope).
-observe(ECActualCorridorV24, ECActualCorridorV22, EnactJurisdiction, ECJurisdictionScope).
 observe(ECActualCorridorV24, ECActualCorridorV22, EnactLegalScope, ECLegalScopeScope).
 observe(ECActualCorridorV24, ECActualCorridorV22, EnactRecord, ECExactAmendmentBindingRecordScope).
 observe(ECActualCorridorV24, ECActualCorridorV22, EnactReview, ECExactAmendmentEffectReviewerScope).

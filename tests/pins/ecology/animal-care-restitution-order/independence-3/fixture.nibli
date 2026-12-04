@@ -40,7 +40,6 @@ observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V48, ECTerritoryScope).
 observe(ECFusedR0V45, ECFusedR0V40, ECFusedR0V37, ECAffectedPopulationScope).
 observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V37, ECAffectedPopulationScope).
 observe(ECFusedR0V45, ECFusedR0V40, ECFusedR0V32, ECJurisdictionScope).
-observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V32, ECJurisdictionScope).
 observe(ECFusedR0V45, ECFusedR0V40, ECFusedR0V44, ECLegalScopeScope).
 observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V44, ECLegalScopeScope).
 observe(ECFusedR0V45, ECFusedR0V40, FSBOD_17, ECResponsibleActorScope).
@@ -138,7 +137,6 @@ observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V17, ECExternalAnimalCourtEpochScop
 observe(ECFusedR0V45, ECFusedR0V40, ECFusedR0V16, ECExternalAnimalCourtEndScope).
 observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V16, ECExternalAnimalCourtEndScope).
 observe(ECFusedR0V45, ECFusedR0V40, ECFusedR0V32, ECExternalAnimalCourtJurisdictionScope).
-observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V32, ECExternalAnimalCourtJurisdictionScope).
 observe(ECFusedR0V45, ECFusedR0V40, ECFusedR0V44, ECExternalAnimalCourtLegalScopeScope).
 observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V44, ECExternalAnimalCourtLegalScopeScope).
 observe(ECFusedR0V45, ECFusedR0V40, ECFusedR0V2, ECExternalAnimalCourtCaseScope).
@@ -255,7 +253,6 @@ observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V48, ECTerritoryScope).
 observe(ECFusedR1V45, ECFusedR1V40, ECFusedR1V37, ECAffectedPopulationScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V37, ECAffectedPopulationScope).
 observe(ECFusedR1V45, ECFusedR1V40, ECFusedR1V32, ECJurisdictionScope).
-observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V32, ECJurisdictionScope).
 observe(ECFusedR1V45, ECFusedR1V40, ECFusedR1V44, ECLegalScopeScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V44, ECLegalScopeScope).
 observe(ECFusedR1V45, ECFusedR1V40, FSBOD_17, ECResponsibleActorScope).
@@ -353,7 +350,6 @@ observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V17, ECExternalAnimalCourtEpochScop
 observe(ECFusedR1V45, ECFusedR1V40, ECFusedR1V16, ECExternalAnimalCourtEndScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V16, ECExternalAnimalCourtEndScope).
 observe(ECFusedR1V45, ECFusedR1V40, ECFusedR1V32, ECExternalAnimalCourtJurisdictionScope).
-observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V32, ECExternalAnimalCourtJurisdictionScope).
 observe(ECFusedR1V45, ECFusedR1V40, ECFusedR1V44, ECExternalAnimalCourtLegalScopeScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V44, ECExternalAnimalCourtLegalScopeScope).
 observe(ECFusedR1V45, ECFusedR1V40, ECFusedR1V2, ECExternalAnimalCourtCaseScope).
@@ -475,7 +471,6 @@ observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V48, ECTerritoryScope).
 observe(ECFusedR2V45, ECFusedR2V40, ECFusedR2V37, ECAffectedPopulationScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V37, ECAffectedPopulationScope).
 observe(ECFusedR2V45, ECFusedR2V40, ECFusedR2V32, ECJurisdictionScope).
-observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V32, ECJurisdictionScope).
 observe(ECFusedR2V45, ECFusedR2V40, ECFusedR2V44, ECLegalScopeScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V44, ECLegalScopeScope).
 observe(ECFusedR2V45, ECFusedR2V40, FSBOD_17, ECResponsibleActorScope).
@@ -573,7 +568,6 @@ observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V17, ECExternalAnimalCourtEpochScop
 observe(ECFusedR2V45, ECFusedR2V40, ECFusedR2V16, ECExternalAnimalCourtEndScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V16, ECExternalAnimalCourtEndScope).
 observe(ECFusedR2V45, ECFusedR2V40, ECFusedR2V32, ECExternalAnimalCourtJurisdictionScope).
-observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V32, ECExternalAnimalCourtJurisdictionScope).
 observe(ECFusedR2V45, ECFusedR2V40, ECFusedR2V44, ECExternalAnimalCourtLegalScopeScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V44, ECExternalAnimalCourtLegalScopeScope).
 observe(ECFusedR2V45, ECFusedR2V40, ECFusedR2V2, ECExternalAnimalCourtCaseScope).
@@ -616,7 +610,6 @@ observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V48, ECTerritoryScope).
 observe(ECFusedR3V45, ECFusedR3V40, ECFusedR3V37, ECAffectedPopulationScope).
 observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V37, ECAffectedPopulationScope).
 observe(ECFusedR3V45, ECFusedR3V40, ECFusedR3V32, ECJurisdictionScope).
-observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V32, ECJurisdictionScope).
 observe(ECFusedR3V45, ECFusedR3V40, ECFusedR3V44, ECLegalScopeScope).
 observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V44, ECLegalScopeScope).
 observe(ECFusedR3V45, ECFusedR3V40, FSBOD_17, ECResponsibleActorScope).
@@ -714,7 +707,6 @@ observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V17, ECExternalAnimalCourtEpochScop
 observe(ECFusedR3V45, ECFusedR3V40, ECFusedR3V16, ECExternalAnimalCourtEndScope).
 observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V16, ECExternalAnimalCourtEndScope).
 observe(ECFusedR3V45, ECFusedR3V40, ECFusedR3V32, ECExternalAnimalCourtJurisdictionScope).
-observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V32, ECExternalAnimalCourtJurisdictionScope).
 observe(ECFusedR3V45, ECFusedR3V40, ECFusedR3V44, ECExternalAnimalCourtLegalScopeScope).
 observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V44, ECExternalAnimalCourtLegalScopeScope).
 observe(ECFusedR3V45, ECFusedR3V40, ECFusedR3V2, ECExternalAnimalCourtCaseScope).

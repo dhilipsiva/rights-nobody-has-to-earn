@@ -26,7 +26,6 @@ observe(ECAnimalProhibitedUseV85, ECAnimalProhibitedUseV83, ECAnimalProhibitedUs
 observe(ECAnimalProhibitedUseV87, ECAnimalProhibitedUseV83, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV85, ECAnimalProhibitedUseV83, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV87, ECAnimalProhibitedUseV83, ECAnimalProhibitedUseV149, ECJurisdictionScope).
-observe(ECAnimalProhibitedUseV85, ECAnimalProhibitedUseV83, ECAnimalProhibitedUseV149, ECJurisdictionScope).
 observe(ECAnimalProhibitedUseV87, ECAnimalProhibitedUseV83, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV85, ECAnimalProhibitedUseV83, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV87, ECAnimalProhibitedUseV83, ECAnimalProhibitedUseV80, ECResponsibleActorScope).
@@ -126,7 +125,6 @@ observe(ECAnimalProhibitedUseV109, ECAnimalProhibitedUseV107, ECAnimalProhibited
 observe(ECAnimalProhibitedUseV111, ECAnimalProhibitedUseV107, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV109, ECAnimalProhibitedUseV107, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV111, ECAnimalProhibitedUseV107, ECAnimalProhibitedUseV149, ECJurisdictionScope).
-observe(ECAnimalProhibitedUseV109, ECAnimalProhibitedUseV107, ECAnimalProhibitedUseV149, ECJurisdictionScope).
 observe(ECAnimalProhibitedUseV111, ECAnimalProhibitedUseV107, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV109, ECAnimalProhibitedUseV107, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV111, ECAnimalProhibitedUseV107, ECAnimalProhibitedUseV104, ECResponsibleActorScope).
@@ -264,7 +262,6 @@ observe(ECAnimalProhibitedUseV134, ECAnimalProhibitedUseV129, ECAnimalProhibited
 observe(ECAnimalProhibitedUseV137, ECAnimalProhibitedUseV129, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV134, ECAnimalProhibitedUseV129, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV137, ECAnimalProhibitedUseV129, ECAnimalProhibitedUseV149, ECJurisdictionScope).
-observe(ECAnimalProhibitedUseV134, ECAnimalProhibitedUseV129, ECAnimalProhibitedUseV149, ECJurisdictionScope).
 observe(ECAnimalProhibitedUseV137, ECAnimalProhibitedUseV129, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV134, ECAnimalProhibitedUseV129, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV137, ECAnimalProhibitedUseV129, ECAnimalProhibitedUseV126, ECResponsibleActorScope).
@@ -428,7 +425,6 @@ observe(ECAnimalProhibitedUseV19, ECAnimalProhibitedUseV17, ECAnimalProhibitedUs
 observe(ECAnimalProhibitedUseV21, ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV19, ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV21, ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV149, ECJurisdictionScope).
-observe(ECAnimalProhibitedUseV19, ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV149, ECJurisdictionScope).
 observe(ECAnimalProhibitedUseV21, ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV19, ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV21, ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV14, ECResponsibleActorScope).
@@ -528,7 +524,6 @@ observe(ECAnimalProhibitedUseV43, ECAnimalProhibitedUseV41, ECAnimalProhibitedUs
 observe(ECAnimalProhibitedUseV45, ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV43, ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV45, ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV149, ECJurisdictionScope).
-observe(ECAnimalProhibitedUseV43, ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV149, ECJurisdictionScope).
 observe(ECAnimalProhibitedUseV45, ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV43, ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV45, ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV38, ECResponsibleActorScope).
@@ -666,7 +661,6 @@ observe(ECAnimalProhibitedUseV64, ECAnimalProhibitedUseV62, ECAnimalProhibitedUs
 observe(ECAnimalProhibitedUseV66, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV64, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV66, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV149, ECJurisdictionScope).
-observe(ECAnimalProhibitedUseV64, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV149, ECJurisdictionScope).
 observe(ECAnimalProhibitedUseV66, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV64, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV66, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV58, ECResponsibleActorScope).
@@ -814,7 +808,6 @@ observe(ECAnimalProhibitedUseV158, ECAnimalProhibitedUseV156, ECAnimalProhibited
 observe(ECAnimalProhibitedUseV161, ECAnimalProhibitedUseV156, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV158, ECAnimalProhibitedUseV156, ECAnimalProhibitedUseV153, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV161, ECAnimalProhibitedUseV156, ECAnimalProhibitedUseV149, ECJurisdictionScope).
-observe(ECAnimalProhibitedUseV158, ECAnimalProhibitedUseV156, ECAnimalProhibitedUseV149, ECJurisdictionScope).
 observe(ECAnimalProhibitedUseV161, ECAnimalProhibitedUseV156, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV158, ECAnimalProhibitedUseV156, ECAnimalProhibitedUseV160, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV161, ECAnimalProhibitedUseV156, FSBOD_29, ECResponsibleActorScope).
@@ -984,7 +977,6 @@ observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV22, ECTaxonPresu
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV23, ECTaxonPresumptionSourceScope).
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV24, ECWindowScope).
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV3, ECAuditReaderScope).
-observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV35, ECJurisdictionScope).
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV38, ECPlaceScope).
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV39, ECAffectedPopulationScope).
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV4, ECChallengeRouteScope).
@@ -1083,7 +1075,6 @@ observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV31, ECFreshEvalu
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV32, ECEvidenceRecordScope).
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV33, ECEvidenceVersionScope).
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV35, ECDependencyAnimalCoverageJurisdictionScope).
-observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV35, ECJurisdictionScope).
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV36, ECMethodVersionScope).
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV37, ECResponsibleActorScope).
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV38, ECDependencyAnimalCoveragePlaceScope).

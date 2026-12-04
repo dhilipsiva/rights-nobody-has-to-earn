@@ -3,24 +3,24 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyEnvironmentalClaimJurisdictionScope).
 ? complete(ECOmitF0Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF1Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF2Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyEnvironmentalClaimPlaceScope).
 ? complete(ECOmitF3Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyEnvironmentalClaimPlaceScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF4Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF5Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $population, ECDependencyEnvironmentalClaimAffectedPopulationScope).
 ? complete(ECOmitF6Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECDependencyEnvironmentalClaimAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
 ? complete(ECOmitF7Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE

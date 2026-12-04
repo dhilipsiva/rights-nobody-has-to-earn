@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $remedy, ECRemedyRouteScope).
+# Withhold one required observation: observe($review, $record, $revision, ECRevisionScope).
 ? complete(ECOmitF0Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $revision, ECRevisionScope).
+# Withhold one required observation: observe($review, $record, $revision, ECSelectedRevisionScope).
 ? complete(ECOmitF1Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $revision, ECSelectedRevisionScope).
+# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
 ? complete(ECOmitF2Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $start, ECStartScope).
 ? complete(ECOmitF3Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $start, ECStartScope).
+# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
 ? complete(ECOmitF4Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
+# Withhold one required observation: observe($review, $record, $taxon, ECAnimalTaxonScope).
 ? complete(ECOmitF5Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $taxon, ECAnimalTaxonScope).
+# Withhold one required observation: observe($review, $record, $taxon_finding, ECTaxonPresumptionRecordScope).
 ? complete(ECOmitF6Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $taxon_finding, ECTaxonPresumptionRecordScope).
+# Withhold one required observation: observe($review, $record, $taxon_review, ECTaxonPresumptionIndependentReviewerScope).
 ? complete(ECOmitF7Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE

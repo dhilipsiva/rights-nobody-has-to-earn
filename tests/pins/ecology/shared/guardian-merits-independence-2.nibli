@@ -617,8 +617,6 @@ observe(ECFusedR1V44, ECFusedR1V41, ECFusedR1V28, ECExternalCourtTemporalScope).
 observe(ECFusedR1V44, ECFusedR1V41, ECFusedR1V29, ECExternalCourtTemporalRecordScope).
 observe(ECFusedR1V44, ECFusedR1V41, ECFusedR1V3, ECAuthorizationVersionScope).
 observe(ECFusedR1V44, ECFusedR1V41, ECFusedR1V30, ECExternalCourtTemporalReviewScope).
-observe(ECFusedR1V44, ECFusedR1V41, ECFusedR1V32, ECExternalCourtJurisdictionScope).
-observe(ECFusedR1V44, ECFusedR1V41, ECFusedR1V32, ECJurisdictionScope).
 observe(ECFusedR1V44, ECFusedR1V41, ECFusedR1V33, ECMethodVersionScope).
 observe(ECFusedR1V44, ECFusedR1V41, ECFusedR1V36, ECPlaceScope).
 observe(ECFusedR1V44, ECFusedR1V41, ECFusedR1V37, ECAffectedPopulationScope).

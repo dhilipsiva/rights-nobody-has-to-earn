@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $premises, ECExactAnimalInspectionPremisesScope).
 ? permits(ECOmitSharedV11, ECOnlyExactLawfullyAccessibleAnimalInspection, ECOmitF0Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $premises, ECExactAnimalInspectionPremisesScope).
+# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
 ? permits(ECOmitSharedV11, ECOnlyExactLawfullyAccessibleAnimalInspection, ECOmitF1Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
+# Withhold one required observation: observe($review, $record, $reason, ECPublicReasonsScope).
 ? permits(ECOmitSharedV11, ECOnlyExactLawfullyAccessibleAnimalInspection, ECOmitF2Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $reason, ECPublicReasonsScope).
+# Withhold one required observation: observe($review, $record, $remedy, ECRemedyRouteScope).
 ? permits(ECOmitSharedV11, ECOnlyExactLawfullyAccessibleAnimalInspection, ECOmitF3Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $remedy, ECRemedyRouteScope).
+# Withhold one required observation: observe($review, $record, $revision, ECRevisionScope).
 ? permits(ECOmitSharedV11, ECOnlyExactLawfullyAccessibleAnimalInspection, ECOmitF4Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $revision, ECRevisionScope).
+# Withhold one required observation: observe($review, $record, $revision, ECSelectedRevisionScope).
 ? permits(ECOmitSharedV11, ECOnlyExactLawfullyAccessibleAnimalInspection, ECOmitF5Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $revision, ECSelectedRevisionScope).
+# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
 ? permits(ECOmitSharedV11, ECOnlyExactLawfullyAccessibleAnimalInspection, ECOmitF6Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $start, ECStartScope).
 ? permits(ECOmitSharedV11, ECOnlyExactLawfullyAccessibleAnimalInspection, ECOmitF7Record).
 # => FALSE

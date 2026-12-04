@@ -36,7 +36,6 @@ observe(StatisticsCaseEvidence, StatisticsCaseRecord, StatisticsCasePeriod, Stat
 observe(StatisticsCaseReview, StatisticsCaseRecord, StatisticsCasePeriod, StatisticsEvidencePeriodScope).
 observe(StatisticsCaseSource, StatisticsCaseRecord, StatisticsCaseJurisdiction, StatisticsJurisdictionScope).
 observe(StatisticsCaseEvidence, StatisticsCaseRecord, StatisticsCaseJurisdiction, StatisticsJurisdictionScope).
-observe(StatisticsCaseReview, StatisticsCaseRecord, StatisticsCaseJurisdiction, StatisticsJurisdictionScope).
 observe(StatisticsCaseSource, StatisticsCaseRecord, StatisticsCaseScope, StatisticsLegalScope).
 observe(StatisticsCaseEvidence, StatisticsCaseRecord, StatisticsCaseScope, StatisticsLegalScope).
 observe(StatisticsCaseReview, StatisticsCaseRecord, StatisticsCaseScope, StatisticsLegalScope).
@@ -47,7 +46,6 @@ observe(StatisticsCaseSource, StatisticsCaseRecord, CurrentReconciledStatisticsR
 observe(StatisticsCaseEvidence, StatisticsCaseRecord, CurrentReconciledStatisticsRecord, StatisticsCurrentDispositionScope).
 observe(StatisticsCaseReview, StatisticsCaseRecord, CurrentReconciledStatisticsRecord, StatisticsCurrentDispositionScope).
 observe(StatisticsCaseSource, StatisticsCaseRecord, StatisticsCaseAlternate, StatisticsIndependentAlternateScope).
-observe(StatisticsCaseEvidence, StatisticsCaseRecord, StatisticsCaseAlternate, StatisticsIndependentAlternateScope).
 observe(StatisticsCaseReview, StatisticsCaseRecord, StatisticsCaseAlternate, StatisticsIndependentAlternateScope).
 observe(StatisticsCaseSource, StatisticsCaseRecord, StatisticsCaseChallenge, StatisticsChallengeScope).
 observe(StatisticsCaseEvidence, StatisticsCaseRecord, StatisticsCaseChallenge, StatisticsChallengeScope).

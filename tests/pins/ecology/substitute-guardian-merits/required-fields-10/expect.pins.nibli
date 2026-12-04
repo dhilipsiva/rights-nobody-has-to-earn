@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($review, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF0Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($review, $record, ECSeparateAssignedJudgeUsesActualOrdinaryCourtSafeguardsWithoutUnavailableReviewersApproval, ECSubstituteJudicialBasisScope).
 ? complete(ECOmitF1Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
+# Withhold one required observation: observe($review, $record, ECSharedCaseAuthorizationEvidenceGroundClosureAcrossEveryOfficeAndReviewer, ECSharedFinalityScope).
 ? complete(ECOmitF2Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECSeparateAssignedJudgeUsesActualOrdinaryCourtSafeguardsWithoutUnavailableReviewersApproval, ECSubstituteJudicialBasisScope).
+# Withhold one required observation: observe($review, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
 ? complete(ECOmitF3Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECSharedCaseAuthorizationEvidenceGroundClosureAcrossEveryOfficeAndReviewer, ECSharedFinalityScope).
+# Withhold one required observation: observe($review, $record, ECSubstituteFinalGuardianMerits, ECKindScope).
 ? complete(ECOmitF4Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
+# Withhold one required observation: observe($review, $record, ECSubstituteFinalGuardianMeritsTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF5Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECSubstituteFinalGuardianMerits, ECKindScope).
+# Withhold one required observation: observe($source, $record, $alternate, ECAlternateReaderScope).
 ? complete(ECOmitF6Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECSubstituteFinalGuardianMeritsTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($source, $record, $auditor, ECAuditReaderScope).
 ? complete(ECOmitF7Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE

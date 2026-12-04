@@ -15,8 +15,6 @@ observe(MPExport2Evidence, MPExport2Record, FullRelevantSupplyChainAndControlEvi
 observe(MPExport2Evidence, MPExport2Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPExport2Evidence, MPExport2Record, IndependentlyReviewedDomesticLabourEcologyAndRightsLimits, MPDomesticBaselineScope).
 observe(MPExport2Evidence, MPExport2Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPExport2Evidence, MPExport2Record, MPExport2Alternate, MPAlternateReaderScope).
-observe(MPExport2Evidence, MPExport2Record, MPExport2Auditor, MPAuditReaderScope).
 observe(MPExport2Evidence, MPExport2Record, MPExport2Basis, MPEvidenceRecordScope).
 observe(MPExport2Evidence, MPExport2Record, MPExport2Challenge, MPChallengeScope).
 observe(MPExport2Evidence, MPExport2Record, MPExport2Correction, MPCorrectionScope).
@@ -26,7 +24,6 @@ observe(MPExport2Evidence, MPExport2Record, MPExport2Holder, MPHolderScope).
 observe(MPExport2Evidence, MPExport2Record, MPExport2Jurisdiction, MPJurisdictionScope).
 observe(MPExport2Evidence, MPExport2Record, MPExport2Object, MPObjectScope).
 observe(MPExport2Evidence, MPExport2Record, MPExport2Operator, MPOperatorScope).
-observe(MPExport2Evidence, MPExport2Record, MPExport2Reader, MPChallengeReaderScope).
 observe(MPExport2Evidence, MPExport2Record, MPExport2Remedy, MPRemedyScope).
 observe(MPExport2Evidence, MPExport2Record, MPExport2Scope, MPLegalScopeScope).
 observe(MPExport2Evidence, MPExport2Record, MPExport2Version, MPSourceVersionScope).
@@ -53,7 +50,6 @@ observe(MPExport2Review, MPExport2Record, MPExport2Correction, MPCorrectionScope
 observe(MPExport2Review, MPExport2Record, MPExport2End, MPSourceBoundEndScope).
 observe(MPExport2Review, MPExport2Record, MPExport2Epoch, MPEpochScope).
 observe(MPExport2Review, MPExport2Record, MPExport2Holder, MPHolderScope).
-observe(MPExport2Review, MPExport2Record, MPExport2Jurisdiction, MPJurisdictionScope).
 observe(MPExport2Review, MPExport2Record, MPExport2Object, MPObjectScope).
 observe(MPExport2Review, MPExport2Record, MPExport2Operator, MPOperatorScope).
 observe(MPExport2Review, MPExport2Record, MPExport2Reader, MPChallengeReaderScope).

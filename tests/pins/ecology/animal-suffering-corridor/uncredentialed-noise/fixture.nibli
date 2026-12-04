@@ -26,7 +26,6 @@ observe(ECNoiseV24, ECNoiseV22, ECNoiseV30, ECTerritoryScope).
 observe(ECNoiseV27, ECNoiseV22, ECNoiseV18, ECAffectedPopulationScope).
 observe(ECNoiseV24, ECNoiseV22, ECNoiseV18, ECAffectedPopulationScope).
 observe(ECNoiseV27, ECNoiseV22, ECNoiseV14, ECJurisdictionScope).
-observe(ECNoiseV24, ECNoiseV22, ECNoiseV14, ECJurisdictionScope).
 observe(ECNoiseV27, ECNoiseV22, ECNoiseV26, ECLegalScopeScope).
 observe(ECNoiseV24, ECNoiseV22, ECNoiseV26, ECLegalScopeScope).
 observe(ECNoiseV27, ECNoiseV22, ECNoiseV16, ECResponsibleActorScope).

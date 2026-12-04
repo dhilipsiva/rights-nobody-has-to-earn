@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $case, ECCaseScope).
+# Withhold one required observation: observe($source, $record, $certificate, ECResultCertificateScope).
 ? complete(ECOmitF0Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $certificate, ECResultCertificateScope).
+# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
 ? complete(ECOmitF1Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
+# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
 ? complete(ECOmitF2Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
+# Withhold one required observation: observe($source, $record, $decision, ECExactCollegialDecisionScope).
 ? complete(ECOmitF3Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $decision, ECExactCollegialDecisionScope).
+# Withhold one required observation: observe($source, $record, $decision_rule, ECApplicableDecisionRuleScope).
 ? complete(ECOmitF4Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $decision_rule, ECApplicableDecisionRuleScope).
+# Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? complete(ECOmitF5Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $end, ECEndScope).
+# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
 ? complete(ECOmitF6Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
+# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
 ? complete(ECOmitF7Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE

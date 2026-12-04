@@ -34,7 +34,6 @@ observe(RecordCaseEvidence, RecordCaseRecord, RecordCasePeriod, RecordEvidencePe
 observe(RecordCaseReview, RecordCaseRecord, RecordCasePeriod, RecordEvidencePeriodScope).
 observe(RecordCaseSource, RecordCaseRecord, RecordCaseJurisdiction, RecordJurisdictionScope).
 observe(RecordCaseEvidence, RecordCaseRecord, RecordCaseJurisdiction, RecordJurisdictionScope).
-observe(RecordCaseReview, RecordCaseRecord, RecordCaseJurisdiction, RecordJurisdictionScope).
 observe(RecordCaseSource, RecordCaseRecord, RecordCaseScope, RecordLegalScope).
 observe(RecordCaseEvidence, RecordCaseRecord, RecordCaseScope, RecordLegalScope).
 observe(RecordCaseReview, RecordCaseRecord, RecordCaseScope, RecordLegalScope).
@@ -42,10 +41,8 @@ observe(RecordCaseSource, RecordCaseRecord, RecordCaseEnd, RecordSourceBoundEndS
 observe(RecordCaseEvidence, RecordCaseRecord, RecordCaseEnd, RecordSourceBoundEndScope).
 observe(RecordCaseReview, RecordCaseRecord, RecordCaseEnd, RecordSourceBoundEndScope).
 observe(RecordCaseSource, RecordCaseRecord, RecordCaseReader, RecordChallengeReaderScope).
-observe(RecordCaseEvidence, RecordCaseRecord, RecordCaseReader, RecordChallengeReaderScope).
 observe(RecordCaseReview, RecordCaseRecord, RecordCaseReader, RecordChallengeReaderScope).
 observe(RecordCaseSource, RecordCaseRecord, RecordCaseAlternate, RecordIndependentAlternateScope).
-observe(RecordCaseEvidence, RecordCaseRecord, RecordCaseAlternate, RecordIndependentAlternateScope).
 observe(RecordCaseReview, RecordCaseRecord, RecordCaseAlternate, RecordIndependentAlternateScope).
 observe(RecordCaseSource, RecordCaseRecord, RecordCaseChallenge, RecordChallengeScope).
 observe(RecordCaseEvidence, RecordCaseRecord, RecordCaseChallenge, RecordChallengeScope).

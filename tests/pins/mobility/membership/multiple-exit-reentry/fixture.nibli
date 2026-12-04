@@ -11,8 +11,6 @@ observe(MPMemberEvidence, MPMemberRecord, FreshExactSourceAndWindowNoAutomaticCa
 observe(MPMemberEvidence, MPMemberRecord, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPMemberEvidence, MPMemberRecord, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPMemberEvidence, MPMemberRecord, KnowableLawfulAcceptanceWithContinuityAndNondiscrimination, MPAcceptanceScope).
-observe(MPMemberEvidence, MPMemberRecord, MPMemberAlternate, MPAlternateReaderScope).
-observe(MPMemberEvidence, MPMemberRecord, MPMemberAuditor, MPAuditReaderScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberBasis, MPEvidenceRecordScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberChallenge, MPChallengeScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberCorrection, MPCorrectionScope).
@@ -22,7 +20,6 @@ observe(MPMemberEvidence, MPMemberRecord, MPMemberHolder, MPHolderScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberJurisdiction, MPJurisdictionScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberObject, MPObjectScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberOperator, MPOperatorScope).
-observe(MPMemberEvidence, MPMemberRecord, MPMemberReader, MPChallengeReaderScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberRemedy, MPRemedyScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberScope, MPLegalScopeScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberSelfRecord, MPSelfIdentificationRecordScope).
@@ -47,7 +44,6 @@ observe(MPMemberReview, MPMemberRecord, MPMemberCorrection, MPCorrectionScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberEnd, MPSourceBoundEndScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberEpoch, MPEpochScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberHolder, MPHolderScope).
-observe(MPMemberReview, MPMemberRecord, MPMemberJurisdiction, MPJurisdictionScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberObject, MPObjectScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberOperator, MPOperatorScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberReader, MPChallengeReaderScope).
@@ -101,8 +97,6 @@ observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, IndependentConstit
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, KnowableLawfulAcceptanceWithContinuityAndNondiscrimination, MPAcceptanceScope).
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPMemberHolder, MPHolderScope).
-observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipAlternate, MPAlternateReaderScope).
-observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipAuditor, MPAuditReaderScope).
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipBasis, MPEvidenceRecordScope).
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipChallenge, MPChallengeScope).
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipCorrection, MPCorrectionScope).
@@ -111,7 +105,6 @@ observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembership
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipJurisdiction, MPJurisdictionScope).
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipObject, MPObjectScope).
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipOperator, MPOperatorScope).
-observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipReader, MPChallengeReaderScope).
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipRemedy, MPRemedyScope).
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipScope, MPLegalScopeScope).
 observe(MPSecondMembershipEvidence, MPSecondMembershipRecord, MPSecondMembershipSelfRecord, MPSelfIdentificationRecordScope).
@@ -135,7 +128,6 @@ observe(MPSecondMembershipReview, MPSecondMembershipRecord, MPSecondMembershipCh
 observe(MPSecondMembershipReview, MPSecondMembershipRecord, MPSecondMembershipCorrection, MPCorrectionScope).
 observe(MPSecondMembershipReview, MPSecondMembershipRecord, MPSecondMembershipEnd, MPSourceBoundEndScope).
 observe(MPSecondMembershipReview, MPSecondMembershipRecord, MPSecondMembershipEpoch, MPEpochScope).
-observe(MPSecondMembershipReview, MPSecondMembershipRecord, MPSecondMembershipJurisdiction, MPJurisdictionScope).
 observe(MPSecondMembershipReview, MPSecondMembershipRecord, MPSecondMembershipObject, MPObjectScope).
 observe(MPSecondMembershipReview, MPSecondMembershipRecord, MPSecondMembershipOperator, MPOperatorScope).
 observe(MPSecondMembershipReview, MPSecondMembershipRecord, MPSecondMembershipReader, MPChallengeReaderScope).

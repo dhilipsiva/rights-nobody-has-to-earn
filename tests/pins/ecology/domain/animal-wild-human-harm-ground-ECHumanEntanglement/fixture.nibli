@@ -26,7 +26,6 @@ observe(ECDomainChoiceV16, ECDomainChoiceV14, ECDomainChoiceV50, ECTerritoryScop
 observe(ECDomainChoiceV18, ECDomainChoiceV14, ECDomainChoiceV39, ECAffectedPopulationScope).
 observe(ECDomainChoiceV16, ECDomainChoiceV14, ECDomainChoiceV39, ECAffectedPopulationScope).
 observe(ECDomainChoiceV18, ECDomainChoiceV14, ECDomainChoiceV35, ECJurisdictionScope).
-observe(ECDomainChoiceV16, ECDomainChoiceV14, ECDomainChoiceV35, ECJurisdictionScope).
 observe(ECDomainChoiceV18, ECDomainChoiceV14, ECDomainChoiceV46, ECLegalScopeScope).
 observe(ECDomainChoiceV16, ECDomainChoiceV14, ECDomainChoiceV46, ECLegalScopeScope).
 observe(ECDomainChoiceV18, ECDomainChoiceV14, ECDomainChoiceV11, ECResponsibleActorScope).
@@ -126,7 +125,6 @@ observe(ECDomainChoiceV44, ECDomainChoiceV42, ECDomainChoiceV50, ECTerritoryScop
 observe(ECDomainChoiceV47, ECDomainChoiceV42, ECDomainChoiceV39, ECAffectedPopulationScope).
 observe(ECDomainChoiceV44, ECDomainChoiceV42, ECDomainChoiceV39, ECAffectedPopulationScope).
 observe(ECDomainChoiceV47, ECDomainChoiceV42, ECDomainChoiceV35, ECJurisdictionScope).
-observe(ECDomainChoiceV44, ECDomainChoiceV42, ECDomainChoiceV35, ECJurisdictionScope).
 observe(ECDomainChoiceV47, ECDomainChoiceV42, ECDomainChoiceV46, ECLegalScopeScope).
 observe(ECDomainChoiceV44, ECDomainChoiceV42, ECDomainChoiceV46, ECLegalScopeScope).
 observe(ECDomainChoiceV47, ECDomainChoiceV42, ECDomainChoiceV37, ECResponsibleActorScope).

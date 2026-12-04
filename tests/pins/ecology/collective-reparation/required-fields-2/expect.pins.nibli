@@ -18,9 +18,9 @@
 # Withhold one required observation: observe($review, $record, $harm, ECSeparatelyEstablishedCollectiveHarmScope).
 ? complete(ECOmitF5Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalCourtJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $liable_actor, ECLiableActorScope).
 ? complete(ECOmitF6Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF7Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE

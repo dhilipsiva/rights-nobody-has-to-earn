@@ -1,26 +1,20 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-:expect-pins 8
-# Withhold one required observation: observe($source, $record, ECNoHumanPunishmentSearchEntrySeizureOrCustodyAuthorityWithoutSeparateLawfulJusticeGate, ECAnimalRemedyHumanCoercionBoundaryScope).
+:expect-pins 6
+# Withhold one required observation: observe($source, $record, ECPaymentDoesNotDischargeRescueCareRestorationOrNonRepetition, ECAnimalRemedyNonSubstitutionScope).
 ? complete(ECOmitF0Record, ECAnimalNonRepetitionOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoPerformedRescueTreatmentTransferRestorationOrDeliveryInferred, ECAnimalRemedyNoExecutionInferenceScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF1Record, ECAnimalNonRepetitionOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPaymentDoesNotDischargeRescueCareRestorationOrNonRepetition, ECAnimalRemedyNonSubstitutionScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF2Record, ECAnimalNonRepetitionOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF3Record, ECAnimalNonRepetitionOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF4Record, ECAnimalNonRepetitionOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
-? complete(ECOmitF5Record, ECAnimalNonRepetitionOrder, ECOmitSharedV46).
-# => FALSE
-# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
-? complete(ECOmitF6Record, ECAnimalNonRepetitionOrder, ECOmitSharedV46).
-# => FALSE
 # Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
-? complete(ECOmitF7Record, ECAnimalNonRepetitionOrder, ECOmitSharedV46).
+? complete(ECOmitF5Record, ECAnimalNonRepetitionOrder, ECOmitSharedV46).
 # => FALSE

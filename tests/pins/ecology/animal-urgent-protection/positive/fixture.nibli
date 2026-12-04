@@ -26,7 +26,6 @@ observe(ECPositiveV18, ECPositiveV16, ECPositiveV24, ECTerritoryScope).
 observe(ECPositiveV21, ECPositiveV16, ECPositiveV13, ECAffectedPopulationScope).
 observe(ECPositiveV18, ECPositiveV16, ECPositiveV13, ECAffectedPopulationScope).
 observe(ECPositiveV21, ECPositiveV16, ECPositiveV9, ECJurisdictionScope).
-observe(ECPositiveV18, ECPositiveV16, ECPositiveV9, ECJurisdictionScope).
 observe(ECPositiveV21, ECPositiveV16, ECPositiveV20, ECLegalScopeScope).
 observe(ECPositiveV18, ECPositiveV16, ECPositiveV20, ECLegalScopeScope).
 observe(ECPositiveV21, ECPositiveV16, ECPositiveV11, ECResponsibleActorScope).

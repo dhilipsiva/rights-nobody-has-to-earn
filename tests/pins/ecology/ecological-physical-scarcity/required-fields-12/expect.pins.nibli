@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $dual_continuity_review, ECDependencyDualContinuityReviewerScope).
+# Withhold one required observation: observe($source, $record, $dual_continuity_source, ECDependencyDualContinuityWriterScope).
 ? complete(ECOmitF0Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $dual_continuity_revision, ECDependencyDualContinuityRevisionScope).
+# Withhold one required observation: observe($source, $record, $dual_continuity_start, ECDependencyDualContinuityStartScope).
 ? complete(ECOmitF1Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $dual_continuity_source, ECDependencyDualContinuityWriterScope).
+# Withhold one required observation: observe($source, $record, $dual_continuity_window, ECDependencyDualContinuityWindowScope).
 ? complete(ECOmitF2Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $dual_continuity_start, ECDependencyDualContinuityStartScope).
+# Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? complete(ECOmitF3Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $dual_continuity_window, ECDependencyDualContinuityWindowScope).
+# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
 ? complete(ECOmitF4Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $end, ECEndScope).
+# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
 ? complete(ECOmitF5Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
+# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
 ? complete(ECOmitF6Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $external_scarcity_end, ECExternalScarcityEndScope).
 ? complete(ECOmitF7Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE

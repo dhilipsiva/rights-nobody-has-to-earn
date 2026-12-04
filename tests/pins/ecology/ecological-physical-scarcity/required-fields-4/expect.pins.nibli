@@ -9,18 +9,18 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyDualContinuityJurisdictionScope).
 ? complete(ECOmitF2Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalScarcityJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF3Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF4Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyDualContinuityPlaceScope).
 ? complete(ECOmitF5Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF6Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyDualContinuityPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF7Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_end, ECDependencySubstituteReviewerAppointmentEndScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_evaluation, ECDependencySubstituteReviewerAppointmentEvaluationScope).
 ? complete(ECOmitF0Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_evaluation, ECDependencySubstituteReviewerAppointmentEvaluationScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_evidence_record, ECDependencySubstituteReviewerAppointmentEvidenceRecordScope).
 ? complete(ECOmitF1Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_evidence_record, ECDependencySubstituteReviewerAppointmentEvidenceRecordScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_evidence_version, ECDependencySubstituteReviewerAppointmentEvidenceVersionScope).
 ? complete(ECOmitF2Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_evidence_version, ECDependencySubstituteReviewerAppointmentEvidenceVersionScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_method, ECDependencySubstituteReviewerAppointmentMethodVersionScope).
 ? complete(ECOmitF3Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_method, ECDependencySubstituteReviewerAppointmentMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_operator, ECDependencySubstituteReviewerAppointmentActorScope).
 ? complete(ECOmitF4Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_operator, ECDependencySubstituteReviewerAppointmentActorScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_place, ECDependencySubstituteReviewerAppointmentPlaceScope).
 ? complete(ECOmitF5Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_place, ECDependencySubstituteReviewerAppointmentPlaceScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_population, ECDependencySubstituteReviewerAppointmentAffectedPopulationScope).
 ? complete(ECOmitF6Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_population, ECDependencySubstituteReviewerAppointmentAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_appointment_record, ECDependencySubstituteReviewerAppointmentRecordScope).
 ? complete(ECOmitF7Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE

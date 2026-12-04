@@ -16,7 +16,6 @@ observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, IndependentRevie
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, NoRecruitmentEnlistmentConscriptionOrHostilityUseBelowGeneralAdulthood, PSChildrenScope).
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferAlternate, PSCoreAlternateReaderScope).
-observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferAuditor, PSCoreAuditReaderScope).
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferBasis, PSCoreEvidenceRecordScope).
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferCase, PSCoreCaseScope).
@@ -25,7 +24,6 @@ observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransf
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferEnd, PSCoreEndScope).
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferEpoch, PSCoreEpochScope).
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferHolder, PSCoreHolderScope).
-observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferOperator, PSCoreExecutorScope).
 observe(PSCorearmstransferAuthorizer, PSCorearmstransferRecord, PSCorearmstransferReader, PSCoreChallengeReaderScope).
@@ -54,8 +52,6 @@ observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, IndependentPositiv
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, IndependentReviewAndPublicReportingWithNarrowProtectedAnnex, PSReviewScope).
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, NoRecruitmentEnlistmentConscriptionOrHostilityUseBelowGeneralAdulthood, PSChildrenScope).
-observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferAlternate, PSCoreAlternateReaderScope).
-observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferAuditor, PSCoreAuditReaderScope).
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferBasis, PSCoreEvidenceRecordScope).
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferCase, PSCoreCaseScope).
@@ -67,7 +63,6 @@ observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransfer
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferOperator, PSCoreExecutorScope).
-observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferReader, PSCoreChallengeReaderScope).
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferRemedy, PSCoreRemedyScope).
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferReview, PSOrdinaryReviewingActorScope).
 observe(PSCorearmstransferEvidence, PSCorearmstransferRecord, PSCorearmstransferRevision, PSCoreCurrentSelectedRevisionScope).
@@ -103,7 +98,6 @@ observe(PSCorearmstransferReview, PSCorearmstransferRecord, PSCorearmstransferCo
 observe(PSCorearmstransferReview, PSCorearmstransferRecord, PSCorearmstransferEnd, PSCoreEndScope).
 observe(PSCorearmstransferReview, PSCorearmstransferRecord, PSCorearmstransferEpoch, PSCoreEpochScope).
 observe(PSCorearmstransferReview, PSCorearmstransferRecord, PSCorearmstransferHolder, PSCoreHolderScope).
-observe(PSCorearmstransferReview, PSCorearmstransferRecord, PSCorearmstransferJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorearmstransferReview, PSCorearmstransferRecord, PSCorearmstransferLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorearmstransferReview, PSCorearmstransferRecord, PSCorearmstransferOperator, PSCoreExecutorScope).
 observe(PSCorearmstransferReview, PSCorearmstransferRecord, PSCorearmstransferReader, PSCoreChallengeReaderScope).

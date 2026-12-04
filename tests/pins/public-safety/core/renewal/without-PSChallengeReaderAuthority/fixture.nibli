@@ -21,7 +21,6 @@ observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, NarrowestSufficien
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, NoSuspensionDecreeElectionDelayMandateExtensionOrFloorReduction, PSNonDerogationScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationAlternate, PSCoreAlternateReaderScope).
-observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationAuditor, PSCoreAuditReaderScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationBasis, PSCoreEvidenceRecordScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationChallenge, PSCoreChallengeScope).
@@ -41,7 +40,6 @@ observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationW
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalCase, PSCoreCaseScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalEpoch, PSCoreEpochScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalHazard, PSHazardScope).
-observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalJurisdiction, PSCoreJurisdictionScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalPopulation, PSAffectedPopulationScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalScope, PSCoreLegalScopeScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalVersion, PSConstitutionVersionScope).
@@ -67,8 +65,6 @@ observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, NamedHazardTerritory
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, NarrowestSufficientScopeWithPublishedReasonsAndEvidence, PSPublicBasisScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, NoSuspensionDecreeElectionDelayMandateExtensionOrFloorReduction, PSNonDerogationScope).
-observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationAlternate, PSCoreAlternateReaderScope).
-observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationAuditor, PSCoreAuditReaderScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationBasis, PSCoreEvidenceRecordScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationChallenge, PSCoreChallengeScope).
@@ -77,7 +73,6 @@ observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationEnd
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationHolder, PSCoreHolderScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationOperator, PSCoreExecutorScope).
-observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationReader, PSCoreChallengeReaderScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationRemedy, PSCoreRemedyScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationReview, PSOrdinaryReviewingActorScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationRevision, PSCoreCurrentSelectedRevisionScope).
@@ -135,7 +130,6 @@ observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCoredeclarationWindo
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalCase, PSCoreCaseScope).
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalEpoch, PSCoreEpochScope).
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalHazard, PSHazardScope).
-observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalJurisdiction, PSCoreJurisdictionScope).
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalPopulation, PSAffectedPopulationScope).
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalScope, PSCoreLegalScopeScope).
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalVersion, PSConstitutionVersionScope).
@@ -223,7 +217,6 @@ observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, NarrowestSufficien
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, NoSuspensionDecreeElectionDelayMandateExtensionOrFloorReduction, PSNonDerogationScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationAlternate, PSCoreAlternateReaderScope).
-observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationAuditor, PSCoreAuditReaderScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationBasis, PSCoreEvidenceRecordScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationChallenge, PSCoreChallengeScope).
@@ -243,7 +236,6 @@ observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCoredeclarationW
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalCase, PSCoreCaseScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalEpoch, PSCoreEpochScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalHazard, PSHazardScope).
-observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalJurisdiction, PSCoreJurisdictionScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalPopulation, PSAffectedPopulationScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalScope, PSCoreLegalScopeScope).
 observe(PSCoredeclarationAuthorizer, PSCoredeclarationRecord, PSCorerenewalVersion, PSConstitutionVersionScope).
@@ -269,8 +261,6 @@ observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, NamedHazardTerritory
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, NarrowestSufficientScopeWithPublishedReasonsAndEvidence, PSPublicBasisScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, NoSuspensionDecreeElectionDelayMandateExtensionOrFloorReduction, PSNonDerogationScope).
-observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationAlternate, PSCoreAlternateReaderScope).
-observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationAuditor, PSCoreAuditReaderScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationBasis, PSCoreEvidenceRecordScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationChallenge, PSCoreChallengeScope).
@@ -279,7 +269,6 @@ observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationEnd
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationHolder, PSCoreHolderScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationOperator, PSCoreExecutorScope).
-observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationReader, PSCoreChallengeReaderScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationRemedy, PSCoreRemedyScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationReview, PSOrdinaryReviewingActorScope).
 observe(PSCoredeclarationEvidence, PSCoredeclarationRecord, PSCoredeclarationRevision, PSCoreCurrentSelectedRevisionScope).
@@ -337,7 +326,6 @@ observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCoredeclarationWindo
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalCase, PSCoreCaseScope).
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalEpoch, PSCoreEpochScope).
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalHazard, PSHazardScope).
-observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalJurisdiction, PSCoreJurisdictionScope).
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalPopulation, PSAffectedPopulationScope).
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalScope, PSCoreLegalScopeScope).
 observe(PSCoredeclarationReview, PSCoredeclarationRecord, PSCorerenewalVersion, PSConstitutionVersionScope).
@@ -417,7 +405,6 @@ observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCoredeclarationStart, PS
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCoredeclarationSubject, PSDependencyDeclarationSubjectScope).
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCoredeclarationWindow, PSDependencyDeclarationWindowScope).
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalAlternate, PSCoreAlternateReaderScope).
-observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalAuditor, PSCoreAuditReaderScope).
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalBasis, PSCoreEvidenceRecordScope).
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalCase, PSCoreCaseScope).
@@ -427,7 +414,6 @@ observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalEnd, PSCoreEn
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalEpoch, PSCoreEpochScope).
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalHazard, PSHazardScope).
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalHolder, PSCoreHolderScope).
-observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalOperator, PSCoreExecutorScope).
 observe(PSCorerenewalAuthorizer, PSCorerenewalRecord, PSCorerenewalPopulation, PSAffectedPopulationScope).
@@ -466,8 +452,6 @@ observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCoredeclarationSource, PSD
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCoredeclarationStart, PSDependencyDeclarationStartScope).
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCoredeclarationSubject, PSDependencyDeclarationSubjectScope).
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCoredeclarationWindow, PSDependencyDeclarationWindowScope).
-observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalAlternate, PSCoreAlternateReaderScope).
-observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalAuditor, PSCoreAuditReaderScope).
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalBasis, PSCoreEvidenceRecordScope).
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalCase, PSCoreCaseScope).
@@ -481,7 +465,6 @@ observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalJurisdiction, P
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalOperator, PSCoreExecutorScope).
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalPopulation, PSAffectedPopulationScope).
-observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalReader, PSCoreChallengeReaderScope).
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalRemedy, PSCoreRemedyScope).
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalReview, PSOrdinaryReviewingActorScope).
 observe(PSCorerenewalEvidence, PSCorerenewalRecord, PSCorerenewalRevision, PSCoreCurrentSelectedRevisionScope).
@@ -527,7 +510,6 @@ observe(PSCorerenewalReview, PSCorerenewalRecord, PSCorerenewalEnd, PSCoreEndSco
 observe(PSCorerenewalReview, PSCorerenewalRecord, PSCorerenewalEpoch, PSCoreEpochScope).
 observe(PSCorerenewalReview, PSCorerenewalRecord, PSCorerenewalHazard, PSHazardScope).
 observe(PSCorerenewalReview, PSCorerenewalRecord, PSCorerenewalHolder, PSCoreHolderScope).
-observe(PSCorerenewalReview, PSCorerenewalRecord, PSCorerenewalJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorerenewalReview, PSCorerenewalRecord, PSCorerenewalLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorerenewalReview, PSCorerenewalRecord, PSCorerenewalOperator, PSCoreExecutorScope).
 observe(PSCorerenewalReview, PSCorerenewalRecord, PSCorerenewalPopulation, PSAffectedPopulationScope).

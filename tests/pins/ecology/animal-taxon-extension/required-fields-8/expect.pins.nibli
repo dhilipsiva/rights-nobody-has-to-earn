@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $version, ECConstitutionVersionScope).
+# Withhold one required observation: observe($source, $record, $window, ECWindowScope).
 ? complete(ECOmitF0Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $window, ECWindowScope).
+# Withhold one required observation: observe($source, $record, Class10EvidenceResponsiveProtectedTaxon, ECDirectEffectClassScope).
 ? complete(ECOmitF1Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, Class10EvidenceResponsiveProtectedTaxon, ECDirectEffectClassScope).
+# Withhold one required observation: observe($source, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 ? complete(ECOmitF2Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($source, $record, ECAnimalTaxonExtension, ECKindScope).
 ? complete(ECOmitF3Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECAnimalTaxonExtension, ECKindScope).
+# Withhold one required observation: observe($source, $record, ECAnimalTaxonExtensionTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF4Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECAnimalTaxonExtensionTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($source, $record, ECConclusiveProofNotRequiredAndUncertaintyRemainsVisible, ECSentienceThresholdScope).
 ? complete(ECOmitF5Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECConclusiveProofNotRequiredAndUncertaintyRemainsVisible, ECSentienceThresholdScope).
+# Withhold one required observation: observe($source, $record, ECIndependentPublicEvidenceEstablishesRealisticPossibilityOfSentience, ECSentiencePossibilityFindingScope).
 ? complete(ECOmitF6Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentPublicEvidenceEstablishesRealisticPossibilityOfSentience, ECSentiencePossibilityFindingScope).
+# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF7Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE

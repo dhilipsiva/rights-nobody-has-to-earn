@@ -3,24 +3,24 @@
 # Withhold one required observation: observe($review, $record, $harm, ECCausallyConnectedHarmScope).
 ? complete(ECOmitF0Record, ECContributionOrControlLiability, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalCourtJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF1Record, ECContributionOrControlLiability, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF2Record, ECContributionOrControlLiability, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF3Record, ECContributionOrControlLiability, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF4Record, ECContributionOrControlLiability, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
 ? complete(ECOmitF5Record, ECContributionOrControlLiability, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $reason, ECPublicReasonsScope).
 ? complete(ECOmitF6Record, ECContributionOrControlLiability, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
+# Withhold one required observation: observe($review, $record, $remedy, ECRemedyRouteScope).
 ? complete(ECOmitF7Record, ECContributionOrControlLiability, ECOmitSharedV47).
 # => FALSE

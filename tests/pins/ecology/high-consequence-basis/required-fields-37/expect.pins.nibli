@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $external_delegation_result, ECExternalDelegationResultScope).
+# Withhold one required observation: observe($source, $record, $external_delegation_source, ECExternalDelegationSourceScope).
 ? complete(ECOmitF0Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_delegation_review, ECExternalDelegationReviewScope).
+# Withhold one required observation: observe($source, $record, $external_delegation_temporal, ECExternalDelegationTemporalScope).
 ? complete(ECOmitF1Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_delegation_source, ECExternalDelegationSourceScope).
+# Withhold one required observation: observe($source, $record, $external_delegation_temporal_record, ECExternalDelegationTemporalRecordScope).
 ? complete(ECOmitF2Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_delegation_temporal, ECExternalDelegationTemporalScope).
+# Withhold one required observation: observe($source, $record, $external_delegation_temporal_review, ECExternalDelegationTemporalReviewScope).
 ? complete(ECOmitF3Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_delegation_temporal_record, ECExternalDelegationTemporalRecordScope).
+# Withhold one required observation: observe($source, $record, $extraction_condition, ECExtractionProtectedConditionScope).
 ? complete(ECOmitF4Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_delegation_temporal_review, ECExternalDelegationTemporalReviewScope).
+# Withhold one required observation: observe($source, $record, $extraction_end, ECDependencyExtractionEndScope).
 ? complete(ECOmitF5Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $extraction_condition, ECExtractionProtectedConditionScope).
+# Withhold one required observation: observe($source, $record, $extraction_evaluation, ECDependencyExtractionEvaluationScope).
 ? complete(ECOmitF6Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $extraction_end, ECDependencyExtractionEndScope).
+# Withhold one required observation: observe($source, $record, $extraction_evidence_record, ECDependencyExtractionEvidenceRecordScope).
 ? complete(ECOmitF7Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE

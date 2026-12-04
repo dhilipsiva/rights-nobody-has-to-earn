@@ -26,7 +26,6 @@ observe(ECMinimumAnimalV18, ECMinimumAnimalV16, ECMinimumAnimalV28, ECTerritoryS
 observe(ECMinimumAnimalV21, ECMinimumAnimalV16, ECMinimumAnimalV13, ECAffectedPopulationScope).
 observe(ECMinimumAnimalV18, ECMinimumAnimalV16, ECMinimumAnimalV13, ECAffectedPopulationScope).
 observe(ECMinimumAnimalV21, ECMinimumAnimalV16, ECMinimumAnimalV9, ECJurisdictionScope).
-observe(ECMinimumAnimalV18, ECMinimumAnimalV16, ECMinimumAnimalV9, ECJurisdictionScope).
 observe(ECMinimumAnimalV21, ECMinimumAnimalV16, ECMinimumAnimalV20, ECLegalScopeScope).
 observe(ECMinimumAnimalV18, ECMinimumAnimalV16, ECMinimumAnimalV20, ECLegalScopeScope).
 observe(ECMinimumAnimalV21, ECMinimumAnimalV16, ECMinimumAnimalV11, ECResponsibleActorScope).

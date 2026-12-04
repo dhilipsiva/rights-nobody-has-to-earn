@@ -45,7 +45,6 @@ observe(ScarcityChoiceEvidence, ScarcityChoiceRecord, ScarcitySequencePeriod, Sc
 observe(ScarcityChoiceReview, ScarcityChoiceRecord, ScarcitySequencePeriod, ScarcityEvidencePeriodScope).
 observe(ScarcityChoiceSource, ScarcityChoiceRecord, ScarcitySequenceJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityChoiceEvidence, ScarcityChoiceRecord, ScarcitySequenceJurisdiction, ScarcityJurisdictionScope).
-observe(ScarcityChoiceReview, ScarcityChoiceRecord, ScarcitySequenceJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityChoiceSource, ScarcityChoiceRecord, ScarcitySequenceScope, ScarcityLegalScope).
 observe(ScarcityChoiceEvidence, ScarcityChoiceRecord, ScarcitySequenceScope, ScarcityLegalScope).
 observe(ScarcityChoiceReview, ScarcityChoiceRecord, ScarcitySequenceScope, ScarcityLegalScope).
@@ -56,10 +55,8 @@ observe(ScarcityChoiceSource, ScarcityChoiceRecord, CurrentReconciledScarcityRec
 observe(ScarcityChoiceEvidence, ScarcityChoiceRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityChoiceReview, ScarcityChoiceRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityChoiceSource, ScarcityChoiceRecord, ScarcityChoiceReader, ScarcityChallengeReaderScope).
-observe(ScarcityChoiceEvidence, ScarcityChoiceRecord, ScarcityChoiceReader, ScarcityChallengeReaderScope).
 observe(ScarcityChoiceReview, ScarcityChoiceRecord, ScarcityChoiceReader, ScarcityChallengeReaderScope).
 observe(ScarcityChoiceSource, ScarcityChoiceRecord, ScarcityChoiceAlternate, ScarcityIndependentAlternateScope).
-observe(ScarcityChoiceEvidence, ScarcityChoiceRecord, ScarcityChoiceAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityChoiceReview, ScarcityChoiceRecord, ScarcityChoiceAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityChoiceSource, ScarcityChoiceRecord, ScarcityChoiceChallenge, ScarcityChallengeScope).
 observe(ScarcityChoiceEvidence, ScarcityChoiceRecord, ScarcityChoiceChallenge, ScarcityChallengeScope).

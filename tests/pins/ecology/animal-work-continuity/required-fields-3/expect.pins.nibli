@@ -3,24 +3,24 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyAnimalWelfareJurisdictionScope).
 ? complete(ECOmitF0Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF1Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF2Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyAnimalWelfarePlaceScope).
 ? complete(ECOmitF3Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyAnimalWelfarePlaceScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF4Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF5Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $population, ECDependencyAnimalWelfareAffectedPopulationScope).
 ? complete(ECOmitF6Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECDependencyAnimalWelfareAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
 ? complete(ECOmitF7Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE

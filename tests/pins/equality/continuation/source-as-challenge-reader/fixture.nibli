@@ -21,7 +21,6 @@ observe(EqualityAuthorizationEvidence, EqualityCaseAuthorization, EqualityCasePe
 observe(EqualityAuthorizationReview, EqualityCaseAuthorization, EqualityCasePeriod, EqualityEvidencePeriodScope).
 observe(EqualityCaseAuthorizationSource, EqualityCaseAuthorization, EqualityCaseJurisdiction, EqualityJurisdictionScope).
 observe(EqualityAuthorizationEvidence, EqualityCaseAuthorization, EqualityCaseJurisdiction, EqualityJurisdictionScope).
-observe(EqualityAuthorizationReview, EqualityCaseAuthorization, EqualityCaseJurisdiction, EqualityJurisdictionScope).
 observe(EqualityCaseAuthorizationSource, EqualityCaseAuthorization, EqualityCaseScope, EqualityLegalScope).
 observe(EqualityAuthorizationEvidence, EqualityCaseAuthorization, EqualityCaseScope, EqualityLegalScope).
 observe(EqualityAuthorizationReview, EqualityCaseAuthorization, EqualityCaseScope, EqualityLegalScope).
@@ -32,10 +31,8 @@ observe(EqualityCaseAuthorizationSource, EqualityCaseAuthorization, CurrentRecon
 observe(EqualityAuthorizationEvidence, EqualityCaseAuthorization, CurrentReconciledEqualityRecord, EqualityCurrentDispositionScope).
 observe(EqualityAuthorizationReview, EqualityCaseAuthorization, CurrentReconciledEqualityRecord, EqualityCurrentDispositionScope).
 observe(EqualityCaseAuthorizationSource, EqualityCaseAuthorization, EqualityAuthorizationReader, EqualityChallengeReaderScope).
-observe(EqualityAuthorizationEvidence, EqualityCaseAuthorization, EqualityAuthorizationReader, EqualityChallengeReaderScope).
 observe(EqualityAuthorizationReview, EqualityCaseAuthorization, EqualityAuthorizationReader, EqualityChallengeReaderScope).
 observe(EqualityCaseAuthorizationSource, EqualityCaseAuthorization, EqualityAuthorizationAlternate, EqualityIndependentAlternateScope).
-observe(EqualityAuthorizationEvidence, EqualityCaseAuthorization, EqualityAuthorizationAlternate, EqualityIndependentAlternateScope).
 observe(EqualityAuthorizationReview, EqualityCaseAuthorization, EqualityAuthorizationAlternate, EqualityIndependentAlternateScope).
 observe(EqualityCaseAuthorizationSource, EqualityCaseAuthorization, EqualityAuthorizationChallenge, EqualityChallengeScope).
 observe(EqualityAuthorizationEvidence, EqualityCaseAuthorization, EqualityAuthorizationChallenge, EqualityChallengeScope).
@@ -98,7 +95,6 @@ observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCasePeriod, EqualityEv
 observe(EqualityCaseReview, EqualityCaseRecord, EqualityCasePeriod, EqualityEvidencePeriodScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseJurisdiction, EqualityJurisdictionScope).
 observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseJurisdiction, EqualityJurisdictionScope).
-observe(EqualityCaseReview, EqualityCaseRecord, EqualityCaseJurisdiction, EqualityJurisdictionScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseScope, EqualityLegalScope).
 observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseScope, EqualityLegalScope).
 observe(EqualityCaseReview, EqualityCaseRecord, EqualityCaseScope, EqualityLegalScope).
@@ -109,10 +105,8 @@ observe(EqualityCaseSource, EqualityCaseRecord, CurrentReconciledEqualityRecord,
 observe(EqualityCaseEvidence, EqualityCaseRecord, CurrentReconciledEqualityRecord, EqualityCurrentDispositionScope).
 observe(EqualityCaseReview, EqualityCaseRecord, CurrentReconciledEqualityRecord, EqualityCurrentDispositionScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseSource, EqualityChallengeReaderScope).
-observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseSource, EqualityChallengeReaderScope).
 observe(EqualityCaseReview, EqualityCaseRecord, EqualityCaseSource, EqualityChallengeReaderScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseAlternate, EqualityIndependentAlternateScope).
-observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseAlternate, EqualityIndependentAlternateScope).
 observe(EqualityCaseReview, EqualityCaseRecord, EqualityCaseAlternate, EqualityIndependentAlternateScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseChallenge, EqualityChallengeScope).
 observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseChallenge, EqualityChallengeScope).

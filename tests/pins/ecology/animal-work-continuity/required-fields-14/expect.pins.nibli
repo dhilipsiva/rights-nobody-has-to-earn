@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, ECExitFromHarmThroughResponsiblePublicRouteAndRetirementOrPlacementContinuity, ECWorkingAnimalExitScope).
+# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF0Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF1Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF2Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF3Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF4Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF5Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
+# Withhold one required observation: observe($source, $record, ECSpeciesAndIndividualWorkloadLimitsRestNecessaryCareAndSafeConditions, ECWorkingAnimalConditionsScope).
 ? complete(ECOmitF6Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECSpeciesAndIndividualWorkloadLimitsRestNecessaryCareAndSafeConditions, ECWorkingAnimalConditionsScope).
+# Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
 ? complete(ECOmitF7Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($review, $record, ECPrioritizeHumanCausePreventionRescueAndRepairWithSeparateHabitatAndEcosystemEffects, ECWildHumanResponseScope).
 ? complete(ECOmitF0Record, ECWildHumanCausedAnimalHarm, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPrioritizeHumanCausePreventionRescueAndRepairWithSeparateHabitatAndEcosystemEffects, ECWildHumanResponseScope).
+# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF1Record, ECWildHumanCausedAnimalHarm, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($review, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF2Record, ECWildHumanCausedAnimalHarm, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
+# Withhold one required observation: observe($review, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
 ? complete(ECOmitF3Record, ECWildHumanCausedAnimalHarm, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
+# Withhold one required observation: observe($review, $record, ECWildHumanCausedAnimalHarm, ECKindScope).
 ? complete(ECOmitF4Record, ECWildHumanCausedAnimalHarm, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECWildHumanCausedAnimalHarm, ECKindScope).
+# Withhold one required observation: observe($review, $record, ECWildHumanCausedAnimalHarmTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF5Record, ECWildHumanCausedAnimalHarm, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECWildHumanCausedAnimalHarmTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($source, $record, $activity, ECAnimalActivityScope).
 ? complete(ECOmitF6Record, ECWildHumanCausedAnimalHarm, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $activity, ECAnimalActivityScope).
+# Withhold one required observation: observe($source, $record, $alternate, ECAlternateReaderScope).
 ? complete(ECOmitF7Record, ECWildHumanCausedAnimalHarm, ECOmitSharedV49).
 # => FALSE

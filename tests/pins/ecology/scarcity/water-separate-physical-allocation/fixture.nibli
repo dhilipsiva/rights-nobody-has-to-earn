@@ -876,7 +876,6 @@ observe(RiverWaterV21, RiverWaterContinuityRecord, RiverWaterV28, ECTerritorySco
 observe(RiverWaterV25, RiverWaterContinuityRecord, RiverWaterV16, ECAffectedPopulationScope).
 observe(RiverWaterV21, RiverWaterContinuityRecord, RiverWaterV16, ECAffectedPopulationScope).
 observe(RiverWaterV25, RiverWaterContinuityRecord, RiverWaterV12, ECJurisdictionScope).
-observe(RiverWaterV21, RiverWaterContinuityRecord, RiverWaterV12, ECJurisdictionScope).
 observe(RiverWaterV25, RiverWaterContinuityRecord, RiverWaterV24, ECLegalScopeScope).
 observe(RiverWaterV21, RiverWaterContinuityRecord, RiverWaterV24, ECLegalScopeScope).
 observe(RiverWaterV25, RiverWaterContinuityRecord, RiverWaterV14, ECResponsibleActorScope).
@@ -982,7 +981,6 @@ observe(RiverAllocationV89, RiverWaterAllocationRecord, RiverWaterV28, ECTerrito
 observe(RiverAllocationV92, RiverWaterAllocationRecord, RiverWaterV16, ECAffectedPopulationScope).
 observe(RiverAllocationV89, RiverWaterAllocationRecord, RiverWaterV16, ECAffectedPopulationScope).
 observe(RiverAllocationV92, RiverWaterAllocationRecord, RiverWaterV12, ECJurisdictionScope).
-observe(RiverAllocationV89, RiverWaterAllocationRecord, RiverWaterV12, ECJurisdictionScope).
 observe(RiverAllocationV92, RiverWaterAllocationRecord, RiverWaterV24, ECLegalScopeScope).
 observe(RiverAllocationV89, RiverWaterAllocationRecord, RiverWaterV24, ECLegalScopeScope).
 observe(RiverAllocationV92, RiverWaterAllocationRecord, FSBOD_09, ECResponsibleActorScope).
@@ -1064,7 +1062,6 @@ observe(RiverAllocationV89, RiverWaterAllocationRecord, RiverAllocationV36, ECEx
 observe(RiverAllocationV92, RiverWaterAllocationRecord, RiverAllocationV35, ECExternalScarcityEndScope).
 observe(RiverAllocationV89, RiverWaterAllocationRecord, RiverAllocationV35, ECExternalScarcityEndScope).
 observe(RiverAllocationV92, RiverWaterAllocationRecord, RiverWaterV12, ECExternalScarcityJurisdictionScope).
-observe(RiverAllocationV89, RiverWaterAllocationRecord, RiverWaterV12, ECExternalScarcityJurisdictionScope).
 observe(RiverAllocationV92, RiverWaterAllocationRecord, RiverWaterV24, ECExternalScarcityLegalScopeScope).
 observe(RiverAllocationV89, RiverWaterAllocationRecord, RiverWaterV24, ECExternalScarcityLegalScopeScope).
 observe(RiverAllocationV92, RiverWaterAllocationRecord, WaterAndRiverConflict, ECExternalScarcityCaseScope).

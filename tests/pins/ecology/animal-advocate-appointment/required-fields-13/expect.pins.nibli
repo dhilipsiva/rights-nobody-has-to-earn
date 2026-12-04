@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentCurrentGovernmentDeFactoControlScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentIndustryDeFactoControlScope).
 ? complete(ECOmitF0Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentCurrentGovernmentDirectControlScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentIndustryDirectControlScope).
 ? complete(ECOmitF1Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentEitherChamberDeFactoControlScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentPartyCoalitionDeFactoControlScope).
 ? complete(ECOmitF2Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentEitherChamberDirectControlScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentPartyCoalitionDirectControlScope).
 ? complete(ECOmitF3Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentIndustryDeFactoControlScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentProfessionDeFactoControlScope).
 ? complete(ECOmitF4Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentIndustryDirectControlScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentProfessionDirectControlScope).
 ? complete(ECOmitF5Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentPartyCoalitionDeFactoControlScope).
+# Withhold one required observation: observe($review, $record, ECMixedRelevantExpertiseLivedKnowledgeAndNoExclusiveProfession, ECMixedCompositionScope).
 ? complete(ECOmitF6Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyExaminedNoMajorityControl, ECAppointmentPartyCoalitionDirectControlScope).
+# Withhold one required observation: observe($review, $record, ECNoBudgetTaxPermitProgrammeProsecutionOrFinalVetoPower, ECAdvocatePowerBoundaryScope).
 ? complete(ECOmitF7Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE

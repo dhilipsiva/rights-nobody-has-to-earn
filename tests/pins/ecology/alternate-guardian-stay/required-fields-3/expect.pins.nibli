@@ -9,18 +9,18 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyGuardianAlternateFunctionJurisdictionScope).
 ? interrupt(FSBOD_31, ECOmitF2Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? interrupt(FSBOD_31, ECOmitF3Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? interrupt(FSBOD_31, ECOmitF4Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyGuardianAlternateFunctionPlaceScope).
 ? interrupt(FSBOD_31, ECOmitF5Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyGuardianAlternateFunctionPlaceScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? interrupt(FSBOD_31, ECOmitF6Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? interrupt(FSBOD_31, ECOmitF7Record, ECGuardianAutomaticStay).
 # => FALSE

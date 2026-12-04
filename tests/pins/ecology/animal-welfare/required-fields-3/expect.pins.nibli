@@ -6,21 +6,21 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyAnimalCoverageJurisdictionScope).
 ? complete(ECOmitF1Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF2Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $needs, ECSpeciesIndividualControlDurationAndNeedsEvidenceScope).
 ? complete(ECOmitF3Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $needs, ECSpeciesIndividualControlDurationAndNeedsEvidenceScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF4Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyAnimalCoveragePlaceScope).
 ? complete(ECOmitF5Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyAnimalCoveragePlaceScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF6Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF7Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE

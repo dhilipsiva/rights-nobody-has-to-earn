@@ -12,8 +12,6 @@ observe(MPKind0Case0Evidence, MPKind0Case0Record, IndependentConstitutionalCourt
 observe(MPKind0Case0Evidence, MPKind0Case0Record, IndependentEvidenceOfSpecifiedCommunityNotStateInventedIdentity, MPCommunityBasisScope).
 observe(MPKind0Case0Evidence, MPKind0Case0Record, IndigenousPeople, MPCommunityKindScope).
 observe(MPKind0Case0Evidence, MPKind0Case0Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Alternate, MPAlternateReaderScope).
-observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Auditor, MPAuditReaderScope).
 observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Basis, MPEvidenceRecordScope).
 observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Challenge, MPChallengeScope).
 observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Correction, MPCorrectionScope).
@@ -23,7 +21,6 @@ observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Holder, MPHolderSc
 observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Jurisdiction, MPJurisdictionScope).
 observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Object, MPObjectScope).
 observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Operator, MPOperatorScope).
-observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Reader, MPChallengeReaderScope).
 observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Remedy, MPRemedyScope).
 observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Scope, MPLegalScopeScope).
 observe(MPKind0Case0Evidence, MPKind0Case0Record, MPKind0Case0Version, MPSourceVersionScope).
@@ -46,7 +43,6 @@ observe(MPKind0Case0Review, MPKind0Case0Record, MPKind0Case0Correction, MPCorrec
 observe(MPKind0Case0Review, MPKind0Case0Record, MPKind0Case0End, MPSourceBoundEndScope).
 observe(MPKind0Case0Review, MPKind0Case0Record, MPKind0Case0Epoch, MPEpochScope).
 observe(MPKind0Case0Review, MPKind0Case0Record, MPKind0Case0Holder, MPHolderScope).
-observe(MPKind0Case0Review, MPKind0Case0Record, MPKind0Case0Jurisdiction, MPJurisdictionScope).
 observe(MPKind0Case0Review, MPKind0Case0Record, MPKind0Case0Object, MPObjectScope).
 observe(MPKind0Case0Review, MPKind0Case0Record, MPKind0Case0Operator, MPOperatorScope).
 observe(MPKind0Case0Review, MPKind0Case0Record, MPKind0Case0Reader, MPChallengeReaderScope).
@@ -95,8 +91,6 @@ observe(MPKind0Case1Evidence, MPKind0Case1Record, FreshExactSourceAndWindowNoAut
 observe(MPKind0Case1Evidence, MPKind0Case1Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPKind0Case1Evidence, MPKind0Case1Record, IndependentEvidenceOfSpecifiedCommunityNotStateInventedIdentity, MPCommunityBasisScope).
 observe(MPKind0Case1Evidence, MPKind0Case1Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Alternate, MPAlternateReaderScope).
-observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Auditor, MPAuditReaderScope).
 observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Basis, MPEvidenceRecordScope).
 observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Challenge, MPChallengeScope).
 observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Correction, MPCorrectionScope).
@@ -106,7 +100,6 @@ observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Holder, MPHolderSc
 observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Jurisdiction, MPJurisdictionScope).
 observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Object, MPObjectScope).
 observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Operator, MPOperatorScope).
-observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Reader, MPChallengeReaderScope).
 observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Remedy, MPRemedyScope).
 observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Scope, MPLegalScopeScope).
 observe(MPKind0Case1Evidence, MPKind0Case1Record, MPKind0Case1Version, MPSourceVersionScope).
@@ -129,7 +122,6 @@ observe(MPKind0Case1Review, MPKind0Case1Record, MPKind0Case1Correction, MPCorrec
 observe(MPKind0Case1Review, MPKind0Case1Record, MPKind0Case1End, MPSourceBoundEndScope).
 observe(MPKind0Case1Review, MPKind0Case1Record, MPKind0Case1Epoch, MPEpochScope).
 observe(MPKind0Case1Review, MPKind0Case1Record, MPKind0Case1Holder, MPHolderScope).
-observe(MPKind0Case1Review, MPKind0Case1Record, MPKind0Case1Jurisdiction, MPJurisdictionScope).
 observe(MPKind0Case1Review, MPKind0Case1Record, MPKind0Case1Object, MPObjectScope).
 observe(MPKind0Case1Review, MPKind0Case1Record, MPKind0Case1Operator, MPOperatorScope).
 observe(MPKind0Case1Review, MPKind0Case1Record, MPKind0Case1Reader, MPChallengeReaderScope).

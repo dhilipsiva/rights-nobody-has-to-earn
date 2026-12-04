@@ -457,8 +457,6 @@ observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V7, ECChallengeRouteScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V8, ECCorrectionRouteScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V9, ECEndScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V91, ECDependencyScienceJurisdictionScope).
-observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V91, ECExternalEnactmentJurisdictionScope).
-observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V91, ECJurisdictionScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V94, ECDependencySciencePlaceScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V94, ECPlaceScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V95, ECAffectedPopulationScope).
@@ -510,7 +508,6 @@ observe(ECFusedR0V56, ECFusedR0V54, ECFusedR0V57, ECSelectedRevisionScope).
 observe(ECFusedR0V56, ECFusedR0V54, ECFusedR0V59, ECStartScope).
 observe(ECFusedR0V56, ECFusedR0V54, ECFusedR0V60, ECWindowScope).
 observe(ECFusedR0V56, ECFusedR0V54, ECFusedR0V65, ECProtectedConditionScope).
-observe(ECFusedR0V56, ECFusedR0V54, ECFusedR0V91, ECJurisdictionScope).
 observe(ECFusedR0V56, ECFusedR0V54, ECFusedR0V94, ECPlaceScope).
 observe(ECFusedR0V56, ECFusedR0V54, ECFusedR0V95, ECAffectedPopulationScope).
 observe(ECFusedR0V56, ECFusedR0V54, ECIndependentScientificFinding, ECKindScope).
@@ -973,8 +970,6 @@ observe(ECFusedR1V100, ECFusedR1V98, ECFusedR1V89, ECExternalCourtTemporalRecord
 observe(ECFusedR1V100, ECFusedR1V98, ECFusedR1V9, ECDependencyCeilingEndScope).
 observe(ECFusedR1V100, ECFusedR1V98, ECFusedR1V90, ECExternalCourtTemporalReviewScope).
 observe(ECFusedR1V100, ECFusedR1V98, ECFusedR1V91, ECDependencyCeilingJurisdictionScope).
-observe(ECFusedR1V100, ECFusedR1V98, ECFusedR1V91, ECExternalCourtJurisdictionScope).
-observe(ECFusedR1V100, ECFusedR1V98, ECFusedR1V91, ECJurisdictionScope).
 observe(ECFusedR1V100, ECFusedR1V98, ECFusedR1V92, ECMethodVersionScope).
 observe(ECFusedR1V100, ECFusedR1V98, ECFusedR1V94, ECDependencyCeilingPlaceScope).
 observe(ECFusedR1V100, ECFusedR1V98, ECFusedR1V94, ECPlaceScope).
@@ -1388,8 +1383,6 @@ observe(ECFusedR1V40, ECFusedR1V38, ECFusedR1V7, ECChallengeRouteScope).
 observe(ECFusedR1V40, ECFusedR1V38, ECFusedR1V8, ECCorrectionRouteScope).
 observe(ECFusedR1V40, ECFusedR1V38, ECFusedR1V9, ECEndScope).
 observe(ECFusedR1V40, ECFusedR1V38, ECFusedR1V91, ECDependencyScienceJurisdictionScope).
-observe(ECFusedR1V40, ECFusedR1V38, ECFusedR1V91, ECExternalEnactmentJurisdictionScope).
-observe(ECFusedR1V40, ECFusedR1V38, ECFusedR1V91, ECJurisdictionScope).
 observe(ECFusedR1V40, ECFusedR1V38, ECFusedR1V94, ECDependencySciencePlaceScope).
 observe(ECFusedR1V40, ECFusedR1V38, ECFusedR1V94, ECPlaceScope).
 observe(ECFusedR1V40, ECFusedR1V38, ECFusedR1V95, ECAffectedPopulationScope).
@@ -1441,7 +1434,6 @@ observe(ECFusedR1V56, ECFusedR1V54, ECFusedR1V57, ECSelectedRevisionScope).
 observe(ECFusedR1V56, ECFusedR1V54, ECFusedR1V59, ECStartScope).
 observe(ECFusedR1V56, ECFusedR1V54, ECFusedR1V60, ECWindowScope).
 observe(ECFusedR1V56, ECFusedR1V54, ECFusedR1V65, ECProtectedConditionScope).
-observe(ECFusedR1V56, ECFusedR1V54, ECFusedR1V91, ECJurisdictionScope).
 observe(ECFusedR1V56, ECFusedR1V54, ECFusedR1V94, ECPlaceScope).
 observe(ECFusedR1V56, ECFusedR1V54, ECFusedR1V95, ECAffectedPopulationScope).
 observe(ECFusedR1V56, ECFusedR1V54, ECIndependentScientificFinding, ECKindScope).

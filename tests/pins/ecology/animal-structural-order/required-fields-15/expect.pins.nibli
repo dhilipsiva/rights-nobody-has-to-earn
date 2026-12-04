@@ -1,26 +1,20 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-:expect-pins 8
-# Withhold one required observation: observe($source, $record, ECNoPerformedRescueTreatmentTransferRestorationOrDeliveryInferred, ECAnimalRemedyNoExecutionInferenceScope).
+:expect-pins 6
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF0Record, ECAnimalStructuralRemedyOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPaymentDoesNotDischargeRescueCareRestorationOrNonRepetition, ECAnimalRemedyNonSubstitutionScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF1Record, ECAnimalStructuralRemedyOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF2Record, ECAnimalStructuralRemedyOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF3Record, ECAnimalStructuralRemedyOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($source, $record, ECSpecifiedSystemicFailureAndProportionateReviewableReformNoCourtProgrammeTakeover, ECAnimalRemedySpecificBoundaryScope).
 ? complete(ECOmitF4Record, ECAnimalStructuralRemedyOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
-? complete(ECOmitF5Record, ECAnimalStructuralRemedyOrder, ECOmitSharedV46).
-# => FALSE
-# Withhold one required observation: observe($source, $record, ECSpecifiedSystemicFailureAndProportionateReviewableReformNoCourtProgrammeTakeover, ECAnimalRemedySpecificBoundaryScope).
-? complete(ECOmitF6Record, ECAnimalStructuralRemedyOrder, ECOmitSharedV46).
-# => FALSE
 # Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
-? complete(ECOmitF7Record, ECAnimalStructuralRemedyOrder, ECOmitSharedV46).
+? complete(ECOmitF5Record, ECAnimalStructuralRemedyOrder, ECOmitSharedV46).
 # => FALSE

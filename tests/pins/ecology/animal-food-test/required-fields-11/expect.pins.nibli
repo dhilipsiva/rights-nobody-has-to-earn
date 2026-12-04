@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
+# Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? complete(ECOmitF0Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $end, ECEndScope).
+# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
 ? complete(ECOmitF1Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
+# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
 ? complete(ECOmitF2Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
 ? complete(ECOmitF3Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyAnimalWelfareJurisdictionScope).
 ? complete(ECOmitF4Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyAnimalWelfareJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
 ? complete(ECOmitF5Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF6Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $nutrition_alternatives, ECActualNutritionAndAccessibilityEvidenceScope).
 ? complete(ECOmitF7Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE

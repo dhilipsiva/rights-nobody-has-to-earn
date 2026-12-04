@@ -21,7 +21,6 @@ observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCasePeriod, Life
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, LifeCourseCasePeriod, LifeCourseEvidencePeriodScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseJurisdiction, LifeCourseJurisdictionScope).
 observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseJurisdiction, LifeCourseJurisdictionScope).
-observe(LifeCourseCaseReview, LifeCourseCaseRecord, LifeCourseCaseJurisdiction, LifeCourseJurisdictionScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseScope, LifeCourseLegalScope).
 observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseScope, LifeCourseLegalScope).
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, LifeCourseCaseScope, LifeCourseLegalScope).
@@ -32,10 +31,8 @@ observe(LifeCourseCaseSource, LifeCourseCaseRecord, CurrentReconciledLifeCourseR
 observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, CurrentReconciledLifeCourseRecord, LifeCourseCurrentDispositionScope).
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, CurrentReconciledLifeCourseRecord, LifeCourseCurrentDispositionScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseReader, LifeCourseChallengeReaderScope).
-observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseReader, LifeCourseChallengeReaderScope).
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, LifeCourseCaseReader, LifeCourseChallengeReaderScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseReader, LifeCourseIndependentAlternateScope).
-observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseReader, LifeCourseIndependentAlternateScope).
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, LifeCourseCaseReader, LifeCourseIndependentAlternateScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseChallenge, LifeCourseChallengeScope).
 observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseChallenge, LifeCourseChallengeScope).
@@ -71,7 +68,6 @@ observe(LifeCourseCaseSource, LifeCourseCaseRecord, NoSilenceApprovalNoNewAuthor
 observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, NoSilenceApprovalNoNewAuthorityAndNoCareSuspension, LifeCourseNonresponseLimitScope).
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, NoSilenceApprovalNoNewAuthorityAndNoCareSuspension, LifeCourseNonresponseLimitScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, PredeclaredUninvolvedAlternateActionAndCourtEscalation, LifeCourseAlternateRouteScope).
-observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, PredeclaredUninvolvedAlternateActionAndCourtEscalation, LifeCourseAlternateRouteScope).
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, PredeclaredUninvolvedAlternateActionAndCourtEscalation, LifeCourseAlternateRouteScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseDeadline, LifeCourseSourceBoundDeadlineScope).
 observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseDeadline, LifeCourseSourceBoundDeadlineScope).

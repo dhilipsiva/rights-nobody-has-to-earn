@@ -63,7 +63,6 @@ observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V12, ECEndScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V13, ECFreshEvaluationScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V14, ECEvidenceRecordScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V15, ECEvidenceVersionScope).
-observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V17, ECJurisdictionScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V18, ECOriginalFinalDispositionEndScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V19, ECOriginalFinalDispositionEvaluationScope).
 observe(ECFusedR0V40, ECFusedR0V38, ECFusedR0V2, ECChallengedAuthorizationRecordScope).

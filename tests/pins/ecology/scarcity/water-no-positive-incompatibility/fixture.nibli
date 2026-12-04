@@ -26,7 +26,6 @@ observe(RiverWaterV21, RiverWaterContinuityRecord, RiverWaterV28, ECTerritorySco
 observe(RiverWaterV25, RiverWaterContinuityRecord, RiverWaterV16, ECAffectedPopulationScope).
 observe(RiverWaterV21, RiverWaterContinuityRecord, RiverWaterV16, ECAffectedPopulationScope).
 observe(RiverWaterV25, RiverWaterContinuityRecord, RiverWaterV12, ECJurisdictionScope).
-observe(RiverWaterV21, RiverWaterContinuityRecord, RiverWaterV12, ECJurisdictionScope).
 observe(RiverWaterV25, RiverWaterContinuityRecord, RiverWaterV24, ECLegalScopeScope).
 observe(RiverWaterV21, RiverWaterContinuityRecord, RiverWaterV24, ECLegalScopeScope).
 observe(RiverWaterV25, RiverWaterContinuityRecord, RiverWaterV14, ECResponsibleActorScope).

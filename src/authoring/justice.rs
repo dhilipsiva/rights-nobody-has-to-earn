@@ -3,7 +3,8 @@
 //! Explicit case-process authoring. No court creation or execution semantics.
 
 use super::procedural_load::{
-    PROMPT_REVIEW, REVIEW_SCOPE, WITHDRAWN, beneficial_kinds, fast_head, single_actor,
+    PROMPT_REVIEW, REVIEW_SCOPE, WITHDRAWN, beneficial_kinds, fast_head, role_attests_scope,
+    single_actor,
 };
 use super::{Base, Edit, Export};
 use crate::{cli::Error, context::Context};
@@ -259,7 +260,9 @@ fn premises(cards: &[Card], card: &Card) -> Vec<String> {
     }
     for (value, scope) in fields(card) {
         for (actor, _) in ATTESTERS {
-            atoms.push(observe(actor, "$record", value, scope));
+            if role_attests_scope(actor, scope) {
+                atoms.push(observe(actor, "$record", value, scope));
+            }
         }
     }
     atoms.push("member($domain, JJusticeDomain)".into());

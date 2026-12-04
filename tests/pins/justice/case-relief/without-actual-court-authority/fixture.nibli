@@ -28,8 +28,6 @@ observe(JCaseCourtTemporal, JCaseCourtTemporalRecord, FSPOW_022ExactCaseJurisdic
 observe(JCaseCourtTemporalReview, JCaseCourtTemporalRecord, JCaseJurisdiction, JurisdictionScope).
 observe(JCaseCourtTemporalReview, JCaseCourtTemporalRecord, FSPOW_022ExactCaseJurisdictionKind, JurisdictionKindScope).
 observe(JCaseEvidence, JCaseRecord, JCaseAdjudicator, JAdjudicatorScope).
-observe(JCaseEvidence, JCaseRecord, JCaseAlternate, JAlternateReaderScope).
-observe(JCaseEvidence, JCaseRecord, JCaseAuditor, JAuditReaderScope).
 observe(JCaseEvidence, JCaseRecord, JCaseBasis, JEvidenceRecordScope).
 observe(JCaseEvidence, JCaseRecord, JCaseCase, JCaseScope).
 observe(JCaseEvidence, JCaseRecord, JCaseChallenge, JChallengeScope).
@@ -43,7 +41,6 @@ observe(JCaseEvidence, JCaseRecord, JCaseJurisdiction, JJurisdictionScope).
 observe(JCaseEvidence, JCaseRecord, JCaseObligor, JObligorScope).
 observe(JCaseEvidence, JCaseRecord, JCaseOperator, JOperatorScope).
 observe(JCaseEvidence, JCaseRecord, JCaseOtherParty, JOtherPartyScope).
-observe(JCaseEvidence, JCaseRecord, JCaseReader, JChallengeReaderScope).
 observe(JCaseEvidence, JCaseRecord, Restitution, JReliefKindScope).
 observe(JCaseEvidence, JCaseRecord, JCaseRemedy, JRemedyScope).
 observe(JCaseEvidence, JCaseRecord, JCaseScope, JLegalScopeScope).
@@ -72,7 +69,6 @@ observe(JCaseReview, JCaseRecord, CivilJustice, JDomainScope).
 observe(JCaseReview, JCaseRecord, JCaseEnd, JSourceBoundEndScope).
 observe(JCaseReview, JCaseRecord, JCaseEpoch, JEpochScope).
 observe(JCaseReview, JCaseRecord, JCaseExecutor, JExecutorScope).
-observe(JCaseReview, JCaseRecord, JCaseJurisdiction, JJurisdictionScope).
 observe(JCaseReview, JCaseRecord, JCaseObligor, JObligorScope).
 observe(JCaseReview, JCaseRecord, JCaseOperator, JOperatorScope).
 observe(JCaseReview, JCaseRecord, JCaseOtherParty, JOtherPartyScope).
@@ -392,8 +388,6 @@ authorized(JCaseRecordDephearingReader, JChallengeReaderAuthority, JCaseHearingR
 authorized(JCaseRecordDephearingReview, JIndependentReviewAuthority, JCaseHearingRecord).
 authorized(JCaseHearingSource, JSourceAuthority, JCaseHearingRecord).
 observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseAdjudicator, JAdjudicatorScope).
-observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseRecordDephearingAlternate, JAlternateReaderScope).
-observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseRecordDephearingAuditor, JAuditReaderScope).
 observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseRecordDephearingBasis, JEvidenceRecordScope).
 observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseCase, JCaseScope).
 observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseRecordDephearingChallenge, JChallengeScope).
@@ -404,7 +398,6 @@ observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseEpoch, JEpochSco
 observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseJurisdiction, JJurisdictionScope).
 observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseRecordDephearingOperator, JOperatorScope).
 observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseOtherParty, JOtherPartyScope).
-observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseRecordDephearingReader, JChallengeReaderScope).
 observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseRecordDephearingRemedy, JRemedyScope).
 observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseScope, JLegalScopeScope).
 observe(JCaseRecordDephearingEvidence, JCaseHearingRecord, JCaseSubject, JSubjectScope).
@@ -433,7 +426,6 @@ observe(JCaseRecordDephearingReview, JCaseHearingRecord, JCaseRecordDephearingCo
 observe(JCaseRecordDephearingReview, JCaseHearingRecord, CivilJustice, JDomainScope).
 observe(JCaseRecordDephearingReview, JCaseHearingRecord, JCaseEnd, JSourceBoundEndScope).
 observe(JCaseRecordDephearingReview, JCaseHearingRecord, JCaseEpoch, JEpochScope).
-observe(JCaseRecordDephearingReview, JCaseHearingRecord, JCaseJurisdiction, JJurisdictionScope).
 observe(JCaseRecordDephearingReview, JCaseHearingRecord, JCaseRecordDephearingOperator, JOperatorScope).
 observe(JCaseRecordDephearingReview, JCaseHearingRecord, JCaseOtherParty, JOtherPartyScope).
 observe(JCaseRecordDephearingReview, JCaseHearingRecord, JCaseRecordDephearingReader, JChallengeReaderScope).

@@ -25,7 +25,6 @@ observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSOrdinaryRoute, P
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSOwnCurrentWindow, PSWindowModeScope).
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSRecordedProtectiveAuthorityEnd, PSRecordKindScope).
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSReviewcessationAlternate, PSCoreAlternateReaderScope).
-observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSReviewcessationAuditor, PSCoreAuditReaderScope).
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSReviewcessationAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSReviewcessationBasis, PSCoreEvidenceRecordScope).
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSReviewcessationChallenge, PSCoreChallengeScope).
@@ -44,7 +43,6 @@ observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSReviewcessationW
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSTargetarrestCase, PSCoreCaseScope).
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSTargetarrestEpoch, PSCoreEpochScope).
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSTargetarrestHolder, PSAffectedHolderScope).
-observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSTargetarrestJurisdiction, PSCoreJurisdictionScope).
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSTargetarrestOperator, PSAffectedExecutorScope).
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSTargetarrestRecord, PSAffectedOrderScope).
 observe(PSReviewcessationAuthorizer, PSReviewcessationRecord, PSTargetarrestRevision, PSAffectedRevisionScope).
@@ -69,8 +67,6 @@ observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSOrdinaryRoute, PSA
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSOrdinaryRoute, PSReviewModeScope).
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSOwnCurrentWindow, PSWindowModeScope).
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSRecordedProtectiveAuthorityEnd, PSRecordKindScope).
-observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationAlternate, PSCoreAlternateReaderScope).
-observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationAuditor, PSCoreAuditReaderScope).
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationBasis, PSCoreEvidenceRecordScope).
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationChallenge, PSCoreChallengeScope).
@@ -79,7 +75,6 @@ observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationEnd
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationHolder, PSCoreHolderScope).
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationOperator, PSCoreExecutorScope).
-observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationReader, PSCoreChallengeReaderScope).
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationRemedy, PSCoreRemedyScope).
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationReview, PSOrdinaryReviewingActorScope).
 observe(PSReviewcessationEvidence, PSReviewcessationRecord, PSReviewcessationRevision, PSCoreCurrentSelectedRevisionScope).
@@ -134,7 +129,6 @@ observe(PSReviewcessationReview, PSReviewcessationRecord, PSReviewcessationWindo
 observe(PSReviewcessationReview, PSReviewcessationRecord, PSTargetarrestCase, PSCoreCaseScope).
 observe(PSReviewcessationReview, PSReviewcessationRecord, PSTargetarrestEpoch, PSCoreEpochScope).
 observe(PSReviewcessationReview, PSReviewcessationRecord, PSTargetarrestHolder, PSAffectedHolderScope).
-observe(PSReviewcessationReview, PSReviewcessationRecord, PSTargetarrestJurisdiction, PSCoreJurisdictionScope).
 observe(PSReviewcessationReview, PSReviewcessationRecord, PSTargetarrestOperator, PSAffectedExecutorScope).
 observe(PSReviewcessationReview, PSReviewcessationRecord, PSTargetarrestRecord, PSAffectedOrderScope).
 observe(PSReviewcessationReview, PSReviewcessationRecord, PSTargetarrestRevision, PSAffectedRevisionScope).

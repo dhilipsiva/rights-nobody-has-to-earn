@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $start, ECStartScope).
+# Withhold one required observation: observe($source, $record, $subject, ECDependencyCeilingSubjectScope).
 ? complete(ECOmitF0Record, ECReviewedAxisCompliance, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECDependencyCeilingSubjectScope).
+# Withhold one required observation: observe($source, $record, $subject, ECSubjectScope).
 ? complete(ECOmitF1Record, ECReviewedAxisCompliance, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECSubjectScope).
+# Withhold one required observation: observe($source, $record, $territory, ECDependencyCeilingTerritoryScope).
 ? complete(ECOmitF2Record, ECReviewedAxisCompliance, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $territory, ECDependencyCeilingTerritoryScope).
+# Withhold one required observation: observe($source, $record, $territory, ECTerritoryScope).
 ? complete(ECOmitF3Record, ECReviewedAxisCompliance, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $territory, ECTerritoryScope).
+# Withhold one required observation: observe($source, $record, $version, ECConstitutionVersionScope).
 ? complete(ECOmitF4Record, ECReviewedAxisCompliance, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $version, ECConstitutionVersionScope).
+# Withhold one required observation: observe($source, $record, $version, ECDependencyCeilingConstitutionVersionScope).
 ? complete(ECOmitF5Record, ECReviewedAxisCompliance, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $version, ECDependencyCeilingConstitutionVersionScope).
+# Withhold one required observation: observe($source, $record, $window, ECWindowScope).
 ? complete(ECOmitF6Record, ECReviewedAxisCompliance, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $window, ECWindowScope).
+# Withhold one required observation: observe($source, $record, Class9ExactAxisCompliance, ECDirectEffectClassScope).
 ? complete(ECOmitF7Record, ECReviewedAxisCompliance, ECOmitSharedV90).
 # => FALSE

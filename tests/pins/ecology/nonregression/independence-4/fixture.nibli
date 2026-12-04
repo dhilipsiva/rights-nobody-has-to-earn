@@ -25,7 +25,6 @@ observe(ECFusedR0V83, ECFusedR0V81, ECFusedR0V91, ECTerritoryScope).
 observe(ECFusedR0V74, ECFusedR0V81, ECFusedR0V76, ECAffectedPopulationScope).
 observe(ECFusedR0V83, ECFusedR0V81, ECFusedR0V76, ECAffectedPopulationScope).
 observe(ECFusedR0V74, ECFusedR0V81, ECFusedR0V72, ECJurisdictionScope).
-observe(ECFusedR0V83, ECFusedR0V81, ECFusedR0V72, ECJurisdictionScope).
 observe(ECFusedR0V74, ECFusedR0V81, ECFusedR0V85, ECLegalScopeScope).
 observe(ECFusedR0V83, ECFusedR0V81, ECFusedR0V85, ECLegalScopeScope).
 observe(ECFusedR0V74, ECFusedR0V81, ECFusedR0V74, ECResponsibleActorScope).
@@ -163,7 +162,6 @@ observe(ECFusedR1V83, ECFusedR1V81, ECFusedR1V91, ECTerritoryScope).
 observe(ECFusedR1V79, ECFusedR1V81, ECFusedR1V76, ECAffectedPopulationScope).
 observe(ECFusedR1V83, ECFusedR1V81, ECFusedR1V76, ECAffectedPopulationScope).
 observe(ECFusedR1V79, ECFusedR1V81, ECFusedR1V72, ECJurisdictionScope).
-observe(ECFusedR1V83, ECFusedR1V81, ECFusedR1V72, ECJurisdictionScope).
 observe(ECFusedR1V79, ECFusedR1V81, ECFusedR1V85, ECLegalScopeScope).
 observe(ECFusedR1V83, ECFusedR1V81, ECFusedR1V85, ECLegalScopeScope).
 observe(ECFusedR1V79, ECFusedR1V81, ECFusedR1V74, ECResponsibleActorScope).
@@ -372,7 +370,6 @@ observe(ECFusedR3V83, ECFusedR3V81, ECFusedR3V91, ECTerritoryScope).
 observe(ECFusedR3V90, ECFusedR3V81, ECFusedR3V76, ECAffectedPopulationScope).
 observe(ECFusedR3V83, ECFusedR3V81, ECFusedR3V76, ECAffectedPopulationScope).
 observe(ECFusedR3V90, ECFusedR3V81, ECFusedR3V72, ECJurisdictionScope).
-observe(ECFusedR3V83, ECFusedR3V81, ECFusedR3V72, ECJurisdictionScope).
 observe(ECFusedR3V90, ECFusedR3V81, ECFusedR3V85, ECLegalScopeScope).
 observe(ECFusedR3V83, ECFusedR3V81, ECFusedR3V85, ECLegalScopeScope).
 observe(ECFusedR3V90, ECFusedR3V81, ECFusedR3V74, ECResponsibleActorScope).

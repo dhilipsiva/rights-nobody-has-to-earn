@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $guardian_result_evidence_record, ECDependencyGuardianResultEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_method, ECDependencyGuardianResultMethodVersionScope).
 ? complete(ECOmitF0Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_evidence_version, ECDependencyGuardianResultEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_operator, ECDependencyGuardianResultActorScope).
 ? complete(ECOmitF1Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_method, ECDependencyGuardianResultMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_record, ECDependencyGuardianResultRecordScope).
 ? complete(ECOmitF2Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_operator, ECDependencyGuardianResultActorScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_review, ECDependencyGuardianResultReviewerScope).
 ? complete(ECOmitF3Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_record, ECDependencyGuardianResultRecordScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_revision, ECDependencyGuardianResultRevisionScope).
 ? complete(ECOmitF4Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_review, ECDependencyGuardianResultReviewerScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_source, ECDependencyGuardianResultWriterScope).
 ? complete(ECOmitF5Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_revision, ECDependencyGuardianResultRevisionScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_start, ECDependencyGuardianResultStartScope).
 ? complete(ECOmitF6Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_source, ECDependencyGuardianResultWriterScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_window, ECDependencyGuardianResultWindowScope).
 ? complete(ECOmitF7Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE

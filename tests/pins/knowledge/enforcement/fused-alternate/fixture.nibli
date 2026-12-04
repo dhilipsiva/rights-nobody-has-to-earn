@@ -21,7 +21,6 @@ observe(KnowledgeAuthorizationEvidence, KnowledgeCaseAuthorization, KnowledgeCas
 observe(KnowledgeAuthorizationReview, KnowledgeCaseAuthorization, KnowledgeCasePeriod, KnowledgeEvidencePeriodScope).
 observe(KnowledgeCaseAuthorizationSource, KnowledgeCaseAuthorization, KnowledgeCaseJurisdiction, KnowledgeJurisdictionScope).
 observe(KnowledgeAuthorizationEvidence, KnowledgeCaseAuthorization, KnowledgeCaseJurisdiction, KnowledgeJurisdictionScope).
-observe(KnowledgeAuthorizationReview, KnowledgeCaseAuthorization, KnowledgeCaseJurisdiction, KnowledgeJurisdictionScope).
 observe(KnowledgeCaseAuthorizationSource, KnowledgeCaseAuthorization, KnowledgeCaseScope, KnowledgeLegalScope).
 observe(KnowledgeAuthorizationEvidence, KnowledgeCaseAuthorization, KnowledgeCaseScope, KnowledgeLegalScope).
 observe(KnowledgeAuthorizationReview, KnowledgeCaseAuthorization, KnowledgeCaseScope, KnowledgeLegalScope).
@@ -32,10 +31,8 @@ observe(KnowledgeCaseAuthorizationSource, KnowledgeCaseAuthorization, CurrentRec
 observe(KnowledgeAuthorizationEvidence, KnowledgeCaseAuthorization, CurrentReconciledKnowledgeRecord, KnowledgeCurrentDispositionScope).
 observe(KnowledgeAuthorizationReview, KnowledgeCaseAuthorization, CurrentReconciledKnowledgeRecord, KnowledgeCurrentDispositionScope).
 observe(KnowledgeCaseAuthorizationSource, KnowledgeCaseAuthorization, KnowledgeAuthorizationReader, KnowledgeChallengeReaderScope).
-observe(KnowledgeAuthorizationEvidence, KnowledgeCaseAuthorization, KnowledgeAuthorizationReader, KnowledgeChallengeReaderScope).
 observe(KnowledgeAuthorizationReview, KnowledgeCaseAuthorization, KnowledgeAuthorizationReader, KnowledgeChallengeReaderScope).
 observe(KnowledgeCaseAuthorizationSource, KnowledgeCaseAuthorization, KnowledgeAuthorizationAlternate, KnowledgeIndependentAlternateScope).
-observe(KnowledgeAuthorizationEvidence, KnowledgeCaseAuthorization, KnowledgeAuthorizationAlternate, KnowledgeIndependentAlternateScope).
 observe(KnowledgeAuthorizationReview, KnowledgeCaseAuthorization, KnowledgeAuthorizationAlternate, KnowledgeIndependentAlternateScope).
 observe(KnowledgeCaseAuthorizationSource, KnowledgeCaseAuthorization, KnowledgeAuthorizationChallenge, KnowledgeChallengeScope).
 observe(KnowledgeAuthorizationEvidence, KnowledgeCaseAuthorization, KnowledgeAuthorizationChallenge, KnowledgeChallengeScope).
@@ -107,7 +104,6 @@ observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, KnowledgeCasePeriod, Knowled
 observe(KnowledgeCaseReview, KnowledgeCaseRecord, KnowledgeCasePeriod, KnowledgeEvidencePeriodScope).
 observe(KnowledgeCaseSource, KnowledgeCaseRecord, KnowledgeCaseJurisdiction, KnowledgeJurisdictionScope).
 observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, KnowledgeCaseJurisdiction, KnowledgeJurisdictionScope).
-observe(KnowledgeCaseReview, KnowledgeCaseRecord, KnowledgeCaseJurisdiction, KnowledgeJurisdictionScope).
 observe(KnowledgeCaseSource, KnowledgeCaseRecord, KnowledgeCaseScope, KnowledgeLegalScope).
 observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, KnowledgeCaseScope, KnowledgeLegalScope).
 observe(KnowledgeCaseReview, KnowledgeCaseRecord, KnowledgeCaseScope, KnowledgeLegalScope).
@@ -118,10 +114,8 @@ observe(KnowledgeCaseSource, KnowledgeCaseRecord, CurrentReconciledKnowledgeReco
 observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, CurrentReconciledKnowledgeRecord, KnowledgeCurrentDispositionScope).
 observe(KnowledgeCaseReview, KnowledgeCaseRecord, CurrentReconciledKnowledgeRecord, KnowledgeCurrentDispositionScope).
 observe(KnowledgeCaseSource, KnowledgeCaseRecord, KnowledgeCaseReader, KnowledgeChallengeReaderScope).
-observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, KnowledgeCaseReader, KnowledgeChallengeReaderScope).
 observe(KnowledgeCaseReview, KnowledgeCaseRecord, KnowledgeCaseReader, KnowledgeChallengeReaderScope).
 observe(KnowledgeCaseSource, KnowledgeCaseRecord, KnowledgeCaseReader, KnowledgeIndependentAlternateScope).
-observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, KnowledgeCaseReader, KnowledgeIndependentAlternateScope).
 observe(KnowledgeCaseReview, KnowledgeCaseRecord, KnowledgeCaseReader, KnowledgeIndependentAlternateScope).
 observe(KnowledgeCaseSource, KnowledgeCaseRecord, KnowledgeCaseChallenge, KnowledgeChallengeScope).
 observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, KnowledgeCaseChallenge, KnowledgeChallengeScope).

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencySubstituteReviewerAppointmentJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
 ? complete(ECOmitF0Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF1Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF2Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($source, $record, $original_mandate, ECOriginalFunctionOrVacantMandateScope).
 ? complete(ECOmitF3Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $original_mandate, ECOriginalFunctionOrVacantMandateScope).
+# Withhold one required observation: observe($source, $record, $original_reviewer_assignment, ECOriginalExactCaseJudicialAssignmentScope).
 ? complete(ECOmitF4Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $original_reviewer_assignment, ECOriginalExactCaseJudicialAssignmentScope).
+# Withhold one required observation: observe($source, $record, $place, ECPlaceScope).
 ? complete(ECOmitF5Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($source, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF6Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($source, $record, $predeclaration, ECPredeclaredSubstituteDeclarationScope).
 ? complete(ECOmitF7Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE

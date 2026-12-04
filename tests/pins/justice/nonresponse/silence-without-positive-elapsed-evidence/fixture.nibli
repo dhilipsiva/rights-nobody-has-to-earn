@@ -7,8 +7,6 @@ authorized(JSilenceReader, JChallengeReaderAuthority, JSilenceTarget).
 authorized(JSilenceReview, JIndependentReviewAuthority, JSilenceRecord).
 authorized(JSilenceSource, JSourceAuthority, JSilenceRecord).
 challenge(JSilenceRequester, JSilenceReader, JSilenceTarget).
-observe(JSilenceEvidence, JSilenceRecord, JSilenceAlternate, JAlternateReaderScope).
-observe(JSilenceEvidence, JSilenceRecord, JSilenceAuditor, JAuditReaderScope).
 observe(JSilenceEvidence, JSilenceRecord, JSilenceBasis, JEvidenceRecordScope).
 observe(JSilenceEvidence, JSilenceRecord, JSilenceCase, JCaseScope).
 observe(JSilenceEvidence, JSilenceRecord, JSilenceChallenge, JChallengeScope).
@@ -19,7 +17,6 @@ observe(JSilenceEvidence, JSilenceRecord, JSilenceEpoch, JEpochScope).
 observe(JSilenceEvidence, JSilenceRecord, JSilenceJurisdiction, JJurisdictionScope).
 observe(JSilenceEvidence, JSilenceRecord, JSilenceOperator, JOperatorScope).
 observe(JSilenceEvidence, JSilenceRecord, JSilenceOtherParty, JOtherPartyScope).
-observe(JSilenceEvidence, JSilenceRecord, JSilenceReader, JChallengeReaderScope).
 observe(JSilenceEvidence, JSilenceRecord, JSilenceRemedy, JRemedyScope).
 observe(JSilenceEvidence, JSilenceRecord, JSilenceRequester, JRequesterScope).
 observe(JSilenceEvidence, JSilenceRecord, JSilenceScope, JLegalScopeScope).
@@ -30,7 +27,6 @@ observe(JSilenceEvidence, JSilenceRecord, JSilenceWindow, JWindowScope).
 observe(JSilenceEvidence, JSilenceRecord, AffirmativeCaseBoundIndependenceRecusalAndConflictReview, JIndependenceScope).
 observe(JSilenceEvidence, JSilenceRecord, CurrentReconciledFinding, JCurrentDispositionScope).
 observe(JSilenceEvidence, JSilenceRecord, FreshExactCaseSourceAndWindowNoAutomaticCarry, JCarryScope).
-observe(JSilenceEvidence, JSilenceRecord, IndependentAlternateUnderSameLimitsNoSilenceAsApproval, JAlternateDutyScope).
 observe(JSilenceEvidence, JSilenceRecord, JusticeEstablishedNonresponse, JRecordKindScope).
 observe(JSilenceEvidence, JSilenceRecord, PreserveRightsEvidenceAndInterimProtectionDuringChallengeCorrectionOrEnd, JContinuityScope).
 observe(JSilenceEvidence, JSilenceRecord, PublicAccessibleReasonsPrivatePurposeBoundEvidenceRetentionAndCorrection, JPrivacyScope).
@@ -44,7 +40,6 @@ observe(JSilenceReview, JSilenceRecord, JSilenceCorrection, JCorrectionScope).
 observe(JSilenceReview, JSilenceRecord, CivilJustice, JDomainScope).
 observe(JSilenceReview, JSilenceRecord, JSilenceEnd, JSourceBoundEndScope).
 observe(JSilenceReview, JSilenceRecord, JSilenceEpoch, JEpochScope).
-observe(JSilenceReview, JSilenceRecord, JSilenceJurisdiction, JJurisdictionScope).
 observe(JSilenceReview, JSilenceRecord, JSilenceOperator, JOperatorScope).
 observe(JSilenceReview, JSilenceRecord, JSilenceOtherParty, JOtherPartyScope).
 observe(JSilenceReview, JSilenceRecord, JSilenceReader, JChallengeReaderScope).

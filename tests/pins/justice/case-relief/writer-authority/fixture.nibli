@@ -27,8 +27,6 @@ observe(JNoAuthority0CourtTemporal, JNoAuthority0CourtTemporalRecord, FSPOW_022E
 observe(JNoAuthority0CourtTemporalReview, JNoAuthority0CourtTemporalRecord, JNoAuthority0Jurisdiction, JurisdictionScope).
 observe(JNoAuthority0CourtTemporalReview, JNoAuthority0CourtTemporalRecord, FSPOW_022ExactCaseJurisdictionKind, JurisdictionKindScope).
 observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Alternate, JAlternateReaderScope).
-observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Auditor, JAuditReaderScope).
 observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Basis, JEvidenceRecordScope).
 observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Case, JCaseScope).
 observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Challenge, JChallengeScope).
@@ -42,7 +40,6 @@ observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Jurisdiction, J
 observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Obligor, JObligorScope).
 observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Operator, JOperatorScope).
 observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0OtherParty, JOtherPartyScope).
-observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Reader, JChallengeReaderScope).
 observe(JNoAuthority0Evidence, JNoAuthority0Record, Restitution, JReliefKindScope).
 observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Remedy, JRemedyScope).
 observe(JNoAuthority0Evidence, JNoAuthority0Record, JNoAuthority0Scope, JLegalScopeScope).
@@ -71,7 +68,6 @@ observe(JNoAuthority0Review, JNoAuthority0Record, CivilJustice, JDomainScope).
 observe(JNoAuthority0Review, JNoAuthority0Record, JNoAuthority0End, JSourceBoundEndScope).
 observe(JNoAuthority0Review, JNoAuthority0Record, JNoAuthority0Epoch, JEpochScope).
 observe(JNoAuthority0Review, JNoAuthority0Record, JNoAuthority0Executor, JExecutorScope).
-observe(JNoAuthority0Review, JNoAuthority0Record, JNoAuthority0Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority0Review, JNoAuthority0Record, JNoAuthority0Obligor, JObligorScope).
 observe(JNoAuthority0Review, JNoAuthority0Record, JNoAuthority0Operator, JOperatorScope).
 observe(JNoAuthority0Review, JNoAuthority0Record, JNoAuthority0OtherParty, JOtherPartyScope).
@@ -392,8 +388,6 @@ authorized(JNoAuthority0RecordDephearingReader, JChallengeReaderAuthority, JNoAu
 authorized(JNoAuthority0RecordDephearingReview, JIndependentReviewAuthority, JNoAuthority0HearingRecord).
 authorized(JNoAuthority0HearingSource, JSourceAuthority, JNoAuthority0HearingRecord).
 observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0RecordDephearingAlternate, JAlternateReaderScope).
-observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0RecordDephearingAuditor, JAuditReaderScope).
 observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0RecordDephearingBasis, JEvidenceRecordScope).
 observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0Case, JCaseScope).
 observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0RecordDephearingChallenge, JChallengeScope).
@@ -404,7 +398,6 @@ observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAu
 observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0OtherParty, JOtherPartyScope).
-observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0RecordDephearingReader, JChallengeReaderScope).
 observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0RecordDephearingRemedy, JRemedyScope).
 observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0Scope, JLegalScopeScope).
 observe(JNoAuthority0RecordDephearingEvidence, JNoAuthority0HearingRecord, JNoAuthority0Subject, JSubjectScope).
@@ -433,7 +426,6 @@ observe(JNoAuthority0RecordDephearingReview, JNoAuthority0HearingRecord, JNoAuth
 observe(JNoAuthority0RecordDephearingReview, JNoAuthority0HearingRecord, CivilJustice, JDomainScope).
 observe(JNoAuthority0RecordDephearingReview, JNoAuthority0HearingRecord, JNoAuthority0End, JSourceBoundEndScope).
 observe(JNoAuthority0RecordDephearingReview, JNoAuthority0HearingRecord, JNoAuthority0Epoch, JEpochScope).
-observe(JNoAuthority0RecordDephearingReview, JNoAuthority0HearingRecord, JNoAuthority0Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority0RecordDephearingReview, JNoAuthority0HearingRecord, JNoAuthority0RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority0RecordDephearingReview, JNoAuthority0HearingRecord, JNoAuthority0OtherParty, JOtherPartyScope).
 observe(JNoAuthority0RecordDephearingReview, JNoAuthority0HearingRecord, JNoAuthority0RecordDephearingReader, JChallengeReaderScope).
@@ -515,8 +507,6 @@ observe(JNoAuthority1CourtTemporal, JNoAuthority1CourtTemporalRecord, FSPOW_022E
 observe(JNoAuthority1CourtTemporalReview, JNoAuthority1CourtTemporalRecord, JNoAuthority1Jurisdiction, JurisdictionScope).
 observe(JNoAuthority1CourtTemporalReview, JNoAuthority1CourtTemporalRecord, FSPOW_022ExactCaseJurisdictionKind, JurisdictionKindScope).
 observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Alternate, JAlternateReaderScope).
-observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Auditor, JAuditReaderScope).
 observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Basis, JEvidenceRecordScope).
 observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Case, JCaseScope).
 observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Challenge, JChallengeScope).
@@ -530,7 +520,6 @@ observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Jurisdiction, J
 observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Obligor, JObligorScope).
 observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Operator, JOperatorScope).
 observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1OtherParty, JOtherPartyScope).
-observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Reader, JChallengeReaderScope).
 observe(JNoAuthority1Evidence, JNoAuthority1Record, Restitution, JReliefKindScope).
 observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Remedy, JRemedyScope).
 observe(JNoAuthority1Evidence, JNoAuthority1Record, JNoAuthority1Scope, JLegalScopeScope).
@@ -559,7 +548,6 @@ observe(JNoAuthority1Review, JNoAuthority1Record, CivilJustice, JDomainScope).
 observe(JNoAuthority1Review, JNoAuthority1Record, JNoAuthority1End, JSourceBoundEndScope).
 observe(JNoAuthority1Review, JNoAuthority1Record, JNoAuthority1Epoch, JEpochScope).
 observe(JNoAuthority1Review, JNoAuthority1Record, JNoAuthority1Executor, JExecutorScope).
-observe(JNoAuthority1Review, JNoAuthority1Record, JNoAuthority1Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority1Review, JNoAuthority1Record, JNoAuthority1Obligor, JObligorScope).
 observe(JNoAuthority1Review, JNoAuthority1Record, JNoAuthority1Operator, JOperatorScope).
 observe(JNoAuthority1Review, JNoAuthority1Record, JNoAuthority1OtherParty, JOtherPartyScope).
@@ -880,8 +868,6 @@ authorized(JNoAuthority1RecordDephearingReader, JChallengeReaderAuthority, JNoAu
 authorized(JNoAuthority1RecordDephearingReview, JIndependentReviewAuthority, JNoAuthority1HearingRecord).
 authorized(JNoAuthority1HearingSource, JSourceAuthority, JNoAuthority1HearingRecord).
 observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1RecordDephearingAlternate, JAlternateReaderScope).
-observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1RecordDephearingAuditor, JAuditReaderScope).
 observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1RecordDephearingBasis, JEvidenceRecordScope).
 observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1Case, JCaseScope).
 observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1RecordDephearingChallenge, JChallengeScope).
@@ -892,7 +878,6 @@ observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAu
 observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1OtherParty, JOtherPartyScope).
-observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1RecordDephearingReader, JChallengeReaderScope).
 observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1RecordDephearingRemedy, JRemedyScope).
 observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1Scope, JLegalScopeScope).
 observe(JNoAuthority1RecordDephearingEvidence, JNoAuthority1HearingRecord, JNoAuthority1Subject, JSubjectScope).
@@ -921,7 +906,6 @@ observe(JNoAuthority1RecordDephearingReview, JNoAuthority1HearingRecord, JNoAuth
 observe(JNoAuthority1RecordDephearingReview, JNoAuthority1HearingRecord, CivilJustice, JDomainScope).
 observe(JNoAuthority1RecordDephearingReview, JNoAuthority1HearingRecord, JNoAuthority1End, JSourceBoundEndScope).
 observe(JNoAuthority1RecordDephearingReview, JNoAuthority1HearingRecord, JNoAuthority1Epoch, JEpochScope).
-observe(JNoAuthority1RecordDephearingReview, JNoAuthority1HearingRecord, JNoAuthority1Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority1RecordDephearingReview, JNoAuthority1HearingRecord, JNoAuthority1RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority1RecordDephearingReview, JNoAuthority1HearingRecord, JNoAuthority1OtherParty, JOtherPartyScope).
 observe(JNoAuthority1RecordDephearingReview, JNoAuthority1HearingRecord, JNoAuthority1RecordDephearingReader, JChallengeReaderScope).
@@ -1003,8 +987,6 @@ observe(JNoAuthority2CourtTemporal, JNoAuthority2CourtTemporalRecord, FSPOW_022E
 observe(JNoAuthority2CourtTemporalReview, JNoAuthority2CourtTemporalRecord, JNoAuthority2Jurisdiction, JurisdictionScope).
 observe(JNoAuthority2CourtTemporalReview, JNoAuthority2CourtTemporalRecord, FSPOW_022ExactCaseJurisdictionKind, JurisdictionKindScope).
 observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Alternate, JAlternateReaderScope).
-observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Auditor, JAuditReaderScope).
 observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Basis, JEvidenceRecordScope).
 observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Case, JCaseScope).
 observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Challenge, JChallengeScope).
@@ -1018,7 +1000,6 @@ observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Jurisdiction, J
 observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Obligor, JObligorScope).
 observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Operator, JOperatorScope).
 observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2OtherParty, JOtherPartyScope).
-observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Reader, JChallengeReaderScope).
 observe(JNoAuthority2Evidence, JNoAuthority2Record, Restitution, JReliefKindScope).
 observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Remedy, JRemedyScope).
 observe(JNoAuthority2Evidence, JNoAuthority2Record, JNoAuthority2Scope, JLegalScopeScope).
@@ -1047,7 +1028,6 @@ observe(JNoAuthority2Review, JNoAuthority2Record, CivilJustice, JDomainScope).
 observe(JNoAuthority2Review, JNoAuthority2Record, JNoAuthority2End, JSourceBoundEndScope).
 observe(JNoAuthority2Review, JNoAuthority2Record, JNoAuthority2Epoch, JEpochScope).
 observe(JNoAuthority2Review, JNoAuthority2Record, JNoAuthority2Executor, JExecutorScope).
-observe(JNoAuthority2Review, JNoAuthority2Record, JNoAuthority2Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority2Review, JNoAuthority2Record, JNoAuthority2Obligor, JObligorScope).
 observe(JNoAuthority2Review, JNoAuthority2Record, JNoAuthority2Operator, JOperatorScope).
 observe(JNoAuthority2Review, JNoAuthority2Record, JNoAuthority2OtherParty, JOtherPartyScope).
@@ -1368,8 +1348,6 @@ authorized(JNoAuthority2RecordDephearingReader, JChallengeReaderAuthority, JNoAu
 authorized(JNoAuthority2RecordDephearingReview, JIndependentReviewAuthority, JNoAuthority2HearingRecord).
 authorized(JNoAuthority2HearingSource, JSourceAuthority, JNoAuthority2HearingRecord).
 observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2RecordDephearingAlternate, JAlternateReaderScope).
-observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2RecordDephearingAuditor, JAuditReaderScope).
 observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2RecordDephearingBasis, JEvidenceRecordScope).
 observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2Case, JCaseScope).
 observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2RecordDephearingChallenge, JChallengeScope).
@@ -1380,7 +1358,6 @@ observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAu
 observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2OtherParty, JOtherPartyScope).
-observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2RecordDephearingReader, JChallengeReaderScope).
 observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2RecordDephearingRemedy, JRemedyScope).
 observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2Scope, JLegalScopeScope).
 observe(JNoAuthority2RecordDephearingEvidence, JNoAuthority2HearingRecord, JNoAuthority2Subject, JSubjectScope).
@@ -1409,7 +1386,6 @@ observe(JNoAuthority2RecordDephearingReview, JNoAuthority2HearingRecord, JNoAuth
 observe(JNoAuthority2RecordDephearingReview, JNoAuthority2HearingRecord, CivilJustice, JDomainScope).
 observe(JNoAuthority2RecordDephearingReview, JNoAuthority2HearingRecord, JNoAuthority2End, JSourceBoundEndScope).
 observe(JNoAuthority2RecordDephearingReview, JNoAuthority2HearingRecord, JNoAuthority2Epoch, JEpochScope).
-observe(JNoAuthority2RecordDephearingReview, JNoAuthority2HearingRecord, JNoAuthority2Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority2RecordDephearingReview, JNoAuthority2HearingRecord, JNoAuthority2RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority2RecordDephearingReview, JNoAuthority2HearingRecord, JNoAuthority2OtherParty, JOtherPartyScope).
 observe(JNoAuthority2RecordDephearingReview, JNoAuthority2HearingRecord, JNoAuthority2RecordDephearingReader, JChallengeReaderScope).
@@ -1491,8 +1467,6 @@ observe(JNoAuthority3CourtTemporal, JNoAuthority3CourtTemporalRecord, FSPOW_022E
 observe(JNoAuthority3CourtTemporalReview, JNoAuthority3CourtTemporalRecord, JNoAuthority3Jurisdiction, JurisdictionScope).
 observe(JNoAuthority3CourtTemporalReview, JNoAuthority3CourtTemporalRecord, FSPOW_022ExactCaseJurisdictionKind, JurisdictionKindScope).
 observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Alternate, JAlternateReaderScope).
-observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Auditor, JAuditReaderScope).
 observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Basis, JEvidenceRecordScope).
 observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Case, JCaseScope).
 observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Challenge, JChallengeScope).
@@ -1506,7 +1480,6 @@ observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Jurisdiction, J
 observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Obligor, JObligorScope).
 observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Operator, JOperatorScope).
 observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3OtherParty, JOtherPartyScope).
-observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Reader, JChallengeReaderScope).
 observe(JNoAuthority3Evidence, JNoAuthority3Record, Restitution, JReliefKindScope).
 observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Remedy, JRemedyScope).
 observe(JNoAuthority3Evidence, JNoAuthority3Record, JNoAuthority3Scope, JLegalScopeScope).
@@ -1535,7 +1508,6 @@ observe(JNoAuthority3Review, JNoAuthority3Record, CivilJustice, JDomainScope).
 observe(JNoAuthority3Review, JNoAuthority3Record, JNoAuthority3End, JSourceBoundEndScope).
 observe(JNoAuthority3Review, JNoAuthority3Record, JNoAuthority3Epoch, JEpochScope).
 observe(JNoAuthority3Review, JNoAuthority3Record, JNoAuthority3Executor, JExecutorScope).
-observe(JNoAuthority3Review, JNoAuthority3Record, JNoAuthority3Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority3Review, JNoAuthority3Record, JNoAuthority3Obligor, JObligorScope).
 observe(JNoAuthority3Review, JNoAuthority3Record, JNoAuthority3Operator, JOperatorScope).
 observe(JNoAuthority3Review, JNoAuthority3Record, JNoAuthority3OtherParty, JOtherPartyScope).
@@ -1856,8 +1828,6 @@ authorized(JNoAuthority3RecordDephearingReader, JChallengeReaderAuthority, JNoAu
 authorized(JNoAuthority3RecordDephearingReview, JIndependentReviewAuthority, JNoAuthority3HearingRecord).
 authorized(JNoAuthority3HearingSource, JSourceAuthority, JNoAuthority3HearingRecord).
 observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3RecordDephearingAlternate, JAlternateReaderScope).
-observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3RecordDephearingAuditor, JAuditReaderScope).
 observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3RecordDephearingBasis, JEvidenceRecordScope).
 observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3Case, JCaseScope).
 observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3RecordDephearingChallenge, JChallengeScope).
@@ -1868,7 +1838,6 @@ observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAu
 observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3OtherParty, JOtherPartyScope).
-observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3RecordDephearingReader, JChallengeReaderScope).
 observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3RecordDephearingRemedy, JRemedyScope).
 observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3Scope, JLegalScopeScope).
 observe(JNoAuthority3RecordDephearingEvidence, JNoAuthority3HearingRecord, JNoAuthority3Subject, JSubjectScope).
@@ -1897,7 +1866,6 @@ observe(JNoAuthority3RecordDephearingReview, JNoAuthority3HearingRecord, JNoAuth
 observe(JNoAuthority3RecordDephearingReview, JNoAuthority3HearingRecord, CivilJustice, JDomainScope).
 observe(JNoAuthority3RecordDephearingReview, JNoAuthority3HearingRecord, JNoAuthority3End, JSourceBoundEndScope).
 observe(JNoAuthority3RecordDephearingReview, JNoAuthority3HearingRecord, JNoAuthority3Epoch, JEpochScope).
-observe(JNoAuthority3RecordDephearingReview, JNoAuthority3HearingRecord, JNoAuthority3Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority3RecordDephearingReview, JNoAuthority3HearingRecord, JNoAuthority3RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority3RecordDephearingReview, JNoAuthority3HearingRecord, JNoAuthority3OtherParty, JOtherPartyScope).
 observe(JNoAuthority3RecordDephearingReview, JNoAuthority3HearingRecord, JNoAuthority3RecordDephearingReader, JChallengeReaderScope).
@@ -1979,8 +1947,6 @@ observe(JNoAuthority4CourtTemporal, JNoAuthority4CourtTemporalRecord, FSPOW_022E
 observe(JNoAuthority4CourtTemporalReview, JNoAuthority4CourtTemporalRecord, JNoAuthority4Jurisdiction, JurisdictionScope).
 observe(JNoAuthority4CourtTemporalReview, JNoAuthority4CourtTemporalRecord, FSPOW_022ExactCaseJurisdictionKind, JurisdictionKindScope).
 observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Alternate, JAlternateReaderScope).
-observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Auditor, JAuditReaderScope).
 observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Basis, JEvidenceRecordScope).
 observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Case, JCaseScope).
 observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Challenge, JChallengeScope).
@@ -1994,7 +1960,6 @@ observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Jurisdiction, J
 observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Obligor, JObligorScope).
 observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Operator, JOperatorScope).
 observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4OtherParty, JOtherPartyScope).
-observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Reader, JChallengeReaderScope).
 observe(JNoAuthority4Evidence, JNoAuthority4Record, Restitution, JReliefKindScope).
 observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Remedy, JRemedyScope).
 observe(JNoAuthority4Evidence, JNoAuthority4Record, JNoAuthority4Scope, JLegalScopeScope).
@@ -2023,7 +1988,6 @@ observe(JNoAuthority4Review, JNoAuthority4Record, CivilJustice, JDomainScope).
 observe(JNoAuthority4Review, JNoAuthority4Record, JNoAuthority4End, JSourceBoundEndScope).
 observe(JNoAuthority4Review, JNoAuthority4Record, JNoAuthority4Epoch, JEpochScope).
 observe(JNoAuthority4Review, JNoAuthority4Record, JNoAuthority4Executor, JExecutorScope).
-observe(JNoAuthority4Review, JNoAuthority4Record, JNoAuthority4Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority4Review, JNoAuthority4Record, JNoAuthority4Obligor, JObligorScope).
 observe(JNoAuthority4Review, JNoAuthority4Record, JNoAuthority4Operator, JOperatorScope).
 observe(JNoAuthority4Review, JNoAuthority4Record, JNoAuthority4OtherParty, JOtherPartyScope).
@@ -2344,8 +2308,6 @@ authorized(JNoAuthority4RecordDephearingReader, JChallengeReaderAuthority, JNoAu
 authorized(JNoAuthority4RecordDephearingReview, JIndependentReviewAuthority, JNoAuthority4HearingRecord).
 authorized(JNoAuthority4HearingSource, JSourceAuthority, JNoAuthority4HearingRecord).
 observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4RecordDephearingAlternate, JAlternateReaderScope).
-observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4RecordDephearingAuditor, JAuditReaderScope).
 observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4RecordDephearingBasis, JEvidenceRecordScope).
 observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4Case, JCaseScope).
 observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4RecordDephearingChallenge, JChallengeScope).
@@ -2356,7 +2318,6 @@ observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAu
 observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4OtherParty, JOtherPartyScope).
-observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4RecordDephearingReader, JChallengeReaderScope).
 observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4RecordDephearingRemedy, JRemedyScope).
 observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4Scope, JLegalScopeScope).
 observe(JNoAuthority4RecordDephearingEvidence, JNoAuthority4HearingRecord, JNoAuthority4Subject, JSubjectScope).
@@ -2385,7 +2346,6 @@ observe(JNoAuthority4RecordDephearingReview, JNoAuthority4HearingRecord, JNoAuth
 observe(JNoAuthority4RecordDephearingReview, JNoAuthority4HearingRecord, CivilJustice, JDomainScope).
 observe(JNoAuthority4RecordDephearingReview, JNoAuthority4HearingRecord, JNoAuthority4End, JSourceBoundEndScope).
 observe(JNoAuthority4RecordDephearingReview, JNoAuthority4HearingRecord, JNoAuthority4Epoch, JEpochScope).
-observe(JNoAuthority4RecordDephearingReview, JNoAuthority4HearingRecord, JNoAuthority4Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority4RecordDephearingReview, JNoAuthority4HearingRecord, JNoAuthority4RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority4RecordDephearingReview, JNoAuthority4HearingRecord, JNoAuthority4OtherParty, JOtherPartyScope).
 observe(JNoAuthority4RecordDephearingReview, JNoAuthority4HearingRecord, JNoAuthority4RecordDephearingReader, JChallengeReaderScope).
@@ -2467,8 +2427,6 @@ observe(JNoAuthority5CourtTemporal, JNoAuthority5CourtTemporalRecord, FSPOW_022E
 observe(JNoAuthority5CourtTemporalReview, JNoAuthority5CourtTemporalRecord, JNoAuthority5Jurisdiction, JurisdictionScope).
 observe(JNoAuthority5CourtTemporalReview, JNoAuthority5CourtTemporalRecord, FSPOW_022ExactCaseJurisdictionKind, JurisdictionKindScope).
 observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Alternate, JAlternateReaderScope).
-observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Auditor, JAuditReaderScope).
 observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Basis, JEvidenceRecordScope).
 observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Case, JCaseScope).
 observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Challenge, JChallengeScope).
@@ -2482,7 +2440,6 @@ observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Jurisdiction, J
 observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Obligor, JObligorScope).
 observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Operator, JOperatorScope).
 observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5OtherParty, JOtherPartyScope).
-observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Reader, JChallengeReaderScope).
 observe(JNoAuthority5Evidence, JNoAuthority5Record, Restitution, JReliefKindScope).
 observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Remedy, JRemedyScope).
 observe(JNoAuthority5Evidence, JNoAuthority5Record, JNoAuthority5Scope, JLegalScopeScope).
@@ -2511,7 +2468,6 @@ observe(JNoAuthority5Review, JNoAuthority5Record, CivilJustice, JDomainScope).
 observe(JNoAuthority5Review, JNoAuthority5Record, JNoAuthority5End, JSourceBoundEndScope).
 observe(JNoAuthority5Review, JNoAuthority5Record, JNoAuthority5Epoch, JEpochScope).
 observe(JNoAuthority5Review, JNoAuthority5Record, JNoAuthority5Executor, JExecutorScope).
-observe(JNoAuthority5Review, JNoAuthority5Record, JNoAuthority5Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority5Review, JNoAuthority5Record, JNoAuthority5Obligor, JObligorScope).
 observe(JNoAuthority5Review, JNoAuthority5Record, JNoAuthority5Operator, JOperatorScope).
 observe(JNoAuthority5Review, JNoAuthority5Record, JNoAuthority5OtherParty, JOtherPartyScope).
@@ -2832,8 +2788,6 @@ authorized(JNoAuthority5RecordDephearingReader, JChallengeReaderAuthority, JNoAu
 authorized(JNoAuthority5RecordDephearingReview, JIndependentReviewAuthority, JNoAuthority5HearingRecord).
 authorized(JNoAuthority5HearingSource, JSourceAuthority, JNoAuthority5HearingRecord).
 observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5Adjudicator, JAdjudicatorScope).
-observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5RecordDephearingAlternate, JAlternateReaderScope).
-observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5RecordDephearingAuditor, JAuditReaderScope).
 observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5RecordDephearingBasis, JEvidenceRecordScope).
 observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5Case, JCaseScope).
 observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5RecordDephearingChallenge, JChallengeScope).
@@ -2844,7 +2798,6 @@ observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAu
 observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5OtherParty, JOtherPartyScope).
-observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5RecordDephearingReader, JChallengeReaderScope).
 observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5RecordDephearingRemedy, JRemedyScope).
 observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5Scope, JLegalScopeScope).
 observe(JNoAuthority5RecordDephearingEvidence, JNoAuthority5HearingRecord, JNoAuthority5Subject, JSubjectScope).
@@ -2873,7 +2826,6 @@ observe(JNoAuthority5RecordDephearingReview, JNoAuthority5HearingRecord, JNoAuth
 observe(JNoAuthority5RecordDephearingReview, JNoAuthority5HearingRecord, CivilJustice, JDomainScope).
 observe(JNoAuthority5RecordDephearingReview, JNoAuthority5HearingRecord, JNoAuthority5End, JSourceBoundEndScope).
 observe(JNoAuthority5RecordDephearingReview, JNoAuthority5HearingRecord, JNoAuthority5Epoch, JEpochScope).
-observe(JNoAuthority5RecordDephearingReview, JNoAuthority5HearingRecord, JNoAuthority5Jurisdiction, JJurisdictionScope).
 observe(JNoAuthority5RecordDephearingReview, JNoAuthority5HearingRecord, JNoAuthority5RecordDephearingOperator, JOperatorScope).
 observe(JNoAuthority5RecordDephearingReview, JNoAuthority5HearingRecord, JNoAuthority5OtherParty, JOtherPartyScope).
 observe(JNoAuthority5RecordDephearingReview, JNoAuthority5HearingRecord, JNoAuthority5RecordDephearingReader, JChallengeReaderScope).

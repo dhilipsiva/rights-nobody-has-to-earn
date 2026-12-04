@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_review, ECDependencyAnimalAdvocateAppointmentReviewerScope).
+# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_revision, ECDependencyAnimalAdvocateAppointmentRevisionScope).
 ? complete(ECOmitF0Record, ECAnimalAdvocateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_revision, ECDependencyAnimalAdvocateAppointmentRevisionScope).
+# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_scope, ECDependencyAnimalAdvocateAppointmentLegalScopeScope).
 ? complete(ECOmitF1Record, ECAnimalAdvocateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_scope, ECDependencyAnimalAdvocateAppointmentLegalScopeScope).
+# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_source, ECDependencyAnimalAdvocateAppointmentWriterScope).
 ? complete(ECOmitF2Record, ECAnimalAdvocateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_source, ECDependencyAnimalAdvocateAppointmentWriterScope).
+# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_start, ECDependencyAnimalAdvocateAppointmentStartScope).
 ? complete(ECOmitF3Record, ECAnimalAdvocateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_start, ECDependencyAnimalAdvocateAppointmentStartScope).
+# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_territory, ECDependencyAnimalAdvocateAppointmentTerritoryScope).
 ? complete(ECOmitF4Record, ECAnimalAdvocateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_territory, ECDependencyAnimalAdvocateAppointmentTerritoryScope).
+# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_window, ECDependencyAnimalAdvocateAppointmentWindowScope).
 ? complete(ECOmitF5Record, ECAnimalAdvocateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_advocate_appointment_window, ECDependencyAnimalAdvocateAppointmentWindowScope).
+# Withhold one required observation: observe($source, $record, $assurer, ECCompletenessAssurerScope).
 ? complete(ECOmitF6Record, ECAnimalAdvocateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $assurer, ECCompletenessAssurerScope).
+# Withhold one required observation: observe($source, $record, $auditor, ECAuditReaderScope).
 ? complete(ECOmitF7Record, ECAnimalAdvocateCollegialResult, ECOmitSharedV146).
 # => FALSE

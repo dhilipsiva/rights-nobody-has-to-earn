@@ -12,7 +12,6 @@ observe(IntegrityLawfulEvidence, IntegrityLawfulRecord, IntegrityLawfulVersion, 
 observe(IntegrityLawfulReview, IntegrityLawfulRecord, IntegrityLawfulVersion, IntegritySourceVersionScope).
 observe(IntegrityLawfulSource, IntegrityLawfulRecord, IntegrityLawfulJurisdiction, IntegrityJurisdictionScope).
 observe(IntegrityLawfulEvidence, IntegrityLawfulRecord, IntegrityLawfulJurisdiction, IntegrityJurisdictionScope).
-observe(IntegrityLawfulReview, IntegrityLawfulRecord, IntegrityLawfulJurisdiction, IntegrityJurisdictionScope).
 observe(IntegrityLawfulSource, IntegrityLawfulRecord, IntegrityLawfulLegalScope, IntegrityLegalScope).
 observe(IntegrityLawfulEvidence, IntegrityLawfulRecord, IntegrityLawfulLegalScope, IntegrityLegalScope).
 observe(IntegrityLawfulReview, IntegrityLawfulRecord, IntegrityLawfulLegalScope, IntegrityLegalScope).
@@ -26,10 +25,8 @@ observe(IntegrityLawfulSource, IntegrityLawfulRecord, IndependentlyReviewedEvide
 observe(IntegrityLawfulEvidence, IntegrityLawfulRecord, IndependentlyReviewedEvidence, IntegrityEvidenceDispositionScope).
 observe(IntegrityLawfulReview, IntegrityLawfulRecord, IndependentlyReviewedEvidence, IntegrityEvidenceDispositionScope).
 observe(IntegrityLawfulSource, IntegrityLawfulRecord, IntegrityLawfulReader, IntegrityReaderScope).
-observe(IntegrityLawfulEvidence, IntegrityLawfulRecord, IntegrityLawfulReader, IntegrityReaderScope).
 observe(IntegrityLawfulReview, IntegrityLawfulRecord, IntegrityLawfulReader, IntegrityReaderScope).
 observe(IntegrityLawfulSource, IntegrityLawfulRecord, IntegrityLawfulAlternate, IntegrityIndependentAlternateScope).
-observe(IntegrityLawfulEvidence, IntegrityLawfulRecord, IntegrityLawfulAlternate, IntegrityIndependentAlternateScope).
 observe(IntegrityLawfulReview, IntegrityLawfulRecord, IntegrityLawfulAlternate, IntegrityIndependentAlternateScope).
 observe(IntegrityLawfulSource, IntegrityLawfulRecord, IntegrityLawfulChallenge, IntegrityChallengeScope).
 observe(IntegrityLawfulEvidence, IntegrityLawfulRecord, IntegrityLawfulChallenge, IntegrityChallengeScope).

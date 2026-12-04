@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $science_record, ECDependencyScienceRecordScope).
+# Withhold one required observation: observe($review, $record, $science_review, ECDependencyScienceReviewerScope).
 ? complete(ECOmitF0Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $science_review, ECDependencyScienceReviewerScope).
+# Withhold one required observation: observe($review, $record, $science_revision, ECDependencyScienceRevisionScope).
 ? complete(ECOmitF1Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $science_revision, ECDependencyScienceRevisionScope).
+# Withhold one required observation: observe($review, $record, $science_source, ECDependencyScienceWriterScope).
 ? complete(ECOmitF2Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $science_source, ECDependencyScienceWriterScope).
+# Withhold one required observation: observe($review, $record, $science_start, ECDependencyScienceStartScope).
 ? complete(ECOmitF3Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $science_start, ECDependencyScienceStartScope).
+# Withhold one required observation: observe($review, $record, $science_window, ECDependencyScienceWindowScope).
 ? complete(ECOmitF4Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $science_window, ECDependencyScienceWindowScope).
+# Withhold one required observation: observe($review, $record, $scope, ECDependencyScienceLegalScopeScope).
 ? complete(ECOmitF5Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECDependencyScienceLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
 ? complete(ECOmitF6Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $start, ECStartScope).
 ? complete(ECOmitF7Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE

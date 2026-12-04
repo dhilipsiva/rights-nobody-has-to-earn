@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, ECIndependentlyAdjudicatedCausalConnectionToHarm, ECRestorationCausationScope).
+# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF0Record, ECHazardousRestorationLiability, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentlyAdjudicatedInherentlyHazardousActivity, ECInherentHazardScope).
+# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF1Record, ECHazardousRestorationLiability, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($source, $record, ECPermitCompetentCareAndNoIntentDoNotDefeatRestorationTier, ECStrictTierScope).
 ? complete(ECOmitF2Record, ECHazardousRestorationLiability, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF3Record, ECHazardousRestorationLiability, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPermitCompetentCareAndNoIntentDoNotDefeatRestorationTier, ECStrictTierScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF4Record, ECHazardousRestorationLiability, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF5Record, ECHazardousRestorationLiability, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECReasonableRestorationAndResponseCostsEstablished, ECRestorationCostsScope).
 ? complete(ECOmitF6Record, ECHazardousRestorationLiability, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF7Record, ECHazardousRestorationLiability, ECOmitSharedV46).
 # => FALSE

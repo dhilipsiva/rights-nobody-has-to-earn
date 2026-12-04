@@ -381,8 +381,6 @@ observe(ECFusedR0V41, ECFusedR0V39, ECFusedR0V28, ECExternalAnimalCourtTemporalS
 observe(ECFusedR0V41, ECFusedR0V39, ECFusedR0V29, ECExternalAnimalCourtTemporalRecordScope).
 observe(ECFusedR0V41, ECFusedR0V39, ECFusedR0V3, ECChallengeRouteScope).
 observe(ECFusedR0V41, ECFusedR0V39, ECFusedR0V30, ECExternalAnimalCourtTemporalReviewScope).
-observe(ECFusedR0V41, ECFusedR0V39, ECFusedR0V31, ECExternalAnimalCourtJurisdictionScope).
-observe(ECFusedR0V41, ECFusedR0V39, ECFusedR0V31, ECJurisdictionScope).
 observe(ECFusedR0V41, ECFusedR0V39, ECFusedR0V32, ECMethodVersionScope).
 observe(ECFusedR0V41, ECFusedR0V39, ECFusedR0V34, ECExactAnimalRemedyJudicialOrderScope).
 observe(ECFusedR0V41, ECFusedR0V39, ECFusedR0V34, ECExternalAnimalCourtRecordScope).
@@ -1023,8 +1021,6 @@ observe(ECFusedR2V41, ECFusedR2V39, ECFusedR2V28, ECExternalAnimalCourtTemporalS
 observe(ECFusedR2V41, ECFusedR2V39, ECFusedR2V29, ECExternalAnimalCourtTemporalRecordScope).
 observe(ECFusedR2V41, ECFusedR2V39, ECFusedR2V3, ECChallengeRouteScope).
 observe(ECFusedR2V41, ECFusedR2V39, ECFusedR2V30, ECExternalAnimalCourtTemporalReviewScope).
-observe(ECFusedR2V41, ECFusedR2V39, ECFusedR2V31, ECExternalAnimalCourtJurisdictionScope).
-observe(ECFusedR2V41, ECFusedR2V39, ECFusedR2V31, ECJurisdictionScope).
 observe(ECFusedR2V41, ECFusedR2V39, ECFusedR2V32, ECMethodVersionScope).
 observe(ECFusedR2V41, ECFusedR2V39, ECFusedR2V34, ECExactAnimalRemedyJudicialOrderScope).
 observe(ECFusedR2V41, ECFusedR2V39, ECFusedR2V34, ECExternalAnimalCourtRecordScope).

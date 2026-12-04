@@ -6,21 +6,21 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyHighConsequenceBasisJurisdictionScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF1Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF2Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF3Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyHighConsequenceBasisPlaceScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF4Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyHighConsequenceBasisPlaceScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF5Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF6Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $population, ECDependencyHighConsequenceBasisAffectedPopulationScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF7Record).
 # => FALSE

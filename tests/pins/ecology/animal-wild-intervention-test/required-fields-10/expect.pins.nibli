@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $case, ECDependencyAnimalCoverageCaseScope).
+# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
 ? complete(ECOmitF0Record, ECBoundedWildAnimalInterventionTest, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
+# Withhold one required observation: observe($source, $record, $controller, ECAnimalControllerScope).
 ? complete(ECOmitF1Record, ECBoundedWildAnimalInterventionTest, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $controller, ECAnimalControllerScope).
+# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
 ? complete(ECOmitF2Record, ECBoundedWildAnimalInterventionTest, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
+# Withhold one required observation: observe($source, $record, $ecological_effect, ECWildInterventionEcologicalEffectEvidenceScope).
 ? complete(ECOmitF3Record, ECBoundedWildAnimalInterventionTest, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $ecological_effect, ECWildInterventionEcologicalEffectEvidenceScope).
+# Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? complete(ECOmitF4Record, ECBoundedWildAnimalInterventionTest, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $end, ECEndScope).
+# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
 ? complete(ECOmitF5Record, ECBoundedWildAnimalInterventionTest, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
+# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
 ? complete(ECOmitF6Record, ECBoundedWildAnimalInterventionTest, ECOmitSharedV49).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
 ? complete(ECOmitF7Record, ECBoundedWildAnimalInterventionTest, ECOmitSharedV49).
 # => FALSE

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $window, ECWindowScope).
+# Withhold one required observation: observe($review, $record, Class10EveryControlledFoodProductionTest, ECDirectEffectClassScope).
 ? complete(ECOmitF0Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($review, $record, Class10EveryControlledFoodProductionTest, ECDirectEffectClassScope).
+# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 ? complete(ECOmitF1Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($review, $record, ECAllControlledFoodProductionIncludingNonlethalAndNonSevereUses, ECAllFoodScopeScope).
 ? complete(ECOmitF2Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAllControlledFoodProductionIncludingNonlethalAndNonSevereUses, ECAllFoodScopeScope).
+# Withhold one required observation: observe($review, $record, ECBreedingHousingHandlingTransportAndKillingRemainSubjectToCareStandardsIndependentInspectionAndRemedy, ECFoodWelfareConditionsScope).
 ? complete(ECOmitF3Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECBreedingHousingHandlingTransportAndKillingRemainSubjectToCareStandardsIndependentInspectionAndRemedy, ECFoodWelfareConditionsScope).
+# Withhold one required observation: observe($review, $record, ECCostAndGeographyOnlyBearOnRealAccessibilityWithoutWithholdingHumanFoodFloor, ECFoodAccessibilityBoundaryScope).
 ? complete(ECOmitF4Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECCostAndGeographyOnlyBearOnRealAccessibilityWithoutWithholdingHumanFoodFloor, ECFoodAccessibilityBoundaryScope).
+# Withhold one required observation: observe($review, $record, ECEffectiveStunningOrIndependentlyEstablishedLeastSufferingMethodWhereDeathOccurs, ECFoodDeathMethodScope).
 ? complete(ECOmitF5Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECEffectiveStunningOrIndependentlyEstablishedLeastSufferingMethodWhereDeathOccurs, ECFoodDeathMethodScope).
+# Withhold one required observation: observe($review, $record, ECExactAnimalInterestNotOwnerPreferenceOrMarketValue, ECDirectInterestBoundaryScope).
 ? complete(ECOmitF6Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECExactAnimalInterestNotOwnerPreferenceOrMarketValue, ECDirectInterestBoundaryScope).
+# Withhold one required observation: observe($review, $record, ECFoodPurposeNeverAuthorizesAvoidableSuffering, ECFoodCoreBoundaryScope).
 ? complete(ECOmitF7Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE

@@ -10,11 +10,8 @@ challenge(MPCaseRequester, MPCaseReader, MPCaseTarget).
 observe(MPCaseEvidence, MPCaseRecord, AffirmativeCaseBoundIndependenceAndConflictReview, MPIndependenceScope).
 observe(MPCaseEvidence, MPCaseRecord, SupersededFinding, MPCurrentDispositionScope).
 observe(MPCaseEvidence, MPCaseRecord, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
-observe(MPCaseEvidence, MPCaseRecord, IndependentAlternateForUnavailableConflictedOrNonrespondingReader, MPAlternateBasisScope).
 observe(MPCaseEvidence, MPCaseRecord, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPCaseEvidence, MPCaseRecord, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPCaseEvidence, MPCaseRecord, MPCaseAlternate, MPAlternateReaderScope).
-observe(MPCaseEvidence, MPCaseRecord, MPCaseAuditor, MPAuditReaderScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseBasis, MPEvidenceRecordScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseChallenge, MPChallengeScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseCorrection, MPCorrectionScope).
@@ -25,7 +22,6 @@ observe(MPCaseEvidence, MPCaseRecord, MPCaseHolder, MPHolderScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseJurisdiction, MPJurisdictionScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseObject, MPObjectScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseOperator, MPOperatorScope).
-observe(MPCaseEvidence, MPCaseRecord, MPCaseReader, MPChallengeReaderScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseRemedy, MPRemedyScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseScope, MPLegalScopeScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseTarget, MPAffectedRequestScope).
@@ -51,7 +47,6 @@ observe(MPCaseReview, MPCaseRecord, MPCaseDeadline, MPResponseDeadlineScope).
 observe(MPCaseReview, MPCaseRecord, MPCaseEnd, MPSourceBoundEndScope).
 observe(MPCaseReview, MPCaseRecord, MPCaseEpoch, MPEpochScope).
 observe(MPCaseReview, MPCaseRecord, MPCaseHolder, MPHolderScope).
-observe(MPCaseReview, MPCaseRecord, MPCaseJurisdiction, MPJurisdictionScope).
 observe(MPCaseReview, MPCaseRecord, MPCaseObject, MPObjectScope).
 observe(MPCaseReview, MPCaseRecord, MPCaseOperator, MPOperatorScope).
 observe(MPCaseReview, MPCaseRecord, MPCaseReader, MPChallengeReaderScope).

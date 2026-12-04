@@ -21,6 +21,6 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyAnimalWildInterventionTestJurisdictionScope).
 ? permits(ECOmitSharedV117, ECOnlyBoundedEnhancedWildAnimalIntervention, ECOmitF6Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? permits(ECOmitSharedV117, ECOnlyBoundedEnhancedWildAnimalIntervention, ECOmitF7Record).
 # => FALSE

@@ -26,7 +26,6 @@ observe(ECDomainChoiceV17, ECDomainChoiceV15, ECDomainChoiceV71, ECTerritoryScop
 observe(ECDomainChoiceV19, ECDomainChoiceV15, ECDomainChoiceV60, ECAffectedPopulationScope).
 observe(ECDomainChoiceV17, ECDomainChoiceV15, ECDomainChoiceV60, ECAffectedPopulationScope).
 observe(ECDomainChoiceV19, ECDomainChoiceV15, ECDomainChoiceV55, ECJurisdictionScope).
-observe(ECDomainChoiceV17, ECDomainChoiceV15, ECDomainChoiceV55, ECJurisdictionScope).
 observe(ECDomainChoiceV19, ECDomainChoiceV15, ECDomainChoiceV67, ECLegalScopeScope).
 observe(ECDomainChoiceV17, ECDomainChoiceV15, ECDomainChoiceV67, ECLegalScopeScope).
 observe(ECDomainChoiceV19, ECDomainChoiceV15, ECDomainChoiceV12, ECResponsibleActorScope).
@@ -126,7 +125,6 @@ observe(ECDomainChoiceV41, ECDomainChoiceV39, ECDomainChoiceV71, ECTerritoryScop
 observe(ECDomainChoiceV43, ECDomainChoiceV39, ECDomainChoiceV60, ECAffectedPopulationScope).
 observe(ECDomainChoiceV41, ECDomainChoiceV39, ECDomainChoiceV60, ECAffectedPopulationScope).
 observe(ECDomainChoiceV43, ECDomainChoiceV39, ECDomainChoiceV55, ECJurisdictionScope).
-observe(ECDomainChoiceV41, ECDomainChoiceV39, ECDomainChoiceV55, ECJurisdictionScope).
 observe(ECDomainChoiceV43, ECDomainChoiceV39, ECDomainChoiceV67, ECLegalScopeScope).
 observe(ECDomainChoiceV41, ECDomainChoiceV39, ECDomainChoiceV67, ECLegalScopeScope).
 observe(ECDomainChoiceV43, ECDomainChoiceV39, ECDomainChoiceV36, ECResponsibleActorScope).
@@ -264,7 +262,6 @@ observe(ECDomainChoiceV65, ECDomainChoiceV63, ECDomainChoiceV71, ECTerritoryScop
 observe(ECDomainChoiceV68, ECDomainChoiceV63, ECDomainChoiceV60, ECAffectedPopulationScope).
 observe(ECDomainChoiceV65, ECDomainChoiceV63, ECDomainChoiceV60, ECAffectedPopulationScope).
 observe(ECDomainChoiceV68, ECDomainChoiceV63, ECDomainChoiceV55, ECJurisdictionScope).
-observe(ECDomainChoiceV65, ECDomainChoiceV63, ECDomainChoiceV55, ECJurisdictionScope).
 observe(ECDomainChoiceV68, ECDomainChoiceV63, ECDomainChoiceV67, ECLegalScopeScope).
 observe(ECDomainChoiceV65, ECDomainChoiceV63, ECDomainChoiceV67, ECLegalScopeScope).
 observe(ECDomainChoiceV68, ECDomainChoiceV63, ECDomainChoiceV57, ECResponsibleActorScope).

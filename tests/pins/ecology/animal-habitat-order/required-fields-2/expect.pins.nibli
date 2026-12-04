@@ -21,6 +21,6 @@
 # Withhold one required observation: observe($review, $record, $external_animalcourt_temporal_review, ECExternalAnimalCourtTemporalReviewScope).
 ? complete(ECOmitF6Record, ECAnimalHabitatRestorationOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalAnimalCourtJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF7Record, ECAnimalHabitatRestorationOrder, ECOmitSharedV46).
 # => FALSE

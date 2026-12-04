@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $external_qualification_temporal_record, ECExternalQualificationTemporalRecordScope).
+# Withhold one required observation: observe($source, $record, $external_seat_evidence, ECExternalSeatEvidenceScope).
 ? complete(ECOmitF0Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_qualification_temporal_review, ECExternalQualificationTemporalReviewScope).
+# Withhold one required observation: observe($source, $record, $external_seat_executor, ECExternalSeatExecutorScope).
 ? complete(ECOmitF1Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_seat_end, ECExternalSeatEndScope).
+# Withhold one required observation: observe($source, $record, $external_seat_record, ECExternalSeatRecordScope).
 ? complete(ECOmitF2Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_seat_epoch, ECExternalSeatEpochScope).
+# Withhold one required observation: observe($source, $record, $external_seat_result, ECExternalSeatResultScope).
 ? complete(ECOmitF3Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_seat_evidence, ECExternalSeatEvidenceScope).
+# Withhold one required observation: observe($source, $record, $external_seat_review, ECExternalSeatReviewScope).
 ? complete(ECOmitF4Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_seat_executor, ECExternalSeatExecutorScope).
+# Withhold one required observation: observe($source, $record, $external_seat_source, ECExternalSeatSourceScope).
 ? complete(ECOmitF5Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_seat_record, ECExternalSeatRecordScope).
+# Withhold one required observation: observe($source, $record, $external_seat_temporal, ECExternalSeatTemporalScope).
 ? complete(ECOmitF6Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_seat_result, ECExternalSeatResultScope).
+# Withhold one required observation: observe($source, $record, $external_seat_temporal_record, ECExternalSeatTemporalRecordScope).
 ? complete(ECOmitF7Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE

@@ -4,7 +4,8 @@
 //! No findings, duties, or verification results are persisted by the verifier.
 
 use super::procedural_load::{
-    PROMPT_REVIEW, REVIEW_SCOPE, WITHDRAWN, beneficial_kinds, fast_head, single_actor,
+    PROMPT_REVIEW, REVIEW_SCOPE, WITHDRAWN, beneficial_kinds, fast_head, role_attests_scope,
+    single_actor,
 };
 use super::{Base, Edit, Export};
 use crate::{cli::Error, context::Context};
@@ -92,7 +93,9 @@ fn premises(source: &Source, contract: &Contract) -> Vec<String> {
     ];
     for [value, scope] in fields(contract) {
         for actor in actors {
-            atoms.push(format!("observe({actor}, $record, {value}, {scope})"));
+            if role_attests_scope(actor, &scope) {
+                atoms.push(format!("observe({actor}, $record, {value}, {scope})"));
+            }
         }
         if let Some((_, vocabulary, _)) = source.vocabularies.iter().find(|(s, _, _)| s == &scope) {
             atoms.push(format!("member({value}, {vocabulary})"));

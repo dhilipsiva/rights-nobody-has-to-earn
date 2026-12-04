@@ -61,24 +61,33 @@ fn a_role_with_no_function_fails() {
     );
 }
 
-/// The measurement has to find the duplication where it is known to exist:
-/// an accommodation is attested by a source, an evidence attester and an
-/// independent reviewer writing the same fields.
+/// The measurement verifies that epistemic role separation eliminated identical
+/// field-set echoing across source, evidence attester and independent reviewer
+/// on `ReviewedReasonableAccommodation`, while still detecting repeated
+/// attestation where legacy families carry it (e.g. ECONOMIC-CONSTITUTION).
 #[test]
 fn a_repeated_attestation_is_found_where_it_exists() {
     let (_, source, constitution) = inputs();
     let analysis = analyse(&source, &constitution).expect("analysis");
-    let key = (
+    let accommodation_key = (
         String::from("SUBSTANTIVE-EQUALITY-ORDINARY"),
         String::from("complete"),
         String::from("ReviewedReasonableAccommodation"),
     );
-    let effect = &analysis.effects[&key];
-    assert_eq!(analysis.classes[&key].0, "beneficial");
+    let accommodation = &analysis.effects[&accommodation_key];
+    assert_eq!(analysis.classes[&accommodation_key].0, "beneficial");
     assert!(
-        effect.repeated.iter().any(|group| group.len() == 3),
-        "the three matching attesters are not seen: {:?}",
-        effect.repeated
+        accommodation.repeated.is_empty(),
+        "epistemic role separation should leave no identical field-set echo on accommodation: {:?}",
+        accommodation.repeated
+    );
+    assert!(
+        analysis
+            .effects
+            .iter()
+            .any(|((family, _, _), effect)| family == "ECONOMIC-CONSTITUTION"
+                && !effect.repeated.is_empty()),
+        "the detector must still report repeated attestation where legacy families carry it"
     );
 }
 

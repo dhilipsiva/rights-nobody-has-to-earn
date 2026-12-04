@@ -25,7 +25,6 @@ observe(ECCounterfactualReaderV21, ECCounterfactualReaderV19, ECCounterfactualRe
 observe(ECCounterfactualReaderV24, ECCounterfactualReaderV19, ECCounterfactualReaderV15, ECAffectedPopulationScope).
 observe(ECCounterfactualReaderV21, ECCounterfactualReaderV19, ECCounterfactualReaderV15, ECAffectedPopulationScope).
 observe(ECCounterfactualReaderV24, ECCounterfactualReaderV19, ECCounterfactualReaderV11, ECJurisdictionScope).
-observe(ECCounterfactualReaderV21, ECCounterfactualReaderV19, ECCounterfactualReaderV11, ECJurisdictionScope).
 observe(ECCounterfactualReaderV24, ECCounterfactualReaderV19, ECCounterfactualReaderV23, ECLegalScopeScope).
 observe(ECCounterfactualReaderV21, ECCounterfactualReaderV19, ECCounterfactualReaderV23, ECLegalScopeScope).
 observe(ECCounterfactualReaderV24, ECCounterfactualReaderV19, ECCounterfactualReaderV13, ECResponsibleActorScope).

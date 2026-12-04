@@ -21,6 +21,6 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyAssociationCommonsClaimJurisdictionScope).
 ? interrupt(FSBOD_17, ECOmitF6Record, ECJudicialInterimStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalCourtJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? interrupt(FSBOD_17, ECOmitF7Record, ECJudicialInterimStay).
 # => FALSE

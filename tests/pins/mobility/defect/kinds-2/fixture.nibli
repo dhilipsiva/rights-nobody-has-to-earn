@@ -10,8 +10,6 @@ observe(MPKind2Case0Evidence, MPKind2Case0Record, CurrentReconciledFinding, MPCu
 observe(MPKind2Case0Evidence, MPKind2Case0Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
 observe(MPKind2Case0Evidence, MPKind2Case0Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPKind2Case0Evidence, MPKind2Case0Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Alternate, MPAlternateReaderScope).
-observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Auditor, MPAuditReaderScope).
 observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Basis, MPEvidenceRecordScope).
 observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Challenge, MPChallengeScope).
 observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Correction, MPCorrectionScope).
@@ -21,7 +19,6 @@ observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Holder, MPHolderSc
 observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Jurisdiction, MPJurisdictionScope).
 observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Object, MPObjectScope).
 observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Operator, MPOperatorScope).
-observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Reader, MPChallengeReaderScope).
 observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Remedy, MPRemedyScope).
 observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Scope, MPLegalScopeScope).
 observe(MPKind2Case0Evidence, MPKind2Case0Record, MPKind2Case0Target, MPAffectedRecordScope).
@@ -45,7 +42,6 @@ observe(MPKind2Case0Review, MPKind2Case0Record, MPKind2Case0Correction, MPCorrec
 observe(MPKind2Case0Review, MPKind2Case0Record, MPKind2Case0End, MPSourceBoundEndScope).
 observe(MPKind2Case0Review, MPKind2Case0Record, MPKind2Case0Epoch, MPEpochScope).
 observe(MPKind2Case0Review, MPKind2Case0Record, MPKind2Case0Holder, MPHolderScope).
-observe(MPKind2Case0Review, MPKind2Case0Record, MPKind2Case0Jurisdiction, MPJurisdictionScope).
 observe(MPKind2Case0Review, MPKind2Case0Record, MPKind2Case0Object, MPObjectScope).
 observe(MPKind2Case0Review, MPKind2Case0Record, MPKind2Case0Operator, MPOperatorScope).
 observe(MPKind2Case0Review, MPKind2Case0Record, MPKind2Case0Reader, MPChallengeReaderScope).
@@ -106,8 +102,6 @@ observe(MPKind2Case1Evidence, MPKind2Case1Record, EnforcementDataReuse, MPDefect
 observe(MPKind2Case1Evidence, MPKind2Case1Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
 observe(MPKind2Case1Evidence, MPKind2Case1Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPKind2Case1Evidence, MPKind2Case1Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Alternate, MPAlternateReaderScope).
-observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Auditor, MPAuditReaderScope).
 observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Basis, MPEvidenceRecordScope).
 observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Challenge, MPChallengeScope).
 observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Correction, MPCorrectionScope).
@@ -117,7 +111,6 @@ observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Holder, MPHolderSc
 observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Jurisdiction, MPJurisdictionScope).
 observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Object, MPObjectScope).
 observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Operator, MPOperatorScope).
-observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Reader, MPChallengeReaderScope).
 observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Remedy, MPRemedyScope).
 observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Scope, MPLegalScopeScope).
 observe(MPKind2Case1Evidence, MPKind2Case1Record, MPKind2Case1Target, MPAffectedRecordScope).
@@ -141,7 +134,6 @@ observe(MPKind2Case1Review, MPKind2Case1Record, MPKind2Case1Correction, MPCorrec
 observe(MPKind2Case1Review, MPKind2Case1Record, MPKind2Case1End, MPSourceBoundEndScope).
 observe(MPKind2Case1Review, MPKind2Case1Record, MPKind2Case1Epoch, MPEpochScope).
 observe(MPKind2Case1Review, MPKind2Case1Record, MPKind2Case1Holder, MPHolderScope).
-observe(MPKind2Case1Review, MPKind2Case1Record, MPKind2Case1Jurisdiction, MPJurisdictionScope).
 observe(MPKind2Case1Review, MPKind2Case1Record, MPKind2Case1Object, MPObjectScope).
 observe(MPKind2Case1Review, MPKind2Case1Record, MPKind2Case1Operator, MPOperatorScope).
 observe(MPKind2Case1Review, MPKind2Case1Record, MPKind2Case1Reader, MPChallengeReaderScope).
@@ -201,8 +193,6 @@ observe(MPKind2Case2Evidence, MPKind2Case2Record, ExportedLabourExploitation, MP
 observe(MPKind2Case2Evidence, MPKind2Case2Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
 observe(MPKind2Case2Evidence, MPKind2Case2Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPKind2Case2Evidence, MPKind2Case2Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Alternate, MPAlternateReaderScope).
-observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Auditor, MPAuditReaderScope).
 observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Basis, MPEvidenceRecordScope).
 observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Challenge, MPChallengeScope).
 observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Correction, MPCorrectionScope).
@@ -212,7 +202,6 @@ observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Holder, MPHolderSc
 observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Jurisdiction, MPJurisdictionScope).
 observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Object, MPObjectScope).
 observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Operator, MPOperatorScope).
-observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Reader, MPChallengeReaderScope).
 observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Remedy, MPRemedyScope).
 observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Scope, MPLegalScopeScope).
 observe(MPKind2Case2Evidence, MPKind2Case2Record, MPKind2Case2Target, MPAffectedRecordScope).
@@ -236,7 +225,6 @@ observe(MPKind2Case2Review, MPKind2Case2Record, MPKind2Case2Correction, MPCorrec
 observe(MPKind2Case2Review, MPKind2Case2Record, MPKind2Case2End, MPSourceBoundEndScope).
 observe(MPKind2Case2Review, MPKind2Case2Record, MPKind2Case2Epoch, MPEpochScope).
 observe(MPKind2Case2Review, MPKind2Case2Record, MPKind2Case2Holder, MPHolderScope).
-observe(MPKind2Case2Review, MPKind2Case2Record, MPKind2Case2Jurisdiction, MPJurisdictionScope).
 observe(MPKind2Case2Review, MPKind2Case2Record, MPKind2Case2Object, MPObjectScope).
 observe(MPKind2Case2Review, MPKind2Case2Record, MPKind2Case2Operator, MPOperatorScope).
 observe(MPKind2Case2Review, MPKind2Case2Record, MPKind2Case2Reader, MPChallengeReaderScope).
@@ -296,8 +284,6 @@ observe(MPKind2Case3Evidence, MPKind2Case3Record, ExportedEcologicalDamage, MPDe
 observe(MPKind2Case3Evidence, MPKind2Case3Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
 observe(MPKind2Case3Evidence, MPKind2Case3Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPKind2Case3Evidence, MPKind2Case3Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Alternate, MPAlternateReaderScope).
-observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Auditor, MPAuditReaderScope).
 observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Basis, MPEvidenceRecordScope).
 observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Challenge, MPChallengeScope).
 observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Correction, MPCorrectionScope).
@@ -307,7 +293,6 @@ observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Holder, MPHolderSc
 observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Jurisdiction, MPJurisdictionScope).
 observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Object, MPObjectScope).
 observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Operator, MPOperatorScope).
-observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Reader, MPChallengeReaderScope).
 observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Remedy, MPRemedyScope).
 observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Scope, MPLegalScopeScope).
 observe(MPKind2Case3Evidence, MPKind2Case3Record, MPKind2Case3Target, MPAffectedRecordScope).
@@ -331,7 +316,6 @@ observe(MPKind2Case3Review, MPKind2Case3Record, MPKind2Case3Correction, MPCorrec
 observe(MPKind2Case3Review, MPKind2Case3Record, MPKind2Case3End, MPSourceBoundEndScope).
 observe(MPKind2Case3Review, MPKind2Case3Record, MPKind2Case3Epoch, MPEpochScope).
 observe(MPKind2Case3Review, MPKind2Case3Record, MPKind2Case3Holder, MPHolderScope).
-observe(MPKind2Case3Review, MPKind2Case3Record, MPKind2Case3Jurisdiction, MPJurisdictionScope).
 observe(MPKind2Case3Review, MPKind2Case3Record, MPKind2Case3Object, MPObjectScope).
 observe(MPKind2Case3Review, MPKind2Case3Record, MPKind2Case3Operator, MPOperatorScope).
 observe(MPKind2Case3Review, MPKind2Case3Record, MPKind2Case3Reader, MPChallengeReaderScope).
@@ -391,8 +375,6 @@ observe(MPKind2Case4Evidence, MPKind2Case4Record, ExportedRightsViolation, MPDef
 observe(MPKind2Case4Evidence, MPKind2Case4Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
 observe(MPKind2Case4Evidence, MPKind2Case4Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPKind2Case4Evidence, MPKind2Case4Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Alternate, MPAlternateReaderScope).
-observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Auditor, MPAuditReaderScope).
 observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Basis, MPEvidenceRecordScope).
 observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Challenge, MPChallengeScope).
 observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Correction, MPCorrectionScope).
@@ -402,7 +384,6 @@ observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Holder, MPHolderSc
 observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Jurisdiction, MPJurisdictionScope).
 observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Object, MPObjectScope).
 observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Operator, MPOperatorScope).
-observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Reader, MPChallengeReaderScope).
 observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Remedy, MPRemedyScope).
 observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Scope, MPLegalScopeScope).
 observe(MPKind2Case4Evidence, MPKind2Case4Record, MPKind2Case4Target, MPAffectedRecordScope).
@@ -426,7 +407,6 @@ observe(MPKind2Case4Review, MPKind2Case4Record, MPKind2Case4Correction, MPCorrec
 observe(MPKind2Case4Review, MPKind2Case4Record, MPKind2Case4End, MPSourceBoundEndScope).
 observe(MPKind2Case4Review, MPKind2Case4Record, MPKind2Case4Epoch, MPEpochScope).
 observe(MPKind2Case4Review, MPKind2Case4Record, MPKind2Case4Holder, MPHolderScope).
-observe(MPKind2Case4Review, MPKind2Case4Record, MPKind2Case4Jurisdiction, MPJurisdictionScope).
 observe(MPKind2Case4Review, MPKind2Case4Record, MPKind2Case4Object, MPObjectScope).
 observe(MPKind2Case4Review, MPKind2Case4Record, MPKind2Case4Operator, MPOperatorScope).
 observe(MPKind2Case4Review, MPKind2Case4Record, MPKind2Case4Reader, MPChallengeReaderScope).

@@ -26,7 +26,6 @@ observe(ECDomainChoiceV20, ECDomainChoiceV18, ECDomainChoiceV26, ECTerritoryScop
 observe(ECDomainChoiceV23, ECDomainChoiceV18, ECDomainChoiceV15, ECAffectedPopulationScope).
 observe(ECDomainChoiceV20, ECDomainChoiceV18, ECDomainChoiceV15, ECAffectedPopulationScope).
 observe(ECDomainChoiceV23, ECDomainChoiceV18, ECDomainChoiceV11, ECJurisdictionScope).
-observe(ECDomainChoiceV20, ECDomainChoiceV18, ECDomainChoiceV11, ECJurisdictionScope).
 observe(ECDomainChoiceV23, ECDomainChoiceV18, ECDomainChoiceV22, ECLegalScopeScope).
 observe(ECDomainChoiceV20, ECDomainChoiceV18, ECDomainChoiceV22, ECLegalScopeScope).
 observe(ECDomainChoiceV23, ECDomainChoiceV18, ECDomainChoiceV13, ECResponsibleActorScope).

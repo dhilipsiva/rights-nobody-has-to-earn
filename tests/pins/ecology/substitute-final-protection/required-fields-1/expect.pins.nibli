@@ -18,9 +18,9 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencySubstituteGuardianMeritsJurisdictionScope).
 ? interrupt(FSBOD_32, ECOmitF5Record, ECFinalJudicialProtection).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? interrupt(FSBOD_32, ECOmitF6Record, ECFinalJudicialProtection).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? interrupt(FSBOD_32, ECOmitF7Record, ECFinalJudicialProtection).
 # => FALSE

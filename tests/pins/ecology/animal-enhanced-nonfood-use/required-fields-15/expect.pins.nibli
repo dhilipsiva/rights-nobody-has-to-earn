@@ -1,26 +1,23 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-:expect-pins 8
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+:expect-pins 7
+# Withhold one required observation: observe($source, $record, ECNoOwnershipSectorLicenceContractTraditionReligionOrCultureExemption, ECNoAnimalCoreExemptionScope).
 ? permits(ECOmitSharedV72, ECOnlyEnhancedNonFoodNonResearchAnimalUse, ECOmitF0Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoOwnershipSectorLicenceContractTraditionReligionOrCultureExemption, ECNoAnimalCoreExemptionScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? permits(ECOmitSharedV72, ECOnlyEnhancedNonFoodNonResearchAnimalUse, ECOmitF1Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPositivelyNonFoodNonResearchNonTestingNonEducationUse, ECEnhancedNonFoodDomainScope).
 ? permits(ECOmitSharedV72, ECOnlyEnhancedNonFoodNonResearchAnimalUse, ECOmitF2Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositivelyNonFoodNonResearchNonTestingNonEducationUse, ECEnhancedNonFoodDomainScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? permits(ECOmitSharedV72, ECOnlyEnhancedNonFoodNonResearchAnimalUse, ECOmitF3Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? permits(ECOmitSharedV72, ECOnlyEnhancedNonFoodNonResearchAnimalUse, ECOmitF4Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? permits(ECOmitSharedV72, ECOnlyEnhancedNonFoodNonResearchAnimalUse, ECOmitF5Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
-? permits(ECOmitSharedV72, ECOnlyEnhancedNonFoodNonResearchAnimalUse, ECOmitF6Record).
-# => FALSE
 # Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
-? permits(ECOmitSharedV72, ECOnlyEnhancedNonFoodNonResearchAnimalUse, ECOmitF7Record).
+? permits(ECOmitSharedV72, ECOnlyEnhancedNonFoodNonResearchAnimalUse, ECOmitF6Record).
 # => FALSE

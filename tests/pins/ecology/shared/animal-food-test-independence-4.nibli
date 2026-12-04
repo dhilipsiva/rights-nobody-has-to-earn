@@ -75,7 +75,6 @@ observe(ECFusedR0V18, ECFusedR0V16, ECFusedR0V26, ECWindowScope).
 observe(ECFusedR0V18, ECFusedR0V16, ECFusedR0V4, ECAlternateReaderScope).
 observe(ECFusedR0V18, ECFusedR0V16, ECFusedR0V48, ECCaseScope).
 observe(ECFusedR0V18, ECFusedR0V16, ECFusedR0V5, ECAuditReaderScope).
-observe(ECFusedR0V18, ECFusedR0V16, ECFusedR0V56, ECJurisdictionScope).
 observe(ECFusedR0V18, ECFusedR0V16, ECFusedR0V6, ECChallengeRouteScope).
 observe(ECFusedR0V18, ECFusedR0V16, ECFusedR0V60, ECPlaceScope).
 observe(ECFusedR0V18, ECFusedR0V16, ECFusedR0V61, ECAffectedPopulationScope).
@@ -187,7 +186,6 @@ observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V48, ECCaseScope).
 observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V48, ECDependencyAnimalCoverageCaseScope).
 observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V50, ECAnimalControllerScope).
 observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V56, ECDependencyAnimalCoverageJurisdictionScope).
-observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V56, ECJurisdictionScope).
 observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V60, ECDependencyAnimalCoveragePlaceScope).
 observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V60, ECPlaceScope).
 observe(ECFusedR0V42, ECFusedR0V40, ECFusedR0V61, ECAffectedPopulationScope).
@@ -301,7 +299,6 @@ observe(ECFusedR1V18, ECFusedR1V16, ECFusedR1V26, ECWindowScope).
 observe(ECFusedR1V18, ECFusedR1V16, ECFusedR1V4, ECAlternateReaderScope).
 observe(ECFusedR1V18, ECFusedR1V16, ECFusedR1V48, ECCaseScope).
 observe(ECFusedR1V18, ECFusedR1V16, ECFusedR1V5, ECAuditReaderScope).
-observe(ECFusedR1V18, ECFusedR1V16, ECFusedR1V56, ECJurisdictionScope).
 observe(ECFusedR1V18, ECFusedR1V16, ECFusedR1V6, ECChallengeRouteScope).
 observe(ECFusedR1V18, ECFusedR1V16, ECFusedR1V60, ECPlaceScope).
 observe(ECFusedR1V18, ECFusedR1V16, ECFusedR1V61, ECAffectedPopulationScope).
@@ -413,7 +410,6 @@ observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V48, ECCaseScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V48, ECDependencyAnimalCoverageCaseScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V50, ECAnimalControllerScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V56, ECDependencyAnimalCoverageJurisdictionScope).
-observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V56, ECJurisdictionScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V60, ECDependencyAnimalCoveragePlaceScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V60, ECPlaceScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V61, ECAffectedPopulationScope).
@@ -527,7 +523,6 @@ observe(ECFusedR2V18, ECFusedR2V16, ECFusedR2V26, ECWindowScope).
 observe(ECFusedR2V18, ECFusedR2V16, ECFusedR2V4, ECAlternateReaderScope).
 observe(ECFusedR2V18, ECFusedR2V16, ECFusedR2V48, ECCaseScope).
 observe(ECFusedR2V18, ECFusedR2V16, ECFusedR2V5, ECAuditReaderScope).
-observe(ECFusedR2V18, ECFusedR2V16, ECFusedR2V56, ECJurisdictionScope).
 observe(ECFusedR2V18, ECFusedR2V16, ECFusedR2V6, ECChallengeRouteScope).
 observe(ECFusedR2V18, ECFusedR2V16, ECFusedR2V60, ECPlaceScope).
 observe(ECFusedR2V18, ECFusedR2V16, ECFusedR2V61, ECAffectedPopulationScope).
@@ -639,7 +634,6 @@ observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V48, ECCaseScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V48, ECDependencyAnimalCoverageCaseScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V50, ECAnimalControllerScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V56, ECDependencyAnimalCoverageJurisdictionScope).
-observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V56, ECJurisdictionScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V60, ECDependencyAnimalCoveragePlaceScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V60, ECPlaceScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V61, ECAffectedPopulationScope).
@@ -753,7 +747,6 @@ observe(ECFusedR3V18, ECFusedR3V16, ECFusedR3V26, ECWindowScope).
 observe(ECFusedR3V18, ECFusedR3V16, ECFusedR3V4, ECAlternateReaderScope).
 observe(ECFusedR3V18, ECFusedR3V16, ECFusedR3V48, ECCaseScope).
 observe(ECFusedR3V18, ECFusedR3V16, ECFusedR3V5, ECAuditReaderScope).
-observe(ECFusedR3V18, ECFusedR3V16, ECFusedR3V56, ECJurisdictionScope).
 observe(ECFusedR3V18, ECFusedR3V16, ECFusedR3V6, ECChallengeRouteScope).
 observe(ECFusedR3V18, ECFusedR3V16, ECFusedR3V60, ECPlaceScope).
 observe(ECFusedR3V18, ECFusedR3V16, ECFusedR3V61, ECAffectedPopulationScope).
@@ -865,7 +858,6 @@ observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V48, ECCaseScope).
 observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V48, ECDependencyAnimalCoverageCaseScope).
 observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V50, ECAnimalControllerScope).
 observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V56, ECDependencyAnimalCoverageJurisdictionScope).
-observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V56, ECJurisdictionScope).
 observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V60, ECDependencyAnimalCoveragePlaceScope).
 observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V60, ECPlaceScope).
 observe(ECFusedR3V42, ECFusedR3V40, ECFusedR3V61, ECAffectedPopulationScope).

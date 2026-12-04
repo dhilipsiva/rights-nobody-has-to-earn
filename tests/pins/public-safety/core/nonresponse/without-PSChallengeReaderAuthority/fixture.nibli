@@ -16,7 +16,6 @@ observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, IndependentPositiv
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, NoSilenceApprovalNoNewPowerNoIndefiniteHoldAndNoCareSuspension, PSLimitsScope).
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseAlternate, PSCoreAlternateReaderScope).
-observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseAuditor, PSCoreAuditReaderScope).
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseBasis, PSCoreEvidenceRecordScope).
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseCase, PSCoreCaseScope).
@@ -26,7 +25,6 @@ observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseD
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseEnd, PSCoreEndScope).
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseEpoch, PSCoreEpochScope).
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseHolder, PSCoreHolderScope).
-observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseOperator, PSCoreExecutorScope).
 observe(PSCorenonresponseAuthorizer, PSCorenonresponseRecord, PSCorenonresponseReader, PSCoreChallengeReaderScope).
@@ -58,8 +56,6 @@ observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, EveryCategoricalBarA
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, IndependentPositiveCurrentWindowStartBeforeEndFinding, PSCoreTemporalFindingScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, NoSilenceApprovalNoNewPowerNoIndefiniteHoldAndNoCareSuspension, PSLimitsScope).
-observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseAlternate, PSCoreAlternateReaderScope).
-observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseAuditor, PSCoreAuditReaderScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseBasis, PSCoreEvidenceRecordScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseCase, PSCoreCaseScope).
@@ -72,7 +68,6 @@ observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseHol
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseOperator, PSCoreExecutorScope).
-observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseReader, PSCoreChallengeReaderScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseRemedy, PSCoreRemedyScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseRequest, PSActualRequestScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSCorenonresponseRequestWindow, PSActualRequestWindowScope).
@@ -91,7 +86,6 @@ observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSOrdinaryRoute, PSA
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSOrdinaryRoute, PSReviewModeScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PSOwnCurrentWindow, PSWindowModeScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PositiveIndependentlyEstablishedDeadlinePassedWithoutRequiredAction, PSNonresponseScope).
-observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PredeclaredUninvolvedAlternateActualActionDutyAndCourtEscalation, PSAlternateScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, PublicAccessibleReasonsNarrowPrivateEvidencePurposeRetentionAndCorrection, PSCorePrivacyScope).
 observe(PSCorenonresponseEvidence, PSCorenonresponseRecord, StandingFloorVoiceFranchiseCounselChallengeAndRemedyContinue, PSCoreContinuityScope).
 observe(PSCorenonresponseRequester, PSCorenonresponseTarget, PSCorenonresponseCase, PSRequestedCaseScope).
@@ -114,7 +108,6 @@ observe(PSCorenonresponseReview, PSCorenonresponseRecord, PSCorenonresponseDeadl
 observe(PSCorenonresponseReview, PSCorenonresponseRecord, PSCorenonresponseEnd, PSCoreEndScope).
 observe(PSCorenonresponseReview, PSCorenonresponseRecord, PSCorenonresponseEpoch, PSCoreEpochScope).
 observe(PSCorenonresponseReview, PSCorenonresponseRecord, PSCorenonresponseHolder, PSCoreHolderScope).
-observe(PSCorenonresponseReview, PSCorenonresponseRecord, PSCorenonresponseJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorenonresponseReview, PSCorenonresponseRecord, PSCorenonresponseLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorenonresponseReview, PSCorenonresponseRecord, PSCorenonresponseOperator, PSCoreExecutorScope).
 observe(PSCorenonresponseReview, PSCorenonresponseRecord, PSCorenonresponseReader, PSCoreChallengeReaderScope).

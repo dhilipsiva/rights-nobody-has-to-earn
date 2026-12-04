@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECCrediblySentientAnimalCoverage, ECKindScope).
+# Withhold one required observation: observe($review, $record, ECCrediblySentientAnimalCoverageTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF0Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECCrediblySentientAnimalCoverageTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($review, $record, ECDirectBodilyIntegrityAvoidablePainFearDistressInjuryDiseaseAndDeprivationProtection, ECAnimalBodilyInterestScope).
 ? complete(ECOmitF1Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECDirectBodilyIntegrityAvoidablePainFearDistressInjuryDiseaseAndDeprivationProtection, ECAnimalBodilyInterestScope).
+# Withhold one required observation: observe($review, $record, ECIndependentSpeciesAndIndividualClassificationEvidence, ECAnimalClassificationScope).
 ? complete(ECOmitF2Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentSpeciesAndIndividualClassificationEvidence, ECAnimalClassificationScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF3Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF4Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($review, $record, ECNoOwnerWealthPriceAffectionProductivityRarityOrGlobalAnimalWorthScore, ECAnimalNoWorthRankingScope).
 ? complete(ECOmitF5Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoOwnerWealthPriceAffectionProductivityRarityOrGlobalAnimalWorthScore, ECAnimalNoWorthRankingScope).
+# Withhold one required observation: observe($review, $record, ECNoPersonFloorBallotCandidacyOfficePropertyTitleContractCapacityOrPoliticalWeight, ECAnimalNotHumanStatusScope).
 ? complete(ECOmitF6Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoPersonFloorBallotCandidacyOfficePropertyTitleContractCapacityOrPoliticalWeight, ECAnimalNotHumanStatusScope).
+# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF7Record, ECCrediblySentientAnimalCoverage, ECOmitSharedV23).
 # => FALSE

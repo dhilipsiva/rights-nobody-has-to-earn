@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $water_condition, ECWaterProtectedConditionScope).
+# Withhold one required observation: observe($source, $record, $water_evaluation, ECDependencyWaterEvaluationScope).
 ? complete(ECOmitF0Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $water_end, ECDependencyWaterEndScope).
+# Withhold one required observation: observe($source, $record, $water_evidence_record, ECDependencyWaterEvidenceRecordScope).
 ? complete(ECOmitF1Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $water_evaluation, ECDependencyWaterEvaluationScope).
+# Withhold one required observation: observe($source, $record, $water_evidence_version, ECDependencyWaterEvidenceVersionScope).
 ? complete(ECOmitF2Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $water_evidence_record, ECDependencyWaterEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $water_method, ECDependencyWaterMethodVersionScope).
 ? complete(ECOmitF3Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $water_evidence_version, ECDependencyWaterEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $water_operator, ECDependencyWaterActorScope).
 ? complete(ECOmitF4Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $water_method, ECDependencyWaterMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $water_record, ECDependencyWaterRecordScope).
 ? complete(ECOmitF5Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $water_operator, ECDependencyWaterActorScope).
+# Withhold one required observation: observe($source, $record, $water_review, ECDependencyWaterReviewerScope).
 ? complete(ECOmitF6Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $water_record, ECDependencyWaterRecordScope).
+# Withhold one required observation: observe($source, $record, $water_revision, ECDependencyWaterRevisionScope).
 ? complete(ECOmitF7Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE

@@ -1187,10 +1187,6 @@ observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V90, ECExternalSelectionTemporalR
 observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V91, ECExternalSeatFallbackConfigurationScope).
 observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V91, ECExternalSelectionFallbackConfigurationScope).
 observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V91, ECFallbackConfigurationScope).
-observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V92, ECExternalQualificationJurisdictionScope).
-observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V92, ECExternalSeatJurisdictionScope).
-observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V92, ECExternalSelectionJurisdictionScope).
-observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V92, ECJurisdictionScope).
 observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V93, ECMethodVersionScope).
 observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V96, ECPlaceScope).
 observe(ECFusedR1V103, ECFusedR1V101, ECFusedR1V97, ECAffectedPopulationScope).

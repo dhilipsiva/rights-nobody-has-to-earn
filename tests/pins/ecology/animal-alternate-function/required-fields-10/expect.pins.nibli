@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $animal_alternate_result_start, ECDependencyAnimalAlternateResultStartScope).
+# Withhold one required observation: observe($source, $record, $animal_alternate_result_window, ECDependencyAnimalAlternateResultWindowScope).
 ? complete(ECOmitF0Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_alternate_result_window, ECDependencyAnimalAlternateResultWindowScope).
+# Withhold one required observation: observe($source, $record, $auditor, ECAuditReaderScope).
 ? complete(ECOmitF1Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $auditor, ECAuditReaderScope).
+# Withhold one required observation: observe($source, $record, $case, ECCaseScope).
 ? complete(ECOmitF2Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $case, ECCaseScope).
+# Withhold one required observation: observe($source, $record, $case, ECDependencyAnimalAlternateResultCaseScope).
 ? complete(ECOmitF3Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $case, ECDependencyAnimalAlternateResultCaseScope).
+# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
 ? complete(ECOmitF4Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
+# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
 ? complete(ECOmitF5Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
+# Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? complete(ECOmitF6Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $end, ECEndScope).
+# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
 ? complete(ECOmitF7Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE

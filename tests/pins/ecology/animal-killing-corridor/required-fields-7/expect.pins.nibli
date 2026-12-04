@@ -1,8 +1,5 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $effects, ECExactAmendmentEffectReviewScope).
-? contradict(ECOmitSharedV1, AmendmentSourceAuthorization).
-# => FALSE
 # Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? contradict(ECOmitSharedV1, AmendmentSourceAuthorization).
 # => FALSE
@@ -22,5 +19,8 @@
 ? contradict(ECOmitSharedV1, AmendmentSourceAuthorization).
 # => FALSE
 # Withhold one required observation: observe($source, $record, $operator, ECResponsibleActorScope).
+? contradict(ECOmitSharedV1, AmendmentSourceAuthorization).
+# => FALSE
+# Withhold one required observation: observe($source, $record, $place, ECPlaceScope).
 ? contradict(ECOmitSharedV1, AmendmentSourceAuthorization).
 # => FALSE

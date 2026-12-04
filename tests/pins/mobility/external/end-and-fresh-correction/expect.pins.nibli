@@ -23,14 +23,11 @@ observe(MPCorrectedEvidence, MPCorrectedRecord, FullRelevantSupplyChainAndContro
 observe(MPCorrectedEvidence, MPCorrectedRecord, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPCorrectedEvidence, MPCorrectedRecord, IndependentlyReviewedDomesticLabourEcologyAndRightsLimits, MPDomesticBaselineScope).
 observe(MPCorrectedEvidence, MPCorrectedRecord, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPCorrectedEvidence, MPCorrectedRecord, MPCorrectedAlternate, MPAlternateReaderScope).
-observe(MPCorrectedEvidence, MPCorrectedRecord, MPCorrectedAuditor, MPAuditReaderScope).
 observe(MPCorrectedEvidence, MPCorrectedRecord, MPCorrectedBasis, MPEvidenceRecordScope).
 observe(MPCorrectedEvidence, MPCorrectedRecord, MPCorrectedChallenge, MPChallengeScope).
 observe(MPCorrectedEvidence, MPCorrectedRecord, MPCorrectedCorrection, MPCorrectionScope).
 observe(MPCorrectedEvidence, MPCorrectedRecord, MPCorrectedEnd, MPSourceBoundEndScope).
 observe(MPCorrectedEvidence, MPCorrectedRecord, MPCorrectedOperator, MPOperatorScope).
-observe(MPCorrectedEvidence, MPCorrectedRecord, MPCorrectedReader, MPChallengeReaderScope).
 observe(MPCorrectedEvidence, MPCorrectedRecord, MPCorrectedRemedy, MPRemedyScope).
 observe(MPCorrectedEvidence, MPCorrectedRecord, MPEndEpoch, MPEpochScope).
 observe(MPCorrectedEvidence, MPCorrectedRecord, MPEndHolder, MPHolderScope).
@@ -64,7 +61,6 @@ observe(MPCorrectedReview, MPCorrectedRecord, MPCorrectedReader, MPChallengeRead
 observe(MPCorrectedReview, MPCorrectedRecord, MPCorrectedRemedy, MPRemedyScope).
 observe(MPCorrectedReview, MPCorrectedRecord, MPEndEpoch, MPEpochScope).
 observe(MPCorrectedReview, MPCorrectedRecord, MPEndHolder, MPHolderScope).
-observe(MPCorrectedReview, MPCorrectedRecord, MPEndJurisdiction, MPJurisdictionScope).
 observe(MPCorrectedReview, MPCorrectedRecord, MPEndObject, MPObjectScope).
 observe(MPCorrectedReview, MPCorrectedRecord, MPEndScope, MPLegalScopeScope).
 observe(MPCorrectedReview, MPCorrectedRecord, MPEndVersion, MPSourceVersionScope).

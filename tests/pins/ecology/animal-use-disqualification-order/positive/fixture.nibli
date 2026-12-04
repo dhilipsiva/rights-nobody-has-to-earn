@@ -286,7 +286,6 @@ observe(ECPositiveV41, ECPositiveV39, ECPositiveV47, ECTerritoryScope).
 observe(ECPositiveV44, ECPositiveV39, ECPositiveV36, ECAffectedPopulationScope).
 observe(ECPositiveV41, ECPositiveV39, ECPositiveV36, ECAffectedPopulationScope).
 observe(ECPositiveV44, ECPositiveV39, ECPositiveV31, ECJurisdictionScope).
-observe(ECPositiveV41, ECPositiveV39, ECPositiveV31, ECJurisdictionScope).
 observe(ECPositiveV44, ECPositiveV39, ECPositiveV43, ECLegalScopeScope).
 observe(ECPositiveV41, ECPositiveV39, ECPositiveV43, ECLegalScopeScope).
 observe(ECPositiveV44, ECPositiveV39, FSBOD_17, ECResponsibleActorScope).
@@ -380,7 +379,6 @@ observe(ECPositiveV41, ECPositiveV39, ECPositiveV16, ECExternalAnimalCourtEpochS
 observe(ECPositiveV44, ECPositiveV39, ECPositiveV15, ECExternalAnimalCourtEndScope).
 observe(ECPositiveV41, ECPositiveV39, ECPositiveV15, ECExternalAnimalCourtEndScope).
 observe(ECPositiveV44, ECPositiveV39, ECPositiveV31, ECExternalAnimalCourtJurisdictionScope).
-observe(ECPositiveV41, ECPositiveV39, ECPositiveV31, ECExternalAnimalCourtJurisdictionScope).
 observe(ECPositiveV44, ECPositiveV39, ECPositiveV43, ECExternalAnimalCourtLegalScopeScope).
 observe(ECPositiveV41, ECPositiveV39, ECPositiveV43, ECExternalAnimalCourtLegalScopeScope).
 observe(ECPositiveV44, ECPositiveV39, ECPositiveV2, ECExternalAnimalCourtCaseScope).

@@ -9,18 +9,18 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencySubstituteReviewerFunctionJurisdictionScope).
 ? complete(ECOmitF2Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalCourtJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF3Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF4Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $outcome, ECFinalMeritsOutcomeScope).
 ? complete(ECOmitF5Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencySubstituteReviewerFunctionPlaceScope).
 ? complete(ECOmitF6Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $outcome, ECFinalMeritsOutcomeScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF7Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE

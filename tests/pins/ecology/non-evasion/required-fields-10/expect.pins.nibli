@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($source, $record, ECNoNewCustomsSanctionsTreatyTransferOrInternationalForcePower, ECExternalPowerBoundaryScope).
 ? complete(ECOmitF0Record, ECEcologicalNonEvasionProtection, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECNoTradeFinanceProcurementAffiliateSupplyChainOrFlagEscape, ECEvasionMeansScope).
 ? complete(ECOmitF1Record, ECEcologicalNonEvasionProtection, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoConservationDispossessionAssimilationOrCollectiveConsentEvasion, ECCollectiveBoundaryScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF2Record, ECEcologicalNonEvasionProtection, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoNewCustomsSanctionsTreatyTransferOrInternationalForcePower, ECExternalPowerBoundaryScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF3Record, ECEcologicalNonEvasionProtection, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoTradeFinanceProcurementAffiliateSupplyChainOrFlagEscape, ECEvasionMeansScope).
+# Withhold one required observation: observe($source, $record, ECPublicReasonsIndependentCrossBoundaryChallengeAndRepair, ECCrossBoundaryRemedyScope).
 ? complete(ECOmitF4Record, ECEcologicalNonEvasionProtection, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF5Record, ECEcologicalNonEvasionProtection, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECRegionalResidualPolicyAndStrongerCompatibleProtectionPreserved, ECRegionalCompetenceScope).
 ? complete(ECOmitF6Record, ECEcologicalNonEvasionProtection, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPublicReasonsIndependentCrossBoundaryChallengeAndRepair, ECCrossBoundaryRemedyScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF7Record, ECEcologicalNonEvasionProtection, ECOmitSharedV27).
 # => FALSE

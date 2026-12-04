@@ -11,8 +11,6 @@ observe(MPMemberEvidence, MPMemberRecord, FreshExactSourceAndWindowNoAutomaticCa
 observe(MPMemberEvidence, MPMemberRecord, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPMemberEvidence, MPMemberRecord, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPMemberEvidence, MPMemberRecord, KnowableLawfulAcceptanceWithContinuityAndNondiscrimination, MPAcceptanceScope).
-observe(MPMemberEvidence, MPMemberRecord, MPMemberAlternate, MPAlternateReaderScope).
-observe(MPMemberEvidence, MPMemberRecord, MPMemberAuditor, MPAuditReaderScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberBasis, MPEvidenceRecordScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberChallenge, MPChallengeScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberCorrection, MPCorrectionScope).
@@ -22,7 +20,6 @@ observe(MPMemberEvidence, MPMemberRecord, MPMemberHolder, MPHolderScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberJurisdiction, MPJurisdictionScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberObject, MPObjectScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberOperator, MPOperatorScope).
-observe(MPMemberEvidence, MPMemberRecord, MPMemberReader, MPChallengeReaderScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberRemedy, MPRemedyScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberScope, MPLegalScopeScope).
 observe(MPMemberEvidence, MPMemberRecord, MPMemberSelfRecord, MPSelfIdentificationRecordScope).
@@ -47,7 +44,6 @@ observe(MPMemberReview, MPMemberRecord, MPMemberCorrection, MPCorrectionScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberEnd, MPSourceBoundEndScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberEpoch, MPEpochScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberHolder, MPHolderScope).
-observe(MPMemberReview, MPMemberRecord, MPMemberJurisdiction, MPJurisdictionScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberObject, MPObjectScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberOperator, MPOperatorScope).
 observe(MPMemberReview, MPMemberRecord, MPMemberReader, MPChallengeReaderScope).

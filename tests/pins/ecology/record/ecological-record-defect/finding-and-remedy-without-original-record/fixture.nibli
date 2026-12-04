@@ -26,7 +26,6 @@ observe(ECLifecycleFindingV19, ECLifecycleFindingV17, ECLifecycleTargetV70, ECTe
 observe(ECLifecycleFindingV22, ECLifecycleFindingV17, ECLifecycleTargetV59, ECAffectedPopulationScope).
 observe(ECLifecycleFindingV19, ECLifecycleFindingV17, ECLifecycleTargetV59, ECAffectedPopulationScope).
 observe(ECLifecycleFindingV22, ECLifecycleFindingV17, ECLifecycleTargetV55, ECJurisdictionScope).
-observe(ECLifecycleFindingV19, ECLifecycleFindingV17, ECLifecycleTargetV55, ECJurisdictionScope).
 observe(ECLifecycleFindingV22, ECLifecycleFindingV17, ECLifecycleTargetV66, ECLegalScopeScope).
 observe(ECLifecycleFindingV19, ECLifecycleFindingV17, ECLifecycleTargetV66, ECLegalScopeScope).
 observe(ECLifecycleFindingV22, ECLifecycleFindingV17, ECLifecycleFindingV12, ECResponsibleActorScope).

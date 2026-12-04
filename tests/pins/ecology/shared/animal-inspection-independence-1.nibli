@@ -11,7 +11,6 @@ observe(ECFusedR0V22, ECFusedR0V20, ECFusedR0V0, ECActualLawfulAnimalInspectionA
 observe(ECFusedR0V22, ECFusedR0V20, ECFusedR0V1, ECAlternateReaderScope).
 observe(ECFusedR0V22, ECFusedR0V20, ECFusedR0V10, ECEvidenceVersionScope).
 observe(ECFusedR0V22, ECFusedR0V20, ECFusedR0V11, ECIndependentQualifiedAnimalInspectorScope).
-observe(ECFusedR0V22, ECFusedR0V20, ECFusedR0V12, ECJurisdictionScope).
 observe(ECFusedR0V22, ECFusedR0V20, ECFusedR0V13, ECMethodVersionScope).
 observe(ECFusedR0V22, ECFusedR0V20, ECFusedR0V15, ECPlaceScope).
 observe(ECFusedR0V22, ECFusedR0V20, ECFusedR0V16, ECAffectedPopulationScope).

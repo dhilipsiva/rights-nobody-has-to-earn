@@ -18,7 +18,6 @@ observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, NoEngineReadingOrC
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, NoProvisionalApplicationPreemptingRatification, PSProvisionalApplicationScope).
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSConstitutionallyBoundedTreatyRatification, PSRecordKindScope).
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryAlternate, PSCoreAlternateReaderScope).
-observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryAuditor, PSCoreAuditReaderScope).
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryBasis, PSCoreEvidenceRecordScope).
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryCase, PSCoreCaseScope).
@@ -27,7 +26,6 @@ observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryC
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryEnd, PSCoreEndScope).
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryEpoch, PSCoreEpochScope).
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryHolder, PSCoreHolderScope).
-observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryJurisdiction, PSCoreJurisdictionScope).
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryOperator, PSCoreExecutorScope).
 observe(PSCoretreatyentryAuthorizer, PSCoretreatyentryRecord, PSCoretreatyentryReader, PSCoreChallengeReaderScope).
@@ -58,8 +56,6 @@ observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, NoAutomaticCarryAcro
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, NoEngineReadingOrCertificationOfActualTreatyTextEffect, PSSemanticBoundaryScope).
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, NoProvisionalApplicationPreemptingRatification, PSProvisionalApplicationScope).
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSConstitutionallyBoundedTreatyRatification, PSRecordKindScope).
-observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryAlternate, PSCoreAlternateReaderScope).
-observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryAuditor, PSCoreAuditReaderScope).
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryBasis, PSCoreEvidenceRecordScope).
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryCase, PSCoreCaseScope).
@@ -71,7 +67,6 @@ observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryHol
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryJurisdiction, PSCoreJurisdictionScope).
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryOperator, PSCoreExecutorScope).
-observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryReader, PSCoreChallengeReaderScope).
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryRemedy, PSCoreRemedyScope).
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryReview, PSOrdinaryReviewingActorScope).
 observe(PSCoretreatyentryEvidence, PSCoretreatyentryRecord, PSCoretreatyentryRevision, PSCoreCurrentSelectedRevisionScope).
@@ -109,7 +104,6 @@ observe(PSCoretreatyentryReview, PSCoretreatyentryRecord, PSCoretreatyentryCorre
 observe(PSCoretreatyentryReview, PSCoretreatyentryRecord, PSCoretreatyentryEnd, PSCoreEndScope).
 observe(PSCoretreatyentryReview, PSCoretreatyentryRecord, PSCoretreatyentryEpoch, PSCoreEpochScope).
 observe(PSCoretreatyentryReview, PSCoretreatyentryRecord, PSCoretreatyentryHolder, PSCoreHolderScope).
-observe(PSCoretreatyentryReview, PSCoretreatyentryRecord, PSCoretreatyentryJurisdiction, PSCoreJurisdictionScope).
 observe(PSCoretreatyentryReview, PSCoretreatyentryRecord, PSCoretreatyentryLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCoretreatyentryReview, PSCoretreatyentryRecord, PSCoretreatyentryOperator, PSCoreExecutorScope).
 observe(PSCoretreatyentryReview, PSCoretreatyentryRecord, PSCoretreatyentryReader, PSCoreChallengeReaderScope).

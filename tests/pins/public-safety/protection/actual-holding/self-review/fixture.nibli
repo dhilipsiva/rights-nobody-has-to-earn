@@ -13,7 +13,6 @@ observe(PSProtectedsource, PSProtectedrecord, PSProtectedcase, PSFactCaseScope).
 observe(PSProtectedsource, PSProtectedrecord, PSProtectedcorrection, PSFactCorrectionRouteScope).
 observe(PSProtectedsource, PSProtectedrecord, PSProtectedepoch, PSFactEpochScope).
 observe(PSProtectedsource, PSProtectedrecord, PSProtectedholdingactor, PSFactHoldingActorScope).
-observe(PSProtectedsource, PSProtectedrecord, PSProtectedjurisdiction, PSFactJurisdictionScope).
 observe(PSProtectedsource, PSProtectedrecord, PSProtectedplace, PSFactKnownOrIndependentlySoughtHoldingPlaceScope).
 observe(PSProtectedsource, PSProtectedrecord, PSProtectedreader, PSFactIndependentChallengeReaderScope).
 observe(PSProtectedsource, PSProtectedrecord, PSProtectedremedy, PSFactRemedyRouteScope).

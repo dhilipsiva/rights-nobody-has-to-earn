@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
+# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
 ? complete(ECOmitF0Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
 ? complete(ECOmitF1Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyAnimalAlternateAppointmentJurisdictionScope).
 ? complete(ECOmitF2Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyAnimalAlternateAppointmentJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
 ? complete(ECOmitF3Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $mandate_set, ECCompleteCurrentMemberMandateSetScope).
 ? complete(ECOmitF4Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $mandate_set, ECCompleteCurrentMemberMandateSetScope).
+# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF5Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $office, ECDecisionInstitutionScope).
 ? complete(ECOmitF6Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $office, ECDecisionInstitutionScope).
+# Withhold one required observation: observe($source, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF7Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE

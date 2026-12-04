@@ -74,14 +74,11 @@ observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseEpoch, MPEp
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseHolder, MPHolderScope).
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseJurisdiction, MPJurisdictionScope).
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseObject, MPObjectScope).
-observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseRecordDepidentityAlternate, MPAlternateReaderScope).
-observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseRecordDepidentityAuditor, MPAuditReaderScope).
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseRecordDepidentityBasis, MPEvidenceRecordScope).
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseRecordDepidentityChallenge, MPChallengeScope).
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseRecordDepidentityCorrection, MPCorrectionScope).
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseRecordDepidentityEnd, MPSourceBoundEndScope).
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseRecordDepidentityOperator, MPOperatorScope).
-observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseRecordDepidentityReader, MPChallengeReaderScope).
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseRecordDepidentityRemedy, MPRemedyScope).
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseScope, MPLegalScopeScope).
 observe(MPCaseRecordDepidentityEvidence, MPCaseIdentityRecord, MPCaseVersion, MPSourceVersionScope).
@@ -98,7 +95,6 @@ observe(MPCaseRecordDepidentityReview, MPCaseIdentityRecord, IndigenousPeople, M
 observe(MPCaseRecordDepidentityReview, MPCaseIdentityRecord, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPCaseRecordDepidentityReview, MPCaseIdentityRecord, MPCaseEpoch, MPEpochScope).
 observe(MPCaseRecordDepidentityReview, MPCaseIdentityRecord, MPCaseHolder, MPHolderScope).
-observe(MPCaseRecordDepidentityReview, MPCaseIdentityRecord, MPCaseJurisdiction, MPJurisdictionScope).
 observe(MPCaseRecordDepidentityReview, MPCaseIdentityRecord, MPCaseObject, MPObjectScope).
 observe(MPCaseRecordDepidentityReview, MPCaseIdentityRecord, MPCaseRecordDepidentityAlternate, MPAlternateReaderScope).
 observe(MPCaseRecordDepidentityReview, MPCaseIdentityRecord, MPCaseRecordDepidentityAuditor, MPAuditReaderScope).

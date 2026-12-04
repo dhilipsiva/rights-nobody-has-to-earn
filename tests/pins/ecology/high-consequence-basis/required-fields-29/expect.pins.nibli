@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $activity_version, ECActivityVersionScope).
+# Withhold one required observation: observe($source, $record, $air_end, ECDependencyAirEndScope).
 ? complete(ECOmitF0Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $air_condition, ECAirProtectedConditionScope).
+# Withhold one required observation: observe($source, $record, $air_evaluation, ECDependencyAirEvaluationScope).
 ? complete(ECOmitF1Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $air_end, ECDependencyAirEndScope).
+# Withhold one required observation: observe($source, $record, $air_evidence_record, ECDependencyAirEvidenceRecordScope).
 ? complete(ECOmitF2Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $air_evaluation, ECDependencyAirEvaluationScope).
+# Withhold one required observation: observe($source, $record, $air_evidence_version, ECDependencyAirEvidenceVersionScope).
 ? complete(ECOmitF3Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $air_evidence_record, ECDependencyAirEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $air_method, ECDependencyAirMethodVersionScope).
 ? complete(ECOmitF4Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $air_evidence_version, ECDependencyAirEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $air_operator, ECDependencyAirActorScope).
 ? complete(ECOmitF5Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $air_method, ECDependencyAirMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $air_record, ECDependencyAirRecordScope).
 ? complete(ECOmitF6Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $air_operator, ECDependencyAirActorScope).
+# Withhold one required observation: observe($source, $record, $air_review, ECDependencyAirReviewerScope).
 ? complete(ECOmitF7Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE

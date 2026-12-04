@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
+# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
 ? complete(ECOmitF0Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
 ? complete(ECOmitF1Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyAnimalCoverageJurisdictionScope).
 ? complete(ECOmitF2Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyAnimalCoverageJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
 ? complete(ECOmitF3Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF4Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $needs, ECSpeciesIndividualControlDurationAndNeedsEvidenceScope).
 ? complete(ECOmitF5Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $needs, ECSpeciesIndividualControlDurationAndNeedsEvidenceScope).
+# Withhold one required observation: observe($source, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF6Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($source, $record, $place, ECDependencyAnimalCoveragePlaceScope).
 ? complete(ECOmitF7Record, ECControlledAnimalWelfareDuties, ECOmitSharedV50).
 # => FALSE

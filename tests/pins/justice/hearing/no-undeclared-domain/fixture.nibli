@@ -6,8 +6,6 @@ authorized(JUnknownDomainReader, JChallengeReaderAuthority, JUnknownDomainRecord
 authorized(JUnknownDomainReview, JIndependentReviewAuthority, JUnknownDomainRecord).
 authorized(JUnknownDomainSource, JSourceAuthority, JUnknownDomainRecord).
 observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainAdjudicator, JAdjudicatorScope).
-observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainAlternate, JAlternateReaderScope).
-observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainAuditor, JAuditReaderScope).
 observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainBasis, JEvidenceRecordScope).
 observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainCase, JCaseScope).
 observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainChallenge, JChallengeScope).
@@ -18,7 +16,6 @@ observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainEpoch, JEpoc
 observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainJurisdiction, JJurisdictionScope).
 observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainOperator, JOperatorScope).
 observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainOtherParty, JOtherPartyScope).
-observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainReader, JChallengeReaderScope).
 observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainRemedy, JRemedyScope).
 observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainScope, JLegalScopeScope).
 observe(JUnknownDomainEvidence, JUnknownDomainRecord, JUnknownDomainSubject, JSubjectScope).
@@ -47,7 +44,6 @@ observe(JUnknownDomainReview, JUnknownDomainRecord, JUnknownDomainCorrection, JC
 observe(JUnknownDomainReview, JUnknownDomainRecord, SecretCourtJustice, JDomainScope).
 observe(JUnknownDomainReview, JUnknownDomainRecord, JUnknownDomainEnd, JSourceBoundEndScope).
 observe(JUnknownDomainReview, JUnknownDomainRecord, JUnknownDomainEpoch, JEpochScope).
-observe(JUnknownDomainReview, JUnknownDomainRecord, JUnknownDomainJurisdiction, JJurisdictionScope).
 observe(JUnknownDomainReview, JUnknownDomainRecord, JUnknownDomainOperator, JOperatorScope).
 observe(JUnknownDomainReview, JUnknownDomainRecord, JUnknownDomainOtherParty, JOtherPartyScope).
 observe(JUnknownDomainReview, JUnknownDomainRecord, JUnknownDomainReader, JChallengeReaderScope).

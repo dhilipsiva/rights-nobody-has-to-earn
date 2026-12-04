@@ -405,10 +405,6 @@ observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V145, ECAppointedMemberScope).
 observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V145, ECExternalQualificationNomineeScope).
 observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V145, ECExternalSelectionQualifiedNomineeScope).
 observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V145, ECSubjectScope).
-observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V154, ECExternalQualificationJurisdictionScope).
-observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V154, ECExternalSeatJurisdictionScope).
-observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V154, ECExternalSelectionJurisdictionScope).
-observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V154, ECJurisdictionScope).
 observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V174, ECConstitutionVersionScope).
 observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V174, ECExternalQualificationVersionScope).
 observe(ECFusedR0V126, ECFusedR0V124, ECFusedR0V174, ECExternalSeatVersionScope).
@@ -702,7 +698,6 @@ observe(ECFusedR0V146, ECFusedR0V143, ECFusedR0V151, ECStartScope).
 observe(ECFusedR0V146, ECFusedR0V143, ECFusedR0V152, ECUniqueCompleteSubmissionSetScope).
 observe(ECFusedR0V146, ECFusedR0V143, ECFusedR0V153, ECWindowScope).
 observe(ECFusedR0V146, ECFusedR0V143, ECFusedR0V154, ECDependencyGuardianAppointmentJurisdictionScope).
-observe(ECFusedR0V146, ECFusedR0V143, ECFusedR0V154, ECJurisdictionScope).
 observe(ECFusedR0V146, ECFusedR0V143, ECFusedR0V159, ECPlaceScope).
 observe(ECFusedR0V146, ECFusedR0V143, ECFusedR0V16, ECChallengeRouteScope).
 observe(ECFusedR0V146, ECFusedR0V143, ECFusedR0V160, ECAffectedPopulationScope).
@@ -884,7 +879,6 @@ observe(ECFusedR0V167, ECFusedR0V163, ECFusedR0V150, ECDependencyGuardianResultW
 observe(ECFusedR0V167, ECFusedR0V163, ECFusedR0V151, ECDependencyGuardianResultStartScope).
 observe(ECFusedR0V167, ECFusedR0V163, ECFusedR0V153, ECDependencyGuardianResultWindowScope).
 observe(ECFusedR0V167, ECFusedR0V163, ECFusedR0V154, ECDependencyGuardianResultJurisdictionScope).
-observe(ECFusedR0V167, ECFusedR0V163, ECFusedR0V154, ECJurisdictionScope).
 observe(ECFusedR0V167, ECFusedR0V163, ECFusedR0V155, ECInformationDisclosureLegalBasisScope).
 observe(ECFusedR0V167, ECFusedR0V163, ECFusedR0V156, ECMethodVersionScope).
 observe(ECFusedR0V167, ECFusedR0V163, ECFusedR0V158, ECAccessibleParticipationAndObjectionRouteScope).

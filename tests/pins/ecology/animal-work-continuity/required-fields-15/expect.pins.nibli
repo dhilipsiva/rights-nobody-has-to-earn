@@ -1,14 +1,11 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-:expect-pins 4
-# Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
+:expect-pins 3
+# Withhold one required observation: observe($source, $record, ECUsefulnessAffectionProfitOrAssistanceLabelDoesNotEstablishWelfareOrOverrideEnhancedUseTest, ECWorkingAnimalBoundaryScope).
 ? complete(ECOmitF0Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECUsefulnessAffectionProfitOrAssistanceLabelDoesNotEstablishWelfareOrOverrideEnhancedUseTest, ECWorkingAnimalBoundaryScope).
+# Withhold one required observation: observe($source, $record, ECWorkingAnimalCareAndExit, ECKindScope).
 ? complete(ECOmitF1Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECWorkingAnimalCareAndExit, ECKindScope).
-? complete(ECOmitF2Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
-# => FALSE
 # Withhold one required observation: observe($source, $record, ECWorkingAnimalCareAndExitTemporalContract, ECTemporalContractKindScope).
-? complete(ECOmitF3Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
+? complete(ECOmitF2Record, ECWorkingAnimalCareAndExit, ECOmitSharedV69).
 # => FALSE

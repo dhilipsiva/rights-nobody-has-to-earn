@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $extraction_evaluation, ECDependencyExtractionEvaluationScope).
+# Withhold one required observation: observe($source, $record, $extraction_evidence_version, ECDependencyExtractionEvidenceVersionScope).
 ? complete(ECOmitF0Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $extraction_evidence_record, ECDependencyExtractionEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $extraction_method, ECDependencyExtractionMethodVersionScope).
 ? complete(ECOmitF1Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $extraction_evidence_version, ECDependencyExtractionEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $extraction_operator, ECDependencyExtractionActorScope).
 ? complete(ECOmitF2Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $extraction_method, ECDependencyExtractionMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $extraction_record, ECDependencyExtractionRecordScope).
 ? complete(ECOmitF3Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $extraction_operator, ECDependencyExtractionActorScope).
+# Withhold one required observation: observe($source, $record, $extraction_review, ECDependencyExtractionReviewerScope).
 ? complete(ECOmitF4Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $extraction_record, ECDependencyExtractionRecordScope).
+# Withhold one required observation: observe($source, $record, $extraction_revision, ECDependencyExtractionRevisionScope).
 ? complete(ECOmitF5Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $extraction_review, ECDependencyExtractionReviewerScope).
+# Withhold one required observation: observe($source, $record, $extraction_source, ECDependencyExtractionWriterScope).
 ? complete(ECOmitF6Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $extraction_revision, ECDependencyExtractionRevisionScope).
+# Withhold one required observation: observe($source, $record, $extraction_start, ECDependencyExtractionStartScope).
 ? complete(ECOmitF7Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE

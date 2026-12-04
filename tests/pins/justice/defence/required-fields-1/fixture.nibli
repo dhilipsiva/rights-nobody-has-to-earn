@@ -6,8 +6,6 @@ authorized(JOmit1Row0Reader, JChallengeReaderAuthority, JOmit1Row0Record).
 authorized(JOmit1Row0Review, JIndependentReviewAuthority, JOmit1Row0Record).
 authorized(JOmit1Row0Source, JSourceAuthority, JOmit1Row0Record).
 observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Adjudicator, JAdjudicatorScope).
-observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Alternate, JAlternateReaderScope).
-observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Auditor, JAuditReaderScope).
 observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Basis, JEvidenceRecordScope).
 observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Case, JCaseScope).
 observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Challenge, JChallengeScope).
@@ -20,7 +18,6 @@ observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Investigator, JInvestiga
 observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Operator, JOperatorScope).
 observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0OtherParty, JOtherPartyScope).
 observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Prosecutor, JProsecutorScope).
-observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Reader, JChallengeReaderScope).
 observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Remedy, JRemedyScope).
 observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Scope, JLegalScopeScope).
 observe(JOmit1Row0Evidence, JOmit1Row0Record, JOmit1Row0Subject, JSubjectScope).
@@ -108,8 +105,6 @@ authorized(JOmit1Row1Reader, JChallengeReaderAuthority, JOmit1Row1Record).
 authorized(JOmit1Row1Review, JIndependentReviewAuthority, JOmit1Row1Record).
 authorized(JOmit1Row1Source, JSourceAuthority, JOmit1Row1Record).
 observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Adjudicator, JAdjudicatorScope).
-observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Alternate, JAlternateReaderScope).
-observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Auditor, JAuditReaderScope).
 observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Basis, JEvidenceRecordScope).
 observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Case, JCaseScope).
 observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Challenge, JChallengeScope).
@@ -123,7 +118,6 @@ observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Jurisdiction, JJurisdict
 observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Operator, JOperatorScope).
 observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1OtherParty, JOtherPartyScope).
 observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Prosecutor, JProsecutorScope).
-observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Reader, JChallengeReaderScope).
 observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Remedy, JRemedyScope).
 observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Subject, JSubjectScope).
 observe(JOmit1Row1Evidence, JOmit1Row1Record, JOmit1Row1Version, JSourceVersionScope).
@@ -151,7 +145,6 @@ observe(JOmit1Row1Review, JOmit1Row1Record, CivilJustice, JDomainScope).
 observe(JOmit1Row1Review, JOmit1Row1Record, JOmit1Row1End, JSourceBoundEndScope).
 observe(JOmit1Row1Review, JOmit1Row1Record, JOmit1Row1Epoch, JEpochScope).
 observe(JOmit1Row1Review, JOmit1Row1Record, JOmit1Row1Investigator, JInvestigatorScope).
-observe(JOmit1Row1Review, JOmit1Row1Record, JOmit1Row1Jurisdiction, JJurisdictionScope).
 observe(JOmit1Row1Review, JOmit1Row1Record, JOmit1Row1Operator, JOperatorScope).
 observe(JOmit1Row1Review, JOmit1Row1Record, JOmit1Row1OtherParty, JOtherPartyScope).
 observe(JOmit1Row1Review, JOmit1Row1Record, JOmit1Row1Prosecutor, JProsecutorScope).
@@ -210,8 +203,6 @@ authorized(JOmit1Row2Reader, JChallengeReaderAuthority, JOmit1Row2Record).
 authorized(JOmit1Row2Review, JIndependentReviewAuthority, JOmit1Row2Record).
 authorized(JOmit1Row2Source, JSourceAuthority, JOmit1Row2Record).
 observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Adjudicator, JAdjudicatorScope).
-observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Alternate, JAlternateReaderScope).
-observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Auditor, JAuditReaderScope).
 observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Basis, JEvidenceRecordScope).
 observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Case, JCaseScope).
 observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Challenge, JChallengeScope).
@@ -225,7 +216,6 @@ observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Jurisdiction, JJurisdict
 observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Operator, JOperatorScope).
 observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2OtherParty, JOtherPartyScope).
 observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Prosecutor, JProsecutorScope).
-observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Reader, JChallengeReaderScope).
 observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Remedy, JRemedyScope).
 observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Scope, JLegalScopeScope).
 observe(JOmit1Row2Evidence, JOmit1Row2Record, JOmit1Row2Subject, JSubjectScope).
@@ -253,7 +243,6 @@ observe(JOmit1Row2Review, JOmit1Row2Record, CivilJustice, JDomainScope).
 observe(JOmit1Row2Review, JOmit1Row2Record, JOmit1Row2End, JSourceBoundEndScope).
 observe(JOmit1Row2Review, JOmit1Row2Record, JOmit1Row2Epoch, JEpochScope).
 observe(JOmit1Row2Review, JOmit1Row2Record, JOmit1Row2Investigator, JInvestigatorScope).
-observe(JOmit1Row2Review, JOmit1Row2Record, JOmit1Row2Jurisdiction, JJurisdictionScope).
 observe(JOmit1Row2Review, JOmit1Row2Record, JOmit1Row2Operator, JOperatorScope).
 observe(JOmit1Row2Review, JOmit1Row2Record, JOmit1Row2OtherParty, JOtherPartyScope).
 observe(JOmit1Row2Review, JOmit1Row2Record, JOmit1Row2Prosecutor, JProsecutorScope).
@@ -312,8 +301,6 @@ authorized(JOmit1Row3Reader, JChallengeReaderAuthority, JOmit1Row3Record).
 authorized(JOmit1Row3Review, JIndependentReviewAuthority, JOmit1Row3Record).
 authorized(JOmit1Row3Source, JSourceAuthority, JOmit1Row3Record).
 observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Adjudicator, JAdjudicatorScope).
-observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Alternate, JAlternateReaderScope).
-observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Auditor, JAuditReaderScope).
 observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Basis, JEvidenceRecordScope).
 observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Case, JCaseScope).
 observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Challenge, JChallengeScope).
@@ -326,7 +313,6 @@ observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Jurisdiction, JJurisdict
 observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Operator, JOperatorScope).
 observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3OtherParty, JOtherPartyScope).
 observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Prosecutor, JProsecutorScope).
-observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Reader, JChallengeReaderScope).
 observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Remedy, JRemedyScope).
 observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Scope, JLegalScopeScope).
 observe(JOmit1Row3Evidence, JOmit1Row3Record, JOmit1Row3Subject, JSubjectScope).
@@ -354,7 +340,6 @@ observe(JOmit1Row3Review, JOmit1Row3Record, JOmit1Row3Defender, JDefenderScope).
 observe(JOmit1Row3Review, JOmit1Row3Record, CivilJustice, JDomainScope).
 observe(JOmit1Row3Review, JOmit1Row3Record, JOmit1Row3Epoch, JEpochScope).
 observe(JOmit1Row3Review, JOmit1Row3Record, JOmit1Row3Investigator, JInvestigatorScope).
-observe(JOmit1Row3Review, JOmit1Row3Record, JOmit1Row3Jurisdiction, JJurisdictionScope).
 observe(JOmit1Row3Review, JOmit1Row3Record, JOmit1Row3Operator, JOperatorScope).
 observe(JOmit1Row3Review, JOmit1Row3Record, JOmit1Row3OtherParty, JOtherPartyScope).
 observe(JOmit1Row3Review, JOmit1Row3Record, JOmit1Row3Prosecutor, JProsecutorScope).
@@ -414,8 +399,6 @@ authorized(JOmit1Row4Reader, JChallengeReaderAuthority, JOmit1Row4Record).
 authorized(JOmit1Row4Review, JIndependentReviewAuthority, JOmit1Row4Record).
 authorized(JOmit1Row4Source, JSourceAuthority, JOmit1Row4Record).
 observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Adjudicator, JAdjudicatorScope).
-observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Alternate, JAlternateReaderScope).
-observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Auditor, JAuditReaderScope).
 observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Case, JCaseScope).
 observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Challenge, JChallengeScope).
 observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Correction, JCorrectionScope).
@@ -428,7 +411,6 @@ observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Jurisdiction, JJurisdict
 observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Operator, JOperatorScope).
 observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4OtherParty, JOtherPartyScope).
 observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Prosecutor, JProsecutorScope).
-observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Reader, JChallengeReaderScope).
 observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Remedy, JRemedyScope).
 observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Scope, JLegalScopeScope).
 observe(JOmit1Row4Evidence, JOmit1Row4Record, JOmit1Row4Subject, JSubjectScope).
@@ -456,7 +438,6 @@ observe(JOmit1Row4Review, JOmit1Row4Record, CivilJustice, JDomainScope).
 observe(JOmit1Row4Review, JOmit1Row4Record, JOmit1Row4End, JSourceBoundEndScope).
 observe(JOmit1Row4Review, JOmit1Row4Record, JOmit1Row4Epoch, JEpochScope).
 observe(JOmit1Row4Review, JOmit1Row4Record, JOmit1Row4Investigator, JInvestigatorScope).
-observe(JOmit1Row4Review, JOmit1Row4Record, JOmit1Row4Jurisdiction, JJurisdictionScope).
 observe(JOmit1Row4Review, JOmit1Row4Record, JOmit1Row4Operator, JOperatorScope).
 observe(JOmit1Row4Review, JOmit1Row4Record, JOmit1Row4OtherParty, JOtherPartyScope).
 observe(JOmit1Row4Review, JOmit1Row4Record, JOmit1Row4Prosecutor, JProsecutorScope).
@@ -516,8 +497,6 @@ authorized(JOmit1Row5Reader, JChallengeReaderAuthority, JOmit1Row5Record).
 authorized(JOmit1Row5Review, JIndependentReviewAuthority, JOmit1Row5Record).
 authorized(JOmit1Row5Source, JSourceAuthority, JOmit1Row5Record).
 observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Adjudicator, JAdjudicatorScope).
-observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Alternate, JAlternateReaderScope).
-observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Auditor, JAuditReaderScope).
 observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Basis, JEvidenceRecordScope).
 observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Case, JCaseScope).
 observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Challenge, JChallengeScope).
@@ -530,7 +509,6 @@ observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Investigator, JInvestiga
 observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Jurisdiction, JJurisdictionScope).
 observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5OtherParty, JOtherPartyScope).
 observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Prosecutor, JProsecutorScope).
-observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Reader, JChallengeReaderScope).
 observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Remedy, JRemedyScope).
 observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Scope, JLegalScopeScope).
 observe(JOmit1Row5Evidence, JOmit1Row5Record, JOmit1Row5Subject, JSubjectScope).
@@ -559,7 +537,6 @@ observe(JOmit1Row5Review, JOmit1Row5Record, CivilJustice, JDomainScope).
 observe(JOmit1Row5Review, JOmit1Row5Record, JOmit1Row5End, JSourceBoundEndScope).
 observe(JOmit1Row5Review, JOmit1Row5Record, JOmit1Row5Epoch, JEpochScope).
 observe(JOmit1Row5Review, JOmit1Row5Record, JOmit1Row5Investigator, JInvestigatorScope).
-observe(JOmit1Row5Review, JOmit1Row5Record, JOmit1Row5Jurisdiction, JJurisdictionScope).
 observe(JOmit1Row5Review, JOmit1Row5Record, JOmit1Row5OtherParty, JOtherPartyScope).
 observe(JOmit1Row5Review, JOmit1Row5Record, JOmit1Row5Prosecutor, JProsecutorScope).
 observe(JOmit1Row5Review, JOmit1Row5Record, JOmit1Row5Reader, JChallengeReaderScope).

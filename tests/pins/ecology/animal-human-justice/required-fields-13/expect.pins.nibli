@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $case, ECExternalHumanAppealCaseScope).
+# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
 ? complete(ECOmitF0Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $case, ECExternalHumanAssistanceCaseScope).
+# Withhold one required observation: observe($source, $record, $culpability, ECSeparatelyAdjudicatedHumanCulpabilityEvidenceScope).
 ? complete(ECOmitF1Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $case, ECExternalHumanDefenceCaseScope).
+# Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? complete(ECOmitF2Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $case, ECExternalHumanReliefCaseScope).
+# Withhold one required observation: observe($source, $record, $epoch, ECExternalHumanAppealEpochScope).
 ? complete(ECOmitF3Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
+# Withhold one required observation: observe($source, $record, $epoch, ECExternalHumanAssistanceEpochScope).
 ? complete(ECOmitF4Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
+# Withhold one required observation: observe($source, $record, $epoch, ECExternalHumanDefenceEpochScope).
 ? complete(ECOmitF5Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $culpability, ECSeparatelyAdjudicatedHumanCulpabilityEvidenceScope).
+# Withhold one required observation: observe($source, $record, $epoch, ECExternalHumanReliefEpochScope).
 ? complete(ECOmitF6Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $end, ECEndScope).
+# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
 ? complete(ECOmitF7Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE

@@ -26,7 +26,6 @@ observe(ECExactEffectV24, ECExactEffectV22, ECExactEffectV30, ECTerritoryScope).
 observe(ECExactEffectV27, ECExactEffectV22, ECExactEffectV18, ECAffectedPopulationScope).
 observe(ECExactEffectV24, ECExactEffectV22, ECExactEffectV18, ECAffectedPopulationScope).
 observe(ECExactEffectV27, ECExactEffectV22, ECExactEffectV14, ECJurisdictionScope).
-observe(ECExactEffectV24, ECExactEffectV22, ECExactEffectV14, ECJurisdictionScope).
 observe(ECExactEffectV27, ECExactEffectV22, ECExactEffectV26, ECLegalScopeScope).
 observe(ECExactEffectV24, ECExactEffectV22, ECExactEffectV26, ECLegalScopeScope).
 observe(ECExactEffectV27, ECExactEffectV22, ECExactEffectV16, ECResponsibleActorScope).
@@ -142,7 +141,6 @@ observe(ECExactEffectV24, ECUnqualifiedEffectRecord, ECExactEffectV30, ECTerrito
 observe(ECExactEffectV27, ECUnqualifiedEffectRecord, ECExactEffectV18, ECAffectedPopulationScope).
 observe(ECExactEffectV24, ECUnqualifiedEffectRecord, ECExactEffectV18, ECAffectedPopulationScope).
 observe(ECExactEffectV27, ECUnqualifiedEffectRecord, ECExactEffectV14, ECJurisdictionScope).
-observe(ECExactEffectV24, ECUnqualifiedEffectRecord, ECExactEffectV14, ECJurisdictionScope).
 observe(ECExactEffectV27, ECUnqualifiedEffectRecord, ECExactEffectV26, ECLegalScopeScope).
 observe(ECExactEffectV24, ECUnqualifiedEffectRecord, ECExactEffectV26, ECLegalScopeScope).
 observe(ECExactEffectV27, ECUnqualifiedEffectRecord, ECExactEffectV16, ECResponsibleActorScope).

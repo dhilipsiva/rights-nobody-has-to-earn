@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $subject, ECExternalCourtSubjectScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer, ECAssignedIndependentReviewerScope).
 ? complete(ECOmitF0Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_end, ECDependencySubstituteReviewerFunctionEndScope).
 ? complete(ECOmitF1Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer, ECAssignedIndependentReviewerScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_evaluation, ECDependencySubstituteReviewerFunctionEvaluationScope).
 ? complete(ECOmitF2Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_end, ECDependencySubstituteReviewerFunctionEndScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_evidence_record, ECDependencySubstituteReviewerFunctionEvidenceRecordScope).
 ? complete(ECOmitF3Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_evaluation, ECDependencySubstituteReviewerFunctionEvaluationScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_evidence_version, ECDependencySubstituteReviewerFunctionEvidenceVersionScope).
 ? complete(ECOmitF4Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_evidence_record, ECDependencySubstituteReviewerFunctionEvidenceRecordScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_method, ECDependencySubstituteReviewerFunctionMethodVersionScope).
 ? complete(ECOmitF5Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_evidence_version, ECDependencySubstituteReviewerFunctionEvidenceVersionScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_operator, ECDependencySubstituteReviewerFunctionActorScope).
 ? complete(ECOmitF6Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_method, ECDependencySubstituteReviewerFunctionMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $substitute_reviewer_function_record, ECDependencySubstituteReviewerFunctionRecordScope).
 ? complete(ECOmitF7Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE

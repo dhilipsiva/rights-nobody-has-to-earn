@@ -48,7 +48,6 @@ observe(RecordHoldingDefectEvidence, RecordHoldingDefectRecord, RecordSequencePe
 observe(RecordHoldingDefectReview, RecordHoldingDefectRecord, RecordSequencePeriod, RecordEvidencePeriodScope).
 observe(RecordHoldingDefectSource, RecordHoldingDefectRecord, RecordSequenceJurisdiction, RecordJurisdictionScope).
 observe(RecordHoldingDefectEvidence, RecordHoldingDefectRecord, RecordSequenceJurisdiction, RecordJurisdictionScope).
-observe(RecordHoldingDefectReview, RecordHoldingDefectRecord, RecordSequenceJurisdiction, RecordJurisdictionScope).
 observe(RecordHoldingDefectSource, RecordHoldingDefectRecord, RecordSequenceScope, RecordLegalScope).
 observe(RecordHoldingDefectEvidence, RecordHoldingDefectRecord, RecordSequenceScope, RecordLegalScope).
 observe(RecordHoldingDefectReview, RecordHoldingDefectRecord, RecordSequenceScope, RecordLegalScope).
@@ -59,10 +58,8 @@ observe(RecordHoldingDefectSource, RecordHoldingDefectRecord, CurrentReconciledR
 observe(RecordHoldingDefectEvidence, RecordHoldingDefectRecord, CurrentReconciledRecordEntry, RecordCurrentDispositionScope).
 observe(RecordHoldingDefectReview, RecordHoldingDefectRecord, CurrentReconciledRecordEntry, RecordCurrentDispositionScope).
 observe(RecordHoldingDefectSource, RecordHoldingDefectRecord, RecordHoldingDefectReader, RecordChallengeReaderScope).
-observe(RecordHoldingDefectEvidence, RecordHoldingDefectRecord, RecordHoldingDefectReader, RecordChallengeReaderScope).
 observe(RecordHoldingDefectReview, RecordHoldingDefectRecord, RecordHoldingDefectReader, RecordChallengeReaderScope).
 observe(RecordHoldingDefectSource, RecordHoldingDefectRecord, RecordHoldingDefectAlternate, RecordIndependentAlternateScope).
-observe(RecordHoldingDefectEvidence, RecordHoldingDefectRecord, RecordHoldingDefectAlternate, RecordIndependentAlternateScope).
 observe(RecordHoldingDefectReview, RecordHoldingDefectRecord, RecordHoldingDefectAlternate, RecordIndependentAlternateScope).
 observe(RecordHoldingDefectSource, RecordHoldingDefectRecord, RecordHoldingDefectChallenge, RecordChallengeScope).
 observe(RecordHoldingDefectEvidence, RecordHoldingDefectRecord, RecordHoldingDefectChallenge, RecordChallengeScope).

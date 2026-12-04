@@ -29,7 +29,6 @@ observe(EqualityRequestEvidence, EqualityRequestRecord, EqualityRequestPeriod, E
 observe(EqualityRequestReview, EqualityRequestRecord, EqualityRequestPeriod, EqualityEvidencePeriodScope).
 observe(EqualityRequestSource, EqualityRequestRecord, EqualityRequestJurisdiction, EqualityJurisdictionScope).
 observe(EqualityRequestEvidence, EqualityRequestRecord, EqualityRequestJurisdiction, EqualityJurisdictionScope).
-observe(EqualityRequestReview, EqualityRequestRecord, EqualityRequestJurisdiction, EqualityJurisdictionScope).
 observe(EqualityRequestSource, EqualityRequestRecord, EqualityRequestScope, EqualityLegalScope).
 observe(EqualityRequestEvidence, EqualityRequestRecord, EqualityRequestScope, EqualityLegalScope).
 observe(EqualityRequestReview, EqualityRequestRecord, EqualityRequestScope, EqualityLegalScope).
@@ -40,10 +39,8 @@ observe(EqualityRequestSource, EqualityRequestRecord, CurrentReconciledEqualityR
 observe(EqualityRequestEvidence, EqualityRequestRecord, CurrentReconciledEqualityRecord, EqualityCurrentDispositionScope).
 observe(EqualityRequestReview, EqualityRequestRecord, CurrentReconciledEqualityRecord, EqualityCurrentDispositionScope).
 observe(EqualityRequestSource, EqualityRequestRecord, EqualityRequestReader, EqualityChallengeReaderScope).
-observe(EqualityRequestEvidence, EqualityRequestRecord, EqualityRequestReader, EqualityChallengeReaderScope).
 observe(EqualityRequestReview, EqualityRequestRecord, EqualityRequestReader, EqualityChallengeReaderScope).
 observe(EqualityRequestSource, EqualityRequestRecord, EqualityRequestAlternate, EqualityIndependentAlternateScope).
-observe(EqualityRequestEvidence, EqualityRequestRecord, EqualityRequestAlternate, EqualityIndependentAlternateScope).
 observe(EqualityRequestReview, EqualityRequestRecord, EqualityRequestAlternate, EqualityIndependentAlternateScope).
 observe(EqualityRequestSource, EqualityRequestRecord, EqualityRequestChallenge, EqualityChallengeScope).
 observe(EqualityRequestEvidence, EqualityRequestRecord, EqualityRequestChallenge, EqualityChallengeScope).
@@ -79,7 +76,6 @@ observe(EqualityRequestSource, EqualityRequestRecord, NoSilenceApprovalNoNewAuth
 observe(EqualityRequestEvidence, EqualityRequestRecord, NoSilenceApprovalNoNewAuthorityAndNoAccommodationSuspension, EqualityNonresponseSilenceScope).
 observe(EqualityRequestReview, EqualityRequestRecord, NoSilenceApprovalNoNewAuthorityAndNoAccommodationSuspension, EqualityNonresponseSilenceScope).
 observe(EqualityRequestSource, EqualityRequestRecord, PredeclaredUninvolvedAlternateActionAndCourtEscalation, EqualityNonresponseAlternateScope).
-observe(EqualityRequestEvidence, EqualityRequestRecord, PredeclaredUninvolvedAlternateActionAndCourtEscalation, EqualityNonresponseAlternateScope).
 observe(EqualityRequestReview, EqualityRequestRecord, PredeclaredUninvolvedAlternateActionAndCourtEscalation, EqualityNonresponseAlternateScope).
 observe(EqualityRequestSource, EqualityRequestRecord, EqualityRequestDeadline, EqualityDeadlineScope).
 observe(EqualityRequestEvidence, EqualityRequestRecord, EqualityRequestDeadline, EqualityDeadlineScope).

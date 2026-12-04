@@ -116,7 +116,6 @@ observe(ECFusedR0V23, ECFusedR0V21, ECFusedR0V29, ECWindowScope).
 observe(ECFusedR0V23, ECFusedR0V21, ECFusedR0V3, ECCaseScope).
 observe(ECFusedR0V23, ECFusedR0V21, ECFusedR0V6, ECAlternateReaderScope).
 observe(ECFusedR0V23, ECFusedR0V21, ECFusedR0V7, ECAuditReaderScope).
-observe(ECFusedR0V23, ECFusedR0V21, ECFusedR0V79, ECJurisdictionScope).
 observe(ECFusedR0V23, ECFusedR0V21, ECFusedR0V82, ECPlaceScope).
 observe(ECFusedR0V23, ECFusedR0V21, ECFusedR0V83, ECAffectedPopulationScope).
 observe(ECFusedR0V23, ECFusedR0V21, ECFusedR0V9, ECChallengeRouteScope).
@@ -1146,8 +1145,6 @@ observe(ECFusedR0V89, ECFusedR0V86, ECFusedR0V76, ECExternalScarcityReviewScope)
 observe(ECFusedR0V89, ECFusedR0V86, ECFusedR0V77, ECExternalScarcitySourceScope).
 observe(ECFusedR0V89, ECFusedR0V86, ECFusedR0V78, ECExternalScarcityTemporalRecordScope).
 observe(ECFusedR0V89, ECFusedR0V86, ECFusedR0V79, ECDependencyDualContinuityJurisdictionScope).
-observe(ECFusedR0V89, ECFusedR0V86, ECFusedR0V79, ECExternalScarcityJurisdictionScope).
-observe(ECFusedR0V89, ECFusedR0V86, ECFusedR0V79, ECJurisdictionScope).
 observe(ECFusedR0V89, ECFusedR0V86, ECFusedR0V80, ECMethodVersionScope).
 observe(ECFusedR0V89, ECFusedR0V86, ECFusedR0V82, ECDependencyDualContinuityPlaceScope).
 observe(ECFusedR0V89, ECFusedR0V86, ECFusedR0V82, ECPlaceScope).
@@ -1211,7 +1208,6 @@ observe(ECFusedR1V23, ECFusedR1V21, ECFusedR1V29, ECWindowScope).
 observe(ECFusedR1V23, ECFusedR1V21, ECFusedR1V3, ECCaseScope).
 observe(ECFusedR1V23, ECFusedR1V21, ECFusedR1V6, ECAlternateReaderScope).
 observe(ECFusedR1V23, ECFusedR1V21, ECFusedR1V7, ECAuditReaderScope).
-observe(ECFusedR1V23, ECFusedR1V21, ECFusedR1V79, ECJurisdictionScope).
 observe(ECFusedR1V23, ECFusedR1V21, ECFusedR1V82, ECPlaceScope).
 observe(ECFusedR1V23, ECFusedR1V21, ECFusedR1V83, ECAffectedPopulationScope).
 observe(ECFusedR1V23, ECFusedR1V21, ECFusedR1V9, ECChallengeRouteScope).
@@ -2226,7 +2222,6 @@ observe(ECFusedR2V23, ECFusedR2V21, ECFusedR2V29, ECWindowScope).
 observe(ECFusedR2V23, ECFusedR2V21, ECFusedR2V3, ECCaseScope).
 observe(ECFusedR2V23, ECFusedR2V21, ECFusedR2V6, ECAlternateReaderScope).
 observe(ECFusedR2V23, ECFusedR2V21, ECFusedR2V7, ECAuditReaderScope).
-observe(ECFusedR2V23, ECFusedR2V21, ECFusedR2V79, ECJurisdictionScope).
 observe(ECFusedR2V23, ECFusedR2V21, ECFusedR2V82, ECPlaceScope).
 observe(ECFusedR2V23, ECFusedR2V21, ECFusedR2V83, ECAffectedPopulationScope).
 observe(ECFusedR2V23, ECFusedR2V21, ECFusedR2V9, ECChallengeRouteScope).
@@ -3176,8 +3171,6 @@ observe(ECFusedR2V89, ECFusedR2V86, ECFusedR2V76, ECExternalScarcityReviewScope)
 observe(ECFusedR2V89, ECFusedR2V86, ECFusedR2V77, ECExternalScarcitySourceScope).
 observe(ECFusedR2V89, ECFusedR2V86, ECFusedR2V78, ECExternalScarcityTemporalRecordScope).
 observe(ECFusedR2V89, ECFusedR2V86, ECFusedR2V79, ECDependencyDualContinuityJurisdictionScope).
-observe(ECFusedR2V89, ECFusedR2V86, ECFusedR2V79, ECExternalScarcityJurisdictionScope).
-observe(ECFusedR2V89, ECFusedR2V86, ECFusedR2V79, ECJurisdictionScope).
 observe(ECFusedR2V89, ECFusedR2V86, ECFusedR2V80, ECMethodVersionScope).
 observe(ECFusedR2V89, ECFusedR2V86, ECFusedR2V82, ECDependencyDualContinuityPlaceScope).
 observe(ECFusedR2V89, ECFusedR2V86, ECFusedR2V82, ECPlaceScope).

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECActualOrdinaryJudicialSafeguardsRemainRequiredForEachDisposition, ECJudicialContractBoundaryScope).
+# Withhold one required observation: observe($review, $record, ECAuthenticDeclarationPredatesFailureAndNamesApplicableSubstitute, ECPredeclarationFindingScope).
 ? complete(ECOmitF0Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAuthenticDeclarationPredatesFailureAndNamesApplicableSubstitute, ECPredeclarationFindingScope).
+# Withhold one required observation: observe($review, $record, ECIndependentGuardianMeritsReviewOnly, ECSubstitutedFunctionScope).
 ? complete(ECOmitF1Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentGuardianMeritsReviewOnly, ECSubstitutedFunctionScope).
+# Withhold one required observation: observe($review, $record, ECIndependentReviewConfirmsUnavailableActorHeldThisExactJudicialAssignment, ECOriginalAssignmentAndFailureFindingScope).
 ? complete(ECOmitF2Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentReviewConfirmsUnavailableActorHeldThisExactJudicialAssignment, ECOriginalAssignmentAndFailureFindingScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF3Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($review, $record, ECNoApprovalByUnavailableOriginalReviewerRequired, ECNoUnavailableReviewerVetoScope).
 ? complete(ECOmitF4Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoApprovalByUnavailableOriginalReviewerRequired, ECNoUnavailableReviewerVetoScope).
+# Withhold one required observation: observe($review, $record, ECNoApprovalVetoIndefiniteHoldOrUnrelatedPowerFromInstitutionalFailure, ECNoFailureExpansionScope).
 ? complete(ECOmitF5Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoApprovalVetoIndefiniteHoldOrUnrelatedPowerFromInstitutionalFailure, ECNoFailureExpansionScope).
+# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF6Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF7Record, ECSubstituteReviewerFunction, ECOmitSharedV29).
 # => FALSE

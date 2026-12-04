@@ -21,7 +21,6 @@ observe(ScarcityAuthorizationEvidence, ScarcityRouteAuthorization, ScarcityRoute
 observe(ScarcityAuthorizationReview, ScarcityRouteAuthorization, ScarcityRoutePeriod, ScarcityEvidencePeriodScope).
 observe(ScarcityRouteAuthorizationSource, ScarcityRouteAuthorization, ScarcityRouteJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityAuthorizationEvidence, ScarcityRouteAuthorization, ScarcityRouteJurisdiction, ScarcityJurisdictionScope).
-observe(ScarcityAuthorizationReview, ScarcityRouteAuthorization, ScarcityRouteJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityRouteAuthorizationSource, ScarcityRouteAuthorization, ScarcityRouteScope, ScarcityLegalScope).
 observe(ScarcityAuthorizationEvidence, ScarcityRouteAuthorization, ScarcityRouteScope, ScarcityLegalScope).
 observe(ScarcityAuthorizationReview, ScarcityRouteAuthorization, ScarcityRouteScope, ScarcityLegalScope).
@@ -32,10 +31,8 @@ observe(ScarcityRouteAuthorizationSource, ScarcityRouteAuthorization, CurrentRec
 observe(ScarcityAuthorizationEvidence, ScarcityRouteAuthorization, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityAuthorizationReview, ScarcityRouteAuthorization, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityRouteAuthorizationSource, ScarcityRouteAuthorization, ScarcityAuthorizationReader, ScarcityChallengeReaderScope).
-observe(ScarcityAuthorizationEvidence, ScarcityRouteAuthorization, ScarcityAuthorizationReader, ScarcityChallengeReaderScope).
 observe(ScarcityAuthorizationReview, ScarcityRouteAuthorization, ScarcityAuthorizationReader, ScarcityChallengeReaderScope).
 observe(ScarcityRouteAuthorizationSource, ScarcityRouteAuthorization, ScarcityAuthorizationAlternate, ScarcityIndependentAlternateScope).
-observe(ScarcityAuthorizationEvidence, ScarcityRouteAuthorization, ScarcityAuthorizationAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityAuthorizationReview, ScarcityRouteAuthorization, ScarcityAuthorizationAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityRouteAuthorizationSource, ScarcityRouteAuthorization, ScarcityAuthorizationChallenge, ScarcityChallengeScope).
 observe(ScarcityAuthorizationEvidence, ScarcityRouteAuthorization, ScarcityAuthorizationChallenge, ScarcityChallengeScope).
@@ -98,7 +95,6 @@ observe(ScarcityRouteEvidence, ScarcityRouteRecord, ScarcityRoutePeriod, Scarcit
 observe(ScarcityRouteReview, ScarcityRouteRecord, ScarcityRoutePeriod, ScarcityEvidencePeriodScope).
 observe(ScarcityRouteSource, ScarcityRouteRecord, ScarcityRouteJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityRouteEvidence, ScarcityRouteRecord, ScarcityRouteJurisdiction, ScarcityJurisdictionScope).
-observe(ScarcityRouteReview, ScarcityRouteRecord, ScarcityRouteJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityRouteSource, ScarcityRouteRecord, ScarcityRouteScope, ScarcityLegalScope).
 observe(ScarcityRouteEvidence, ScarcityRouteRecord, ScarcityRouteScope, ScarcityLegalScope).
 observe(ScarcityRouteReview, ScarcityRouteRecord, ScarcityRouteScope, ScarcityLegalScope).
@@ -109,10 +105,8 @@ observe(ScarcityRouteSource, ScarcityRouteRecord, CurrentReconciledScarcityRecor
 observe(ScarcityRouteEvidence, ScarcityRouteRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityRouteReview, ScarcityRouteRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityRouteSource, ScarcityRouteRecord, ScarcityRouteReader, ScarcityChallengeReaderScope).
-observe(ScarcityRouteEvidence, ScarcityRouteRecord, ScarcityRouteReader, ScarcityChallengeReaderScope).
 observe(ScarcityRouteReview, ScarcityRouteRecord, ScarcityRouteReader, ScarcityChallengeReaderScope).
 observe(ScarcityRouteSource, ScarcityRouteRecord, ScarcityRouteAlternate, ScarcityIndependentAlternateScope).
-observe(ScarcityRouteEvidence, ScarcityRouteRecord, ScarcityRouteAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityRouteReview, ScarcityRouteRecord, ScarcityRouteAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityRouteSource, ScarcityRouteRecord, ScarcityRouteChallenge, ScarcityChallengeScope).
 observe(ScarcityRouteEvidence, ScarcityRouteRecord, ScarcityRouteChallenge, ScarcityChallengeScope).

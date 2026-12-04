@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $science_revision, ECDependencyScienceRevisionScope).
+# Withhold one required observation: observe($review, $record, $science_start, ECDependencyScienceStartScope).
 ? complete(ECOmitF0Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $science_source, ECDependencyScienceWriterScope).
+# Withhold one required observation: observe($review, $record, $science_window, ECDependencyScienceWindowScope).
 ? complete(ECOmitF1Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $science_start, ECDependencyScienceStartScope).
+# Withhold one required observation: observe($review, $record, $scope, ECDependencyScienceLegalScopeScope).
 ? complete(ECOmitF2Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $science_window, ECDependencyScienceWindowScope).
+# Withhold one required observation: observe($review, $record, $scope, ECExternalEnactmentLegalScopeScope).
 ? complete(ECOmitF3Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECDependencyScienceLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
 ? complete(ECOmitF4Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECExternalEnactmentLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $standard, ECEnactedStandardScope).
 ? complete(ECOmitF5Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $standard, ECExternalEnactmentLawScope).
 ? complete(ECOmitF6Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $standard, ECEnactedStandardScope).
+# Withhold one required observation: observe($review, $record, $standard_version, ECStandardVersionScope).
 ? complete(ECOmitF7Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE

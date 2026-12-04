@@ -26,7 +26,6 @@ observe(ECCertificateV170, ECCertificateV164, ECCertificateV176, ECTerritoryScop
 observe(ECCertificateV173, ECCertificateV164, ECCertificateV160, ECAffectedPopulationScope).
 observe(ECCertificateV170, ECCertificateV164, ECCertificateV160, ECAffectedPopulationScope).
 observe(ECCertificateV173, ECCertificateV164, ECCertificateV156, ECJurisdictionScope).
-observe(ECCertificateV170, ECCertificateV164, ECCertificateV156, ECJurisdictionScope).
 observe(ECCertificateV173, ECCertificateV164, ECCertificateV172, ECLegalScopeScope).
 observe(ECCertificateV170, ECCertificateV164, ECCertificateV172, ECLegalScopeScope).
 observe(ECCertificateV173, ECCertificateV164, FSBOD_22, ECResponsibleActorScope).

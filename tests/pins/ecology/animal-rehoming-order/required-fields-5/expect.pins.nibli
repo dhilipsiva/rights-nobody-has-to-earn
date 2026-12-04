@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
+# Withhold one required observation: observe($review, $record, $version, ECConstitutionVersionScope).
 ? complete(ECOmitF0Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $territory, ECTerritoryScope).
+# Withhold one required observation: observe($review, $record, $version, ECExternalAnimalCourtVersionScope).
 ? complete(ECOmitF1Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $version, ECConstitutionVersionScope).
+# Withhold one required observation: observe($review, $record, $window, ECWindowScope).
 ? complete(ECOmitF2Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $version, ECExternalAnimalCourtVersionScope).
+# Withhold one required observation: observe($review, $record, Class4ExactAnimalRemedyOrder, ECDirectEffectClassScope).
 ? complete(ECOmitF3Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $window, ECWindowScope).
+# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 ? complete(ECOmitF4Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, Class4ExactAnimalRemedyOrder, ECDirectEffectClassScope).
+# Withhold one required observation: observe($review, $record, ECAnimalCareAndAffectedHumanStandingFloorLibertyEqualVoiceAndCollectiveRightsPreserved, ECAnimalRemedyContinuityScope).
 ? complete(ECOmitF5Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($review, $record, ECAnimalRehomingOrder, ECKindScope).
 ? complete(ECOmitF6Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAnimalCareAndAffectedHumanStandingFloorLibertyEqualVoiceAndCollectiveRightsPreserved, ECAnimalRemedyContinuityScope).
+# Withhold one required observation: observe($review, $record, ECAnimalRehomingOrderTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF7Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE

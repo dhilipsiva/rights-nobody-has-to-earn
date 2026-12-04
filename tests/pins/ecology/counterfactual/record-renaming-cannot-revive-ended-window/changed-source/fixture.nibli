@@ -26,7 +26,6 @@ observe(ECCounterfactualOldWindowV17, ECCounterfactualOldWindowV15, ECCounterfac
 observe(ECCounterfactualOldWindowV19, ECCounterfactualOldWindowV15, ECCounterfactualOldWindowV59, ECAffectedPopulationScope).
 observe(ECCounterfactualOldWindowV17, ECCounterfactualOldWindowV15, ECCounterfactualOldWindowV59, ECAffectedPopulationScope).
 observe(ECCounterfactualOldWindowV19, ECCounterfactualOldWindowV15, ECCounterfactualOldWindowV55, ECJurisdictionScope).
-observe(ECCounterfactualOldWindowV17, ECCounterfactualOldWindowV15, ECCounterfactualOldWindowV55, ECJurisdictionScope).
 observe(ECCounterfactualOldWindowV19, ECCounterfactualOldWindowV15, ECCounterfactualOldWindowV66, ECLegalScopeScope).
 observe(ECCounterfactualOldWindowV17, ECCounterfactualOldWindowV15, ECCounterfactualOldWindowV66, ECLegalScopeScope).
 observe(ECCounterfactualOldWindowV19, ECCounterfactualOldWindowV15, ECCounterfactualOldWindowV12, ECResponsibleActorScope).
@@ -126,7 +125,6 @@ observe(ECCounterfactualOldWindowV41, ECCounterfactualOldWindowV39, ECCounterfac
 observe(ECCounterfactualOldWindowV43, ECCounterfactualOldWindowV39, ECCounterfactualOldWindowV59, ECAffectedPopulationScope).
 observe(ECCounterfactualOldWindowV41, ECCounterfactualOldWindowV39, ECCounterfactualOldWindowV59, ECAffectedPopulationScope).
 observe(ECCounterfactualOldWindowV43, ECCounterfactualOldWindowV39, ECCounterfactualOldWindowV55, ECJurisdictionScope).
-observe(ECCounterfactualOldWindowV41, ECCounterfactualOldWindowV39, ECCounterfactualOldWindowV55, ECJurisdictionScope).
 observe(ECCounterfactualOldWindowV43, ECCounterfactualOldWindowV39, ECCounterfactualOldWindowV66, ECLegalScopeScope).
 observe(ECCounterfactualOldWindowV41, ECCounterfactualOldWindowV39, ECCounterfactualOldWindowV66, ECLegalScopeScope).
 observe(ECCounterfactualOldWindowV43, ECCounterfactualOldWindowV39, ECCounterfactualOldWindowV36, ECResponsibleActorScope).
@@ -264,7 +262,6 @@ observe(ECCounterfactualOldWindowV64, ECCounterfactualOldWindowV62, ECCounterfac
 observe(ECCounterfactualOldWindowV67, ECCounterfactualOldWindowV62, ECCounterfactualOldWindowV59, ECAffectedPopulationScope).
 observe(ECCounterfactualOldWindowV64, ECCounterfactualOldWindowV62, ECCounterfactualOldWindowV59, ECAffectedPopulationScope).
 observe(ECCounterfactualOldWindowV67, ECCounterfactualOldWindowV62, ECCounterfactualOldWindowV55, ECJurisdictionScope).
-observe(ECCounterfactualOldWindowV64, ECCounterfactualOldWindowV62, ECCounterfactualOldWindowV55, ECJurisdictionScope).
 observe(ECCounterfactualOldWindowV67, ECCounterfactualOldWindowV62, ECCounterfactualOldWindowV66, ECLegalScopeScope).
 observe(ECCounterfactualOldWindowV64, ECCounterfactualOldWindowV62, ECCounterfactualOldWindowV66, ECLegalScopeScope).
 observe(ECCounterfactualOldWindowV67, ECCounterfactualOldWindowV62, FSBOD_29, ECResponsibleActorScope).
@@ -402,7 +399,6 @@ observe(ECCounterfactualEndV19, ECCounterfactualEndV17, ECCounterfactualOldWindo
 observe(ECCounterfactualEndV22, ECCounterfactualEndV17, ECCounterfactualOldWindowV59, ECAffectedPopulationScope).
 observe(ECCounterfactualEndV19, ECCounterfactualEndV17, ECCounterfactualOldWindowV59, ECAffectedPopulationScope).
 observe(ECCounterfactualEndV22, ECCounterfactualEndV17, ECCounterfactualOldWindowV55, ECJurisdictionScope).
-observe(ECCounterfactualEndV19, ECCounterfactualEndV17, ECCounterfactualOldWindowV55, ECJurisdictionScope).
 observe(ECCounterfactualEndV22, ECCounterfactualEndV17, ECCounterfactualOldWindowV66, ECLegalScopeScope).
 observe(ECCounterfactualEndV19, ECCounterfactualEndV17, ECCounterfactualOldWindowV66, ECLegalScopeScope).
 observe(ECCounterfactualEndV22, ECCounterfactualEndV17, ECCounterfactualEndV12, ECResponsibleActorScope).
@@ -520,7 +516,6 @@ observe(ECCounterfactualRenamedV17, ECCounterfactualRenamedV15, ECCounterfactual
 observe(ECCounterfactualRenamedV19, ECCounterfactualRenamedV15, ECCounterfactualRenamedV59, ECAffectedPopulationScope).
 observe(ECCounterfactualRenamedV17, ECCounterfactualRenamedV15, ECCounterfactualRenamedV59, ECAffectedPopulationScope).
 observe(ECCounterfactualRenamedV19, ECCounterfactualRenamedV15, ECCounterfactualRenamedV55, ECJurisdictionScope).
-observe(ECCounterfactualRenamedV17, ECCounterfactualRenamedV15, ECCounterfactualRenamedV55, ECJurisdictionScope).
 observe(ECCounterfactualRenamedV19, ECCounterfactualRenamedV15, ECCounterfactualRenamedV66, ECLegalScopeScope).
 observe(ECCounterfactualRenamedV17, ECCounterfactualRenamedV15, ECCounterfactualRenamedV66, ECLegalScopeScope).
 observe(ECCounterfactualRenamedV19, ECCounterfactualRenamedV15, ECCounterfactualRenamedV12, ECResponsibleActorScope).
@@ -620,7 +615,6 @@ observe(ECCounterfactualRenamedV41, ECCounterfactualRenamedV39, ECCounterfactual
 observe(ECCounterfactualRenamedV43, ECCounterfactualRenamedV39, ECCounterfactualRenamedV59, ECAffectedPopulationScope).
 observe(ECCounterfactualRenamedV41, ECCounterfactualRenamedV39, ECCounterfactualRenamedV59, ECAffectedPopulationScope).
 observe(ECCounterfactualRenamedV43, ECCounterfactualRenamedV39, ECCounterfactualRenamedV55, ECJurisdictionScope).
-observe(ECCounterfactualRenamedV41, ECCounterfactualRenamedV39, ECCounterfactualRenamedV55, ECJurisdictionScope).
 observe(ECCounterfactualRenamedV43, ECCounterfactualRenamedV39, ECCounterfactualRenamedV66, ECLegalScopeScope).
 observe(ECCounterfactualRenamedV41, ECCounterfactualRenamedV39, ECCounterfactualRenamedV66, ECLegalScopeScope).
 observe(ECCounterfactualRenamedV43, ECCounterfactualRenamedV39, ECCounterfactualRenamedV36, ECResponsibleActorScope).
@@ -758,7 +752,6 @@ observe(ECCounterfactualRenamedV64, ECCounterfactualRenamedV62, ECCounterfactual
 observe(ECCounterfactualRenamedV67, ECCounterfactualRenamedV62, ECCounterfactualRenamedV59, ECAffectedPopulationScope).
 observe(ECCounterfactualRenamedV64, ECCounterfactualRenamedV62, ECCounterfactualRenamedV59, ECAffectedPopulationScope).
 observe(ECCounterfactualRenamedV67, ECCounterfactualRenamedV62, ECCounterfactualRenamedV55, ECJurisdictionScope).
-observe(ECCounterfactualRenamedV64, ECCounterfactualRenamedV62, ECCounterfactualRenamedV55, ECJurisdictionScope).
 observe(ECCounterfactualRenamedV67, ECCounterfactualRenamedV62, ECCounterfactualRenamedV66, ECLegalScopeScope).
 observe(ECCounterfactualRenamedV64, ECCounterfactualRenamedV62, ECCounterfactualRenamedV66, ECLegalScopeScope).
 observe(ECCounterfactualRenamedV67, ECCounterfactualRenamedV62, FSBOD_29, ECResponsibleActorScope).

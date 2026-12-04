@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($service, $record, ECExactMandateAndTerritorialCoverageIndependentlyEstablished, ECMandateCoverageScope).
+# Withhold one required observation: observe($service, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF0Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($service, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($service, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF1Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($service, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($service, $record, ECNoCountProvesCompletenessNoGenericThresholdComputedHere, ECFiniteBoundaryScope).
 ? complete(ECOmitF2Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($service, $record, ECNoCountProvesCompletenessNoGenericThresholdComputedHere, ECFiniteBoundaryScope).
+# Withhold one required observation: observe($service, $record, ECNonemptyFiniteAuthenticRosterWithEveryCurrentMandateIndependentlyReviewed, ECRosterFindingScope).
 ? complete(ECOmitF3Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($service, $record, ECNonemptyFiniteAuthenticRosterWithEveryCurrentMandateIndependentlyReviewed, ECRosterFindingScope).
+# Withhold one required observation: observe($service, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF4Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($service, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($service, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF5Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($service, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($service, $record, ECPublishedReasonsMinorityPositionsAndCorrection, ECCollegialReasonsScope).
 ? complete(ECOmitF6Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($service, $record, ECPublishedReasonsMinorityPositionsAndCorrection, ECCollegialReasonsScope).
+# Withhold one required observation: observe($service, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF7Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($review, $record, ECNoScientificallyValidNonAnimalOrMateriallyLessHarmfulMethodCanAchievePurpose, ECAnimalResearchAlternativesFindingScope).
 ? complete(ECOmitF0Record, ECStrictAllAnimalResearchTest, ECOmitSharedV77).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoScientificallyValidNonAnimalOrMateriallyLessHarmfulMethodCanAchievePurpose, ECAnimalResearchAlternativesFindingScope).
+# Withhold one required observation: observe($review, $record, ECNoUnrelievedSevereOrProlongedProcedure, ECAnimalResearchHardLimitScope).
 ? complete(ECOmitF1Record, ECStrictAllAnimalResearchTest, ECOmitSharedV77).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoUnrelievedSevereOrProlongedProcedure, ECAnimalResearchHardLimitScope).
+# Withhold one required observation: observe($review, $record, ECPainPreventionReliefHumaneEndpointsCareAftercareRehabilitationOrRehoming, ECAnimalResearchCareScope).
 ? complete(ECOmitF2Record, ECStrictAllAnimalResearchTest, ECOmitSharedV77).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPainPreventionReliefHumaneEndpointsCareAftercareRehabilitationOrRehoming, ECAnimalResearchCareScope).
+# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF3Record, ECStrictAllAnimalResearchTest, ECOmitSharedV77).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF4Record, ECStrictAllAnimalResearchTest, ECOmitSharedV77).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($review, $record, ECPublicResultAndWelfareReportingIncludesNegativeAndInconclusiveResultsWithNarrowSafetyPrivacyLimits, ECAnimalResearchAllResultsScope).
 ? complete(ECOmitF5Record, ECStrictAllAnimalResearchTest, ECOmitSharedV77).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPublicResultAndWelfareReportingIncludesNegativeAndInconclusiveResultsWithNarrowSafetyPrivacyLimits, ECAnimalResearchAllResultsScope).
+# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF6Record, ECStrictAllAnimalResearchTest, ECOmitSharedV77).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($review, $record, ECReplacementFirstThenReductionAndRefinement, ECAnimalResearchReplacementOrderScope).
 ? complete(ECOmitF7Record, ECStrictAllAnimalResearchTest, ECOmitSharedV77).
 # => FALSE

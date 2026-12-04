@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $selector, ECAppointingSourceScope).
+# Withhold one required observation: observe($source, $record, $start, ECStartScope).
 ? complete(ECOmitF0Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $selector_configuration, ECDividedSelectorConfigurationScope).
+# Withhold one required observation: observe($source, $record, $subject, ECAppointedMemberScope).
 ? complete(ECOmitF1Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $selector_configuration, ECExternalSeatSelectorConfigurationScope).
+# Withhold one required observation: observe($source, $record, $subject, ECExternalQualificationNomineeScope).
 ? complete(ECOmitF2Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $selector_configuration, ECExternalSelectionSelectorConfigurationScope).
+# Withhold one required observation: observe($source, $record, $subject, ECExternalSelectionQualifiedNomineeScope).
 ? complete(ECOmitF3Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $start, ECStartScope).
+# Withhold one required observation: observe($source, $record, $subject, ECSubjectScope).
 ? complete(ECOmitF4Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECAppointedMemberScope).
+# Withhold one required observation: observe($source, $record, $term, ECExternalSeatTermScope).
 ? complete(ECOmitF5Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECExternalQualificationNomineeScope).
+# Withhold one required observation: observe($source, $record, $term, ECExternalSelectionTermScope).
 ? complete(ECOmitF6Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECExternalSelectionQualifiedNomineeScope).
+# Withhold one required observation: observe($source, $record, $term, ECFiniteNonrenewableStaggeredTermScope).
 ? complete(ECOmitF7Record, ECAnimalAdvocateAppointment, ECOmitSharedV111).
 # => FALSE

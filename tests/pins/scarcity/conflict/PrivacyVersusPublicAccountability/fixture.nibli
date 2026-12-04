@@ -21,7 +21,6 @@ observe(ScarcityConflictEvidence, ScarcityConflictRecord, ScarcityConflictPeriod
 observe(ScarcityConflictReview, ScarcityConflictRecord, ScarcityConflictPeriod, ScarcityEvidencePeriodScope).
 observe(ScarcityConflictSource, ScarcityConflictRecord, ScarcityConflictJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityConflictEvidence, ScarcityConflictRecord, ScarcityConflictJurisdiction, ScarcityJurisdictionScope).
-observe(ScarcityConflictReview, ScarcityConflictRecord, ScarcityConflictJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityConflictSource, ScarcityConflictRecord, ScarcityConflictScope, ScarcityLegalScope).
 observe(ScarcityConflictEvidence, ScarcityConflictRecord, ScarcityConflictScope, ScarcityLegalScope).
 observe(ScarcityConflictReview, ScarcityConflictRecord, ScarcityConflictScope, ScarcityLegalScope).
@@ -32,10 +31,8 @@ observe(ScarcityConflictSource, ScarcityConflictRecord, CurrentReconciledScarcit
 observe(ScarcityConflictEvidence, ScarcityConflictRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityConflictReview, ScarcityConflictRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityConflictSource, ScarcityConflictRecord, ScarcityConflictReader, ScarcityChallengeReaderScope).
-observe(ScarcityConflictEvidence, ScarcityConflictRecord, ScarcityConflictReader, ScarcityChallengeReaderScope).
 observe(ScarcityConflictReview, ScarcityConflictRecord, ScarcityConflictReader, ScarcityChallengeReaderScope).
 observe(ScarcityConflictSource, ScarcityConflictRecord, ScarcityConflictAlternate, ScarcityIndependentAlternateScope).
-observe(ScarcityConflictEvidence, ScarcityConflictRecord, ScarcityConflictAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityConflictReview, ScarcityConflictRecord, ScarcityConflictAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityConflictSource, ScarcityConflictRecord, ScarcityConflictChallenge, ScarcityChallengeScope).
 observe(ScarcityConflictEvidence, ScarcityConflictRecord, ScarcityConflictChallenge, ScarcityChallengeScope).

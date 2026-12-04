@@ -38,7 +38,6 @@ observe(ECFusedR0V38, ECFusedR0V36, ECConflictsDissentAndCorrectionDisclosed, EC
 observe(ECFusedR0V38, ECFusedR0V36, ECCrossBoundaryAndSupplyChainEffectsExamined, ECCrossBoundaryEffectsScope).
 observe(ECFusedR0V38, ECFusedR0V36, ECCumulativeAndCompoundEffectsExamined, ECCumulativeEffectsScope).
 observe(ECFusedR0V38, ECFusedR0V36, ECDistributionalAndExposedPopulationEffectsExamined, ECDistributionalEffectsScope).
-observe(ECFusedR0V38, ECFusedR0V36, ECFusedR0V11, ECJurisdictionScope).
 observe(ECFusedR0V38, ECFusedR0V36, ECFusedR0V14, ECPlaceScope).
 observe(ECFusedR0V38, ECFusedR0V36, ECFusedR0V15, ECAffectedPopulationScope).
 observe(ECFusedR0V38, ECFusedR0V36, ECFusedR0V23, ECAlternateReaderScope).
@@ -134,7 +133,6 @@ observe(ECFusedR1V38, ECFusedR1V36, ECConflictsDissentAndCorrectionDisclosed, EC
 observe(ECFusedR1V38, ECFusedR1V36, ECCrossBoundaryAndSupplyChainEffectsExamined, ECCrossBoundaryEffectsScope).
 observe(ECFusedR1V38, ECFusedR1V36, ECCumulativeAndCompoundEffectsExamined, ECCumulativeEffectsScope).
 observe(ECFusedR1V38, ECFusedR1V36, ECDistributionalAndExposedPopulationEffectsExamined, ECDistributionalEffectsScope).
-observe(ECFusedR1V38, ECFusedR1V36, ECFusedR1V11, ECJurisdictionScope).
 observe(ECFusedR1V38, ECFusedR1V36, ECFusedR1V14, ECPlaceScope).
 observe(ECFusedR1V38, ECFusedR1V36, ECFusedR1V15, ECAffectedPopulationScope).
 observe(ECFusedR1V38, ECFusedR1V36, ECFusedR1V23, ECAlternateReaderScope).
@@ -230,7 +228,6 @@ observe(ECFusedR2V38, ECFusedR2V36, ECConflictsDissentAndCorrectionDisclosed, EC
 observe(ECFusedR2V38, ECFusedR2V36, ECCrossBoundaryAndSupplyChainEffectsExamined, ECCrossBoundaryEffectsScope).
 observe(ECFusedR2V38, ECFusedR2V36, ECCumulativeAndCompoundEffectsExamined, ECCumulativeEffectsScope).
 observe(ECFusedR2V38, ECFusedR2V36, ECDistributionalAndExposedPopulationEffectsExamined, ECDistributionalEffectsScope).
-observe(ECFusedR2V38, ECFusedR2V36, ECFusedR2V11, ECJurisdictionScope).
 observe(ECFusedR2V38, ECFusedR2V36, ECFusedR2V14, ECPlaceScope).
 observe(ECFusedR2V38, ECFusedR2V36, ECFusedR2V15, ECAffectedPopulationScope).
 observe(ECFusedR2V38, ECFusedR2V36, ECFusedR2V23, ECAlternateReaderScope).
@@ -326,7 +323,6 @@ observe(ECFusedR3V38, ECFusedR3V36, ECConflictsDissentAndCorrectionDisclosed, EC
 observe(ECFusedR3V38, ECFusedR3V36, ECCrossBoundaryAndSupplyChainEffectsExamined, ECCrossBoundaryEffectsScope).
 observe(ECFusedR3V38, ECFusedR3V36, ECCumulativeAndCompoundEffectsExamined, ECCumulativeEffectsScope).
 observe(ECFusedR3V38, ECFusedR3V36, ECDistributionalAndExposedPopulationEffectsExamined, ECDistributionalEffectsScope).
-observe(ECFusedR3V38, ECFusedR3V36, ECFusedR3V11, ECJurisdictionScope).
 observe(ECFusedR3V38, ECFusedR3V36, ECFusedR3V14, ECPlaceScope).
 observe(ECFusedR3V38, ECFusedR3V36, ECFusedR3V15, ECAffectedPopulationScope).
 observe(ECFusedR3V38, ECFusedR3V36, ECFusedR3V23, ECAlternateReaderScope).

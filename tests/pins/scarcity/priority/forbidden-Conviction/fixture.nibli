@@ -21,7 +21,6 @@ observe(ScarcityAuthorizationEvidence, ScarcityKeyedAuthorization, ScarcityKeyed
 observe(ScarcityAuthorizationReview, ScarcityKeyedAuthorization, ScarcityKeyedPeriod, ScarcityEvidencePeriodScope).
 observe(ScarcityKeyedAuthorizationSource, ScarcityKeyedAuthorization, ScarcityKeyedJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityAuthorizationEvidence, ScarcityKeyedAuthorization, ScarcityKeyedJurisdiction, ScarcityJurisdictionScope).
-observe(ScarcityAuthorizationReview, ScarcityKeyedAuthorization, ScarcityKeyedJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityKeyedAuthorizationSource, ScarcityKeyedAuthorization, ScarcityKeyedScope, ScarcityLegalScope).
 observe(ScarcityAuthorizationEvidence, ScarcityKeyedAuthorization, ScarcityKeyedScope, ScarcityLegalScope).
 observe(ScarcityAuthorizationReview, ScarcityKeyedAuthorization, ScarcityKeyedScope, ScarcityLegalScope).
@@ -32,10 +31,8 @@ observe(ScarcityKeyedAuthorizationSource, ScarcityKeyedAuthorization, CurrentRec
 observe(ScarcityAuthorizationEvidence, ScarcityKeyedAuthorization, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityAuthorizationReview, ScarcityKeyedAuthorization, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityKeyedAuthorizationSource, ScarcityKeyedAuthorization, ScarcityAuthorizationReader, ScarcityChallengeReaderScope).
-observe(ScarcityAuthorizationEvidence, ScarcityKeyedAuthorization, ScarcityAuthorizationReader, ScarcityChallengeReaderScope).
 observe(ScarcityAuthorizationReview, ScarcityKeyedAuthorization, ScarcityAuthorizationReader, ScarcityChallengeReaderScope).
 observe(ScarcityKeyedAuthorizationSource, ScarcityKeyedAuthorization, ScarcityAuthorizationAlternate, ScarcityIndependentAlternateScope).
-observe(ScarcityAuthorizationEvidence, ScarcityKeyedAuthorization, ScarcityAuthorizationAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityAuthorizationReview, ScarcityKeyedAuthorization, ScarcityAuthorizationAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityKeyedAuthorizationSource, ScarcityKeyedAuthorization, ScarcityAuthorizationChallenge, ScarcityChallengeScope).
 observe(ScarcityAuthorizationEvidence, ScarcityKeyedAuthorization, ScarcityAuthorizationChallenge, ScarcityChallengeScope).
@@ -98,7 +95,6 @@ observe(ScarcityKeyedEvidence, ScarcityKeyedRecord, ScarcityKeyedPeriod, Scarcit
 observe(ScarcityKeyedReview, ScarcityKeyedRecord, ScarcityKeyedPeriod, ScarcityEvidencePeriodScope).
 observe(ScarcityKeyedSource, ScarcityKeyedRecord, ScarcityKeyedJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityKeyedEvidence, ScarcityKeyedRecord, ScarcityKeyedJurisdiction, ScarcityJurisdictionScope).
-observe(ScarcityKeyedReview, ScarcityKeyedRecord, ScarcityKeyedJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityKeyedSource, ScarcityKeyedRecord, ScarcityKeyedScope, ScarcityLegalScope).
 observe(ScarcityKeyedEvidence, ScarcityKeyedRecord, ScarcityKeyedScope, ScarcityLegalScope).
 observe(ScarcityKeyedReview, ScarcityKeyedRecord, ScarcityKeyedScope, ScarcityLegalScope).
@@ -109,10 +105,8 @@ observe(ScarcityKeyedSource, ScarcityKeyedRecord, CurrentReconciledScarcityRecor
 observe(ScarcityKeyedEvidence, ScarcityKeyedRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityKeyedReview, ScarcityKeyedRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityKeyedSource, ScarcityKeyedRecord, ScarcityKeyedReader, ScarcityChallengeReaderScope).
-observe(ScarcityKeyedEvidence, ScarcityKeyedRecord, ScarcityKeyedReader, ScarcityChallengeReaderScope).
 observe(ScarcityKeyedReview, ScarcityKeyedRecord, ScarcityKeyedReader, ScarcityChallengeReaderScope).
 observe(ScarcityKeyedSource, ScarcityKeyedRecord, ScarcityKeyedAlternate, ScarcityIndependentAlternateScope).
-observe(ScarcityKeyedEvidence, ScarcityKeyedRecord, ScarcityKeyedAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityKeyedReview, ScarcityKeyedRecord, ScarcityKeyedAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityKeyedSource, ScarcityKeyedRecord, ScarcityKeyedChallenge, ScarcityChallengeScope).
 observe(ScarcityKeyedEvidence, ScarcityKeyedRecord, ScarcityKeyedChallenge, ScarcityChallengeScope).

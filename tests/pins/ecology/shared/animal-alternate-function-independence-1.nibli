@@ -130,10 +130,6 @@ observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V135, ECAppointedMemberScope).
 observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V135, ECExternalQualificationNomineeScope).
 observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V135, ECExternalSelectionQualifiedNomineeScope).
 observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V135, ECSubjectScope).
-observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V154, ECExternalQualificationJurisdictionScope).
-observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V154, ECExternalSeatJurisdictionScope).
-observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V154, ECExternalSelectionJurisdictionScope).
-observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V154, ECJurisdictionScope).
 observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V17, ECExternalQualificationEndScope).
 observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V173, ECConstitutionVersionScope).
 observe(ECFusedR0V105, ECFusedR0V103, ECFusedR0V173, ECExternalQualificationVersionScope).
@@ -449,7 +445,6 @@ observe(ECFusedR0V136, ECFusedR0V133, ECFusedR0V142, ECUniqueCompleteSubmissionS
 observe(ECFusedR0V136, ECFusedR0V133, ECFusedR0V143, ECWindowScope).
 observe(ECFusedR0V136, ECFusedR0V133, ECFusedR0V145, ECCaseScope).
 observe(ECFusedR0V136, ECFusedR0V133, ECFusedR0V154, ECDependencyAnimalAlternateAppointmentJurisdictionScope).
-observe(ECFusedR0V136, ECFusedR0V133, ECFusedR0V154, ECJurisdictionScope).
 observe(ECFusedR0V136, ECFusedR0V133, ECFusedR0V158, ECPlaceScope).
 observe(ECFusedR0V136, ECFusedR0V133, ECFusedR0V159, ECAffectedPopulationScope).
 observe(ECFusedR0V136, ECFusedR0V133, ECFusedR0V167, ECLegalScopeScope).
@@ -636,7 +631,6 @@ observe(ECFusedR0V165, ECFusedR0V163, ECFusedR0V150, ECEvidenceRecordScope).
 observe(ECFusedR0V165, ECFusedR0V163, ECFusedR0V151, ECEvidenceVersionScope).
 observe(ECFusedR0V165, ECFusedR0V163, ECFusedR0V153, ECIndependentUnavailabilityEvidenceScope).
 observe(ECFusedR0V165, ECFusedR0V163, ECFusedR0V154, ECDependencyAnimalAlternateResultJurisdictionScope).
-observe(ECFusedR0V165, ECFusedR0V163, ECFusedR0V154, ECJurisdictionScope).
 observe(ECFusedR0V165, ECFusedR0V163, ECFusedR0V155, ECMethodVersionScope).
 observe(ECFusedR0V165, ECFusedR0V163, ECFusedR0V157, ECOriginalFunctionOrVacantMandateScope).
 observe(ECFusedR0V165, ECFusedR0V163, ECFusedR0V158, ECDependencyAnimalAlternateResultPlaceScope).

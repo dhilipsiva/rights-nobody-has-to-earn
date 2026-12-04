@@ -24,7 +24,6 @@ observe(StatisticsUseEvidence, StatisticsUseRecord, StatisticsUsePeriod, Statist
 observe(StatisticsUseReview, StatisticsUseRecord, StatisticsUsePeriod, StatisticsEvidencePeriodScope).
 observe(StatisticsUseSource, StatisticsUseRecord, StatisticsUseJurisdiction, StatisticsJurisdictionScope).
 observe(StatisticsUseEvidence, StatisticsUseRecord, StatisticsUseJurisdiction, StatisticsJurisdictionScope).
-observe(StatisticsUseReview, StatisticsUseRecord, StatisticsUseJurisdiction, StatisticsJurisdictionScope).
 observe(StatisticsUseSource, StatisticsUseRecord, StatisticsUseScope, StatisticsLegalScope).
 observe(StatisticsUseEvidence, StatisticsUseRecord, StatisticsUseScope, StatisticsLegalScope).
 observe(StatisticsUseReview, StatisticsUseRecord, StatisticsUseScope, StatisticsLegalScope).
@@ -35,10 +34,8 @@ observe(StatisticsUseSource, StatisticsUseRecord, CurrentReconciledStatisticsRec
 observe(StatisticsUseEvidence, StatisticsUseRecord, CurrentReconciledStatisticsRecord, StatisticsCurrentDispositionScope).
 observe(StatisticsUseReview, StatisticsUseRecord, CurrentReconciledStatisticsRecord, StatisticsCurrentDispositionScope).
 observe(StatisticsUseSource, StatisticsUseRecord, StatisticsUseReader, StatisticsChallengeReaderScope).
-observe(StatisticsUseEvidence, StatisticsUseRecord, StatisticsUseReader, StatisticsChallengeReaderScope).
 observe(StatisticsUseReview, StatisticsUseRecord, StatisticsUseReader, StatisticsChallengeReaderScope).
 observe(StatisticsUseSource, StatisticsUseRecord, StatisticsUseAlternate, StatisticsIndependentAlternateScope).
-observe(StatisticsUseEvidence, StatisticsUseRecord, StatisticsUseAlternate, StatisticsIndependentAlternateScope).
 observe(StatisticsUseReview, StatisticsUseRecord, StatisticsUseAlternate, StatisticsIndependentAlternateScope).
 observe(StatisticsUseSource, StatisticsUseRecord, StatisticsUseChallenge, StatisticsChallengeScope).
 observe(StatisticsUseEvidence, StatisticsUseRecord, StatisticsUseChallenge, StatisticsChallengeScope).

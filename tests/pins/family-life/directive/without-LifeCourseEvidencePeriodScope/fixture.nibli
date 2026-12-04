@@ -18,7 +18,6 @@ observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseVersion, Lif
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, LifeCourseCaseVersion, LifeCourseSourceVersionScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseJurisdiction, LifeCourseJurisdictionScope).
 observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseJurisdiction, LifeCourseJurisdictionScope).
-observe(LifeCourseCaseReview, LifeCourseCaseRecord, LifeCourseCaseJurisdiction, LifeCourseJurisdictionScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseScope, LifeCourseLegalScope).
 observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseScope, LifeCourseLegalScope).
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, LifeCourseCaseScope, LifeCourseLegalScope).
@@ -29,10 +28,8 @@ observe(LifeCourseCaseSource, LifeCourseCaseRecord, CurrentReconciledLifeCourseR
 observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, CurrentReconciledLifeCourseRecord, LifeCourseCurrentDispositionScope).
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, CurrentReconciledLifeCourseRecord, LifeCourseCurrentDispositionScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseReader, LifeCourseChallengeReaderScope).
-observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseReader, LifeCourseChallengeReaderScope).
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, LifeCourseCaseReader, LifeCourseChallengeReaderScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseAlternate, LifeCourseIndependentAlternateScope).
-observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseAlternate, LifeCourseIndependentAlternateScope).
 observe(LifeCourseCaseReview, LifeCourseCaseRecord, LifeCourseCaseAlternate, LifeCourseIndependentAlternateScope).
 observe(LifeCourseCaseSource, LifeCourseCaseRecord, LifeCourseCaseChallenge, LifeCourseChallengeScope).
 observe(LifeCourseCaseEvidence, LifeCourseCaseRecord, LifeCourseCaseChallenge, LifeCourseChallengeScope).

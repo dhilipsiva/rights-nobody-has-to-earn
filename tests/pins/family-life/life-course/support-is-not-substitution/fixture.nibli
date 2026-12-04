@@ -21,7 +21,6 @@ observe(LifeCourseSupportEvidence, LifeCourseSupportRecord, LifeCourseSupportPer
 observe(LifeCourseSupportReview, LifeCourseSupportRecord, LifeCourseSupportPeriod, LifeCourseEvidencePeriodScope).
 observe(LifeCourseSupportSource, LifeCourseSupportRecord, LifeCourseSupportJurisdiction, LifeCourseJurisdictionScope).
 observe(LifeCourseSupportEvidence, LifeCourseSupportRecord, LifeCourseSupportJurisdiction, LifeCourseJurisdictionScope).
-observe(LifeCourseSupportReview, LifeCourseSupportRecord, LifeCourseSupportJurisdiction, LifeCourseJurisdictionScope).
 observe(LifeCourseSupportSource, LifeCourseSupportRecord, LifeCourseSupportScope, LifeCourseLegalScope).
 observe(LifeCourseSupportEvidence, LifeCourseSupportRecord, LifeCourseSupportScope, LifeCourseLegalScope).
 observe(LifeCourseSupportReview, LifeCourseSupportRecord, LifeCourseSupportScope, LifeCourseLegalScope).
@@ -32,10 +31,8 @@ observe(LifeCourseSupportSource, LifeCourseSupportRecord, CurrentReconciledLifeC
 observe(LifeCourseSupportEvidence, LifeCourseSupportRecord, CurrentReconciledLifeCourseRecord, LifeCourseCurrentDispositionScope).
 observe(LifeCourseSupportReview, LifeCourseSupportRecord, CurrentReconciledLifeCourseRecord, LifeCourseCurrentDispositionScope).
 observe(LifeCourseSupportSource, LifeCourseSupportRecord, LifeCourseSupportReader, LifeCourseChallengeReaderScope).
-observe(LifeCourseSupportEvidence, LifeCourseSupportRecord, LifeCourseSupportReader, LifeCourseChallengeReaderScope).
 observe(LifeCourseSupportReview, LifeCourseSupportRecord, LifeCourseSupportReader, LifeCourseChallengeReaderScope).
 observe(LifeCourseSupportSource, LifeCourseSupportRecord, LifeCourseSupportAlternate, LifeCourseIndependentAlternateScope).
-observe(LifeCourseSupportEvidence, LifeCourseSupportRecord, LifeCourseSupportAlternate, LifeCourseIndependentAlternateScope).
 observe(LifeCourseSupportReview, LifeCourseSupportRecord, LifeCourseSupportAlternate, LifeCourseIndependentAlternateScope).
 observe(LifeCourseSupportSource, LifeCourseSupportRecord, LifeCourseSupportChallenge, LifeCourseChallengeScope).
 observe(LifeCourseSupportEvidence, LifeCourseSupportRecord, LifeCourseSupportChallenge, LifeCourseChallengeScope).

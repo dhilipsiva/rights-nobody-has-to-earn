@@ -34,7 +34,6 @@ observe(RecordRequestEvidence, RecordRequestRecord, RecordRequestPeriod, RecordE
 observe(RecordRequestReview, RecordRequestRecord, RecordRequestPeriod, RecordEvidencePeriodScope).
 observe(RecordRequestSource, RecordRequestRecord, RecordRequestJurisdiction, RecordJurisdictionScope).
 observe(RecordRequestEvidence, RecordRequestRecord, RecordRequestJurisdiction, RecordJurisdictionScope).
-observe(RecordRequestReview, RecordRequestRecord, RecordRequestJurisdiction, RecordJurisdictionScope).
 observe(RecordRequestSource, RecordRequestRecord, RecordRequestScope, RecordLegalScope).
 observe(RecordRequestEvidence, RecordRequestRecord, RecordRequestScope, RecordLegalScope).
 observe(RecordRequestReview, RecordRequestRecord, RecordRequestScope, RecordLegalScope).
@@ -45,10 +44,8 @@ observe(RecordRequestSource, RecordRequestRecord, CurrentReconciledRecordEntry, 
 observe(RecordRequestEvidence, RecordRequestRecord, CurrentReconciledRecordEntry, RecordCurrentDispositionScope).
 observe(RecordRequestReview, RecordRequestRecord, CurrentReconciledRecordEntry, RecordCurrentDispositionScope).
 observe(RecordRequestSource, RecordRequestRecord, RecordRequestReader, RecordChallengeReaderScope).
-observe(RecordRequestEvidence, RecordRequestRecord, RecordRequestReader, RecordChallengeReaderScope).
 observe(RecordRequestReview, RecordRequestRecord, RecordRequestReader, RecordChallengeReaderScope).
 observe(RecordRequestSource, RecordRequestRecord, RecordRequestAlternate, RecordIndependentAlternateScope).
-observe(RecordRequestEvidence, RecordRequestRecord, RecordRequestAlternate, RecordIndependentAlternateScope).
 observe(RecordRequestReview, RecordRequestRecord, RecordRequestAlternate, RecordIndependentAlternateScope).
 observe(RecordRequestSource, RecordRequestRecord, RecordRequestChallenge, RecordChallengeScope).
 observe(RecordRequestEvidence, RecordRequestRecord, RecordRequestChallenge, RecordChallengeScope).

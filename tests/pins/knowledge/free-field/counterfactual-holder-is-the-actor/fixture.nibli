@@ -21,7 +21,6 @@ observe(KnowledgeResidualEvidence, KnowledgeResidualRecord, KnowledgeResidualPer
 observe(KnowledgeResidualReview, KnowledgeResidualRecord, KnowledgeResidualPeriod, KnowledgeEvidencePeriodScope).
 observe(KnowledgeResidualSource, KnowledgeResidualRecord, KnowledgeResidualJurisdiction, KnowledgeJurisdictionScope).
 observe(KnowledgeResidualEvidence, KnowledgeResidualRecord, KnowledgeResidualJurisdiction, KnowledgeJurisdictionScope).
-observe(KnowledgeResidualReview, KnowledgeResidualRecord, KnowledgeResidualJurisdiction, KnowledgeJurisdictionScope).
 observe(KnowledgeResidualSource, KnowledgeResidualRecord, KnowledgeResidualScope, KnowledgeLegalScope).
 observe(KnowledgeResidualEvidence, KnowledgeResidualRecord, KnowledgeResidualScope, KnowledgeLegalScope).
 observe(KnowledgeResidualReview, KnowledgeResidualRecord, KnowledgeResidualScope, KnowledgeLegalScope).
@@ -32,10 +31,8 @@ observe(KnowledgeResidualSource, KnowledgeResidualRecord, CurrentReconciledKnowl
 observe(KnowledgeResidualEvidence, KnowledgeResidualRecord, CurrentReconciledKnowledgeRecord, KnowledgeCurrentDispositionScope).
 observe(KnowledgeResidualReview, KnowledgeResidualRecord, CurrentReconciledKnowledgeRecord, KnowledgeCurrentDispositionScope).
 observe(KnowledgeResidualSource, KnowledgeResidualRecord, KnowledgeResidualReader, KnowledgeChallengeReaderScope).
-observe(KnowledgeResidualEvidence, KnowledgeResidualRecord, KnowledgeResidualReader, KnowledgeChallengeReaderScope).
 observe(KnowledgeResidualReview, KnowledgeResidualRecord, KnowledgeResidualReader, KnowledgeChallengeReaderScope).
 observe(KnowledgeResidualSource, KnowledgeResidualRecord, KnowledgeResidualAlternate, KnowledgeIndependentAlternateScope).
-observe(KnowledgeResidualEvidence, KnowledgeResidualRecord, KnowledgeResidualAlternate, KnowledgeIndependentAlternateScope).
 observe(KnowledgeResidualReview, KnowledgeResidualRecord, KnowledgeResidualAlternate, KnowledgeIndependentAlternateScope).
 observe(KnowledgeResidualSource, KnowledgeResidualRecord, KnowledgeResidualChallenge, KnowledgeChallengeScope).
 observe(KnowledgeResidualEvidence, KnowledgeResidualRecord, KnowledgeResidualChallenge, KnowledgeChallengeScope).

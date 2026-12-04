@@ -44,7 +44,6 @@ observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V23, ECTaxonPresumptionSourceScope)
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V24, ECWindowScope).
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V26, ECCaseScope).
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V3, ECAuditReaderScope).
-observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V35, ECJurisdictionScope).
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V39, ECPlaceScope).
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V4, ECChallengeRouteScope).
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V40, ECAffectedPopulationScope).
@@ -143,7 +142,6 @@ observe(ECFusedR0V45, ECFusedR0V43, ECFusedR0V31, ECFreshEvaluationScope).
 observe(ECFusedR0V45, ECFusedR0V43, ECFusedR0V32, ECEvidenceRecordScope).
 observe(ECFusedR0V45, ECFusedR0V43, ECFusedR0V33, ECEvidenceVersionScope).
 observe(ECFusedR0V45, ECFusedR0V43, ECFusedR0V35, ECDependencyAnimalCoverageJurisdictionScope).
-observe(ECFusedR0V45, ECFusedR0V43, ECFusedR0V35, ECJurisdictionScope).
 observe(ECFusedR0V45, ECFusedR0V43, ECFusedR0V36, ECMethodVersionScope).
 observe(ECFusedR0V45, ECFusedR0V43, ECFusedR0V37, ECFeasibleNonlethalAnimalControlEvidenceScope).
 observe(ECFusedR0V45, ECFusedR0V43, ECFusedR0V38, ECResponsibleActorScope).
@@ -277,7 +275,6 @@ observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V24, ECWindowScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V26, ECCaseScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V28, ECSubjectScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V3, ECAuditReaderScope).
-observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V35, ECJurisdictionScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V39, ECPlaceScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V4, ECChallengeRouteScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V40, ECAffectedPopulationScope).
@@ -377,7 +374,6 @@ observe(ECFusedR1V45, ECFusedR1V43, ECFusedR1V31, ECFreshEvaluationScope).
 observe(ECFusedR1V45, ECFusedR1V43, ECFusedR1V32, ECEvidenceRecordScope).
 observe(ECFusedR1V45, ECFusedR1V43, ECFusedR1V33, ECEvidenceVersionScope).
 observe(ECFusedR1V45, ECFusedR1V43, ECFusedR1V35, ECDependencyAnimalCoverageJurisdictionScope).
-observe(ECFusedR1V45, ECFusedR1V43, ECFusedR1V35, ECJurisdictionScope).
 observe(ECFusedR1V45, ECFusedR1V43, ECFusedR1V36, ECMethodVersionScope).
 observe(ECFusedR1V45, ECFusedR1V43, ECFusedR1V37, ECFeasibleNonlethalAnimalControlEvidenceScope).
 observe(ECFusedR1V45, ECFusedR1V43, ECFusedR1V38, ECResponsibleActorScope).

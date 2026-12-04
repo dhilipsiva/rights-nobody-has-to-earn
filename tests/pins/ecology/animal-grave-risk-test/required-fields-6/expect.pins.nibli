@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $version, ECDependencyAnimalCoverageConstitutionVersionScope).
+# Withhold one required observation: observe($review, $record, $window, ECWindowScope).
 ? complete(ECOmitF0Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $window, ECWindowScope).
+# Withhold one required observation: observe($review, $record, Class10NonlethalFirstGraveAnimalRiskManagement, ECDirectEffectClassScope).
 ? complete(ECOmitF1Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($review, $record, Class10NonlethalFirstGraveAnimalRiskManagement, ECDirectEffectClassScope).
+# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 ? complete(ECOmitF2Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($review, $record, ECActualGraveThreatEstablishedNotSpeciesPopulationPredatorOrMoralStatusLabel, ECAnimalGraveRiskFindingScope).
 ? complete(ECOmitF3Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECActualGraveThreatEstablishedNotSpeciesPopulationPredatorOrMoralStatusLabel, ECAnimalGraveRiskFindingScope).
+# Withhold one required observation: observe($review, $record, ECExactAnimalInterestNotOwnerPreferenceOrMarketValue, ECDirectInterestBoundaryScope).
 ? complete(ECOmitF4Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECExactAnimalInterestNotOwnerPreferenceOrMarketValue, ECDirectInterestBoundaryScope).
+# Withhold one required observation: observe($review, $record, ECFeasiblePreventionExclusionTreatmentVaccinationRelocationFertilityAndHabitatMeasuresEvaluatedBeforeKilling, ECAnimalRiskNonlethalPriorityScope).
 ? complete(ECOmitF5Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECFeasiblePreventionExclusionTreatmentVaccinationRelocationFertilityAndHabitatMeasuresEvaluatedBeforeKilling, ECAnimalRiskNonlethalPriorityScope).
+# Withhold one required observation: observe($review, $record, ECGraveAnimalRiskResponseTest, ECKindScope).
 ? complete(ECOmitF6Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECGraveAnimalRiskResponseTest, ECKindScope).
+# Withhold one required observation: observe($review, $record, ECGraveAnimalRiskResponseTestTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF7Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, ECAssociationCommonsClaim, ECKindScope).
+# Withhold one required observation: observe($source, $record, ECAssociationCommonsClaimTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF0Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECAssociationCommonsClaimTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($source, $record, ECIndependentInitiationWithoutJointClaimantOrProprietaryInjury, ECIndependentInitiationScope).
 ? complete(ECOmitF1Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentInitiationWithoutJointClaimantOrProprietaryInjury, ECIndependentInitiationScope).
+# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF2Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($source, $record, ECIndependentlyQualifiedAssociationAndRepresentativeMandate, ECCommonsInitiatorFindingScope).
 ? complete(ECOmitF3Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentlyQualifiedAssociationAndRepresentativeMandate, ECCommonsInitiatorFindingScope).
+# Withhold one required observation: observe($source, $record, ECInformationParticipationReasonsInterimReliefRequestAndRemedy, ECCommonsClaimRouteScope).
 ? complete(ECOmitF4Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECInformationParticipationReasonsInterimReliefRequestAndRemedy, ECCommonsClaimRouteScope).
+# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF5Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECNoInventedUnbornPreferences, ECFuturePreferenceLimitScope).
 ? complete(ECOmitF6Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoInventedUnbornPreferences, ECFuturePreferenceLimitScope).
+# Withhold one required observation: observe($source, $record, ECOrdinaryRequestIsNotAnAutomaticStay, ECOrdinaryStayBoundaryScope).
 ? complete(ECOmitF7Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE

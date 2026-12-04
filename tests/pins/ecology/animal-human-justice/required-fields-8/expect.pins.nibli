@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $revision, ECRevisionScope).
+# Withhold one required observation: observe($review, $record, $scope, ECExternalHumanReliefScopeScope).
 ? complete(ECOmitF0Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $revision, ECSelectedRevisionScope).
+# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
 ? complete(ECOmitF1Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECExternalHumanAppealScopeScope).
+# Withhold one required observation: observe($review, $record, $start, ECStartScope).
 ? complete(ECOmitF2Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECExternalHumanAssistanceScopeScope).
+# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
 ? complete(ECOmitF3Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECExternalHumanDefenceScopeScope).
+# Withhold one required observation: observe($review, $record, $territory, ECTerritoryScope).
 ? complete(ECOmitF4Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECExternalHumanReliefScopeScope).
+# Withhold one required observation: observe($review, $record, $version, ECConstitutionVersionScope).
 ? complete(ECOmitF5Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $version, ECExternalHumanAppealVersionScope).
 ? complete(ECOmitF6Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $start, ECStartScope).
+# Withhold one required observation: observe($review, $record, $version, ECExternalHumanAssistanceVersionScope).
 ? complete(ECOmitF7Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE

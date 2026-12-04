@@ -3,24 +3,24 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyAnimalAlternateResultJurisdictionScope).
 ? complete(ECOmitF0Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF1Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF2Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $original_mandate, ECOriginalFunctionOrVacantMandateScope).
 ? complete(ECOmitF3Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $original_mandate, ECOriginalFunctionOrVacantMandateScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyAnimalAlternateResultPlaceScope).
 ? complete(ECOmitF4Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyAnimalAlternateResultPlaceScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF5Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF6Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $population, ECDependencyAnimalAlternateResultAffectedPopulationScope).
 ? complete(ECOmitF7Record, ECAnimalAlternateFunction, ECOmitSharedV170).
 # => FALSE

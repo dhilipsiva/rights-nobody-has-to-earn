@@ -84,10 +84,6 @@ observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V136, ECAppointedMemberScope).
 observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V136, ECExternalQualificationNomineeScope).
 observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V136, ECExternalSelectionQualifiedNomineeScope).
 observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V136, ECSubjectScope).
-observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V178, ECExternalQualificationJurisdictionScope).
-observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V178, ECExternalSeatJurisdictionScope).
-observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V178, ECExternalSelectionJurisdictionScope).
-observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V178, ECJurisdictionScope).
 observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V18, ECExternalQualificationEndScope).
 observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V19, ECExternalQualificationEpochScope).
 observe(ECFusedR0V106, ECFusedR0V104, ECFusedR0V198, ECConstitutionVersionScope).
@@ -402,7 +398,6 @@ observe(ECFusedR0V137, ECFusedR0V134, ECFusedR0V143, ECUniqueCompleteSubmissionS
 observe(ECFusedR0V137, ECFusedR0V134, ECFusedR0V144, ECWindowScope).
 observe(ECFusedR0V137, ECFusedR0V134, ECFusedR0V170, ECCaseScope).
 observe(ECFusedR0V137, ECFusedR0V134, ECFusedR0V178, ECDependencyAnimalAlternateAppointmentJurisdictionScope).
-observe(ECFusedR0V137, ECFusedR0V134, ECFusedR0V178, ECJurisdictionScope).
 observe(ECFusedR0V137, ECFusedR0V134, ECFusedR0V183, ECPlaceScope).
 observe(ECFusedR0V137, ECFusedR0V134, ECFusedR0V184, ECAffectedPopulationScope).
 observe(ECFusedR0V137, ECFusedR0V134, ECFusedR0V193, ECLegalScopeScope).
@@ -598,7 +593,6 @@ observe(ECFusedR0V162, ECFusedR0V160, ECFusedR0V167, ECWindowScope).
 observe(ECFusedR0V162, ECFusedR0V160, ECFusedR0V170, ECCaseScope).
 observe(ECFusedR0V162, ECFusedR0V160, ECFusedR0V170, ECDependencyAnimalAlternateResultCaseScope).
 observe(ECFusedR0V162, ECFusedR0V160, ECFusedR0V178, ECDependencyAnimalAlternateResultJurisdictionScope).
-observe(ECFusedR0V162, ECFusedR0V160, ECFusedR0V178, ECJurisdictionScope).
 observe(ECFusedR0V162, ECFusedR0V160, ECFusedR0V183, ECDependencyAnimalAlternateResultPlaceScope).
 observe(ECFusedR0V162, ECFusedR0V160, ECFusedR0V183, ECPlaceScope).
 observe(ECFusedR0V162, ECFusedR0V160, ECFusedR0V184, ECAffectedPopulationScope).
@@ -726,7 +720,6 @@ observe(ECFusedR0V191, ECFusedR0V187, ECFusedR0V175, ECEvidenceRecordScope).
 observe(ECFusedR0V191, ECFusedR0V187, ECFusedR0V176, ECEvidenceVersionScope).
 observe(ECFusedR0V191, ECFusedR0V187, ECFusedR0V177, ECDecisionReceiptAndExecutionEvidenceOrRecordedAbsenceScope).
 observe(ECFusedR0V191, ECFusedR0V187, ECFusedR0V178, ECDependencyAnimalAlternateFunctionJurisdictionScope).
-observe(ECFusedR0V191, ECFusedR0V187, ECFusedR0V178, ECJurisdictionScope).
 observe(ECFusedR0V191, ECFusedR0V187, ECFusedR0V179, ECInformationDisclosureLegalBasisScope).
 observe(ECFusedR0V191, ECFusedR0V187, ECFusedR0V180, ECMethodVersionScope).
 observe(ECFusedR0V191, ECFusedR0V187, ECFusedR0V182, ECAccessibleParticipationAndObjectionRouteScope).

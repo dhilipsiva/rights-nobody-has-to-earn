@@ -18,9 +18,9 @@
 # Withhold one required observation: observe($review, $record, $fallback_configuration, ECFallbackConfigurationScope).
 ? complete(ECOmitF5Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalQualificationJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF6Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalSeatJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $office, ECAppointedInstitutionScope).
 ? complete(ECOmitF7Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE

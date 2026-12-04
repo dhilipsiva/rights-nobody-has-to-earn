@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $subject, ECDependencyBiodiversitySubjectScope).
+# Withhold one required observation: observe($source, $record, $subject, ECDependencyExtractionSubjectScope).
 ? complete(ECOmitF0Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECDependencyClimateSubjectScope).
+# Withhold one required observation: observe($source, $record, $subject, ECDependencyHabitatSubjectScope).
 ? complete(ECOmitF1Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECDependencyExtractionSubjectScope).
+# Withhold one required observation: observe($source, $record, $subject, ECDependencySoilSubjectScope).
 ? complete(ECOmitF2Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECDependencyHabitatSubjectScope).
+# Withhold one required observation: observe($source, $record, $subject, ECDependencyWasteSubjectScope).
 ? complete(ECOmitF3Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECDependencySoilSubjectScope).
+# Withhold one required observation: observe($source, $record, $subject, ECDependencyWaterSubjectScope).
 ? complete(ECOmitF4Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECDependencyWasteSubjectScope).
+# Withhold one required observation: observe($source, $record, $subject, ECSubjectScope).
 ? complete(ECOmitF5Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECDependencyWaterSubjectScope).
+# Withhold one required observation: observe($source, $record, $territory, ECDependencyAirTerritoryScope).
 ? complete(ECOmitF6Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $subject, ECSubjectScope).
+# Withhold one required observation: observe($source, $record, $territory, ECDependencyBiodiversityTerritoryScope).
 ? complete(ECOmitF7Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE

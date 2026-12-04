@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
+# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF0Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
+# Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF1Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $end, ECEndScope).
+# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF2Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
+# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF3Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF4Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $high_consequence_basis_end, ECDependencyHighConsequenceBasisEndScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF5Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $high_consequence_basis_end, ECDependencyHighConsequenceBasisEndScope).
+# Withhold one required observation: observe($source, $record, $high_consequence_basis_evaluation, ECDependencyHighConsequenceBasisEvaluationScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF6Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $high_consequence_basis_evaluation, ECDependencyHighConsequenceBasisEvaluationScope).
+# Withhold one required observation: observe($source, $record, $high_consequence_basis_evidence_record, ECDependencyHighConsequenceBasisEvidenceRecordScope).
 ? permits(ECOmitSharedV714, ECExactHighConsequenceActivity, ECOmitF7Record).
 # => FALSE

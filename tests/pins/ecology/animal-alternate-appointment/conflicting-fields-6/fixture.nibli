@@ -37,7 +37,6 @@ observe(ECConflictSharedV103, ECConflictF0Record, ECConflictSharedV88, ECExterna
 observe(ECConflictSharedV109, ECConflictF0Record, ECConflictSharedV90, ECExternalSelectionTemporalReviewScope).
 observe(ECConflictSharedV109, ECConflictF0Record, ECConflictSharedV114, ECExternalSelectionVersionScope).
 observe(ECConflictSharedV103, ECConflictF0Record, ECConflictSharedV66, ECExternalSelectionEpochScope).
-observe(ECConflictSharedV103, ECConflictF0Record, ECConflictSharedV92, ECExternalSelectionJurisdictionScope).
 observe(ECConflictSharedV109, ECConflictF0Record, FSBOD_33, ECExternalSelectionInstitutionScope).
 observe(ECConflictSharedV109, ECConflictF0Record, ECConflictSharedV84, ECExternalSelectionSelectionCertificateScope).
 observe(ECConflictSharedV103, ECConflictF0Record, FSBOD_24, ECExternalSelectionQualificationAuthorityScope).
@@ -66,7 +65,6 @@ observe(ECConflictSharedV103, ECConflictF1Record, ECConflictSharedV104, ECRevisi
 observe(ECConflictSharedV109, ECConflictF1Record, ECConflictSharedV114, ECConstitutionVersionScope).
 observe(ECConflictSharedV109, ECConflictF1Record, ECConflictSharedV7, ECEvidenceRecordScope).
 observe(ECConflictSharedV103, ECConflictF1Record, ECConflictSharedV96, ECPlaceScope).
-observe(ECConflictSharedV103, ECConflictF1Record, ECConflictSharedV92, ECJurisdictionScope).
 observe(ECConflictSharedV103, ECConflictF1Record, ECConflictSharedV1, ECAuditReaderScope).
 observe(ECConflictSharedV109, ECConflictF1Record, ECConflictSharedV100, ECPublicReasonsScope).
 observe(ECConflictSharedV109, ECConflictF1Record, ECConflictSharedV3, ECChallengeRouteScope).
@@ -154,7 +152,6 @@ observe(ECConflictSharedV109, ECConflictF2Record, ECConflictSharedV18, ECExterna
 observe(ECConflictSharedV103, ECConflictF2Record, ECConflictSharedV32, ECExternalQualificationTemporalRecordScope).
 observe(ECConflictSharedV109, ECConflictF2Record, ECConflictSharedV114, ECExternalQualificationVersionScope).
 observe(ECConflictSharedV103, ECConflictF2Record, ECConflictSharedV15, ECExternalQualificationEpochScope).
-observe(ECConflictSharedV103, ECConflictF2Record, ECConflictSharedV92, ECExternalQualificationJurisdictionScope).
 observe(ECConflictSharedV109, ECConflictF2Record, FSBOD_33, ECExternalQualificationOfficeScope).
 observe(ECConflictSharedV109, ECConflictF2Record, ECConflictSharedV111, ECExternalQualificationNomineeScope).
 observe(ECConflictSharedV109, ECConflictF2Record, ECConflictSharedV81, ECExternalSelectionResultScope).
@@ -237,7 +234,6 @@ observe(ECConflictSharedV103, ECConflictF3Record, ECConflictSharedV40, ECExterna
 observe(ECConflictSharedV109, ECConflictF3Record, ECConflictSharedV52, ECExternalSeatTemporalRecordScope).
 observe(ECConflictSharedV109, ECConflictF3Record, ECConflictSharedV114, ECExternalSeatVersionScope).
 observe(ECConflictSharedV109, ECConflictF3Record, ECConflictSharedV38, ECExternalSeatEpochScope).
-observe(ECConflictSharedV103, ECConflictF3Record, ECConflictSharedV92, ECExternalSeatJurisdictionScope).
 observe(ECConflictSharedV109, ECConflictF3Record, FSBOD_33, ECExternalSeatInstitutionScope).
 observe(ECConflictSharedV103, ECConflictF3Record, FSBOD_24, ECExternalSeatQualificationAuthorityScope).
 observe(ECConflictSharedV103, ECConflictF3Record, ECConflictSharedV91, ECExternalSeatFallbackConfigurationScope).

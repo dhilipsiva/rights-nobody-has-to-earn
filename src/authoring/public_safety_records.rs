@@ -192,7 +192,9 @@ pub(super) fn base_premises(card: &Card) -> Vec<String> {
     }
     for (value, scope) in fields(card) {
         for (actor, _) in ATTESTERS {
-            atoms.push(observe(actor, "$record", value, scope));
+            if super::super::procedural_load::role_attests_scope(actor, scope) {
+                atoms.push(observe(actor, "$record", value, scope));
+            }
         }
     }
     for id in &card.dependencies {

@@ -26,7 +26,6 @@ observe(ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV15, ECAnimalProhibitedUs
 observe(ECAnimalProhibitedUseV19, ECAnimalProhibitedUseV15, ECAnimalProhibitedUseV59, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV15, ECAnimalProhibitedUseV59, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV19, ECAnimalProhibitedUseV15, ECAnimalProhibitedUseV55, ECJurisdictionScope).
-observe(ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV15, ECAnimalProhibitedUseV55, ECJurisdictionScope).
 observe(ECAnimalProhibitedUseV19, ECAnimalProhibitedUseV15, ECAnimalProhibitedUseV66, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV17, ECAnimalProhibitedUseV15, ECAnimalProhibitedUseV66, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV19, ECAnimalProhibitedUseV15, ECAnimalProhibitedUseV12, ECResponsibleActorScope).
@@ -126,7 +125,6 @@ observe(ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV39, ECAnimalProhibitedUs
 observe(ECAnimalProhibitedUseV43, ECAnimalProhibitedUseV39, ECAnimalProhibitedUseV59, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV39, ECAnimalProhibitedUseV59, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV43, ECAnimalProhibitedUseV39, ECAnimalProhibitedUseV55, ECJurisdictionScope).
-observe(ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV39, ECAnimalProhibitedUseV55, ECJurisdictionScope).
 observe(ECAnimalProhibitedUseV43, ECAnimalProhibitedUseV39, ECAnimalProhibitedUseV66, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV41, ECAnimalProhibitedUseV39, ECAnimalProhibitedUseV66, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV43, ECAnimalProhibitedUseV39, ECAnimalProhibitedUseV36, ECResponsibleActorScope).
@@ -264,7 +262,6 @@ observe(ECAnimalProhibitedUseV64, ECAnimalProhibitedUseV62, ECAnimalProhibitedUs
 observe(ECAnimalProhibitedUseV67, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV59, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV64, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV59, ECAffectedPopulationScope).
 observe(ECAnimalProhibitedUseV67, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV55, ECJurisdictionScope).
-observe(ECAnimalProhibitedUseV64, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV55, ECJurisdictionScope).
 observe(ECAnimalProhibitedUseV67, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV66, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV64, ECAnimalProhibitedUseV62, ECAnimalProhibitedUseV66, ECLegalScopeScope).
 observe(ECAnimalProhibitedUseV67, ECAnimalProhibitedUseV62, FSBOD_29, ECResponsibleActorScope).
@@ -402,7 +399,6 @@ observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV22, ECTaxonPresu
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV23, ECTaxonPresumptionSourceScope).
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV24, ECWindowScope).
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV3, ECAuditReaderScope).
-observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV35, ECJurisdictionScope).
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV38, ECPlaceScope).
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV39, ECAffectedPopulationScope).
 observe(ECAnimalHardBarV16, ECAnimalHardBarV14, ECAnimalHardBarV4, ECChallengeRouteScope).
@@ -502,7 +498,6 @@ observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV31, ECFreshEvalu
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV32, ECEvidenceRecordScope).
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV33, ECEvidenceVersionScope).
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV35, ECDependencyAnimalCoverageJurisdictionScope).
-observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV35, ECJurisdictionScope).
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV36, ECMethodVersionScope).
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV37, ECResponsibleActorScope).
 observe(ECAnimalHardBarV44, ECAnimalHardBarV42, ECAnimalHardBarV38, ECDependencyAnimalCoveragePlaceScope).

@@ -12,8 +12,6 @@ observe(MPOmit0Row0Evidence, MPOmit0Row0Record, FreshExactSourceAndWindowNoAutom
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, InspectChallengeOrCorrectExactMembershipTitleOrConsentRecord, MPAccessPurposeScope).
-observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Alternate, MPAlternateReaderScope).
-observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Auditor, MPAuditReaderScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Basis, MPEvidenceRecordScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Challenge, MPChallengeScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Correction, MPCorrectionScope).
@@ -22,7 +20,6 @@ observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Epoch, MPEpochScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Jurisdiction, MPJurisdictionScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Object, MPObjectScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Operator, MPOperatorScope).
-observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Reader, MPChallengeReaderScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Remedy, MPRemedyScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Requester, MPAccessRequesterScope).
 observe(MPOmit0Row0Evidence, MPOmit0Row0Record, MPOmit0Row0Scope, MPLegalScopeScope).
@@ -45,7 +42,6 @@ observe(MPOmit0Row0Review, MPOmit0Row0Record, MPOmit0Row0Challenge, MPChallengeS
 observe(MPOmit0Row0Review, MPOmit0Row0Record, MPOmit0Row0Correction, MPCorrectionScope).
 observe(MPOmit0Row0Review, MPOmit0Row0Record, MPOmit0Row0End, MPSourceBoundEndScope).
 observe(MPOmit0Row0Review, MPOmit0Row0Record, MPOmit0Row0Epoch, MPEpochScope).
-observe(MPOmit0Row0Review, MPOmit0Row0Record, MPOmit0Row0Jurisdiction, MPJurisdictionScope).
 observe(MPOmit0Row0Review, MPOmit0Row0Record, MPOmit0Row0Object, MPObjectScope).
 observe(MPOmit0Row0Review, MPOmit0Row0Record, MPOmit0Row0Operator, MPOperatorScope).
 observe(MPOmit0Row0Review, MPOmit0Row0Record, MPOmit0Row0Reader, MPChallengeReaderScope).
@@ -96,8 +92,6 @@ observe(MPOmit0Row1Evidence, MPOmit0Row1Record, FreshExactSourceAndWindowNoAutom
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, InspectChallengeOrCorrectExactMembershipTitleOrConsentRecord, MPAccessPurposeScope).
-observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Alternate, MPAlternateReaderScope).
-observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Auditor, MPAuditReaderScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Basis, MPEvidenceRecordScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Challenge, MPChallengeScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Correction, MPCorrectionScope).
@@ -106,7 +100,6 @@ observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Epoch, MPEpochScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Holder, MPHolderScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Jurisdiction, MPJurisdictionScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Operator, MPOperatorScope).
-observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Reader, MPChallengeReaderScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Remedy, MPRemedyScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Requester, MPAccessRequesterScope).
 observe(MPOmit0Row1Evidence, MPOmit0Row1Record, MPOmit0Row1Scope, MPLegalScopeScope).
@@ -130,7 +123,6 @@ observe(MPOmit0Row1Review, MPOmit0Row1Record, MPOmit0Row1Correction, MPCorrectio
 observe(MPOmit0Row1Review, MPOmit0Row1Record, MPOmit0Row1End, MPSourceBoundEndScope).
 observe(MPOmit0Row1Review, MPOmit0Row1Record, MPOmit0Row1Epoch, MPEpochScope).
 observe(MPOmit0Row1Review, MPOmit0Row1Record, MPOmit0Row1Holder, MPHolderScope).
-observe(MPOmit0Row1Review, MPOmit0Row1Record, MPOmit0Row1Jurisdiction, MPJurisdictionScope).
 observe(MPOmit0Row1Review, MPOmit0Row1Record, MPOmit0Row1Operator, MPOperatorScope).
 observe(MPOmit0Row1Review, MPOmit0Row1Record, MPOmit0Row1Reader, MPChallengeReaderScope).
 observe(MPOmit0Row1Review, MPOmit0Row1Record, MPOmit0Row1Remedy, MPRemedyScope).
@@ -180,8 +172,6 @@ observe(MPOmit0Row2Evidence, MPOmit0Row2Record, FreshExactSourceAndWindowNoAutom
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, InspectChallengeOrCorrectExactMembershipTitleOrConsentRecord, MPAccessPurposeScope).
-observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Alternate, MPAlternateReaderScope).
-observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Auditor, MPAuditReaderScope).
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Basis, MPEvidenceRecordScope).
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Challenge, MPChallengeScope).
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Correction, MPCorrectionScope).
@@ -191,7 +181,6 @@ observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Holder, MPHolderScope
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Jurisdiction, MPJurisdictionScope).
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Object, MPObjectScope).
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Operator, MPOperatorScope).
-observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Reader, MPChallengeReaderScope).
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Remedy, MPRemedyScope).
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Requester, MPAccessRequesterScope).
 observe(MPOmit0Row2Evidence, MPOmit0Row2Record, MPOmit0Row2Scope, MPLegalScopeScope).
@@ -214,7 +203,6 @@ observe(MPOmit0Row2Review, MPOmit0Row2Record, MPOmit0Row2Correction, MPCorrectio
 observe(MPOmit0Row2Review, MPOmit0Row2Record, MPOmit0Row2End, MPSourceBoundEndScope).
 observe(MPOmit0Row2Review, MPOmit0Row2Record, MPOmit0Row2Epoch, MPEpochScope).
 observe(MPOmit0Row2Review, MPOmit0Row2Record, MPOmit0Row2Holder, MPHolderScope).
-observe(MPOmit0Row2Review, MPOmit0Row2Record, MPOmit0Row2Jurisdiction, MPJurisdictionScope).
 observe(MPOmit0Row2Review, MPOmit0Row2Record, MPOmit0Row2Object, MPObjectScope).
 observe(MPOmit0Row2Review, MPOmit0Row2Record, MPOmit0Row2Operator, MPOperatorScope).
 observe(MPOmit0Row2Review, MPOmit0Row2Record, MPOmit0Row2Reader, MPChallengeReaderScope).
@@ -264,8 +252,6 @@ observe(MPOmit0Row3Evidence, MPOmit0Row3Record, FreshExactSourceAndWindowNoAutom
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, InspectChallengeOrCorrectExactMembershipTitleOrConsentRecord, MPAccessPurposeScope).
-observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Alternate, MPAlternateReaderScope).
-observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Auditor, MPAuditReaderScope).
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Basis, MPEvidenceRecordScope).
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Challenge, MPChallengeScope).
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Correction, MPCorrectionScope).
@@ -274,7 +260,6 @@ observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Holder, MPHolderScope
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Jurisdiction, MPJurisdictionScope).
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Object, MPObjectScope).
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Operator, MPOperatorScope).
-observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Reader, MPChallengeReaderScope).
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Remedy, MPRemedyScope).
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Requester, MPAccessRequesterScope).
 observe(MPOmit0Row3Evidence, MPOmit0Row3Record, MPOmit0Row3Scope, MPLegalScopeScope).
@@ -297,7 +282,6 @@ observe(MPOmit0Row3Review, MPOmit0Row3Record, MPOmit0Row3Challenge, MPChallengeS
 observe(MPOmit0Row3Review, MPOmit0Row3Record, MPOmit0Row3Correction, MPCorrectionScope).
 observe(MPOmit0Row3Review, MPOmit0Row3Record, MPOmit0Row3End, MPSourceBoundEndScope).
 observe(MPOmit0Row3Review, MPOmit0Row3Record, MPOmit0Row3Holder, MPHolderScope).
-observe(MPOmit0Row3Review, MPOmit0Row3Record, MPOmit0Row3Jurisdiction, MPJurisdictionScope).
 observe(MPOmit0Row3Review, MPOmit0Row3Record, MPOmit0Row3Object, MPObjectScope).
 observe(MPOmit0Row3Review, MPOmit0Row3Record, MPOmit0Row3Operator, MPOperatorScope).
 observe(MPOmit0Row3Review, MPOmit0Row3Record, MPOmit0Row3Reader, MPChallengeReaderScope).
@@ -348,8 +332,6 @@ observe(MPOmit0Row4Evidence, MPOmit0Row4Record, FreshExactSourceAndWindowNoAutom
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, InspectChallengeOrCorrectExactMembershipTitleOrConsentRecord, MPAccessPurposeScope).
-observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Alternate, MPAlternateReaderScope).
-observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Auditor, MPAuditReaderScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Basis, MPEvidenceRecordScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Challenge, MPChallengeScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Correction, MPCorrectionScope).
@@ -358,7 +340,6 @@ observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Epoch, MPEpochScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Holder, MPHolderScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Object, MPObjectScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Operator, MPOperatorScope).
-observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Reader, MPChallengeReaderScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Remedy, MPRemedyScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Requester, MPAccessRequesterScope).
 observe(MPOmit0Row4Evidence, MPOmit0Row4Record, MPOmit0Row4Scope, MPLegalScopeScope).
@@ -432,8 +413,6 @@ observe(MPOmit0Row5Evidence, MPOmit0Row5Record, FreshExactSourceAndWindowNoAutom
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, InspectChallengeOrCorrectExactMembershipTitleOrConsentRecord, MPAccessPurposeScope).
-observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Alternate, MPAlternateReaderScope).
-observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Auditor, MPAuditReaderScope).
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Basis, MPEvidenceRecordScope).
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Challenge, MPChallengeScope).
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Correction, MPCorrectionScope).
@@ -443,7 +422,6 @@ observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Holder, MPHolderScope
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Jurisdiction, MPJurisdictionScope).
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Object, MPObjectScope).
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Operator, MPOperatorScope).
-observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Reader, MPChallengeReaderScope).
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Remedy, MPRemedyScope).
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Requester, MPAccessRequesterScope).
 observe(MPOmit0Row5Evidence, MPOmit0Row5Record, MPOmit0Row5Version, MPSourceVersionScope).
@@ -466,7 +444,6 @@ observe(MPOmit0Row5Review, MPOmit0Row5Record, MPOmit0Row5Correction, MPCorrectio
 observe(MPOmit0Row5Review, MPOmit0Row5Record, MPOmit0Row5End, MPSourceBoundEndScope).
 observe(MPOmit0Row5Review, MPOmit0Row5Record, MPOmit0Row5Epoch, MPEpochScope).
 observe(MPOmit0Row5Review, MPOmit0Row5Record, MPOmit0Row5Holder, MPHolderScope).
-observe(MPOmit0Row5Review, MPOmit0Row5Record, MPOmit0Row5Jurisdiction, MPJurisdictionScope).
 observe(MPOmit0Row5Review, MPOmit0Row5Record, MPOmit0Row5Object, MPObjectScope).
 observe(MPOmit0Row5Review, MPOmit0Row5Record, MPOmit0Row5Operator, MPOperatorScope).
 observe(MPOmit0Row5Review, MPOmit0Row5Record, MPOmit0Row5Reader, MPChallengeReaderScope).

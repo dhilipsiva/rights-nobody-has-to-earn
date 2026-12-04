@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECPaymentDoesNotDischargeRescueCareRestorationOrNonRepetition, ECAnimalRemedyNonSubstitutionScope).
+# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF0Record, ECAnimalHabitatRestorationOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($review, $record, ECProtectedAnimalNeedsAndSeparateEcologicalStandardsNoOffsetForIrreplaceableLoss, ECAnimalRemedySpecificBoundaryScope).
 ? complete(ECOmitF1Record, ECAnimalHabitatRestorationOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF2Record, ECAnimalHabitatRestorationOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECProtectedAnimalNeedsAndSeparateEcologicalStandardsNoOffsetForIrreplaceableLoss, ECAnimalRemedySpecificBoundaryScope).
+# Withhold one required observation: observe($review, $record, ECRestoreExactAnimalHabitatConditions, ECAnimalRemedyActionScope).
 ? complete(ECOmitF3Record, ECAnimalHabitatRestorationOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($review, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF4Record, ECAnimalHabitatRestorationOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECRestoreExactAnimalHabitatConditions, ECAnimalRemedyActionScope).
+# Withhold one required observation: observe($review, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
 ? complete(ECOmitF5Record, ECAnimalHabitatRestorationOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
+# Withhold one required observation: observe($source, $record, $alternate, ECAlternateReaderScope).
 ? complete(ECOmitF6Record, ECAnimalHabitatRestorationOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
+# Withhold one required observation: observe($source, $record, $auditor, ECAuditReaderScope).
 ? complete(ECOmitF7Record, ECAnimalHabitatRestorationOrder, ECOmitSharedV46).
 # => FALSE

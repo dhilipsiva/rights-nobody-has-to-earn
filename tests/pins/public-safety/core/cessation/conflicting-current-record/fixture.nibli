@@ -15,7 +15,6 @@ observe(PSCorecessationAuthorizer, PSCorecessationRecord, EveryCategoricalBarAnd
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, IndependentPositiveCurrentWindowStartBeforeEndFinding, PSCoreTemporalFindingScope).
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationAlternate, PSCoreAlternateReaderScope).
-observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationAuditor, PSCoreAuditReaderScope).
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationBasis, PSCoreEvidenceRecordScope).
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationCase, PSCoreCaseScope).
@@ -24,7 +23,6 @@ observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationCorrect
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationEnd, PSCoreEndScope).
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationEpoch, PSCoreEpochScope).
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationHolder, PSCoreHolderScope).
-observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationOperator, PSCoreExecutorScope).
 observe(PSCorecessationAuthorizer, PSCorecessationRecord, PSCorecessationReader, PSCoreChallengeReaderScope).
@@ -59,8 +57,6 @@ observe(PSCorecessationEvidence, PSCorecessationRecord, EssentialContinuitySurvi
 observe(PSCorecessationEvidence, PSCorecessationRecord, EveryCategoricalBarAndNonDerogableProtectionPreserved, PSCoreCorridorScope).
 observe(PSCorecessationEvidence, PSCorecessationRecord, IndependentPositiveCurrentWindowStartBeforeEndFinding, PSCoreTemporalFindingScope).
 observe(PSCorecessationEvidence, PSCorecessationRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
-observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationAlternate, PSCoreAlternateReaderScope).
-observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationAuditor, PSCoreAuditReaderScope).
 observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationBasis, PSCoreEvidenceRecordScope).
 observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationCase, PSCoreCaseScope).
@@ -72,7 +68,6 @@ observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationHolder, P
 observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationOperator, PSCoreExecutorScope).
-observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationReader, PSCoreChallengeReaderScope).
 observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationRemedy, PSCoreRemedyScope).
 observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationReview, PSOrdinaryReviewingActorScope).
 observe(PSCorecessationEvidence, PSCorecessationRecord, PSCorecessationRevision, PSCoreCurrentSelectedRevisionScope).
@@ -114,7 +109,6 @@ observe(PSCorecessationReview, PSCorecessationRecord, PSCorecessationCorrection,
 observe(PSCorecessationReview, PSCorecessationRecord, PSCorecessationEnd, PSCoreEndScope).
 observe(PSCorecessationReview, PSCorecessationRecord, PSCorecessationEpoch, PSCoreEpochScope).
 observe(PSCorecessationReview, PSCorecessationRecord, PSCorecessationHolder, PSCoreHolderScope).
-observe(PSCorecessationReview, PSCorecessationRecord, PSCorecessationJurisdiction, PSCoreJurisdictionScope).
 observe(PSCorecessationReview, PSCorecessationRecord, PSCorecessationLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCorecessationReview, PSCorecessationRecord, PSCorecessationOperator, PSCoreExecutorScope).
 observe(PSCorecessationReview, PSCorecessationRecord, PSCorecessationReader, PSCoreChallengeReaderScope).

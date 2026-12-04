@@ -9,11 +9,8 @@ challenge(MPUnauth0Requester, MPUnauth0Reader, MPUnauth0Target).
 observe(MPUnauth0Evidence, MPUnauth0Record, AffirmativeCaseBoundIndependenceAndConflictReview, MPIndependenceScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, CurrentReconciledFinding, MPCurrentDispositionScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
-observe(MPUnauth0Evidence, MPUnauth0Record, IndependentAlternateForUnavailableConflictedOrNonrespondingReader, MPAlternateBasisScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Alternate, MPAlternateReaderScope).
-observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Auditor, MPAuditReaderScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Basis, MPEvidenceRecordScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Challenge, MPChallengeScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Correction, MPCorrectionScope).
@@ -24,7 +21,6 @@ observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Holder, MPHolderScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Object, MPObjectScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Operator, MPOperatorScope).
-observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Reader, MPChallengeReaderScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Remedy, MPRemedyScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Scope, MPLegalScopeScope).
 observe(MPUnauth0Evidence, MPUnauth0Record, MPUnauth0Target, MPAffectedRequestScope).
@@ -50,7 +46,6 @@ observe(MPUnauth0Review, MPUnauth0Record, MPUnauth0Deadline, MPResponseDeadlineS
 observe(MPUnauth0Review, MPUnauth0Record, MPUnauth0End, MPSourceBoundEndScope).
 observe(MPUnauth0Review, MPUnauth0Record, MPUnauth0Epoch, MPEpochScope).
 observe(MPUnauth0Review, MPUnauth0Record, MPUnauth0Holder, MPHolderScope).
-observe(MPUnauth0Review, MPUnauth0Record, MPUnauth0Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth0Review, MPUnauth0Record, MPUnauth0Object, MPObjectScope).
 observe(MPUnauth0Review, MPUnauth0Record, MPUnauth0Operator, MPOperatorScope).
 observe(MPUnauth0Review, MPUnauth0Record, MPUnauth0Reader, MPChallengeReaderScope).
@@ -101,11 +96,8 @@ challenge(MPUnauth1Requester, MPUnauth1Reader, MPUnauth1Target).
 observe(MPUnauth1Evidence, MPUnauth1Record, AffirmativeCaseBoundIndependenceAndConflictReview, MPIndependenceScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, CurrentReconciledFinding, MPCurrentDispositionScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
-observe(MPUnauth1Evidence, MPUnauth1Record, IndependentAlternateForUnavailableConflictedOrNonrespondingReader, MPAlternateBasisScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Alternate, MPAlternateReaderScope).
-observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Auditor, MPAuditReaderScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Basis, MPEvidenceRecordScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Challenge, MPChallengeScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Correction, MPCorrectionScope).
@@ -116,7 +108,6 @@ observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Holder, MPHolderScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Object, MPObjectScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Operator, MPOperatorScope).
-observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Reader, MPChallengeReaderScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Remedy, MPRemedyScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Scope, MPLegalScopeScope).
 observe(MPUnauth1Evidence, MPUnauth1Record, MPUnauth1Target, MPAffectedRequestScope).
@@ -142,7 +133,6 @@ observe(MPUnauth1Review, MPUnauth1Record, MPUnauth1Deadline, MPResponseDeadlineS
 observe(MPUnauth1Review, MPUnauth1Record, MPUnauth1End, MPSourceBoundEndScope).
 observe(MPUnauth1Review, MPUnauth1Record, MPUnauth1Epoch, MPEpochScope).
 observe(MPUnauth1Review, MPUnauth1Record, MPUnauth1Holder, MPHolderScope).
-observe(MPUnauth1Review, MPUnauth1Record, MPUnauth1Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth1Review, MPUnauth1Record, MPUnauth1Object, MPObjectScope).
 observe(MPUnauth1Review, MPUnauth1Record, MPUnauth1Operator, MPOperatorScope).
 observe(MPUnauth1Review, MPUnauth1Record, MPUnauth1Reader, MPChallengeReaderScope).
@@ -193,11 +183,8 @@ challenge(MPUnauth2Requester, MPUnauth2Reader, MPUnauth2Target).
 observe(MPUnauth2Evidence, MPUnauth2Record, AffirmativeCaseBoundIndependenceAndConflictReview, MPIndependenceScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, CurrentReconciledFinding, MPCurrentDispositionScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
-observe(MPUnauth2Evidence, MPUnauth2Record, IndependentAlternateForUnavailableConflictedOrNonrespondingReader, MPAlternateBasisScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Alternate, MPAlternateReaderScope).
-observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Auditor, MPAuditReaderScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Basis, MPEvidenceRecordScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Challenge, MPChallengeScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Correction, MPCorrectionScope).
@@ -208,7 +195,6 @@ observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Holder, MPHolderScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Object, MPObjectScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Operator, MPOperatorScope).
-observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Reader, MPChallengeReaderScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Remedy, MPRemedyScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Scope, MPLegalScopeScope).
 observe(MPUnauth2Evidence, MPUnauth2Record, MPUnauth2Target, MPAffectedRequestScope).
@@ -234,7 +220,6 @@ observe(MPUnauth2Review, MPUnauth2Record, MPUnauth2Deadline, MPResponseDeadlineS
 observe(MPUnauth2Review, MPUnauth2Record, MPUnauth2End, MPSourceBoundEndScope).
 observe(MPUnauth2Review, MPUnauth2Record, MPUnauth2Epoch, MPEpochScope).
 observe(MPUnauth2Review, MPUnauth2Record, MPUnauth2Holder, MPHolderScope).
-observe(MPUnauth2Review, MPUnauth2Record, MPUnauth2Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth2Review, MPUnauth2Record, MPUnauth2Object, MPObjectScope).
 observe(MPUnauth2Review, MPUnauth2Record, MPUnauth2Operator, MPOperatorScope).
 observe(MPUnauth2Review, MPUnauth2Record, MPUnauth2Reader, MPChallengeReaderScope).
@@ -285,11 +270,8 @@ challenge(MPUnauth3Requester, MPUnauth3Reader, MPUnauth3Target).
 observe(MPUnauth3Evidence, MPUnauth3Record, AffirmativeCaseBoundIndependenceAndConflictReview, MPIndependenceScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, CurrentReconciledFinding, MPCurrentDispositionScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
-observe(MPUnauth3Evidence, MPUnauth3Record, IndependentAlternateForUnavailableConflictedOrNonrespondingReader, MPAlternateBasisScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Alternate, MPAlternateReaderScope).
-observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Auditor, MPAuditReaderScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Basis, MPEvidenceRecordScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Challenge, MPChallengeScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Correction, MPCorrectionScope).
@@ -300,7 +282,6 @@ observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Holder, MPHolderScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Object, MPObjectScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Operator, MPOperatorScope).
-observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Reader, MPChallengeReaderScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Remedy, MPRemedyScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Scope, MPLegalScopeScope).
 observe(MPUnauth3Evidence, MPUnauth3Record, MPUnauth3Target, MPAffectedRequestScope).
@@ -326,7 +307,6 @@ observe(MPUnauth3Review, MPUnauth3Record, MPUnauth3Deadline, MPResponseDeadlineS
 observe(MPUnauth3Review, MPUnauth3Record, MPUnauth3End, MPSourceBoundEndScope).
 observe(MPUnauth3Review, MPUnauth3Record, MPUnauth3Epoch, MPEpochScope).
 observe(MPUnauth3Review, MPUnauth3Record, MPUnauth3Holder, MPHolderScope).
-observe(MPUnauth3Review, MPUnauth3Record, MPUnauth3Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth3Review, MPUnauth3Record, MPUnauth3Object, MPObjectScope).
 observe(MPUnauth3Review, MPUnauth3Record, MPUnauth3Operator, MPOperatorScope).
 observe(MPUnauth3Review, MPUnauth3Record, MPUnauth3Reader, MPChallengeReaderScope).
@@ -377,11 +357,8 @@ challenge(MPUnauth4Requester, MPUnauth4Reader, MPUnauth4Target).
 observe(MPUnauth4Evidence, MPUnauth4Record, AffirmativeCaseBoundIndependenceAndConflictReview, MPIndependenceScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, CurrentReconciledFinding, MPCurrentDispositionScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
-observe(MPUnauth4Evidence, MPUnauth4Record, IndependentAlternateForUnavailableConflictedOrNonrespondingReader, MPAlternateBasisScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Alternate, MPAlternateReaderScope).
-observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Auditor, MPAuditReaderScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Basis, MPEvidenceRecordScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Challenge, MPChallengeScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Correction, MPCorrectionScope).
@@ -392,7 +369,6 @@ observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Holder, MPHolderScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Object, MPObjectScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Operator, MPOperatorScope).
-observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Reader, MPChallengeReaderScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Remedy, MPRemedyScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Scope, MPLegalScopeScope).
 observe(MPUnauth4Evidence, MPUnauth4Record, MPUnauth4Target, MPAffectedRequestScope).
@@ -418,7 +394,6 @@ observe(MPUnauth4Review, MPUnauth4Record, MPUnauth4Deadline, MPResponseDeadlineS
 observe(MPUnauth4Review, MPUnauth4Record, MPUnauth4End, MPSourceBoundEndScope).
 observe(MPUnauth4Review, MPUnauth4Record, MPUnauth4Epoch, MPEpochScope).
 observe(MPUnauth4Review, MPUnauth4Record, MPUnauth4Holder, MPHolderScope).
-observe(MPUnauth4Review, MPUnauth4Record, MPUnauth4Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth4Review, MPUnauth4Record, MPUnauth4Object, MPObjectScope).
 observe(MPUnauth4Review, MPUnauth4Record, MPUnauth4Operator, MPOperatorScope).
 observe(MPUnauth4Review, MPUnauth4Record, MPUnauth4Reader, MPChallengeReaderScope).
@@ -469,11 +444,8 @@ challenge(MPUnauth5Requester, MPUnauth5Reader, MPUnauth5Target).
 observe(MPUnauth5Evidence, MPUnauth5Record, AffirmativeCaseBoundIndependenceAndConflictReview, MPIndependenceScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, CurrentReconciledFinding, MPCurrentDispositionScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
-observe(MPUnauth5Evidence, MPUnauth5Record, IndependentAlternateForUnavailableConflictedOrNonrespondingReader, MPAlternateBasisScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Alternate, MPAlternateReaderScope).
-observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Auditor, MPAuditReaderScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Basis, MPEvidenceRecordScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Challenge, MPChallengeScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Correction, MPCorrectionScope).
@@ -484,7 +456,6 @@ observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Holder, MPHolderScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Object, MPObjectScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Operator, MPOperatorScope).
-observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Reader, MPChallengeReaderScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Remedy, MPRemedyScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Scope, MPLegalScopeScope).
 observe(MPUnauth5Evidence, MPUnauth5Record, MPUnauth5Target, MPAffectedRequestScope).
@@ -510,7 +481,6 @@ observe(MPUnauth5Review, MPUnauth5Record, MPUnauth5Deadline, MPResponseDeadlineS
 observe(MPUnauth5Review, MPUnauth5Record, MPUnauth5End, MPSourceBoundEndScope).
 observe(MPUnauth5Review, MPUnauth5Record, MPUnauth5Epoch, MPEpochScope).
 observe(MPUnauth5Review, MPUnauth5Record, MPUnauth5Holder, MPHolderScope).
-observe(MPUnauth5Review, MPUnauth5Record, MPUnauth5Jurisdiction, MPJurisdictionScope).
 observe(MPUnauth5Review, MPUnauth5Record, MPUnauth5Object, MPObjectScope).
 observe(MPUnauth5Review, MPUnauth5Record, MPUnauth5Operator, MPOperatorScope).
 observe(MPUnauth5Review, MPUnauth5Record, MPUnauth5Reader, MPChallengeReaderScope).

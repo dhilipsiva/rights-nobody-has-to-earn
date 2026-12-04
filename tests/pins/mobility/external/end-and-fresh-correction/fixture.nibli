@@ -15,8 +15,6 @@ observe(MPEndEvidence, MPEndRecord, FullRelevantSupplyChainAndControlEvidenceNot
 observe(MPEndEvidence, MPEndRecord, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPEndEvidence, MPEndRecord, IndependentlyReviewedDomesticLabourEcologyAndRightsLimits, MPDomesticBaselineScope).
 observe(MPEndEvidence, MPEndRecord, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPEndEvidence, MPEndRecord, MPEndAlternate, MPAlternateReaderScope).
-observe(MPEndEvidence, MPEndRecord, MPEndAuditor, MPAuditReaderScope).
 observe(MPEndEvidence, MPEndRecord, MPEndBasis, MPEvidenceRecordScope).
 observe(MPEndEvidence, MPEndRecord, MPEndChallenge, MPChallengeScope).
 observe(MPEndEvidence, MPEndRecord, MPEndCorrection, MPCorrectionScope).
@@ -26,7 +24,6 @@ observe(MPEndEvidence, MPEndRecord, MPEndHolder, MPHolderScope).
 observe(MPEndEvidence, MPEndRecord, MPEndJurisdiction, MPJurisdictionScope).
 observe(MPEndEvidence, MPEndRecord, MPEndObject, MPObjectScope).
 observe(MPEndEvidence, MPEndRecord, MPEndOperator, MPOperatorScope).
-observe(MPEndEvidence, MPEndRecord, MPEndReader, MPChallengeReaderScope).
 observe(MPEndEvidence, MPEndRecord, MPEndRemedy, MPRemedyScope).
 observe(MPEndEvidence, MPEndRecord, MPEndScope, MPLegalScopeScope).
 observe(MPEndEvidence, MPEndRecord, MPEndVersion, MPSourceVersionScope).
@@ -53,7 +50,6 @@ observe(MPEndReview, MPEndRecord, MPEndCorrection, MPCorrectionScope).
 observe(MPEndReview, MPEndRecord, MPEndEnd, MPSourceBoundEndScope).
 observe(MPEndReview, MPEndRecord, MPEndEpoch, MPEpochScope).
 observe(MPEndReview, MPEndRecord, MPEndHolder, MPHolderScope).
-observe(MPEndReview, MPEndRecord, MPEndJurisdiction, MPJurisdictionScope).
 observe(MPEndReview, MPEndRecord, MPEndObject, MPObjectScope).
 observe(MPEndReview, MPEndRecord, MPEndOperator, MPOperatorScope).
 observe(MPEndReview, MPEndRecord, MPEndReader, MPChallengeReaderScope).

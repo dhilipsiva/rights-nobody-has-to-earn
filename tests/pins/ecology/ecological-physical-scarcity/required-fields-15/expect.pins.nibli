@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($source, $record, $population, ECDependencyDualContinuityAffectedPopulationScope).
 ? complete(ECOmitF0Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($source, $record, $population, ECExactScarcityPopulationScope).
 ? complete(ECOmitF1Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $population, ECDependencyDualContinuityAffectedPopulationScope).
+# Withhold one required observation: observe($source, $record, $population, ECExternalScarcityPopulationScope).
 ? complete(ECOmitF2Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $population, ECExactScarcityPopulationScope).
+# Withhold one required observation: observe($source, $record, $reader, ECChallengeReaderScope).
 ? complete(ECOmitF3Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $population, ECExternalScarcityPopulationScope).
+# Withhold one required observation: observe($source, $record, $reason, ECPublicReasonsScope).
 ? complete(ECOmitF4Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $reader, ECChallengeReaderScope).
+# Withhold one required observation: observe($source, $record, $remedy, ECRemedyRouteScope).
 ? complete(ECOmitF5Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $reason, ECPublicReasonsScope).
+# Withhold one required observation: observe($source, $record, $resource, ECExactScarceResourceScope).
 ? complete(ECOmitF6Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $remedy, ECRemedyRouteScope).
+# Withhold one required observation: observe($source, $record, $resource, ECExternalScarcityResourceScope).
 ? complete(ECOmitF7Record, ECActualPhysicalScarcityDuringDualFailure, ECOmitSharedV76).
 # => FALSE

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECEqualOrStrongerProtectionThanReviewedScientificMinimum, ECScientificMinimumScope).
+# Withhold one required observation: observe($review, $record, ECMonitoringDisclosureCorrectionChallengeAndRepair, ECMonitoringAndRepairScope).
 ? complete(ECOmitF0Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($review, $record, ECNoBudgetEmergencyCorporateOrJurisdictionalDerogation, ECNoDerogationScope).
 ? complete(ECOmitF1Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECMonitoringDisclosureCorrectionChallengeAndRepair, ECMonitoringAndRepairScope).
+# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF2Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoBudgetEmergencyCorporateOrJurisdictionalDerogation, ECNoDerogationScope).
+# Withhold one required observation: observe($review, $record, ECNoCompensatingOneAxisWithAnother, ECAxisSeparationScope).
 ? complete(ECOmitF3Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF4Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoCompensatingOneAxisWithAnother, ECAxisSeparationScope).
+# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF5Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($review, $record, ECPublicAllocationRulesWithinEachSeparateEcologicalLimit, ECAllocationScope).
 ? complete(ECOmitF6Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($review, $record, ECPublishedApplicableTerritoryPopulationAndPeriod, ECApplicabilityScope).
 ? complete(ECOmitF7Record, ECCurrentLegalCeiling, ECOmitSharedV68).
 # => FALSE

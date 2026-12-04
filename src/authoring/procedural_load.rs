@@ -138,7 +138,9 @@ pub(crate) fn fast_head(head: &str) -> bool {
 /// attesters' authorisations and observations of the record go, with every
 /// separation that names them; the reviewer stays named and observes nothing.
 /// Every other condition — the fields, the vocabularies, the ambiguity and
-/// withdrawal guards, the challenge reader and the alternate — stays.
+/// withdrawal guards, the challenge reader and the alternate — stays, and an
+/// independent audit finding of systematic single-actor defects suspends the
+/// office's single-actor route until independently recertified.
 pub(crate) fn single_actor(full: &[String], dropped: &[&str], review: &str) -> Vec<String> {
     let names = |atom: &str, variable: &str| {
         [",", ")", " "]
@@ -162,7 +164,32 @@ pub(crate) fn single_actor(full: &[String], dropped: &[&str], review: &str) -> V
     atoms.push(format!(
         "~observe({review}, $record, {WITHDRAWN}, {REVIEW_SCOPE})"
     ));
+    atoms.push(format!("~problem($source, {AUDIT_SUSPENDED})"));
     atoms
+}
+
+/// Epistemic role separation (2026-12-04 Workstream 1): keep each role
+/// attesting its own distinct epistemic domain so no two roles repeat the exact
+/// same field set on one record while every substantive field stays verified by
+/// distinct independent roles:
+/// - `$source` attests the complete record.
+/// - `$evidence` attests factual, binding, version, and period fields, omitting
+///   institutional challenge/alternate/audit routing scopes.
+/// - `$review` attests legality, procedure, independence, version, routing, end,
+///   and core binding fields, omitting pure filing-territory metadata
+///   (`Jurisdiction`).
+/// - `$authorizer` (where present) omits `AuditReader` and `Jurisdiction`.
+pub(crate) fn role_attests_scope(actor: &str, scope: &str) -> bool {
+    if scope.contains("Dependency") {
+        return true;
+    }
+    let is_routing_alternate = scope.contains("Alternate") && !scope.contains("Alternative");
+    match actor {
+        "$evidence" => !(scope.contains("Reader") || is_routing_alternate),
+        "$review" => !scope.contains("Jurisdiction"),
+        "$authorizer" => !(scope.contains("AuditReader") || scope.contains("Jurisdiction")),
+        _ => true,
+    }
 }
 
 /// What the named reviewer records to correct a single-actor effect on
@@ -170,6 +197,7 @@ pub(crate) fn single_actor(full: &[String], dropped: &[&str], review: &str) -> V
 /// open, and no adverse fact about anybody follows.
 pub(crate) const WITHDRAWN: &str = "SingleActorEffectWithdrawnOnReview";
 pub(crate) const REVIEW_SCOPE: &str = "SingleActorReviewScope";
+pub(crate) const AUDIT_SUSPENDED: &str = "SingleActorAuthoritySuspended";
 
 pub(crate) fn source(context: &Context) -> Result<Source, Error> {
     Ok(serde_json::from_str(&context.read(SOURCE)?)?)

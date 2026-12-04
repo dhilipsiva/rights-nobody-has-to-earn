@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $qualification_authority, ECExternalSelectionQualificationAuthorityScope).
 ? complete(ECOmitF0Record, ECGuardianAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $qualification_authority, ECQualificationAuthorityScope).
 ? complete(ECOmitF1Record, ECGuardianAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
 ? complete(ECOmitF2Record, ECGuardianAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $qualification_authority, ECExternalSeatQualificationAuthorityScope).
+# Withhold one required observation: observe($review, $record, $reason, ECPublicReasonsScope).
 ? complete(ECOmitF3Record, ECGuardianAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $qualification_authority, ECExternalSelectionQualificationAuthorityScope).
+# Withhold one required observation: observe($review, $record, $remedy, ECRemedyRouteScope).
 ? complete(ECOmitF4Record, ECGuardianAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $qualification_authority, ECQualificationAuthorityScope).
+# Withhold one required observation: observe($review, $record, $revision, ECRevisionScope).
 ? complete(ECOmitF5Record, ECGuardianAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
+# Withhold one required observation: observe($review, $record, $revision, ECSelectedRevisionScope).
 ? complete(ECOmitF6Record, ECGuardianAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $reason, ECPublicReasonsScope).
+# Withhold one required observation: observe($review, $record, $scope, ECExternalQualificationLegalScopeScope).
 ? complete(ECOmitF7Record, ECGuardianAppointment, ECOmitSharedV111).
 # => FALSE

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $guardian_alternate_result_review, ECDependencyGuardianAlternateResultReviewerScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_result_revision, ECDependencyGuardianAlternateResultRevisionScope).
 ? complete(ECOmitF0Record, ECGuardianAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_alternate_result_revision, ECDependencyGuardianAlternateResultRevisionScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_result_source, ECDependencyGuardianAlternateResultWriterScope).
 ? complete(ECOmitF1Record, ECGuardianAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_alternate_result_source, ECDependencyGuardianAlternateResultWriterScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_result_start, ECDependencyGuardianAlternateResultStartScope).
 ? complete(ECOmitF2Record, ECGuardianAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_alternate_result_start, ECDependencyGuardianAlternateResultStartScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_result_window, ECDependencyGuardianAlternateResultWindowScope).
 ? complete(ECOmitF3Record, ECGuardianAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_alternate_result_window, ECDependencyGuardianAlternateResultWindowScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyGuardianAlternateResultJurisdictionScope).
 ? complete(ECOmitF4Record, ECGuardianAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyGuardianAlternateResultJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
 ? complete(ECOmitF5Record, ECGuardianAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF6Record, ECGuardianAlternateFunction, ECOmitSharedV170).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF7Record, ECGuardianAlternateFunction, ECOmitSharedV170).
 # => FALSE

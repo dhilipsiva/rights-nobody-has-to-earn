@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $guardian_result_record, ECDependencyGuardianResultRecordScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_review, ECDependencyGuardianResultReviewerScope).
 ? complete(ECOmitF0Record, ECGuardianCommonsClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_review, ECDependencyGuardianResultReviewerScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_revision, ECDependencyGuardianResultRevisionScope).
 ? complete(ECOmitF1Record, ECGuardianCommonsClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_revision, ECDependencyGuardianResultRevisionScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_source, ECDependencyGuardianResultWriterScope).
 ? complete(ECOmitF2Record, ECGuardianCommonsClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_source, ECDependencyGuardianResultWriterScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_start, ECDependencyGuardianResultStartScope).
 ? complete(ECOmitF3Record, ECGuardianCommonsClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_start, ECDependencyGuardianResultStartScope).
+# Withhold one required observation: observe($source, $record, $guardian_result_window, ECDependencyGuardianResultWindowScope).
 ? complete(ECOmitF4Record, ECGuardianCommonsClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_result_window, ECDependencyGuardianResultWindowScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyGuardianResultJurisdictionScope).
 ? complete(ECOmitF5Record, ECGuardianCommonsClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyGuardianResultJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
 ? complete(ECOmitF6Record, ECGuardianCommonsClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF7Record, ECGuardianCommonsClaim, ECOmitSharedV168).
 # => FALSE

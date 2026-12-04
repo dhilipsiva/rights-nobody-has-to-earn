@@ -9,18 +9,18 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyPresentPersonCommonsClaimJurisdictionScope).
 ? interrupt(FSBOD_17, ECOmitF2Record, ECJudicialInterimStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalCourtJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? interrupt(FSBOD_17, ECOmitF3Record, ECJudicialInterimStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? interrupt(FSBOD_17, ECOmitF4Record, ECJudicialInterimStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyPresentPersonCommonsClaimPlaceScope).
 ? interrupt(FSBOD_17, ECOmitF5Record, ECJudicialInterimStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? interrupt(FSBOD_17, ECOmitF6Record, ECJudicialInterimStay).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyPresentPersonCommonsClaimPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? interrupt(FSBOD_17, ECOmitF7Record, ECJudicialInterimStay).
 # => FALSE

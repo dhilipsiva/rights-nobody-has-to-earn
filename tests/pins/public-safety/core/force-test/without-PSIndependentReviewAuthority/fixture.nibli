@@ -17,7 +17,6 @@ observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, MinimumSufficientAndNo
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, NoCategoricallyRefusedActUnderAnyCondition, PSMeansScope).
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestAlternate, PSCoreAlternateReaderScope).
-observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestAuditor, PSCoreAuditReaderScope).
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestBasis, PSCoreEvidenceRecordScope).
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestCase, PSCoreCaseScope).
@@ -26,7 +25,6 @@ observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestCorrect
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestEnd, PSCoreEndScope).
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestEpoch, PSCoreEpochScope).
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestHolder, PSCoreHolderScope).
-observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestJurisdiction, PSCoreJurisdictionScope).
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestOperator, PSCoreExecutorScope).
 observe(PSCoreforcetestAuthorizer, PSCoreforcetestRecord, PSCoreforcetestReader, PSCoreChallengeReaderScope).
@@ -58,8 +56,6 @@ observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, LegitimateSpecifiedProte
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, MinimumSufficientAndNotDisproportionateToPreventedHarm, PSProportionalityScope).
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, NoAutomaticCarryAcrossRecordRevisionCaseSubjectScopeOrWindow, PSCoreCarryScope).
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, NoCategoricallyRefusedActUnderAnyCondition, PSMeansScope).
-observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestAlternate, PSCoreAlternateReaderScope).
-observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestAuditor, PSCoreAuditReaderScope).
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestAuthorizer, PSOrdinaryAuthorizingActorScope).
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestBasis, PSCoreEvidenceRecordScope).
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestCase, PSCoreCaseScope).
@@ -71,7 +67,6 @@ observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestHolder, P
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestJurisdiction, PSCoreJurisdictionScope).
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestOperator, PSCoreExecutorScope).
-observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestReader, PSCoreChallengeReaderScope).
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestRemedy, PSCoreRemedyScope).
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestReview, PSOrdinaryReviewingActorScope).
 observe(PSCoreforcetestEvidence, PSCoreforcetestRecord, PSCoreforcetestRevision, PSCoreCurrentSelectedRevisionScope).
@@ -110,7 +105,6 @@ observe(PSCoreforcetestReview, PSCoreforcetestRecord, PSCoreforcetestCorrection,
 observe(PSCoreforcetestReview, PSCoreforcetestRecord, PSCoreforcetestEnd, PSCoreEndScope).
 observe(PSCoreforcetestReview, PSCoreforcetestRecord, PSCoreforcetestEpoch, PSCoreEpochScope).
 observe(PSCoreforcetestReview, PSCoreforcetestRecord, PSCoreforcetestHolder, PSCoreHolderScope).
-observe(PSCoreforcetestReview, PSCoreforcetestRecord, PSCoreforcetestJurisdiction, PSCoreJurisdictionScope).
 observe(PSCoreforcetestReview, PSCoreforcetestRecord, PSCoreforcetestLaw, PSCoreDemocraticLegalSourceScope).
 observe(PSCoreforcetestReview, PSCoreforcetestRecord, PSCoreforcetestOperator, PSCoreExecutorScope).
 observe(PSCoreforcetestReview, PSCoreforcetestRecord, PSCoreforcetestReader, PSCoreChallengeReaderScope).

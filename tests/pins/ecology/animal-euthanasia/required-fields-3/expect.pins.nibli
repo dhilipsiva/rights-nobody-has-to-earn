@@ -3,24 +3,24 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyAnimalEnhancedTestJurisdictionScope).
 ? permits(ECOmitSharedV72, ECOnlyQualifiedLeastDistressingEuthanasia, ECOmitF0Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? permits(ECOmitSharedV72, ECOnlyQualifiedLeastDistressingEuthanasia, ECOmitF1Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? permits(ECOmitSharedV72, ECOnlyQualifiedLeastDistressingEuthanasia, ECOmitF2Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyAnimalEnhancedTestPlaceScope).
 ? permits(ECOmitSharedV72, ECOnlyQualifiedLeastDistressingEuthanasia, ECOmitF3Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyAnimalEnhancedTestPlaceScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? permits(ECOmitSharedV72, ECOnlyQualifiedLeastDistressingEuthanasia, ECOmitF4Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? permits(ECOmitSharedV72, ECOnlyQualifiedLeastDistressingEuthanasia, ECOmitF5Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $population, ECDependencyAnimalEnhancedTestAffectedPopulationScope).
 ? permits(ECOmitSharedV72, ECOnlyQualifiedLeastDistressingEuthanasia, ECOmitF6Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECDependencyAnimalEnhancedTestAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $qualified_finding, ECEuthanasiaQualifiedCurrentEvidenceScope).
 ? permits(ECOmitSharedV72, ECOnlyQualifiedLeastDistressingEuthanasia, ECOmitF7Record).
 # => FALSE

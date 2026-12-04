@@ -628,8 +628,6 @@ observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V29, ECExternalCourtTemporalScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V30, ECExternalCourtTemporalRecordScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V31, ECExternalCourtTemporalReviewScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V32, ECCausallyConnectedHarmScope).
-observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V33, ECExternalCourtJurisdictionScope).
-observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V33, ECJurisdictionScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V34, ECMethodVersionScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V36, ECPlaceScope).
 observe(ECFusedR1V42, ECFusedR1V40, ECFusedR1V37, ECAffectedPopulationScope).
@@ -1005,8 +1003,6 @@ observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V29, ECExternalCourtTemporalScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V30, ECExternalCourtTemporalRecordScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V31, ECExternalCourtTemporalReviewScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V32, ECCausallyConnectedHarmScope).
-observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V33, ECExternalCourtJurisdictionScope).
-observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V33, ECJurisdictionScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V34, ECMethodVersionScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V36, ECPlaceScope).
 observe(ECFusedR2V42, ECFusedR2V40, ECFusedR2V37, ECAffectedPopulationScope).

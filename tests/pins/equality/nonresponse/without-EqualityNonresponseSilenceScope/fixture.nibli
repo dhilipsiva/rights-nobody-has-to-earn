@@ -21,7 +21,6 @@ observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCasePeriod, EqualityEv
 observe(EqualityCaseReview, EqualityCaseRecord, EqualityCasePeriod, EqualityEvidencePeriodScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseJurisdiction, EqualityJurisdictionScope).
 observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseJurisdiction, EqualityJurisdictionScope).
-observe(EqualityCaseReview, EqualityCaseRecord, EqualityCaseJurisdiction, EqualityJurisdictionScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseScope, EqualityLegalScope).
 observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseScope, EqualityLegalScope).
 observe(EqualityCaseReview, EqualityCaseRecord, EqualityCaseScope, EqualityLegalScope).
@@ -32,10 +31,8 @@ observe(EqualityCaseSource, EqualityCaseRecord, CurrentReconciledEqualityRecord,
 observe(EqualityCaseEvidence, EqualityCaseRecord, CurrentReconciledEqualityRecord, EqualityCurrentDispositionScope).
 observe(EqualityCaseReview, EqualityCaseRecord, CurrentReconciledEqualityRecord, EqualityCurrentDispositionScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseReader, EqualityChallengeReaderScope).
-observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseReader, EqualityChallengeReaderScope).
 observe(EqualityCaseReview, EqualityCaseRecord, EqualityCaseReader, EqualityChallengeReaderScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseAlternate, EqualityIndependentAlternateScope).
-observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseAlternate, EqualityIndependentAlternateScope).
 observe(EqualityCaseReview, EqualityCaseRecord, EqualityCaseAlternate, EqualityIndependentAlternateScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseChallenge, EqualityChallengeScope).
 observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseChallenge, EqualityChallengeScope).
@@ -68,7 +65,6 @@ observe(EqualityCaseSource, EqualityCaseRecord, PositiveIndependentFindingThatTh
 observe(EqualityCaseEvidence, EqualityCaseRecord, PositiveIndependentFindingThatTheDeadlinePassedWithoutTheRequiredAction, EqualityNonresponseFindingScope).
 observe(EqualityCaseReview, EqualityCaseRecord, PositiveIndependentFindingThatTheDeadlinePassedWithoutTheRequiredAction, EqualityNonresponseFindingScope).
 observe(EqualityCaseSource, EqualityCaseRecord, PredeclaredUninvolvedAlternateActionAndCourtEscalation, EqualityNonresponseAlternateScope).
-observe(EqualityCaseEvidence, EqualityCaseRecord, PredeclaredUninvolvedAlternateActionAndCourtEscalation, EqualityNonresponseAlternateScope).
 observe(EqualityCaseReview, EqualityCaseRecord, PredeclaredUninvolvedAlternateActionAndCourtEscalation, EqualityNonresponseAlternateScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseDeadline, EqualityDeadlineScope).
 observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseDeadline, EqualityDeadlineScope).

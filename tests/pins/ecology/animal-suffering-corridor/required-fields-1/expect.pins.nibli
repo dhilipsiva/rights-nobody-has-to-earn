@@ -18,9 +18,9 @@
 # Withhold one required observation: observe($review, $record, $evidence_version, ECEvidenceVersionScope).
 ? contradict(ECOmitSharedV1, AmendmentSourceAuthorization).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? contradict(ECOmitSharedV1, AmendmentSourceAuthorization).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? contradict(ECOmitSharedV1, AmendmentSourceAuthorization).
 # => FALSE

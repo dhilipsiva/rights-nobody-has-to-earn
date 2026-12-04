@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $animal_welfare_evaluation, ECDependencyAnimalWelfareEvaluationScope).
+# Withhold one required observation: observe($source, $record, $animal_welfare_evidence_record, ECDependencyAnimalWelfareEvidenceRecordScope).
 ? complete(ECOmitF0Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_welfare_evidence_record, ECDependencyAnimalWelfareEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $animal_welfare_evidence_version, ECDependencyAnimalWelfareEvidenceVersionScope).
 ? complete(ECOmitF1Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_welfare_evidence_version, ECDependencyAnimalWelfareEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $animal_welfare_method, ECDependencyAnimalWelfareMethodVersionScope).
 ? complete(ECOmitF2Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_welfare_method, ECDependencyAnimalWelfareMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $animal_welfare_operator, ECDependencyAnimalWelfareActorScope).
 ? complete(ECOmitF3Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_welfare_operator, ECDependencyAnimalWelfareActorScope).
+# Withhold one required observation: observe($source, $record, $animal_welfare_record, ECDependencyAnimalWelfareRecordScope).
 ? complete(ECOmitF4Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_welfare_record, ECDependencyAnimalWelfareRecordScope).
+# Withhold one required observation: observe($source, $record, $animal_welfare_review, ECDependencyAnimalWelfareReviewerScope).
 ? complete(ECOmitF5Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_welfare_review, ECDependencyAnimalWelfareReviewerScope).
+# Withhold one required observation: observe($source, $record, $animal_welfare_revision, ECDependencyAnimalWelfareRevisionScope).
 ? complete(ECOmitF6Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_welfare_revision, ECDependencyAnimalWelfareRevisionScope).
+# Withhold one required observation: observe($source, $record, $animal_welfare_source, ECDependencyAnimalWelfareWriterScope).
 ? complete(ECOmitF7Record, ECStrictAllAnimalFoodTest, ECOmitSharedV71).
 # => FALSE

@@ -550,7 +550,6 @@ observe(ECActualCorridorV24, ECActualCorridorV22, ECActualCorridorV30, ECTerrito
 observe(ECActualCorridorV27, ECActualCorridorV22, ECActualCorridorV18, ECAffectedPopulationScope).
 observe(ECActualCorridorV24, ECActualCorridorV22, ECActualCorridorV18, ECAffectedPopulationScope).
 observe(ECActualCorridorV27, ECActualCorridorV22, EnactJurisdiction, ECJurisdictionScope).
-observe(ECActualCorridorV24, ECActualCorridorV22, EnactJurisdiction, ECJurisdictionScope).
 observe(ECActualCorridorV27, ECActualCorridorV22, EnactLegalScope, ECLegalScopeScope).
 observe(ECActualCorridorV24, ECActualCorridorV22, EnactLegalScope, ECLegalScopeScope).
 observe(ECActualCorridorV27, ECActualCorridorV22, ECActualCorridorV16, ECResponsibleActorScope).

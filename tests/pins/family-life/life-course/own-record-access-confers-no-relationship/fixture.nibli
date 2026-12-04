@@ -21,7 +21,6 @@ observe(LifeCourseOriginEvidence, LifeCourseOriginRecord, LifeCourseOriginPeriod
 observe(LifeCourseOriginReview, LifeCourseOriginRecord, LifeCourseOriginPeriod, LifeCourseEvidencePeriodScope).
 observe(LifeCourseOriginSource, LifeCourseOriginRecord, LifeCourseOriginJurisdiction, LifeCourseJurisdictionScope).
 observe(LifeCourseOriginEvidence, LifeCourseOriginRecord, LifeCourseOriginJurisdiction, LifeCourseJurisdictionScope).
-observe(LifeCourseOriginReview, LifeCourseOriginRecord, LifeCourseOriginJurisdiction, LifeCourseJurisdictionScope).
 observe(LifeCourseOriginSource, LifeCourseOriginRecord, LifeCourseOriginScope, LifeCourseLegalScope).
 observe(LifeCourseOriginEvidence, LifeCourseOriginRecord, LifeCourseOriginScope, LifeCourseLegalScope).
 observe(LifeCourseOriginReview, LifeCourseOriginRecord, LifeCourseOriginScope, LifeCourseLegalScope).
@@ -32,10 +31,8 @@ observe(LifeCourseOriginSource, LifeCourseOriginRecord, CurrentReconciledLifeCou
 observe(LifeCourseOriginEvidence, LifeCourseOriginRecord, CurrentReconciledLifeCourseRecord, LifeCourseCurrentDispositionScope).
 observe(LifeCourseOriginReview, LifeCourseOriginRecord, CurrentReconciledLifeCourseRecord, LifeCourseCurrentDispositionScope).
 observe(LifeCourseOriginSource, LifeCourseOriginRecord, LifeCourseOriginReader, LifeCourseChallengeReaderScope).
-observe(LifeCourseOriginEvidence, LifeCourseOriginRecord, LifeCourseOriginReader, LifeCourseChallengeReaderScope).
 observe(LifeCourseOriginReview, LifeCourseOriginRecord, LifeCourseOriginReader, LifeCourseChallengeReaderScope).
 observe(LifeCourseOriginSource, LifeCourseOriginRecord, LifeCourseOriginAlternate, LifeCourseIndependentAlternateScope).
-observe(LifeCourseOriginEvidence, LifeCourseOriginRecord, LifeCourseOriginAlternate, LifeCourseIndependentAlternateScope).
 observe(LifeCourseOriginReview, LifeCourseOriginRecord, LifeCourseOriginAlternate, LifeCourseIndependentAlternateScope).
 observe(LifeCourseOriginSource, LifeCourseOriginRecord, LifeCourseOriginChallenge, LifeCourseChallengeScope).
 observe(LifeCourseOriginEvidence, LifeCourseOriginRecord, LifeCourseOriginChallenge, LifeCourseChallengeScope).

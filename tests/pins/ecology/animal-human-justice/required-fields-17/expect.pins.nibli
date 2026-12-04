@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $external_humandefence_source, ECExternalHumanDefenceSourceScope).
+# Withhold one required observation: observe($source, $record, $external_humanrelief_executor, ECExternalHumanReliefExecutorScope).
 ? complete(ECOmitF0Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_humandefence_window, ECExternalHumanDefenceWindowScope).
+# Withhold one required observation: observe($source, $record, $external_humanrelief_obligor, ECExternalHumanReliefObligorScope).
 ? complete(ECOmitF1Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_humanrelief_adjudicator, ECExternalHumanReliefAdjudicatorScope).
+# Withhold one required observation: observe($source, $record, $external_humanrelief_record, ECExternalHumanReliefRecordScope).
 ? complete(ECOmitF2Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_humanrelief_end, ECExternalHumanReliefEndScope).
+# Withhold one required observation: observe($source, $record, $external_humanrelief_relief, ECExternalHumanReliefReliefScope).
 ? complete(ECOmitF3Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_humanrelief_evidence, ECExternalHumanReliefEvidenceScope).
+# Withhold one required observation: observe($source, $record, $external_humanrelief_review, ECExternalHumanReliefReviewScope).
 ? complete(ECOmitF4Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_humanrelief_executor, ECExternalHumanReliefExecutorScope).
+# Withhold one required observation: observe($source, $record, $external_humanrelief_source, ECExternalHumanReliefSourceScope).
 ? complete(ECOmitF5Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_humanrelief_obligor, ECExternalHumanReliefObligorScope).
+# Withhold one required observation: observe($source, $record, $external_humanrelief_window, ECExternalHumanReliefWindowScope).
 ? complete(ECOmitF6Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_humanrelief_record, ECExternalHumanReliefRecordScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECExternalHumanAppealJurisdictionScope).
 ? complete(ECOmitF7Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE

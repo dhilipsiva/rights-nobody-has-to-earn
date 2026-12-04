@@ -6,8 +6,6 @@ authorized(JNoChargeReader, JChallengeReaderAuthority, JNoChargeRecord).
 authorized(JNoChargeReview, JIndependentReviewAuthority, JNoChargeRecord).
 authorized(JNoChargeSource, JSourceAuthority, JNoChargeRecord).
 observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeAdjudicator, JAdjudicatorScope).
-observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeAlternate, JAlternateReaderScope).
-observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeAuditor, JAuditReaderScope).
 observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeBasis, JEvidenceRecordScope).
 observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeCase, JCaseScope).
 observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeChallenge, JChallengeScope).
@@ -22,7 +20,6 @@ observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeOperator, JOperatorScope).
 observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeOtherParty, JOtherPartyScope).
 observe(JNoChargeEvidence, JNoChargeRecord, ReasonedNonChargeDecision, JChargeOutcomeScope).
 observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeProsecutor, JProsecutorScope).
-observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeReader, JChallengeReaderScope).
 observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeRemedy, JRemedyScope).
 observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeScope, JLegalScopeScope).
 observe(JNoChargeEvidence, JNoChargeRecord, JNoChargeSubject, JSubjectScope).
@@ -50,7 +47,6 @@ observe(JNoChargeReview, JNoChargeRecord, JNoChargeEnd, JSourceBoundEndScope).
 observe(JNoChargeReview, JNoChargeRecord, JNoChargeEpoch, JEpochScope).
 observe(JNoChargeReview, JNoChargeRecord, JNoChargeExecutor, JExecutorScope).
 observe(JNoChargeReview, JNoChargeRecord, JNoChargeInvestigator, JInvestigatorScope).
-observe(JNoChargeReview, JNoChargeRecord, JNoChargeJurisdiction, JJurisdictionScope).
 observe(JNoChargeReview, JNoChargeRecord, JNoChargeOperator, JOperatorScope).
 observe(JNoChargeReview, JNoChargeRecord, JNoChargeOtherParty, JOtherPartyScope).
 observe(JNoChargeReview, JNoChargeRecord, ReasonedNonChargeDecision, JChargeOutcomeScope).

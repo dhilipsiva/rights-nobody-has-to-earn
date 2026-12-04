@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $version, ECConstitutionVersionScope).
+# Withhold one required observation: observe($review, $record, $version, ECDependencyAnimalAlternateFunctionConstitutionVersionScope).
 ? complete(ECOmitF0Record, ECAlternateAnimalInformationFunction, ECOmitSharedV196).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $version, ECDependencyAnimalAlternateFunctionConstitutionVersionScope).
+# Withhold one required observation: observe($review, $record, $window, ECWindowScope).
 ? complete(ECOmitF1Record, ECAlternateAnimalInformationFunction, ECOmitSharedV196).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $window, ECWindowScope).
+# Withhold one required observation: observe($review, $record, Class6BoundedLawfulInstitutionalInformation, ECDirectEffectClassScope).
 ? complete(ECOmitF2Record, ECAlternateAnimalInformationFunction, ECOmitSharedV196).
 # => FALSE
-# Withhold one required observation: observe($review, $record, Class6BoundedLawfulInstitutionalInformation, ECDirectEffectClassScope).
+# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 ? complete(ECOmitF3Record, ECAlternateAnimalInformationFunction, ECOmitSharedV196).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($review, $record, ECAlternateAnimalInformationFunction, ECKindScope).
 ? complete(ECOmitF4Record, ECAlternateAnimalInformationFunction, ECOmitSharedV196).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAlternateAnimalInformationFunction, ECKindScope).
+# Withhold one required observation: observe($review, $record, ECAlternateAnimalInformationFunctionTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF5Record, ECAlternateAnimalInformationFunction, ECOmitSharedV196).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAlternateAnimalInformationFunctionTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($review, $record, ECCorrectionIndependentChallengeContinuityAndOrdinaryCourtRemedy, ECInformationRemedyScope).
 ? complete(ECOmitF6Record, ECAlternateAnimalInformationFunction, ECOmitSharedV196).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECCorrectionIndependentChallengeContinuityAndOrdinaryCourtRemedy, ECInformationRemedyScope).
+# Withhold one required observation: observe($review, $record, ECExamineWhetherDecisionsWereReceivedAndActedOnWithoutAssumingSuccess, ECExecutionEvidenceBoundaryScope).
 ? complete(ECOmitF7Record, ECAlternateAnimalInformationFunction, ECOmitSharedV196).
 # => FALSE

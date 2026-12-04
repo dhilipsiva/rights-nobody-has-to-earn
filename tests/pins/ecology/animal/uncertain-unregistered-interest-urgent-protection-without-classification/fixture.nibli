@@ -26,7 +26,6 @@ observe(ECUncertainAnimalV18, ECUncertainAnimalV16, ECUncertainAnimalV28, ECTerr
 observe(ECUncertainAnimalV21, ECUncertainAnimalV16, ECUncertainAnimalV13, ECAffectedPopulationScope).
 observe(ECUncertainAnimalV18, ECUncertainAnimalV16, ECUncertainAnimalV13, ECAffectedPopulationScope).
 observe(ECUncertainAnimalV21, ECUncertainAnimalV16, ECUncertainAnimalV9, ECJurisdictionScope).
-observe(ECUncertainAnimalV18, ECUncertainAnimalV16, ECUncertainAnimalV9, ECJurisdictionScope).
 observe(ECUncertainAnimalV21, ECUncertainAnimalV16, ECUncertainAnimalV20, ECLegalScopeScope).
 observe(ECUncertainAnimalV18, ECUncertainAnimalV16, ECUncertainAnimalV20, ECLegalScopeScope).
 observe(ECUncertainAnimalV21, ECUncertainAnimalV16, ECUncertainAnimalV11, ECResponsibleActorScope).
@@ -126,7 +125,6 @@ observe(ECUnregisteredAnimalRescueV18, ECUnregisteredAnimalRescueV16, ECUnregist
 observe(ECUnregisteredAnimalRescueV21, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV13, ECAffectedPopulationScope).
 observe(ECUnregisteredAnimalRescueV18, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV13, ECAffectedPopulationScope).
 observe(ECUnregisteredAnimalRescueV21, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV9, ECJurisdictionScope).
-observe(ECUnregisteredAnimalRescueV18, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV9, ECJurisdictionScope).
 observe(ECUnregisteredAnimalRescueV21, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV20, ECLegalScopeScope).
 observe(ECUnregisteredAnimalRescueV18, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV20, ECLegalScopeScope).
 observe(ECUnregisteredAnimalRescueV21, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV11, ECResponsibleActorScope).

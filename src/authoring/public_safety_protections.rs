@@ -275,7 +275,9 @@ fn premises(fact: &Fact) -> Vec<String> {
     }
     for (value, scope) in fields(fact) {
         for (actor, _) in WRITERS {
-            atoms.push(observe(actor, value, scope));
+            if super::super::procedural_load::role_attests_scope(actor, scope) {
+                atoms.push(observe(actor, value, scope));
+            }
         }
     }
     atoms.extend(fact.premises.iter().map(|s| (*s).into()));
@@ -506,6 +508,9 @@ pub(super) fn scenarios(beneficial: &BTreeSet<String>) -> Vec<Scenario> {
         ));
         for (actor, _) in WRITERS {
             for (_, scope) in fields(&fact) {
+                if !super::super::procedural_load::role_attests_scope(actor, scope) {
+                    continue;
+                }
                 let missing = given
                     .lines()
                     .filter(|line| {

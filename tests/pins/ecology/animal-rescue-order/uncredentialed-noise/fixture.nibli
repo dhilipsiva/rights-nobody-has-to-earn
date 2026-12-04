@@ -286,7 +286,6 @@ observe(ECNoiseV41, ECNoiseV39, ECNoiseV47, ECTerritoryScope).
 observe(ECNoiseV44, ECNoiseV39, ECNoiseV36, ECAffectedPopulationScope).
 observe(ECNoiseV41, ECNoiseV39, ECNoiseV36, ECAffectedPopulationScope).
 observe(ECNoiseV44, ECNoiseV39, ECNoiseV31, ECJurisdictionScope).
-observe(ECNoiseV41, ECNoiseV39, ECNoiseV31, ECJurisdictionScope).
 observe(ECNoiseV44, ECNoiseV39, ECNoiseV43, ECLegalScopeScope).
 observe(ECNoiseV41, ECNoiseV39, ECNoiseV43, ECLegalScopeScope).
 observe(ECNoiseV44, ECNoiseV39, FSBOD_17, ECResponsibleActorScope).
@@ -380,7 +379,6 @@ observe(ECNoiseV41, ECNoiseV39, ECNoiseV16, ECExternalAnimalCourtEpochScope).
 observe(ECNoiseV44, ECNoiseV39, ECNoiseV15, ECExternalAnimalCourtEndScope).
 observe(ECNoiseV41, ECNoiseV39, ECNoiseV15, ECExternalAnimalCourtEndScope).
 observe(ECNoiseV44, ECNoiseV39, ECNoiseV31, ECExternalAnimalCourtJurisdictionScope).
-observe(ECNoiseV41, ECNoiseV39, ECNoiseV31, ECExternalAnimalCourtJurisdictionScope).
 observe(ECNoiseV44, ECNoiseV39, ECNoiseV43, ECExternalAnimalCourtLegalScopeScope).
 observe(ECNoiseV41, ECNoiseV39, ECNoiseV43, ECExternalAnimalCourtLegalScopeScope).
 observe(ECNoiseV44, ECNoiseV39, ECNoiseV2, ECExternalAnimalCourtCaseScope).

@@ -26,7 +26,6 @@ observe(ECNoiseV18, ECNoiseV16, ECNoiseV75, ECTerritoryScope).
 observe(ECNoiseV20, ECNoiseV16, ECNoiseV62, ECAffectedPopulationScope).
 observe(ECNoiseV18, ECNoiseV16, ECNoiseV62, ECAffectedPopulationScope).
 observe(ECNoiseV20, ECNoiseV16, ECNoiseV57, ECJurisdictionScope).
-observe(ECNoiseV18, ECNoiseV16, ECNoiseV57, ECJurisdictionScope).
 observe(ECNoiseV20, ECNoiseV16, ECNoiseV71, ECLegalScopeScope).
 observe(ECNoiseV18, ECNoiseV16, ECNoiseV71, ECLegalScopeScope).
 observe(ECNoiseV20, ECNoiseV16, ECNoiseV13, ECResponsibleActorScope).
@@ -126,7 +125,6 @@ observe(ECNoiseV42, ECNoiseV40, ECNoiseV75, ECTerritoryScope).
 observe(ECNoiseV44, ECNoiseV40, ECNoiseV62, ECAffectedPopulationScope).
 observe(ECNoiseV42, ECNoiseV40, ECNoiseV62, ECAffectedPopulationScope).
 observe(ECNoiseV44, ECNoiseV40, ECNoiseV57, ECJurisdictionScope).
-observe(ECNoiseV42, ECNoiseV40, ECNoiseV57, ECJurisdictionScope).
 observe(ECNoiseV44, ECNoiseV40, ECNoiseV71, ECLegalScopeScope).
 observe(ECNoiseV42, ECNoiseV40, ECNoiseV71, ECLegalScopeScope).
 observe(ECNoiseV44, ECNoiseV40, ECNoiseV37, ECResponsibleActorScope).
@@ -264,7 +262,6 @@ observe(ECNoiseV69, ECNoiseV67, ECNoiseV75, ECTerritoryScope).
 observe(ECNoiseV72, ECNoiseV67, ECNoiseV62, ECAffectedPopulationScope).
 observe(ECNoiseV69, ECNoiseV67, ECNoiseV62, ECAffectedPopulationScope).
 observe(ECNoiseV72, ECNoiseV67, ECNoiseV57, ECJurisdictionScope).
-observe(ECNoiseV69, ECNoiseV67, ECNoiseV57, ECJurisdictionScope).
 observe(ECNoiseV72, ECNoiseV67, ECNoiseV71, ECLegalScopeScope).
 observe(ECNoiseV69, ECNoiseV67, ECNoiseV71, ECLegalScopeScope).
 observe(ECNoiseV72, ECNoiseV67, ECNoiseV60, ECResponsibleActorScope).

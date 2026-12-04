@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalSelectionJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $office, ECExternalQualificationOfficeScope).
 ? complete(ECOmitF0Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $office, ECExternalSeatInstitutionScope).
 ? complete(ECOmitF1Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $office, ECExternalSelectionInstitutionScope).
 ? complete(ECOmitF2Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $office, ECAppointedInstitutionScope).
+# Withhold one required observation: observe($review, $record, $office, ECExternalSelectionOfficeScope).
 ? complete(ECOmitF3Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $office, ECExternalQualificationOfficeScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF4Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $office, ECExternalSeatInstitutionScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF5Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $office, ECExternalSelectionInstitutionScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF6Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $office, ECExternalSelectionOfficeScope).
+# Withhold one required observation: observe($review, $record, $qualification_authority, ECExternalSeatQualificationAuthorityScope).
 ? complete(ECOmitF7Record, ECAnimalAlternateAppointment, ECOmitSharedV111).
 # => FALSE

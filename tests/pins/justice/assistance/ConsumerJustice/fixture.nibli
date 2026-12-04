@@ -5,8 +5,6 @@ authorized(JDomainEvidence, JEvidenceAuthority, JDomainRecord).
 authorized(JDomainReader, JChallengeReaderAuthority, JDomainRecord).
 authorized(JDomainReview, JIndependentReviewAuthority, JDomainRecord).
 authorized(JDomainSource, JSourceAuthority, JDomainRecord).
-observe(JDomainEvidence, JDomainRecord, JDomainAlternate, JAlternateReaderScope).
-observe(JDomainEvidence, JDomainRecord, JDomainAuditor, JAuditReaderScope).
 observe(JDomainEvidence, JDomainRecord, JDomainBasis, JEvidenceRecordScope).
 observe(JDomainEvidence, JDomainRecord, JDomainCase, JCaseScope).
 observe(JDomainEvidence, JDomainRecord, JDomainChallenge, JChallengeScope).
@@ -18,7 +16,6 @@ observe(JDomainEvidence, JDomainRecord, JDomainEpoch, JEpochScope).
 observe(JDomainEvidence, JDomainRecord, JDomainJurisdiction, JJurisdictionScope).
 observe(JDomainEvidence, JDomainRecord, JDomainOperator, JOperatorScope).
 observe(JDomainEvidence, JDomainRecord, JDomainOtherParty, JOtherPartyScope).
-observe(JDomainEvidence, JDomainRecord, JDomainReader, JChallengeReaderScope).
 observe(JDomainEvidence, JDomainRecord, JDomainRemedy, JRemedyScope).
 observe(JDomainEvidence, JDomainRecord, JDomainScope, JLegalScopeScope).
 observe(JDomainEvidence, JDomainRecord, JDomainSubject, JSubjectScope).
@@ -45,7 +42,6 @@ observe(JDomainReview, JDomainRecord, JDomainDefender, JDefenderScope).
 observe(JDomainReview, JDomainRecord, ConsumerJustice, JDomainScope).
 observe(JDomainReview, JDomainRecord, JDomainEnd, JSourceBoundEndScope).
 observe(JDomainReview, JDomainRecord, JDomainEpoch, JEpochScope).
-observe(JDomainReview, JDomainRecord, JDomainJurisdiction, JJurisdictionScope).
 observe(JDomainReview, JDomainRecord, JDomainOperator, JOperatorScope).
 observe(JDomainReview, JDomainRecord, JDomainOtherParty, JOtherPartyScope).
 observe(JDomainReview, JDomainRecord, JDomainReader, JChallengeReaderScope).

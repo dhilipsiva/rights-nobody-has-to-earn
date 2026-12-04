@@ -26,7 +26,6 @@ observe(ECUnauthSharedV18, ECUnauthSharedV16, ECUnauthSharedV75, ECTerritoryScop
 observe(ECUnauthSharedV20, ECUnauthSharedV16, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV18, ECUnauthSharedV16, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV20, ECUnauthSharedV16, ECUnauthSharedV57, ECJurisdictionScope).
-observe(ECUnauthSharedV18, ECUnauthSharedV16, ECUnauthSharedV57, ECJurisdictionScope).
 observe(ECUnauthSharedV20, ECUnauthSharedV16, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV18, ECUnauthSharedV16, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV20, ECUnauthSharedV16, ECUnauthSharedV13, ECResponsibleActorScope).
@@ -126,7 +125,6 @@ observe(ECUnauthSharedV42, ECUnauthSharedV40, ECUnauthSharedV75, ECTerritoryScop
 observe(ECUnauthSharedV44, ECUnauthSharedV40, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV42, ECUnauthSharedV40, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV44, ECUnauthSharedV40, ECUnauthSharedV57, ECJurisdictionScope).
-observe(ECUnauthSharedV42, ECUnauthSharedV40, ECUnauthSharedV57, ECJurisdictionScope).
 observe(ECUnauthSharedV44, ECUnauthSharedV40, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV42, ECUnauthSharedV40, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV44, ECUnauthSharedV40, ECUnauthSharedV37, ECResponsibleActorScope).
@@ -263,7 +261,6 @@ observe(ECUnauthSharedV69, ECUnauth0Record, ECUnauthSharedV75, ECTerritoryScope)
 observe(ECUnauthSharedV72, ECUnauth0Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV69, ECUnauth0Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV72, ECUnauth0Record, ECUnauthSharedV57, ECJurisdictionScope).
-observe(ECUnauthSharedV69, ECUnauth0Record, ECUnauthSharedV57, ECJurisdictionScope).
 observe(ECUnauthSharedV72, ECUnauth0Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV69, ECUnauth0Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV72, ECUnauth0Record, ECUnauthSharedV60, ECResponsibleActorScope).
@@ -410,7 +407,6 @@ observe(ECUnauthSharedV69, ECUnauth1Record, ECUnauthSharedV75, ECTerritoryScope)
 observe(ECUnauthSharedV72, ECUnauth1Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV69, ECUnauth1Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV72, ECUnauth1Record, ECUnauthSharedV57, ECJurisdictionScope).
-observe(ECUnauthSharedV69, ECUnauth1Record, ECUnauthSharedV57, ECJurisdictionScope).
 observe(ECUnauthSharedV72, ECUnauth1Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV69, ECUnauth1Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV72, ECUnauth1Record, ECUnauthSharedV60, ECResponsibleActorScope).
@@ -557,7 +553,6 @@ observe(ECUnauthSharedV69, ECUnauth2Record, ECUnauthSharedV75, ECTerritoryScope)
 observe(ECUnauthSharedV72, ECUnauth2Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV69, ECUnauth2Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV72, ECUnauth2Record, ECUnauthSharedV57, ECJurisdictionScope).
-observe(ECUnauthSharedV69, ECUnauth2Record, ECUnauthSharedV57, ECJurisdictionScope).
 observe(ECUnauthSharedV72, ECUnauth2Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV69, ECUnauth2Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV72, ECUnauth2Record, ECUnauthSharedV60, ECResponsibleActorScope).
@@ -704,7 +699,6 @@ observe(ECUnauthSharedV69, ECUnauth3Record, ECUnauthSharedV75, ECTerritoryScope)
 observe(ECUnauthSharedV72, ECUnauth3Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV69, ECUnauth3Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV72, ECUnauth3Record, ECUnauthSharedV57, ECJurisdictionScope).
-observe(ECUnauthSharedV69, ECUnauth3Record, ECUnauthSharedV57, ECJurisdictionScope).
 observe(ECUnauthSharedV72, ECUnauth3Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV69, ECUnauth3Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV72, ECUnauth3Record, ECUnauthSharedV60, ECResponsibleActorScope).
@@ -851,7 +845,6 @@ observe(ECUnauthSharedV69, ECUnauth4Record, ECUnauthSharedV75, ECTerritoryScope)
 observe(ECUnauthSharedV72, ECUnauth4Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV69, ECUnauth4Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV72, ECUnauth4Record, ECUnauthSharedV57, ECJurisdictionScope).
-observe(ECUnauthSharedV69, ECUnauth4Record, ECUnauthSharedV57, ECJurisdictionScope).
 observe(ECUnauthSharedV72, ECUnauth4Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV69, ECUnauth4Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV72, ECUnauth4Record, ECUnauthSharedV60, ECResponsibleActorScope).
@@ -998,7 +991,6 @@ observe(ECUnauthSharedV69, ECUnauth5Record, ECUnauthSharedV75, ECTerritoryScope)
 observe(ECUnauthSharedV72, ECUnauth5Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV69, ECUnauth5Record, ECUnauthSharedV62, ECAffectedPopulationScope).
 observe(ECUnauthSharedV72, ECUnauth5Record, ECUnauthSharedV57, ECJurisdictionScope).
-observe(ECUnauthSharedV69, ECUnauth5Record, ECUnauthSharedV57, ECJurisdictionScope).
 observe(ECUnauthSharedV72, ECUnauth5Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV69, ECUnauth5Record, ECUnauthSharedV71, ECLegalScopeScope).
 observe(ECUnauthSharedV72, ECUnauth5Record, ECUnauthSharedV60, ECResponsibleActorScope).

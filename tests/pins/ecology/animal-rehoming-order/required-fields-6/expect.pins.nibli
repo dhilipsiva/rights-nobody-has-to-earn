@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECAnimalRehomingOrder, ECKindScope).
+# Withhold one required observation: observe($review, $record, ECArrangeExactSuitableAnimalRehoming, ECAnimalRemedyActionScope).
 ? complete(ECOmitF0Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAnimalRehomingOrderTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($review, $record, ECIndependentAdjudicatedAnimalInterestInjuryOrUrgentPlausibleProtectionBasis, ECAnimalRemedyBasisScope).
 ? complete(ECOmitF1Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECArrangeExactSuitableAnimalRehoming, ECAnimalRemedyActionScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF2Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentAdjudicatedAnimalInterestInjuryOrUrgentPlausibleProtectionBasis, ECAnimalRemedyBasisScope).
+# Withhold one required observation: observe($review, $record, ECNecessaryProportionateParticularOrderWithHumanRightsNoticeReviewAndAppeal, ECAnimalRemedyProcedureScope).
 ? complete(ECOmitF3Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF4Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNecessaryProportionateParticularOrderWithHumanRightsNoticeReviewAndAppeal, ECAnimalRemedyProcedureScope).
+# Withhold one required observation: observe($review, $record, ECNoHumanPunishmentSearchEntrySeizureOrCustodyAuthorityWithoutSeparateLawfulJusticeGate, ECAnimalRemedyHumanCoercionBoundaryScope).
 ? complete(ECOmitF5Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($review, $record, ECNoPerformedRescueTreatmentTransferRestorationOrDeliveryInferred, ECAnimalRemedyNoExecutionInferenceScope).
 ? complete(ECOmitF6Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoHumanPunishmentSearchEntrySeizureOrCustodyAuthorityWithoutSeparateLawfulJusticeGate, ECAnimalRemedyHumanCoercionBoundaryScope).
+# Withhold one required observation: observe($review, $record, ECPaymentDoesNotDischargeRescueCareRestorationOrNonRepetition, ECAnimalRemedyNonSubstitutionScope).
 ? complete(ECOmitF7Record, ECAnimalRehomingOrder, ECOmitSharedV46).
 # => FALSE

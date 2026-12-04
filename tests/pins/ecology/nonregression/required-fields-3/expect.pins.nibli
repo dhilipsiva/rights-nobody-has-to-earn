@@ -6,21 +6,21 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyCeilingJurisdictionScope).
 ? complete(ECOmitF1Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF2Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF3Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyCeilingPlaceScope).
 ? complete(ECOmitF4Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyCeilingPlaceScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF5Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF6Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $population, ECDependencyCeilingAffectedPopulationScope).
 ? complete(ECOmitF7Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE

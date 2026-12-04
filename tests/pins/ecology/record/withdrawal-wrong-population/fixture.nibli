@@ -26,7 +26,6 @@ observe(ECLifecycleTargetV17, ECLifecycleTargetV15, ECLifecycleTargetV70, ECTerr
 observe(ECLifecycleTargetV19, ECLifecycleTargetV15, ECLifecycleTargetV59, ECAffectedPopulationScope).
 observe(ECLifecycleTargetV17, ECLifecycleTargetV15, ECLifecycleTargetV59, ECAffectedPopulationScope).
 observe(ECLifecycleTargetV19, ECLifecycleTargetV15, ECLifecycleTargetV55, ECJurisdictionScope).
-observe(ECLifecycleTargetV17, ECLifecycleTargetV15, ECLifecycleTargetV55, ECJurisdictionScope).
 observe(ECLifecycleTargetV19, ECLifecycleTargetV15, ECLifecycleTargetV66, ECLegalScopeScope).
 observe(ECLifecycleTargetV17, ECLifecycleTargetV15, ECLifecycleTargetV66, ECLegalScopeScope).
 observe(ECLifecycleTargetV19, ECLifecycleTargetV15, ECLifecycleTargetV12, ECResponsibleActorScope).
@@ -126,7 +125,6 @@ observe(ECLifecycleTargetV41, ECLifecycleTargetV39, ECLifecycleTargetV70, ECTerr
 observe(ECLifecycleTargetV43, ECLifecycleTargetV39, ECLifecycleTargetV59, ECAffectedPopulationScope).
 observe(ECLifecycleTargetV41, ECLifecycleTargetV39, ECLifecycleTargetV59, ECAffectedPopulationScope).
 observe(ECLifecycleTargetV43, ECLifecycleTargetV39, ECLifecycleTargetV55, ECJurisdictionScope).
-observe(ECLifecycleTargetV41, ECLifecycleTargetV39, ECLifecycleTargetV55, ECJurisdictionScope).
 observe(ECLifecycleTargetV43, ECLifecycleTargetV39, ECLifecycleTargetV66, ECLegalScopeScope).
 observe(ECLifecycleTargetV41, ECLifecycleTargetV39, ECLifecycleTargetV66, ECLegalScopeScope).
 observe(ECLifecycleTargetV43, ECLifecycleTargetV39, ECLifecycleTargetV36, ECResponsibleActorScope).
@@ -264,7 +262,6 @@ observe(ECLifecycleTargetV64, ECLifecycleTargetV62, ECLifecycleTargetV70, ECTerr
 observe(ECLifecycleTargetV67, ECLifecycleTargetV62, ECLifecycleTargetV59, ECAffectedPopulationScope).
 observe(ECLifecycleTargetV64, ECLifecycleTargetV62, ECLifecycleTargetV59, ECAffectedPopulationScope).
 observe(ECLifecycleTargetV67, ECLifecycleTargetV62, ECLifecycleTargetV55, ECJurisdictionScope).
-observe(ECLifecycleTargetV64, ECLifecycleTargetV62, ECLifecycleTargetV55, ECJurisdictionScope).
 observe(ECLifecycleTargetV67, ECLifecycleTargetV62, ECLifecycleTargetV66, ECLegalScopeScope).
 observe(ECLifecycleTargetV64, ECLifecycleTargetV62, ECLifecycleTargetV66, ECLegalScopeScope).
 observe(ECLifecycleTargetV67, ECLifecycleTargetV62, FSBOD_29, ECResponsibleActorScope).
@@ -402,7 +399,6 @@ observe(ECLifecycleDefectV19, ECLifecycleDefectV17, ECLifecycleTargetV70, ECTerr
 observe(ECLifecycleDefectV22, ECLifecycleDefectV17, ECWrongAffectedIdentity, ECAffectedPopulationScope).
 observe(ECLifecycleDefectV19, ECLifecycleDefectV17, ECWrongAffectedIdentity, ECAffectedPopulationScope).
 observe(ECLifecycleDefectV22, ECLifecycleDefectV17, ECLifecycleTargetV55, ECJurisdictionScope).
-observe(ECLifecycleDefectV19, ECLifecycleDefectV17, ECLifecycleTargetV55, ECJurisdictionScope).
 observe(ECLifecycleDefectV22, ECLifecycleDefectV17, ECLifecycleTargetV66, ECLegalScopeScope).
 observe(ECLifecycleDefectV19, ECLifecycleDefectV17, ECLifecycleTargetV66, ECLegalScopeScope).
 observe(ECLifecycleDefectV22, ECLifecycleDefectV17, ECLifecycleDefectV12, ECResponsibleActorScope).

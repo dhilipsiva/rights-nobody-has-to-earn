@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECFinalIndependentMeritsNotInitiatorAdviceOrInterimOrder, ECFinalDispositionScope).
+# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF0Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($review, $record, ECNoGuardianAlternateAdvocacyOrRegulatoryFunctionInFinalMerits, ECSubstituteMeritsSeparationScope).
 ? complete(ECOmitF1Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($review, $record, ECNoRestartByGroundOfficeLabelReviewerOrWindowChange, ECNoReplayEvasionScope).
 ? complete(ECOmitF2Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoGuardianAlternateAdvocacyOrRegulatoryFunctionInFinalMerits, ECSubstituteMeritsSeparationScope).
+# Withhold one required observation: observe($review, $record, ECOnlyMateriallyNewAuthorizationOrEvidenceMayOpenAnotherPair, ECMaterialNoveltyScope).
 ? complete(ECOmitF3Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoRestartByGroundOfficeLabelReviewerOrWindowChange, ECNoReplayEvasionScope).
+# Withhold one required observation: observe($review, $record, ECOutcomeDistinguishesProtectionDutiesFromRestrictionOfTheExactChallengedAct, ECFinalOutcomeScopeScope).
 ? complete(ECOmitF4Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECOnlyMateriallyNewAuthorizationOrEvidenceMayOpenAnotherPair, ECMaterialNoveltyScope).
+# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF5Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECOutcomeDistinguishesProtectionDutiesFromRestrictionOfTheExactChallengedAct, ECFinalOutcomeScopeScope).
+# Withhold one required observation: observe($review, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF6Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($review, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF7Record, ECSubstituteFinalGuardianMerits, ECOmitSharedV50).
 # => FALSE

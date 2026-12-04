@@ -26,7 +26,6 @@ observe(ECNoiseV22, ECNoiseV20, ECNoiseV28, ECTerritoryScope).
 observe(ECNoiseV25, ECNoiseV20, ECNoiseV17, ECAffectedPopulationScope).
 observe(ECNoiseV22, ECNoiseV20, ECNoiseV17, ECAffectedPopulationScope).
 observe(ECNoiseV25, ECNoiseV20, ECNoiseV12, ECJurisdictionScope).
-observe(ECNoiseV22, ECNoiseV20, ECNoiseV12, ECJurisdictionScope).
 observe(ECNoiseV25, ECNoiseV20, ECNoiseV24, ECLegalScopeScope).
 observe(ECNoiseV22, ECNoiseV20, ECNoiseV24, ECLegalScopeScope).
 observe(ECNoiseV25, ECNoiseV20, ECNoiseV14, ECResponsibleActorScope).
@@ -76,9 +75,7 @@ observe(ECNoiseV22, ECNoiseV20, ECNoiseV0, ECCrossBoundaryActivityScope).
 observe(ECNoiseV25, ECNoiseV20, ECNoiseV5, ECMaterialControllerScope).
 observe(ECNoiseV22, ECNoiseV20, ECNoiseV5, ECMaterialControllerScope).
 observe(ECNoiseV25, ECNoiseV20, ECNoiseV15, ECOriginJurisdictionScope).
-observe(ECNoiseV22, ECNoiseV20, ECNoiseV15, ECOriginJurisdictionScope).
 observe(ECNoiseV25, ECNoiseV20, ECNoiseV7, ECDestinationJurisdictionScope).
-observe(ECNoiseV22, ECNoiseV20, ECNoiseV7, ECDestinationJurisdictionScope).
 observe(ECNoiseV25, ECNoiseV20, ECCommonMinimaInterregionalEffectsAndPortabilityRemainBinding, ECCommonCompetenceScope).
 observe(ECNoiseV22, ECNoiseV20, ECCommonMinimaInterregionalEffectsAndPortabilityRemainBinding, ECCommonCompetenceScope).
 observe(ECNoiseV25, ECNoiseV20, ECRegionalResidualPolicyAndStrongerCompatibleProtectionPreserved, ECRegionalCompetenceScope).

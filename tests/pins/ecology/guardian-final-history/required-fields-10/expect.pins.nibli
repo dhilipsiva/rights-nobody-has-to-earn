@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $ground, ECStayGroundScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
 ? complete(ECOmitF0Record, ECHistoricalGuardianFinalDisposition, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $merits_end, ECOriginalFinalDispositionEndScope).
 ? complete(ECOmitF1Record, ECHistoricalGuardianFinalDisposition, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $merits_end, ECOriginalFinalDispositionEndScope).
+# Withhold one required observation: observe($source, $record, $merits_evaluation, ECOriginalFinalDispositionEvaluationScope).
 ? complete(ECOmitF2Record, ECHistoricalGuardianFinalDisposition, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $merits_evaluation, ECOriginalFinalDispositionEvaluationScope).
+# Withhold one required observation: observe($source, $record, $merits_kind, ECOriginalFinalDispositionKindScope).
 ? complete(ECOmitF3Record, ECHistoricalGuardianFinalDisposition, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $merits_kind, ECOriginalFinalDispositionKindScope).
+# Withhold one required observation: observe($source, $record, $merits_operator, ECOriginalFinalDispositionCourtScope).
 ? complete(ECOmitF4Record, ECHistoricalGuardianFinalDisposition, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $merits_operator, ECOriginalFinalDispositionCourtScope).
+# Withhold one required observation: observe($source, $record, $merits_record, ECOriginalFinalDispositionRecordScope).
 ? complete(ECOmitF5Record, ECHistoricalGuardianFinalDisposition, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $merits_record, ECOriginalFinalDispositionRecordScope).
+# Withhold one required observation: observe($source, $record, $merits_review, ECOriginalFinalDispositionReviewerScope).
 ? complete(ECOmitF6Record, ECHistoricalGuardianFinalDisposition, ECOmitSharedV45).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $merits_review, ECOriginalFinalDispositionReviewerScope).
+# Withhold one required observation: observe($source, $record, $merits_revision, ECOriginalFinalDispositionRevisionScope).
 ? complete(ECOmitF7Record, ECHistoricalGuardianFinalDisposition, ECOmitSharedV45).
 # => FALSE

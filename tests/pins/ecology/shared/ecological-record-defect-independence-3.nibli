@@ -21,7 +21,6 @@ observe(ECFusedR0V19, ECFusedR0V17, Class7IndependentRecordDefect, ECDirectEffec
 observe(ECFusedR0V19, ECFusedR0V17, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 observe(ECFusedR0V19, ECFusedR0V17, ECFusedR0V0, ECAlternateReaderScope).
 observe(ECFusedR0V19, ECFusedR0V17, ECFusedR0V1, ECAuditReaderScope).
-observe(ECFusedR0V19, ECFusedR0V17, ECFusedR0V10, ECJurisdictionScope).
 observe(ECFusedR0V19, ECFusedR0V17, ECFusedR0V11, ECMethodVersionScope).
 observe(ECFusedR0V19, ECFusedR0V17, ECFusedR0V12, ECResponsibleActorScope).
 observe(ECFusedR0V19, ECFusedR0V17, ECFusedR0V13, ECPlaceScope).
@@ -129,7 +128,6 @@ observe(ECFusedR1V19, ECFusedR1V17, Class7IndependentRecordDefect, ECDirectEffec
 observe(ECFusedR1V19, ECFusedR1V17, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 observe(ECFusedR1V19, ECFusedR1V17, ECFusedR1V0, ECAlternateReaderScope).
 observe(ECFusedR1V19, ECFusedR1V17, ECFusedR1V1, ECAuditReaderScope).
-observe(ECFusedR1V19, ECFusedR1V17, ECFusedR1V10, ECJurisdictionScope).
 observe(ECFusedR1V19, ECFusedR1V17, ECFusedR1V11, ECMethodVersionScope).
 observe(ECFusedR1V19, ECFusedR1V17, ECFusedR1V12, ECResponsibleActorScope).
 observe(ECFusedR1V19, ECFusedR1V17, ECFusedR1V13, ECPlaceScope).
@@ -237,7 +235,6 @@ observe(ECFusedR2V19, ECFusedR2V17, Class7IndependentRecordDefect, ECDirectEffec
 observe(ECFusedR2V19, ECFusedR2V17, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 observe(ECFusedR2V19, ECFusedR2V17, ECFusedR2V0, ECAlternateReaderScope).
 observe(ECFusedR2V19, ECFusedR2V17, ECFusedR2V1, ECAuditReaderScope).
-observe(ECFusedR2V19, ECFusedR2V17, ECFusedR2V10, ECJurisdictionScope).
 observe(ECFusedR2V19, ECFusedR2V17, ECFusedR2V11, ECMethodVersionScope).
 observe(ECFusedR2V19, ECFusedR2V17, ECFusedR2V12, ECResponsibleActorScope).
 observe(ECFusedR2V19, ECFusedR2V17, ECFusedR2V13, ECPlaceScope).

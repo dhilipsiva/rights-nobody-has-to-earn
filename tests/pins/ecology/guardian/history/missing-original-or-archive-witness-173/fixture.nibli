@@ -26,7 +26,6 @@ observe(ECArchivedFinalityV40, ECArchivedFinalityV38, ECArchiveEvidenceCourtV50,
 observe(ECArchivedFinalityV43, ECArchivedFinalityV38, ECArchiveEvidenceCourtV37, ECAffectedPopulationScope).
 observe(ECArchivedFinalityV40, ECArchivedFinalityV38, ECArchiveEvidenceCourtV37, ECAffectedPopulationScope).
 observe(ECArchivedFinalityV43, ECArchivedFinalityV38, ECArchiveEvidenceCourtV32, ECJurisdictionScope).
-observe(ECArchivedFinalityV40, ECArchivedFinalityV38, ECArchiveEvidenceCourtV32, ECJurisdictionScope).
 observe(ECArchivedFinalityV43, ECArchivedFinalityV38, ECArchiveEvidenceCourtV46, ECLegalScopeScope).
 observe(ECArchivedFinalityV40, ECArchivedFinalityV38, ECArchiveEvidenceCourtV46, ECLegalScopeScope).
 observe(ECArchivedFinalityV43, ECArchivedFinalityV38, ECArchivedFinalityV30, ECResponsibleActorScope).
@@ -172,5 +171,5 @@ observe(ECArchiveEvidenceCourtV44, ECArchiveEvidenceCourtV41, ECArchiveEvidenceC
 observe(ECArchiveEvidenceCourtV44, ECArchiveEvidenceCourtV41, ECArchiveEvidenceCourtV46, ECLegalScopeScope).
 observe(ECArchiveEvidenceCourtV44, ECArchiveEvidenceCourtV41, ECArchiveEvidenceCourtV52, ECWindowScope).
 observe(ECArchiveEvidenceCourtV44, ECArchiveEvidenceCourtV41, ECArchiveEvidenceCourtV48, ECStartScope).
-observe(ECArchiveEvidenceCourtV44, ECArchiveEvidenceCourtV41, ECArchiveEvidenceCourtV8, ECFreshEvaluationScope).
+observe(ECArchiveEvidenceCourtV44, ECArchiveEvidenceCourtV41, ECArchiveEvidenceCourtV7, ECEndScope).
 observe(ECArchiveEvidenceCourtV44, ECArchiveEvidenceCourtV41, ECFinalIndependentMeritsNotInitiatorAdviceOrInterimOrder, ECFinalDispositionScope).

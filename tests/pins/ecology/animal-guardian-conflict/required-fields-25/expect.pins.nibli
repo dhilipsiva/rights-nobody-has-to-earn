@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, Class4IndependentNonAggregatedProtectionDecision, ECDirectEffectClassScope).
+# Withhold one required observation: observe($source, $record, ECApplyEveryHardProhibitionFirstThenGivePublicReasonsForLeastHarmCompatibleRoute, ECConflictDecisionRuleScope).
 ? complete(ECOmitF0Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($source, $record, ECIndependentGuardianAnimalConflictDecision, ECKindScope).
 ? complete(ECOmitF1Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECApplyEveryHardProhibitionFirstThenGivePublicReasonsForLeastHarmCompatibleRoute, ECConflictDecisionRuleScope).
+# Withhold one required observation: observe($source, $record, ECIndependentGuardianAnimalConflictDecisionTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF2Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentGuardianAnimalConflictDecision, ECKindScope).
+# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF3Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentGuardianAnimalConflictDecisionTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($source, $record, ECNeitherOfficeHasPriorityAndNoUtilityWorthOrCompensationScalarReplacesAnAxis, ECConflictNoOfficeOrScorePriorityScope).
 ? complete(ECOmitF4Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF5Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNeitherOfficeHasPriorityAndNoUtilityWorthOrCompensationScalarReplacesAnAxis, ECConflictNoOfficeOrScorePriorityScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF6Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF7Record, ECIndependentGuardianAnimalConflictDecision, ECOmitSharedV340).
 # => FALSE

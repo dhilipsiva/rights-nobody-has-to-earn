@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
+# Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? complete(ECOmitF0Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $end, ECEndScope).
+# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
 ? complete(ECOmitF1Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evaluation, ECFreshEvaluationScope).
+# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
 ? complete(ECOmitF2Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
 ? complete(ECOmitF3Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $ground, ECAnimalGraveRiskGroundScope).
 ? complete(ECOmitF4Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $ground, ECAnimalGraveRiskGroundScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyAnimalCoverageJurisdictionScope).
 ? complete(ECOmitF5Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyAnimalCoverageJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
 ? complete(ECOmitF6Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF7Record, ECGraveAnimalRiskResponseTest, ECOmitSharedV51).
 # => FALSE

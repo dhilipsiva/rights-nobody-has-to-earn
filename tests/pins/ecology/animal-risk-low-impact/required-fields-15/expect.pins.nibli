@@ -1,20 +1,17 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-:expect-pins 6
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+:expect-pins 5
+# Withhold one required observation: observe($source, $record, ECPositivelyNonlethalNonInvasiveAndNonHighSeverity, ECLowImpactAnimalUseFindingScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF0Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositivelyNonlethalNonInvasiveAndNonHighSeverity, ECLowImpactAnimalUseFindingScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF1Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF2Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF3Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
-? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF4Record).
-# => FALSE
 # Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
-? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF5Record).
+? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF4Record).
 # => FALSE

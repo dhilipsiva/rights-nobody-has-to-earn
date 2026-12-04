@@ -26,7 +26,6 @@ observe(ECExtendedTaxonV18, ECExtendedTaxonV16, ECExtendedTaxonV25, ECTerritoryS
 observe(ECExtendedTaxonV21, ECExtendedTaxonV16, ECExtendedTaxonV13, ECAffectedPopulationScope).
 observe(ECExtendedTaxonV18, ECExtendedTaxonV16, ECExtendedTaxonV13, ECAffectedPopulationScope).
 observe(ECExtendedTaxonV21, ECExtendedTaxonV16, ECExtendedTaxonV9, ECJurisdictionScope).
-observe(ECExtendedTaxonV18, ECExtendedTaxonV16, ECExtendedTaxonV9, ECJurisdictionScope).
 observe(ECExtendedTaxonV21, ECExtendedTaxonV16, ECExtendedTaxonV20, ECLegalScopeScope).
 observe(ECExtendedTaxonV18, ECExtendedTaxonV16, ECExtendedTaxonV20, ECLegalScopeScope).
 observe(ECExtendedTaxonV21, ECExtendedTaxonV16, FSBOD_28, ECResponsibleActorScope).
@@ -112,7 +111,6 @@ observe(ECExtendedAnimalV18, ECExtendedAnimalV16, ECExtendedAnimalV28, ECTerrito
 observe(ECExtendedAnimalV21, ECExtendedAnimalV16, ECExtendedAnimalV13, ECAffectedPopulationScope).
 observe(ECExtendedAnimalV18, ECExtendedAnimalV16, ECExtendedAnimalV13, ECAffectedPopulationScope).
 observe(ECExtendedAnimalV21, ECExtendedAnimalV16, ECExtendedAnimalV9, ECJurisdictionScope).
-observe(ECExtendedAnimalV18, ECExtendedAnimalV16, ECExtendedAnimalV9, ECJurisdictionScope).
 observe(ECExtendedAnimalV21, ECExtendedAnimalV16, ECExtendedAnimalV20, ECLegalScopeScope).
 observe(ECExtendedAnimalV18, ECExtendedAnimalV16, ECExtendedAnimalV20, ECLegalScopeScope).
 observe(ECExtendedAnimalV21, ECExtendedAnimalV16, ECExtendedAnimalV11, ECResponsibleActorScope).
@@ -212,7 +210,6 @@ observe(ECUnregisteredAnimalRescueV18, ECUnregisteredAnimalRescueV16, ECUnregist
 observe(ECUnregisteredAnimalRescueV21, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV13, ECAffectedPopulationScope).
 observe(ECUnregisteredAnimalRescueV18, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV13, ECAffectedPopulationScope).
 observe(ECUnregisteredAnimalRescueV21, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV9, ECJurisdictionScope).
-observe(ECUnregisteredAnimalRescueV18, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV9, ECJurisdictionScope).
 observe(ECUnregisteredAnimalRescueV21, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV20, ECLegalScopeScope).
 observe(ECUnregisteredAnimalRescueV18, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV20, ECLegalScopeScope).
 observe(ECUnregisteredAnimalRescueV21, ECUnregisteredAnimalRescueV16, ECUnregisteredAnimalRescueV11, ECResponsibleActorScope).
@@ -322,7 +319,6 @@ observe(ECRemovedTaxonV20, ECRemovedTaxonV18, ECRemovedTaxonV5, ECEndScope).
 observe(ECRemovedTaxonV20, ECRemovedTaxonV18, ECRemovedTaxonV6, ECFreshEvaluationScope).
 observe(ECRemovedTaxonV20, ECRemovedTaxonV18, ECRemovedTaxonV7, ECEvidenceRecordScope).
 observe(ECRemovedTaxonV20, ECRemovedTaxonV18, ECRemovedTaxonV8, ECEvidenceVersionScope).
-observe(ECRemovedTaxonV20, ECRemovedTaxonV18, ECRemovedTaxonV9, ECJurisdictionScope).
 observe(ECRemovedTaxonV20, ECRemovedTaxonV18, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 observe(ECRemovedTaxonV20, ECRemovedTaxonV18, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
 observe(ECRemovedTaxonV20, ECRemovedTaxonV18, ECTransparentContestableNonRegressionReviewProtectsDirectCoreAndUrgentCare, ECTaxonRemovalNonRegressionScope).

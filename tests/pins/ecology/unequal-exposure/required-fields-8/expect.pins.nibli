@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $case, ECCaseScope).
+# Withhold one required observation: observe($source, $record, $case, ECDependencyEnvironmentalClaimCaseScope).
 ? complete(ECOmitF0Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $case, ECDependencyEnvironmentalClaimCaseScope).
+# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
 ? complete(ECOmitF1Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
+# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
 ? complete(ECOmitF2Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
+# Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? complete(ECOmitF3Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $end, ECEndScope).
+# Withhold one required observation: observe($source, $record, $environmental_claim_end, ECDependencyEnvironmentalClaimEndScope).
 ? complete(ECOmitF4Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $environmental_claim_end, ECDependencyEnvironmentalClaimEndScope).
+# Withhold one required observation: observe($source, $record, $environmental_claim_evaluation, ECDependencyEnvironmentalClaimEvaluationScope).
 ? complete(ECOmitF5Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $environmental_claim_evaluation, ECDependencyEnvironmentalClaimEvaluationScope).
+# Withhold one required observation: observe($source, $record, $environmental_claim_evidence_record, ECDependencyEnvironmentalClaimEvidenceRecordScope).
 ? complete(ECOmitF6Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $environmental_claim_evidence_record, ECDependencyEnvironmentalClaimEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $environmental_claim_evidence_version, ECDependencyEnvironmentalClaimEvidenceVersionScope).
 ? complete(ECOmitF7Record, ECUnequalEnvironmentalExposure, ECOmitSharedV47).
 # => FALSE

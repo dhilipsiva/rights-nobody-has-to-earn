@@ -23,14 +23,11 @@ observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExport1Record, MPAffec
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExport1Scope, MPLegalScopeScope).
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExport1Version, MPSourceVersionScope).
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExport1Window, MPWindowScope).
-observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExportDefect1Alternate, MPAlternateReaderScope).
-observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExportDefect1Auditor, MPAuditReaderScope).
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExportDefect1Basis, MPEvidenceRecordScope).
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExportDefect1Challenge, MPChallengeScope).
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExportDefect1Correction, MPCorrectionScope).
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExportDefect1End, MPSourceBoundEndScope).
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExportDefect1Operator, MPOperatorScope).
-observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExportDefect1Reader, MPChallengeReaderScope).
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MPExportDefect1Remedy, MPRemedyScope).
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MinimalPrivatePurposeBoundEvidenceNoWorthRiskOrEligibilityReuse, MPPrivacyScope).
 observe(MPExportDefect1Evidence, MPExportDefect1Record, MobilityPluralityReviewedDefect, MPRecordKindScope).
@@ -44,7 +41,6 @@ observe(MPExportDefect1Review, MPExportDefect1Record, IndependentConstitutionalC
 observe(MPExportDefect1Review, MPExportDefect1Record, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPExportDefect1Review, MPExportDefect1Record, MPExport1Epoch, MPEpochScope).
 observe(MPExportDefect1Review, MPExportDefect1Record, MPExport1Holder, MPHolderScope).
-observe(MPExportDefect1Review, MPExportDefect1Record, MPExport1Jurisdiction, MPJurisdictionScope).
 observe(MPExportDefect1Review, MPExportDefect1Record, MPExport1Object, MPObjectScope).
 observe(MPExportDefect1Review, MPExportDefect1Record, MPExport1Record, MPAffectedRecordScope).
 observe(MPExportDefect1Review, MPExportDefect1Record, MPExport1Scope, MPLegalScopeScope).

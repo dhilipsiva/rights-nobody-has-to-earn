@@ -26,7 +26,6 @@ observe(ECPositiveV16, ECPositiveV14, ECPositiveV50, ECTerritoryScope).
 observe(ECPositiveV18, ECPositiveV14, ECPositiveV39, ECAffectedPopulationScope).
 observe(ECPositiveV16, ECPositiveV14, ECPositiveV39, ECAffectedPopulationScope).
 observe(ECPositiveV18, ECPositiveV14, ECPositiveV35, ECJurisdictionScope).
-observe(ECPositiveV16, ECPositiveV14, ECPositiveV35, ECJurisdictionScope).
 observe(ECPositiveV18, ECPositiveV14, ECPositiveV46, ECLegalScopeScope).
 observe(ECPositiveV16, ECPositiveV14, ECPositiveV46, ECLegalScopeScope).
 observe(ECPositiveV18, ECPositiveV14, ECPositiveV11, ECResponsibleActorScope).
@@ -126,7 +125,6 @@ observe(ECPositiveV44, ECPositiveV42, ECPositiveV50, ECTerritoryScope).
 observe(ECPositiveV47, ECPositiveV42, ECPositiveV39, ECAffectedPopulationScope).
 observe(ECPositiveV44, ECPositiveV42, ECPositiveV39, ECAffectedPopulationScope).
 observe(ECPositiveV47, ECPositiveV42, ECPositiveV35, ECJurisdictionScope).
-observe(ECPositiveV44, ECPositiveV42, ECPositiveV35, ECJurisdictionScope).
 observe(ECPositiveV47, ECPositiveV42, ECPositiveV46, ECLegalScopeScope).
 observe(ECPositiveV44, ECPositiveV42, ECPositiveV46, ECLegalScopeScope).
 observe(ECPositiveV47, ECPositiveV42, ECPositiveV37, ECResponsibleActorScope).

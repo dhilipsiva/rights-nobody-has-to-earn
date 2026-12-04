@@ -1,26 +1,23 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-:expect-pins 8
-# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+:expect-pins 7
+# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF0Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF1Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF2Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECPublicIndependentEvidenceResponsiveReviewAndTaxonSpecificReasons, ECTaxonProcedureScope).
 ? complete(ECOmitF3Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPublicIndependentEvidenceResponsiveReviewAndTaxonSpecificReasons, ECTaxonProcedureScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF4Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF5Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
-? complete(ECOmitF6Record, ECAnimalTaxonExtension, ECOmitSharedV24).
-# => FALSE
 # Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
-? complete(ECOmitF7Record, ECAnimalTaxonExtension, ECOmitSharedV24).
+? complete(ECOmitF6Record, ECAnimalTaxonExtension, ECOmitSharedV24).
 # => FALSE

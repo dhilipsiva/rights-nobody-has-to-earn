@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $external_animalcourt_temporal_record, ECExternalAnimalCourtTemporalRecordScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECExternalAnimalCourtJurisdictionScope).
 ? complete(ECOmitF0Record, ECAnimalCareRestitutionOrder, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $external_animalcourt_temporal_review, ECExternalAnimalCourtTemporalReviewScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
 ? complete(ECOmitF1Record, ECAnimalCareRestitutionOrder, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECExternalAnimalCourtJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF2Record, ECAnimalCareRestitutionOrder, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($source, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF3Record, ECAnimalCareRestitutionOrder, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $order, ECExactAnimalRemedyJudicialOrderScope).
 ? complete(ECOmitF4Record, ECAnimalCareRestitutionOrder, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($source, $record, $order, ECExternalAnimalCourtRecordScope).
 ? complete(ECOmitF5Record, ECAnimalCareRestitutionOrder, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $order, ECExactAnimalRemedyJudicialOrderScope).
+# Withhold one required observation: observe($source, $record, $place, ECPlaceScope).
 ? complete(ECOmitF6Record, ECAnimalCareRestitutionOrder, ECOmitSharedV47).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $order, ECExternalAnimalCourtRecordScope).
+# Withhold one required observation: observe($source, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF7Record, ECAnimalCareRestitutionOrder, ECOmitSharedV47).
 # => FALSE

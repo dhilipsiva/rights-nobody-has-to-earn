@@ -3,7 +3,8 @@
 //! Explicit semantic authoring, never a verification-time generator or gate.
 
 use super::procedural_load::{
-    PROMPT_REVIEW, REVIEW_SCOPE, WITHDRAWN, beneficial_kinds, fast_head, single_actor,
+    PROMPT_REVIEW, REVIEW_SCOPE, WITHDRAWN, beneficial_kinds, fast_head, role_attests_scope,
+    single_actor,
 };
 use super::{Base, Edit, Export};
 use crate::{cli::Error, context::Context};
@@ -191,7 +192,9 @@ fn premises(cards: &[Card], card: &Card) -> Vec<String> {
     }
     for (value, scope) in fields(card) {
         for (actor, _) in ATTESTERS {
-            atoms.push(observation(actor, "$record", value, scope));
+            if role_attests_scope(actor, scope) {
+                atoms.push(observation(actor, "$record", value, scope));
+            }
         }
     }
     atoms.extend(card.extra.clone());

@@ -442,7 +442,6 @@ observe(ECNoiseV23, ECNoiseV21, ECNoiseV77, ECTerritoryScope).
 observe(ECNoiseV26, ECNoiseV21, ECNoiseV65, ECAffectedPopulationScope).
 observe(ECNoiseV23, ECNoiseV21, ECNoiseV65, ECAffectedPopulationScope).
 observe(ECNoiseV26, ECNoiseV21, ECNoiseV61, ECJurisdictionScope).
-observe(ECNoiseV23, ECNoiseV21, ECNoiseV61, ECJurisdictionScope).
 observe(ECNoiseV26, ECNoiseV21, ECNoiseV73, ECLegalScopeScope).
 observe(ECNoiseV23, ECNoiseV21, ECNoiseV73, ECLegalScopeScope).
 observe(ECNoiseV26, ECNoiseV21, ECNoiseV18, ECResponsibleActorScope).
@@ -548,7 +547,6 @@ observe(ECNoiseV71, ECNoiseV68, ECNoiseV77, ECTerritoryScope).
 observe(ECNoiseV74, ECNoiseV68, ECNoiseV65, ECAffectedPopulationScope).
 observe(ECNoiseV71, ECNoiseV68, ECNoiseV65, ECAffectedPopulationScope).
 observe(ECNoiseV74, ECNoiseV68, ECNoiseV61, ECJurisdictionScope).
-observe(ECNoiseV71, ECNoiseV68, ECNoiseV61, ECJurisdictionScope).
 observe(ECNoiseV74, ECNoiseV68, ECNoiseV73, ECLegalScopeScope).
 observe(ECNoiseV71, ECNoiseV68, ECNoiseV73, ECLegalScopeScope).
 observe(ECNoiseV74, ECNoiseV68, FSBOD_09, ECResponsibleActorScope).
@@ -630,7 +628,6 @@ observe(ECNoiseV71, ECNoiseV68, ECNoiseV36, ECExternalScarcityEpochScope).
 observe(ECNoiseV74, ECNoiseV68, ECNoiseV35, ECExternalScarcityEndScope).
 observe(ECNoiseV71, ECNoiseV68, ECNoiseV35, ECExternalScarcityEndScope).
 observe(ECNoiseV74, ECNoiseV68, ECNoiseV61, ECExternalScarcityJurisdictionScope).
-observe(ECNoiseV71, ECNoiseV68, ECNoiseV61, ECExternalScarcityJurisdictionScope).
 observe(ECNoiseV74, ECNoiseV68, ECNoiseV73, ECExternalScarcityLegalScopeScope).
 observe(ECNoiseV71, ECNoiseV68, ECNoiseV73, ECExternalScarcityLegalScopeScope).
 observe(ECNoiseV74, ECNoiseV68, ECNoiseV3, ECExternalScarcityCaseScope).

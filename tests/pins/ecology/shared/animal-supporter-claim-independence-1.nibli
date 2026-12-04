@@ -14,7 +14,6 @@ observe(ECFusedR0V20, ECFusedR0V18, ECChosenSupporterAnimalProtectionClaimTempor
 observe(ECFusedR0V20, ECFusedR0V18, ECFusedR0V0, ECAlternateReaderScope).
 observe(ECFusedR0V20, ECFusedR0V18, ECFusedR0V1, ECAuditReaderScope).
 observe(ECFusedR0V20, ECFusedR0V18, ECFusedR0V10, ECAnimalProtectionInitiatorScope).
-observe(ECFusedR0V20, ECFusedR0V18, ECFusedR0V11, ECJurisdictionScope).
 observe(ECFusedR0V20, ECFusedR0V18, ECFusedR0V12, ECMethodVersionScope).
 observe(ECFusedR0V20, ECFusedR0V18, ECFusedR0V13, ECResponsibleActorScope).
 observe(ECFusedR0V20, ECFusedR0V18, ECFusedR0V14, ECPlaceScope).

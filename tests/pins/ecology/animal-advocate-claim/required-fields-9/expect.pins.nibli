@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $animal_advocate_result_revision, ECDependencyAnimalAdvocateResultRevisionScope).
+# Withhold one required observation: observe($source, $record, $animal_advocate_result_source, ECDependencyAnimalAdvocateResultWriterScope).
 ? complete(ECOmitF0Record, ECAnimalAdvocateProtectionClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_advocate_result_source, ECDependencyAnimalAdvocateResultWriterScope).
+# Withhold one required observation: observe($source, $record, $animal_advocate_result_start, ECDependencyAnimalAdvocateResultStartScope).
 ? complete(ECOmitF1Record, ECAnimalAdvocateProtectionClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_advocate_result_start, ECDependencyAnimalAdvocateResultStartScope).
+# Withhold one required observation: observe($source, $record, $animal_advocate_result_window, ECDependencyAnimalAdvocateResultWindowScope).
 ? complete(ECOmitF2Record, ECAnimalAdvocateProtectionClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $animal_advocate_result_window, ECDependencyAnimalAdvocateResultWindowScope).
+# Withhold one required observation: observe($source, $record, $auditor, ECAuditReaderScope).
 ? complete(ECOmitF3Record, ECAnimalAdvocateProtectionClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $auditor, ECAuditReaderScope).
+# Withhold one required observation: observe($source, $record, $case, ECCaseScope).
 ? complete(ECOmitF4Record, ECAnimalAdvocateProtectionClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $case, ECCaseScope).
+# Withhold one required observation: observe($source, $record, $case, ECDependencyAnimalAdvocateResultCaseScope).
 ? complete(ECOmitF5Record, ECAnimalAdvocateProtectionClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $case, ECDependencyAnimalAdvocateResultCaseScope).
+# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
 ? complete(ECOmitF6Record, ECAnimalAdvocateProtectionClaim, ECOmitSharedV168).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
+# Withhold one required observation: observe($source, $record, $claim, ECAnimalProtectionClaimScope).
 ? complete(ECOmitF7Record, ECAnimalAdvocateProtectionClaim, ECOmitSharedV168).
 # => FALSE

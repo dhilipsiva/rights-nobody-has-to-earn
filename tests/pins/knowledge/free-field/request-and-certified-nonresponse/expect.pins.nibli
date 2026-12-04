@@ -29,7 +29,6 @@ observe(KnowledgeRequestEvidence, KnowledgeRequestRecord, KnowledgeRequestPeriod
 observe(KnowledgeRequestReview, KnowledgeRequestRecord, KnowledgeRequestPeriod, KnowledgeEvidencePeriodScope).
 observe(KnowledgeRequestSource, KnowledgeRequestRecord, KnowledgeRequestJurisdiction, KnowledgeJurisdictionScope).
 observe(KnowledgeRequestEvidence, KnowledgeRequestRecord, KnowledgeRequestJurisdiction, KnowledgeJurisdictionScope).
-observe(KnowledgeRequestReview, KnowledgeRequestRecord, KnowledgeRequestJurisdiction, KnowledgeJurisdictionScope).
 observe(KnowledgeRequestSource, KnowledgeRequestRecord, KnowledgeRequestScope, KnowledgeLegalScope).
 observe(KnowledgeRequestEvidence, KnowledgeRequestRecord, KnowledgeRequestScope, KnowledgeLegalScope).
 observe(KnowledgeRequestReview, KnowledgeRequestRecord, KnowledgeRequestScope, KnowledgeLegalScope).
@@ -40,10 +39,8 @@ observe(KnowledgeRequestSource, KnowledgeRequestRecord, CurrentReconciledKnowled
 observe(KnowledgeRequestEvidence, KnowledgeRequestRecord, CurrentReconciledKnowledgeRecord, KnowledgeCurrentDispositionScope).
 observe(KnowledgeRequestReview, KnowledgeRequestRecord, CurrentReconciledKnowledgeRecord, KnowledgeCurrentDispositionScope).
 observe(KnowledgeRequestSource, KnowledgeRequestRecord, KnowledgeRequestReader, KnowledgeChallengeReaderScope).
-observe(KnowledgeRequestEvidence, KnowledgeRequestRecord, KnowledgeRequestReader, KnowledgeChallengeReaderScope).
 observe(KnowledgeRequestReview, KnowledgeRequestRecord, KnowledgeRequestReader, KnowledgeChallengeReaderScope).
 observe(KnowledgeRequestSource, KnowledgeRequestRecord, KnowledgeRequestAlternate, KnowledgeIndependentAlternateScope).
-observe(KnowledgeRequestEvidence, KnowledgeRequestRecord, KnowledgeRequestAlternate, KnowledgeIndependentAlternateScope).
 observe(KnowledgeRequestReview, KnowledgeRequestRecord, KnowledgeRequestAlternate, KnowledgeIndependentAlternateScope).
 observe(KnowledgeRequestSource, KnowledgeRequestRecord, KnowledgeRequestChallenge, KnowledgeChallengeScope).
 observe(KnowledgeRequestEvidence, KnowledgeRequestRecord, KnowledgeRequestChallenge, KnowledgeChallengeScope).

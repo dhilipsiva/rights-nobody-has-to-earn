@@ -29,10 +29,8 @@ observe(EqualityCaseSource, EqualityCaseRecord, CurrentReconciledEqualityRecord,
 observe(EqualityCaseEvidence, EqualityCaseRecord, CurrentReconciledEqualityRecord, EqualityCurrentDispositionScope).
 observe(EqualityCaseReview, EqualityCaseRecord, CurrentReconciledEqualityRecord, EqualityCurrentDispositionScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseReader, EqualityChallengeReaderScope).
-observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseReader, EqualityChallengeReaderScope).
 observe(EqualityCaseReview, EqualityCaseRecord, EqualityCaseReader, EqualityChallengeReaderScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseAlternate, EqualityIndependentAlternateScope).
-observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseAlternate, EqualityIndependentAlternateScope).
 observe(EqualityCaseReview, EqualityCaseRecord, EqualityCaseAlternate, EqualityIndependentAlternateScope).
 observe(EqualityCaseSource, EqualityCaseRecord, EqualityCaseChallenge, EqualityChallengeScope).
 observe(EqualityCaseEvidence, EqualityCaseRecord, EqualityCaseChallenge, EqualityChallengeScope).

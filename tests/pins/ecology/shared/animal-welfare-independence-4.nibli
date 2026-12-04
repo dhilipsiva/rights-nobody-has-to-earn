@@ -49,7 +49,6 @@ observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V23, ECTaxonPresumptionSourceScope)
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V24, ECWindowScope).
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V26, ECCaseScope).
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V3, ECAuditReaderScope).
-observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V35, ECJurisdictionScope).
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V39, ECPlaceScope).
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V4, ECChallengeRouteScope).
 observe(ECFusedR0V16, ECFusedR0V14, ECFusedR0V40, ECAffectedPopulationScope).
@@ -143,7 +142,6 @@ observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V23, ECTaxonPresumptionSourceScope)
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V24, ECWindowScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V26, ECCaseScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V3, ECAuditReaderScope).
-observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V35, ECJurisdictionScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V39, ECPlaceScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V4, ECChallengeRouteScope).
 observe(ECFusedR1V16, ECFusedR1V14, ECFusedR1V40, ECAffectedPopulationScope).
@@ -237,7 +235,6 @@ observe(ECFusedR2V16, ECFusedR2V14, ECFusedR2V23, ECTaxonPresumptionSourceScope)
 observe(ECFusedR2V16, ECFusedR2V14, ECFusedR2V24, ECWindowScope).
 observe(ECFusedR2V16, ECFusedR2V14, ECFusedR2V26, ECCaseScope).
 observe(ECFusedR2V16, ECFusedR2V14, ECFusedR2V3, ECAuditReaderScope).
-observe(ECFusedR2V16, ECFusedR2V14, ECFusedR2V35, ECJurisdictionScope).
 observe(ECFusedR2V16, ECFusedR2V14, ECFusedR2V39, ECPlaceScope).
 observe(ECFusedR2V16, ECFusedR2V14, ECFusedR2V4, ECChallengeRouteScope).
 observe(ECFusedR2V16, ECFusedR2V14, ECFusedR2V40, ECAffectedPopulationScope).
@@ -331,7 +328,6 @@ observe(ECFusedR3V16, ECFusedR3V14, ECFusedR3V23, ECTaxonPresumptionSourceScope)
 observe(ECFusedR3V16, ECFusedR3V14, ECFusedR3V24, ECWindowScope).
 observe(ECFusedR3V16, ECFusedR3V14, ECFusedR3V26, ECCaseScope).
 observe(ECFusedR3V16, ECFusedR3V14, ECFusedR3V3, ECAuditReaderScope).
-observe(ECFusedR3V16, ECFusedR3V14, ECFusedR3V35, ECJurisdictionScope).
 observe(ECFusedR3V16, ECFusedR3V14, ECFusedR3V39, ECPlaceScope).
 observe(ECFusedR3V16, ECFusedR3V14, ECFusedR3V4, ECChallengeRouteScope).
 observe(ECFusedR3V16, ECFusedR3V14, ECFusedR3V40, ECAffectedPopulationScope).

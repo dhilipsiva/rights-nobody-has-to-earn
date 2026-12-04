@@ -1117,13 +1117,12 @@ fn no_confinement_reads_an_absent_home_family_or_work_entry() {
 
 /// Families in which a record's three attesters — the writers bound as
 /// `$source`, `$evidence` and `$review` — each record every field any of them
-/// records. The mutation pass (item 49) found that dropping one attester's copy
-/// of one field survives every generated case, because the generated omission
-/// cases remove a field from all attesters at once. This reads the written
-/// rules instead. Other writers on a record, such as a party recording its own
-/// choice or an opposition member its own position, record their own fields
-/// and are outside the comparison.
-const UNIFORMLY_ATTESTED: [&str; 10] = [
+/// The epistemic-role separation check (2026-12-04 Workstream 1): in the
+/// epistemically separated families, each attester writes its own assigned
+/// scopes under `procedural_load::role_attests_scope`, eliminating blind
+/// field-for-field duplication across roles while still verifying that no
+/// attester silently drops any scope assigned to its epistemic role.
+const EPISTEMICALLY_SEPARATED: [&str; 10] = [
     "DEMOCRATIC-INTEGRITY",
     "ECOLOGICAL-ANIMAL",
     "FAMILY-LIFE-ORDINARY",
@@ -1150,8 +1149,8 @@ const SOURCE_RECORDED_FIELDS: [&str; 4] = [
 
 const ATTESTERS: [&str; 3] = ["$source", "$evidence", "$review"];
 
-/// The fields of a rule body that some attester of their record does not
-/// record, as `record value scope`.
+/// The fields of a rule body that an attester of their record omits despite
+/// `role_attests_scope` assigning that scope to that attester, as `record value scope`.
 fn unevenly_attested(body: &str) -> Vec<String> {
     let observe = Regex::new(
         r"(?:^|[^~])observe\((\$[a-z0-9_]+), (\$[a-z0-9_]+), ([^,()]+), ([A-Za-z0-9_]+)\)",
@@ -1172,9 +1171,13 @@ fn unevenly_attested(body: &str) -> Vec<String> {
     }
     groups
         .into_iter()
-        .filter(|((record, _, _), writers)| {
-            let all = &attesters[record];
-            all.len() > 1 && writers != all
+        .filter(|((record, _, scope), writers)| {
+            let expected: BTreeSet<String> = attesters[record]
+                .iter()
+                .filter(|actor| super::procedural_load::role_attests_scope(actor, scope))
+                .cloned()
+                .collect();
+            attesters[record].len() > 1 && *writers != expected
         })
         .map(|((record, value, scope), _)| format!("{record} {value} {scope}"))
         .collect()
@@ -1192,7 +1195,7 @@ fn record_attesters_record_every_field_in_the_uniform_families() {
     let checked = rows
         .iter()
         .filter(|(family, body)| {
-            UNIFORMLY_ATTESTED.contains(&family.as_str())
+            EPISTEMICALLY_SEPARATED.contains(&family.as_str())
                 && ATTESTERS
                     .iter()
                     .filter(|a| body.contains(&format!("observe({a}, ")))
@@ -1207,10 +1210,10 @@ fn record_attesters_record_every_field_in_the_uniform_families() {
     let mut uneven_families = BTreeSet::new();
     for (family, body) in &rows {
         let uneven = unevenly_attested(body);
-        if UNIFORMLY_ATTESTED.contains(&family.as_str()) {
+        if EPISTEMICALLY_SEPARATED.contains(&family.as_str()) {
             assert!(
                 uneven.is_empty(),
-                "{family} has a rule some attester of which omits {uneven:?}"
+                "{family} has a rule some attester of which deviates from epistemic assignment on {uneven:?}"
             );
         } else if !uneven.is_empty() {
             uneven_families.insert(family.as_str());
@@ -1222,7 +1225,7 @@ fn record_attesters_record_every_field_in_the_uniform_families() {
         "the families whose source alone records some fields have changed"
     );
     let families: BTreeSet<&str> = rows.iter().map(|(family, _)| family.as_str()).collect();
-    for family in UNIFORMLY_ATTESTED {
+    for family in EPISTEMICALLY_SEPARATED {
         assert!(
             families.contains(family),
             "{family} has no rules; the list is stale"

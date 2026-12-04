@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, Class10EqualDirectCoreAcrossAnimalContexts, ECDirectEffectClassScope).
+# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 ? complete(ECOmitF0Record, ECCaptiveWildAnimalProtection, ECOmitSharedV70).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($review, $record, ECCaptiveDisplayOrTradedWildAnimal, ECAnimalLivingContextScope).
 ? complete(ECOmitF1Record, ECCaptiveWildAnimalProtection, ECOmitSharedV70).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECCaptiveDisplayOrTradedWildAnimal, ECAnimalLivingContextScope).
+# Withhold one required observation: observe($review, $record, ECCaptiveWildAnimalProtection, ECKindScope).
 ? complete(ECOmitF2Record, ECCaptiveWildAnimalProtection, ECOmitSharedV70).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECCaptiveWildAnimalProtection, ECKindScope).
+# Withhold one required observation: observe($review, $record, ECCaptiveWildAnimalProtectionTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF3Record, ECCaptiveWildAnimalProtection, ECOmitSharedV70).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECCaptiveWildAnimalProtectionTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($review, $record, ECConservationLabelDoesNotProveCaptivityOrBreedingNecessary, ECCaptiveNecessityBoundaryScope).
 ? complete(ECOmitF4Record, ECCaptiveWildAnimalProtection, ECOmitSharedV70).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECConservationLabelDoesNotProveCaptivityOrBreedingNecessary, ECCaptiveNecessityBoundaryScope).
+# Withhold one required observation: observe($review, $record, ECExactAnimalInterestNotOwnerPreferenceOrMarketValue, ECDirectInterestBoundaryScope).
 ? complete(ECOmitF5Record, ECCaptiveWildAnimalProtection, ECOmitSharedV70).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECExactAnimalInterestNotOwnerPreferenceOrMarketValue, ECDirectInterestBoundaryScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF6Record, ECCaptiveWildAnimalProtection, ECOmitSharedV70).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF7Record, ECCaptiveWildAnimalProtection, ECOmitSharedV70).
 # => FALSE

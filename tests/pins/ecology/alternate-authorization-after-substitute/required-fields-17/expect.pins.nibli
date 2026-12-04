@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($source, $record, $population, ECAffectedPopulationScope).
 ? interrupt(FSBOD_31, ECOmitF0Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($source, $record, $population, ECDependencyGuardianAlternateFunctionAffectedPopulationScope).
 ? interrupt(FSBOD_31, ECOmitF1Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $population, ECDependencyGuardianAlternateFunctionAffectedPopulationScope).
+# Withhold one required observation: observe($source, $record, $population, ECDependencySubstituteGuardianMeritsAffectedPopulationScope).
 ? interrupt(FSBOD_31, ECOmitF2Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $population, ECDependencySubstituteGuardianMeritsAffectedPopulationScope).
+# Withhold one required observation: observe($source, $record, $prior_authorization_record, ECPriorAuthorizationRecordScope).
 ? interrupt(FSBOD_31, ECOmitF3Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $prior_authorization_record, ECPriorAuthorizationRecordScope).
+# Withhold one required observation: observe($source, $record, $prior_authorization_version, ECPriorAuthorizationVersionScope).
 ? interrupt(FSBOD_31, ECOmitF4Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $prior_authorization_version, ECPriorAuthorizationVersionScope).
+# Withhold one required observation: observe($source, $record, $prior_evidence_version, ECDependencySubstituteGuardianMeritsEvidenceVersionScope).
 ? interrupt(FSBOD_31, ECOmitF5Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $prior_evidence_version, ECDependencySubstituteGuardianMeritsEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $prior_evidence_version, ECPriorEvidenceVersionScope).
 ? interrupt(FSBOD_31, ECOmitF6Record, ECGuardianAutomaticStay).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $prior_evidence_version, ECPriorEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $prior_final_record, ECDependencySubstituteGuardianMeritsRecordScope).
 ? interrupt(FSBOD_31, ECOmitF7Record, ECGuardianAutomaticStay).
 # => FALSE

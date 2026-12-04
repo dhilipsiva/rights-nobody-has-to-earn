@@ -968,7 +968,6 @@ observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamPr
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV98, ECAffectedPopulationScope).
 observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV98, ECAffectedPopulationScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV127, ECJurisdictionScope).
-observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV127, ECJurisdictionScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV106, ECLegalScopeScope).
 observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV106, ECLegalScopeScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, FSBOD_33, ECResponsibleActorScope).
@@ -1068,7 +1067,6 @@ observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamPr
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV16, ECExternalQualificationEndScope).
 observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV16, ECExternalQualificationEndScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV127, ECExternalQualificationJurisdictionScope).
-observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV127, ECExternalQualificationJurisdictionScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV106, ECExternalQualificationLegalScopeScope).
 observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV106, ECExternalQualificationLegalScopeScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, FSBOD_33, ECExternalQualificationOfficeScope).
@@ -1100,7 +1098,6 @@ observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamPr
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV67, ECExternalSelectionEndScope).
 observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV67, ECExternalSelectionEndScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV127, ECExternalSelectionJurisdictionScope).
-observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV127, ECExternalSelectionJurisdictionScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV106, ECExternalSelectionLegalScopeScope).
 observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV106, ECExternalSelectionLegalScopeScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, FSBOD_33, ECExternalSelectionOfficeScope).
@@ -1146,7 +1143,6 @@ observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamPr
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV39, ECExternalSeatEndScope).
 observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV39, ECExternalSeatEndScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV127, ECExternalSeatJurisdictionScope).
-observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV127, ECExternalSeatJurisdictionScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, ECActualUpstreamProofV106, ECExternalSeatLegalScopeScope).
 observe(ECActualUpstreamProofV104, ECActualUpstreamProofV102, ECActualUpstreamProofV106, ECExternalSeatLegalScopeScope).
 observe(ECActualUpstreamProofV110, ECActualUpstreamProofV102, FSBOD_33, ECExternalSeatInstitutionScope).
@@ -1230,7 +1226,6 @@ observe(ECActualUpstreamProofV139, ECActualUpstreamProofV136, ECActualUpstreamPr
 observe(ECActualUpstreamProofV144, ECActualUpstreamProofV136, ECActualUpstreamProofV133, ECAffectedPopulationScope).
 observe(ECActualUpstreamProofV139, ECActualUpstreamProofV136, ECActualUpstreamProofV133, ECAffectedPopulationScope).
 observe(ECActualUpstreamProofV144, ECActualUpstreamProofV136, ECActualUpstreamProofV127, ECJurisdictionScope).
-observe(ECActualUpstreamProofV139, ECActualUpstreamProofV136, ECActualUpstreamProofV127, ECJurisdictionScope).
 observe(ECActualUpstreamProofV144, ECActualUpstreamProofV136, ECActualUpstreamProofV142, ECLegalScopeScope).
 observe(ECActualUpstreamProofV139, ECActualUpstreamProofV136, ECActualUpstreamProofV142, ECLegalScopeScope).
 observe(ECActualUpstreamProofV144, ECActualUpstreamProofV136, FSBOD_33, ECResponsibleActorScope).

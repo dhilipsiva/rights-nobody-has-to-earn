@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, ECExactAnimalInterestNotOwnerPreferenceOrMarketValue, ECDirectInterestBoundaryScope).
+# Withhold one required observation: observe($source, $record, ECIndependentReviewEstablishesCareHandlingContinuityAndWelfareConditionsSecuredForThisUse, ECAnimalUseWelfareFindingScope).
 ? permits(ECOmitSharedV137, ECOnlyStrictEnhancedAnimalFoodProduction, ECOmitF0Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentReviewEstablishesCareHandlingContinuityAndWelfareConditionsSecuredForThisUse, ECAnimalUseWelfareFindingScope).
+# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? permits(ECOmitSharedV137, ECOnlyStrictEnhancedAnimalFoodProduction, ECOmitF1Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? permits(ECOmitSharedV137, ECOnlyStrictEnhancedAnimalFoodProduction, ECOmitF2Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECNoOwnershipSectorLicenceContractTraditionReligionOrCultureExemption, ECNoAnimalCoreExemptionScope).
 ? permits(ECOmitSharedV137, ECOnlyStrictEnhancedAnimalFoodProduction, ECOmitF3Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoOwnershipSectorLicenceContractTraditionReligionOrCultureExemption, ECNoAnimalCoreExemptionScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? permits(ECOmitSharedV137, ECOnlyStrictEnhancedAnimalFoodProduction, ECOmitF4Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? permits(ECOmitSharedV137, ECOnlyStrictEnhancedAnimalFoodProduction, ECOmitF5Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? permits(ECOmitSharedV137, ECOnlyStrictEnhancedAnimalFoodProduction, ECOmitF6Record).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? permits(ECOmitSharedV137, ECOnlyStrictEnhancedAnimalFoodProduction, ECOmitF7Record).
 # => FALSE

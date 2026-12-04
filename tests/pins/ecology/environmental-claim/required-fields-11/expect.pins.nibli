@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, ECNoNewFloorItemAndNoPersonalOutcomeCertification, ECFloorBoundaryScope).
+# Withhold one required observation: observe($source, $record, ECNoProprietaryInjuryOrOwnershipPrerequisite, ECClaimAccessScope).
 ? complete(ECOmitF0Record, ECEnvironmentalRightClaim, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoProprietaryInjuryOrOwnershipPrerequisite, ECClaimAccessScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF1Record, ECEnvironmentalRightClaim, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPositivePresentHumanClaimantWithoutCivilIdentityGuiltOrPermissionCondition, ECHumanClaimantFindingScope).
 ? complete(ECOmitF2Record, ECEnvironmentalRightClaim, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositivePresentHumanClaimantWithoutCivilIdentityGuiltOrPermissionCondition, ECHumanClaimantFindingScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF3Record, ECEnvironmentalRightClaim, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECPriorDirectIndirectCumulativeDistributionalCrossBoundaryLongLatencyAssessment, ECAssessmentScope).
 ? complete(ECOmitF4Record, ECEnvironmentalRightClaim, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPriorDirectIndirectCumulativeDistributionalCrossBoundaryLongLatencyAssessment, ECAssessmentScope).
+# Withhold one required observation: observe($source, $record, ECProtectionFromReportingInvestigationAndChallengeRetaliation, ECRetaliationScope).
 ? complete(ECOmitF5Record, ECEnvironmentalRightClaim, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECProtectionFromReportingInvestigationAndChallengeRetaliation, ECRetaliationScope).
+# Withhold one required observation: observe($source, $record, ECPublicContinuityWhenPrivateControllerOrProviderFails, ECPrivateFailureContinuityScope).
 ? complete(ECOmitF6Record, ECEnvironmentalRightClaim, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPublicContinuityWhenPrivateControllerOrProviderFails, ECPrivateFailureContinuityScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF7Record, ECEnvironmentalRightClaim, ECOmitSharedV26).
 # => FALSE

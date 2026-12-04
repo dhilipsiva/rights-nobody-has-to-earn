@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $reparation, ECProportionateCollectiveReparationScope).
+# Withhold one required observation: observe($review, $record, $revision, ECSelectedRevisionScope).
 ? complete(ECOmitF0Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $revision, ECRevisionScope).
+# Withhold one required observation: observe($review, $record, $scope, ECExternalCourtLegalScopeScope).
 ? complete(ECOmitF1Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $revision, ECSelectedRevisionScope).
+# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
 ? complete(ECOmitF2Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECExternalCourtLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $start, ECStartScope).
 ? complete(ECOmitF3Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $subject, ECAffectedCollectiveScope).
 ? complete(ECOmitF4Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $start, ECStartScope).
+# Withhold one required observation: observe($review, $record, $subject, ECExternalCourtSubjectScope).
 ? complete(ECOmitF5Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $subject, ECAffectedCollectiveScope).
+# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
 ? complete(ECOmitF6Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $subject, ECExternalCourtSubjectScope).
+# Withhold one required observation: observe($review, $record, $territory, ECTerritoryScope).
 ? complete(ECOmitF7Record, ECSeparateCollectiveEnvironmentalReparation, ECOmitSharedV46).
 # => FALSE

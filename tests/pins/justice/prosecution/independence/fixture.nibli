@@ -6,8 +6,6 @@ authorized(JFused0Reader, JChallengeReaderAuthority, JFused0Record).
 authorized(JFused0Source, JIndependentReviewAuthority, JFused0Record).
 authorized(JFused0Source, JSourceAuthority, JFused0Record).
 observe(JFused0Evidence, JFused0Record, JFused0Adjudicator, JAdjudicatorScope).
-observe(JFused0Evidence, JFused0Record, JFused0Alternate, JAlternateReaderScope).
-observe(JFused0Evidence, JFused0Record, JFused0Auditor, JAuditReaderScope).
 observe(JFused0Evidence, JFused0Record, JFused0Basis, JEvidenceRecordScope).
 observe(JFused0Evidence, JFused0Record, JFused0Case, JCaseScope).
 observe(JFused0Evidence, JFused0Record, JFused0Challenge, JChallengeScope).
@@ -22,7 +20,6 @@ observe(JFused0Evidence, JFused0Record, JFused0Operator, JOperatorScope).
 observe(JFused0Evidence, JFused0Record, JFused0OtherParty, JOtherPartyScope).
 observe(JFused0Evidence, JFused0Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused0Evidence, JFused0Record, JFused0Prosecutor, JProsecutorScope).
-observe(JFused0Evidence, JFused0Record, JFused0Reader, JChallengeReaderScope).
 observe(JFused0Evidence, JFused0Record, JFused0Remedy, JRemedyScope).
 observe(JFused0Evidence, JFused0Record, JFused0Scope, JLegalScopeScope).
 observe(JFused0Evidence, JFused0Record, JFused0Subject, JSubjectScope).
@@ -50,7 +47,6 @@ observe(JFused0Source, JFused0Record, JFused0End, JSourceBoundEndScope).
 observe(JFused0Source, JFused0Record, JFused0Epoch, JEpochScope).
 observe(JFused0Source, JFused0Record, JFused0Executor, JExecutorScope).
 observe(JFused0Source, JFused0Record, JFused0Investigator, JInvestigatorScope).
-observe(JFused0Source, JFused0Record, JFused0Jurisdiction, JJurisdictionScope).
 observe(JFused0Source, JFused0Record, JFused0Operator, JOperatorScope).
 observe(JFused0Source, JFused0Record, JFused0OtherParty, JOtherPartyScope).
 observe(JFused0Source, JFused0Record, ReasonedChargeDecision, JChargeOutcomeScope).
@@ -111,8 +107,6 @@ authorized(JFused1Reader, JChallengeReaderAuthority, JFused1Record).
 authorized(JFused1Operator, JIndependentReviewAuthority, JFused1Record).
 authorized(JFused1Source, JSourceAuthority, JFused1Record).
 observe(JFused1Evidence, JFused1Record, JFused1Adjudicator, JAdjudicatorScope).
-observe(JFused1Evidence, JFused1Record, JFused1Alternate, JAlternateReaderScope).
-observe(JFused1Evidence, JFused1Record, JFused1Auditor, JAuditReaderScope).
 observe(JFused1Evidence, JFused1Record, JFused1Basis, JEvidenceRecordScope).
 observe(JFused1Evidence, JFused1Record, JFused1Case, JCaseScope).
 observe(JFused1Evidence, JFused1Record, JFused1Challenge, JChallengeScope).
@@ -127,7 +121,6 @@ observe(JFused1Evidence, JFused1Record, JFused1Operator, JOperatorScope).
 observe(JFused1Evidence, JFused1Record, JFused1OtherParty, JOtherPartyScope).
 observe(JFused1Evidence, JFused1Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused1Evidence, JFused1Record, JFused1Prosecutor, JProsecutorScope).
-observe(JFused1Evidence, JFused1Record, JFused1Reader, JChallengeReaderScope).
 observe(JFused1Evidence, JFused1Record, JFused1Remedy, JRemedyScope).
 observe(JFused1Evidence, JFused1Record, JFused1Scope, JLegalScopeScope).
 observe(JFused1Evidence, JFused1Record, JFused1Subject, JSubjectScope).
@@ -155,7 +148,6 @@ observe(JFused1Operator, JFused1Record, JFused1End, JSourceBoundEndScope).
 observe(JFused1Operator, JFused1Record, JFused1Epoch, JEpochScope).
 observe(JFused1Operator, JFused1Record, JFused1Executor, JExecutorScope).
 observe(JFused1Operator, JFused1Record, JFused1Investigator, JInvestigatorScope).
-observe(JFused1Operator, JFused1Record, JFused1Jurisdiction, JJurisdictionScope).
 observe(JFused1Operator, JFused1Record, JFused1Operator, JOperatorScope).
 observe(JFused1Operator, JFused1Record, JFused1OtherParty, JOtherPartyScope).
 observe(JFused1Operator, JFused1Record, ReasonedChargeDecision, JChargeOutcomeScope).
@@ -216,8 +208,6 @@ authorized(JFused2Review, JChallengeReaderAuthority, JFused2Record).
 authorized(JFused2Review, JIndependentReviewAuthority, JFused2Record).
 authorized(JFused2Source, JSourceAuthority, JFused2Record).
 observe(JFused2Evidence, JFused2Record, JFused2Adjudicator, JAdjudicatorScope).
-observe(JFused2Evidence, JFused2Record, JFused2Alternate, JAlternateReaderScope).
-observe(JFused2Evidence, JFused2Record, JFused2Auditor, JAuditReaderScope).
 observe(JFused2Evidence, JFused2Record, JFused2Basis, JEvidenceRecordScope).
 observe(JFused2Evidence, JFused2Record, JFused2Case, JCaseScope).
 observe(JFused2Evidence, JFused2Record, JFused2Challenge, JChallengeScope).
@@ -232,7 +222,6 @@ observe(JFused2Evidence, JFused2Record, JFused2Operator, JOperatorScope).
 observe(JFused2Evidence, JFused2Record, JFused2OtherParty, JOtherPartyScope).
 observe(JFused2Evidence, JFused2Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused2Evidence, JFused2Record, JFused2Prosecutor, JProsecutorScope).
-observe(JFused2Evidence, JFused2Record, JFused2Review, JChallengeReaderScope).
 observe(JFused2Evidence, JFused2Record, JFused2Remedy, JRemedyScope).
 observe(JFused2Evidence, JFused2Record, JFused2Scope, JLegalScopeScope).
 observe(JFused2Evidence, JFused2Record, JFused2Subject, JSubjectScope).
@@ -260,7 +249,6 @@ observe(JFused2Review, JFused2Record, JFused2End, JSourceBoundEndScope).
 observe(JFused2Review, JFused2Record, JFused2Epoch, JEpochScope).
 observe(JFused2Review, JFused2Record, JFused2Executor, JExecutorScope).
 observe(JFused2Review, JFused2Record, JFused2Investigator, JInvestigatorScope).
-observe(JFused2Review, JFused2Record, JFused2Jurisdiction, JJurisdictionScope).
 observe(JFused2Review, JFused2Record, JFused2Operator, JOperatorScope).
 observe(JFused2Review, JFused2Record, JFused2OtherParty, JOtherPartyScope).
 observe(JFused2Review, JFused2Record, ReasonedChargeDecision, JChargeOutcomeScope).
@@ -321,8 +309,6 @@ authorized(JFused3Reader, JChallengeReaderAuthority, JFused3Record).
 authorized(JFused3Review, JIndependentReviewAuthority, JFused3Record).
 authorized(JFused3Source, JSourceAuthority, JFused3Record).
 observe(JFused3Evidence, JFused3Record, JFused3Adjudicator, JAdjudicatorScope).
-observe(JFused3Evidence, JFused3Record, JFused3Reader, JAlternateReaderScope).
-observe(JFused3Evidence, JFused3Record, JFused3Auditor, JAuditReaderScope).
 observe(JFused3Evidence, JFused3Record, JFused3Basis, JEvidenceRecordScope).
 observe(JFused3Evidence, JFused3Record, JFused3Case, JCaseScope).
 observe(JFused3Evidence, JFused3Record, JFused3Challenge, JChallengeScope).
@@ -337,7 +323,6 @@ observe(JFused3Evidence, JFused3Record, JFused3Operator, JOperatorScope).
 observe(JFused3Evidence, JFused3Record, JFused3OtherParty, JOtherPartyScope).
 observe(JFused3Evidence, JFused3Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused3Evidence, JFused3Record, JFused3Prosecutor, JProsecutorScope).
-observe(JFused3Evidence, JFused3Record, JFused3Reader, JChallengeReaderScope).
 observe(JFused3Evidence, JFused3Record, JFused3Remedy, JRemedyScope).
 observe(JFused3Evidence, JFused3Record, JFused3Scope, JLegalScopeScope).
 observe(JFused3Evidence, JFused3Record, JFused3Subject, JSubjectScope).
@@ -365,7 +350,6 @@ observe(JFused3Review, JFused3Record, JFused3End, JSourceBoundEndScope).
 observe(JFused3Review, JFused3Record, JFused3Epoch, JEpochScope).
 observe(JFused3Review, JFused3Record, JFused3Executor, JExecutorScope).
 observe(JFused3Review, JFused3Record, JFused3Investigator, JInvestigatorScope).
-observe(JFused3Review, JFused3Record, JFused3Jurisdiction, JJurisdictionScope).
 observe(JFused3Review, JFused3Record, JFused3Operator, JOperatorScope).
 observe(JFused3Review, JFused3Record, JFused3OtherParty, JOtherPartyScope).
 observe(JFused3Review, JFused3Record, ReasonedChargeDecision, JChargeOutcomeScope).
@@ -426,8 +410,6 @@ authorized(JFused4Reader, JChallengeReaderAuthority, JFused4Record).
 authorized(JFused4Review, JIndependentReviewAuthority, JFused4Record).
 authorized(JFused4Source, JSourceAuthority, JFused4Record).
 observe(JFused4Evidence, JFused4Record, JFused4Adjudicator, JAdjudicatorScope).
-observe(JFused4Evidence, JFused4Record, JFused4Alternate, JAlternateReaderScope).
-observe(JFused4Evidence, JFused4Record, JFused4Operator, JAuditReaderScope).
 observe(JFused4Evidence, JFused4Record, JFused4Basis, JEvidenceRecordScope).
 observe(JFused4Evidence, JFused4Record, JFused4Case, JCaseScope).
 observe(JFused4Evidence, JFused4Record, JFused4Challenge, JChallengeScope).
@@ -442,7 +424,6 @@ observe(JFused4Evidence, JFused4Record, JFused4Operator, JOperatorScope).
 observe(JFused4Evidence, JFused4Record, JFused4OtherParty, JOtherPartyScope).
 observe(JFused4Evidence, JFused4Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused4Evidence, JFused4Record, JFused4Prosecutor, JProsecutorScope).
-observe(JFused4Evidence, JFused4Record, JFused4Reader, JChallengeReaderScope).
 observe(JFused4Evidence, JFused4Record, JFused4Remedy, JRemedyScope).
 observe(JFused4Evidence, JFused4Record, JFused4Scope, JLegalScopeScope).
 observe(JFused4Evidence, JFused4Record, JFused4Subject, JSubjectScope).
@@ -470,7 +451,6 @@ observe(JFused4Review, JFused4Record, JFused4End, JSourceBoundEndScope).
 observe(JFused4Review, JFused4Record, JFused4Epoch, JEpochScope).
 observe(JFused4Review, JFused4Record, JFused4Executor, JExecutorScope).
 observe(JFused4Review, JFused4Record, JFused4Investigator, JInvestigatorScope).
-observe(JFused4Review, JFused4Record, JFused4Jurisdiction, JJurisdictionScope).
 observe(JFused4Review, JFused4Record, JFused4Operator, JOperatorScope).
 observe(JFused4Review, JFused4Record, JFused4OtherParty, JOtherPartyScope).
 observe(JFused4Review, JFused4Record, ReasonedChargeDecision, JChargeOutcomeScope).
@@ -531,8 +511,6 @@ authorized(JFused5Reader, JChallengeReaderAuthority, JFused5Record).
 authorized(JFused5Subject, JIndependentReviewAuthority, JFused5Record).
 authorized(JFused5Source, JSourceAuthority, JFused5Record).
 observe(JFused5Evidence, JFused5Record, JFused5Adjudicator, JAdjudicatorScope).
-observe(JFused5Evidence, JFused5Record, JFused5Alternate, JAlternateReaderScope).
-observe(JFused5Evidence, JFused5Record, JFused5Auditor, JAuditReaderScope).
 observe(JFused5Evidence, JFused5Record, JFused5Basis, JEvidenceRecordScope).
 observe(JFused5Evidence, JFused5Record, JFused5Case, JCaseScope).
 observe(JFused5Evidence, JFused5Record, JFused5Challenge, JChallengeScope).
@@ -547,7 +525,6 @@ observe(JFused5Evidence, JFused5Record, JFused5Operator, JOperatorScope).
 observe(JFused5Evidence, JFused5Record, JFused5OtherParty, JOtherPartyScope).
 observe(JFused5Evidence, JFused5Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused5Evidence, JFused5Record, JFused5Prosecutor, JProsecutorScope).
-observe(JFused5Evidence, JFused5Record, JFused5Reader, JChallengeReaderScope).
 observe(JFused5Evidence, JFused5Record, JFused5Remedy, JRemedyScope).
 observe(JFused5Evidence, JFused5Record, JFused5Scope, JLegalScopeScope).
 observe(JFused5Evidence, JFused5Record, JFused5Subject, JSubjectScope).
@@ -575,7 +552,6 @@ observe(JFused5Subject, JFused5Record, JFused5End, JSourceBoundEndScope).
 observe(JFused5Subject, JFused5Record, JFused5Epoch, JEpochScope).
 observe(JFused5Subject, JFused5Record, JFused5Executor, JExecutorScope).
 observe(JFused5Subject, JFused5Record, JFused5Investigator, JInvestigatorScope).
-observe(JFused5Subject, JFused5Record, JFused5Jurisdiction, JJurisdictionScope).
 observe(JFused5Subject, JFused5Record, JFused5Operator, JOperatorScope).
 observe(JFused5Subject, JFused5Record, JFused5OtherParty, JOtherPartyScope).
 observe(JFused5Subject, JFused5Record, ReasonedChargeDecision, JChargeOutcomeScope).
@@ -636,8 +612,6 @@ authorized(JFused6Reader, JChallengeReaderAuthority, JFused6Record).
 authorized(JFused6OtherParty, JIndependentReviewAuthority, JFused6Record).
 authorized(JFused6Source, JSourceAuthority, JFused6Record).
 observe(JFused6Evidence, JFused6Record, JFused6Adjudicator, JAdjudicatorScope).
-observe(JFused6Evidence, JFused6Record, JFused6Alternate, JAlternateReaderScope).
-observe(JFused6Evidence, JFused6Record, JFused6Auditor, JAuditReaderScope).
 observe(JFused6Evidence, JFused6Record, JFused6Basis, JEvidenceRecordScope).
 observe(JFused6Evidence, JFused6Record, JFused6Case, JCaseScope).
 observe(JFused6Evidence, JFused6Record, JFused6Challenge, JChallengeScope).
@@ -652,7 +626,6 @@ observe(JFused6Evidence, JFused6Record, JFused6Operator, JOperatorScope).
 observe(JFused6Evidence, JFused6Record, JFused6OtherParty, JOtherPartyScope).
 observe(JFused6Evidence, JFused6Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused6Evidence, JFused6Record, JFused6Prosecutor, JProsecutorScope).
-observe(JFused6Evidence, JFused6Record, JFused6Reader, JChallengeReaderScope).
 observe(JFused6Evidence, JFused6Record, JFused6Remedy, JRemedyScope).
 observe(JFused6Evidence, JFused6Record, JFused6Scope, JLegalScopeScope).
 observe(JFused6Evidence, JFused6Record, JFused6Subject, JSubjectScope).
@@ -680,7 +653,6 @@ observe(JFused6OtherParty, JFused6Record, JFused6End, JSourceBoundEndScope).
 observe(JFused6OtherParty, JFused6Record, JFused6Epoch, JEpochScope).
 observe(JFused6OtherParty, JFused6Record, JFused6Executor, JExecutorScope).
 observe(JFused6OtherParty, JFused6Record, JFused6Investigator, JInvestigatorScope).
-observe(JFused6OtherParty, JFused6Record, JFused6Jurisdiction, JJurisdictionScope).
 observe(JFused6OtherParty, JFused6Record, JFused6Operator, JOperatorScope).
 observe(JFused6OtherParty, JFused6Record, JFused6OtherParty, JOtherPartyScope).
 observe(JFused6OtherParty, JFused6Record, ReasonedChargeDecision, JChargeOutcomeScope).
@@ -741,8 +713,6 @@ authorized(JFused7Subject, JChallengeReaderAuthority, JFused7Record).
 authorized(JFused7Review, JIndependentReviewAuthority, JFused7Record).
 authorized(JFused7Source, JSourceAuthority, JFused7Record).
 observe(JFused7Evidence, JFused7Record, JFused7Adjudicator, JAdjudicatorScope).
-observe(JFused7Evidence, JFused7Record, JFused7Alternate, JAlternateReaderScope).
-observe(JFused7Evidence, JFused7Record, JFused7Auditor, JAuditReaderScope).
 observe(JFused7Evidence, JFused7Record, JFused7Basis, JEvidenceRecordScope).
 observe(JFused7Evidence, JFused7Record, JFused7Case, JCaseScope).
 observe(JFused7Evidence, JFused7Record, JFused7Challenge, JChallengeScope).
@@ -757,7 +727,6 @@ observe(JFused7Evidence, JFused7Record, JFused7Operator, JOperatorScope).
 observe(JFused7Evidence, JFused7Record, JFused7OtherParty, JOtherPartyScope).
 observe(JFused7Evidence, JFused7Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused7Evidence, JFused7Record, JFused7Prosecutor, JProsecutorScope).
-observe(JFused7Evidence, JFused7Record, JFused7Subject, JChallengeReaderScope).
 observe(JFused7Evidence, JFused7Record, JFused7Remedy, JRemedyScope).
 observe(JFused7Evidence, JFused7Record, JFused7Scope, JLegalScopeScope).
 observe(JFused7Evidence, JFused7Record, JFused7Subject, JSubjectScope).
@@ -785,7 +754,6 @@ observe(JFused7Review, JFused7Record, JFused7End, JSourceBoundEndScope).
 observe(JFused7Review, JFused7Record, JFused7Epoch, JEpochScope).
 observe(JFused7Review, JFused7Record, JFused7Executor, JExecutorScope).
 observe(JFused7Review, JFused7Record, JFused7Investigator, JInvestigatorScope).
-observe(JFused7Review, JFused7Record, JFused7Jurisdiction, JJurisdictionScope).
 observe(JFused7Review, JFused7Record, JFused7Operator, JOperatorScope).
 observe(JFused7Review, JFused7Record, JFused7OtherParty, JOtherPartyScope).
 observe(JFused7Review, JFused7Record, ReasonedChargeDecision, JChargeOutcomeScope).
@@ -846,8 +814,6 @@ authorized(JFused8Reader, JChallengeReaderAuthority, JFused8Record).
 authorized(JFused8Review, JIndependentReviewAuthority, JFused8Record).
 authorized(JFused8Source, JSourceAuthority, JFused8Record).
 observe(JFused8Evidence, JFused8Record, JFused8Adjudicator, JAdjudicatorScope).
-observe(JFused8Evidence, JFused8Record, JFused8OtherParty, JAlternateReaderScope).
-observe(JFused8Evidence, JFused8Record, JFused8Auditor, JAuditReaderScope).
 observe(JFused8Evidence, JFused8Record, JFused8Basis, JEvidenceRecordScope).
 observe(JFused8Evidence, JFused8Record, JFused8Case, JCaseScope).
 observe(JFused8Evidence, JFused8Record, JFused8Challenge, JChallengeScope).
@@ -862,7 +828,6 @@ observe(JFused8Evidence, JFused8Record, JFused8Operator, JOperatorScope).
 observe(JFused8Evidence, JFused8Record, JFused8OtherParty, JOtherPartyScope).
 observe(JFused8Evidence, JFused8Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused8Evidence, JFused8Record, JFused8Prosecutor, JProsecutorScope).
-observe(JFused8Evidence, JFused8Record, JFused8Reader, JChallengeReaderScope).
 observe(JFused8Evidence, JFused8Record, JFused8Remedy, JRemedyScope).
 observe(JFused8Evidence, JFused8Record, JFused8Scope, JLegalScopeScope).
 observe(JFused8Evidence, JFused8Record, JFused8Subject, JSubjectScope).
@@ -890,7 +855,6 @@ observe(JFused8Review, JFused8Record, JFused8End, JSourceBoundEndScope).
 observe(JFused8Review, JFused8Record, JFused8Epoch, JEpochScope).
 observe(JFused8Review, JFused8Record, JFused8Executor, JExecutorScope).
 observe(JFused8Review, JFused8Record, JFused8Investigator, JInvestigatorScope).
-observe(JFused8Review, JFused8Record, JFused8Jurisdiction, JJurisdictionScope).
 observe(JFused8Review, JFused8Record, JFused8Operator, JOperatorScope).
 observe(JFused8Review, JFused8Record, JFused8OtherParty, JOtherPartyScope).
 observe(JFused8Review, JFused8Record, ReasonedChargeDecision, JChargeOutcomeScope).
@@ -951,8 +915,6 @@ authorized(JFused9Reader, JChallengeReaderAuthority, JFused9Record).
 authorized(JFused9Review, JIndependentReviewAuthority, JFused9Record).
 authorized(JFused9Source, JSourceAuthority, JFused9Record).
 observe(JFused9Evidence, JFused9Record, JFused9Adjudicator, JAdjudicatorScope).
-observe(JFused9Evidence, JFused9Record, JFused9Alternate, JAlternateReaderScope).
-observe(JFused9Evidence, JFused9Record, JFused9Auditor, JAuditReaderScope).
 observe(JFused9Evidence, JFused9Record, JFused9Basis, JEvidenceRecordScope).
 observe(JFused9Evidence, JFused9Record, JFused9Case, JCaseScope).
 observe(JFused9Evidence, JFused9Record, JFused9Challenge, JChallengeScope).
@@ -967,7 +929,6 @@ observe(JFused9Evidence, JFused9Record, JFused9Operator, JOperatorScope).
 observe(JFused9Evidence, JFused9Record, JFused9OtherParty, JOtherPartyScope).
 observe(JFused9Evidence, JFused9Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused9Evidence, JFused9Record, JFused9Investigator, JProsecutorScope).
-observe(JFused9Evidence, JFused9Record, JFused9Reader, JChallengeReaderScope).
 observe(JFused9Evidence, JFused9Record, JFused9Remedy, JRemedyScope).
 observe(JFused9Evidence, JFused9Record, JFused9Scope, JLegalScopeScope).
 observe(JFused9Evidence, JFused9Record, JFused9Subject, JSubjectScope).
@@ -995,7 +956,6 @@ observe(JFused9Review, JFused9Record, JFused9End, JSourceBoundEndScope).
 observe(JFused9Review, JFused9Record, JFused9Epoch, JEpochScope).
 observe(JFused9Review, JFused9Record, JFused9Executor, JExecutorScope).
 observe(JFused9Review, JFused9Record, JFused9Investigator, JInvestigatorScope).
-observe(JFused9Review, JFused9Record, JFused9Jurisdiction, JJurisdictionScope).
 observe(JFused9Review, JFused9Record, JFused9Operator, JOperatorScope).
 observe(JFused9Review, JFused9Record, JFused9OtherParty, JOtherPartyScope).
 observe(JFused9Review, JFused9Record, ReasonedChargeDecision, JChargeOutcomeScope).
@@ -1056,8 +1016,6 @@ authorized(JFused10Reader, JChallengeReaderAuthority, JFused10Record).
 authorized(JFused10Adjudicator, JIndependentReviewAuthority, JFused10Record).
 authorized(JFused10Source, JSourceAuthority, JFused10Record).
 observe(JFused10Evidence, JFused10Record, JFused10Adjudicator, JAdjudicatorScope).
-observe(JFused10Evidence, JFused10Record, JFused10Alternate, JAlternateReaderScope).
-observe(JFused10Evidence, JFused10Record, JFused10Auditor, JAuditReaderScope).
 observe(JFused10Evidence, JFused10Record, JFused10Basis, JEvidenceRecordScope).
 observe(JFused10Evidence, JFused10Record, JFused10Case, JCaseScope).
 observe(JFused10Evidence, JFused10Record, JFused10Challenge, JChallengeScope).
@@ -1072,7 +1030,6 @@ observe(JFused10Evidence, JFused10Record, JFused10Operator, JOperatorScope).
 observe(JFused10Evidence, JFused10Record, JFused10OtherParty, JOtherPartyScope).
 observe(JFused10Evidence, JFused10Record, ReasonedChargeDecision, JChargeOutcomeScope).
 observe(JFused10Evidence, JFused10Record, JFused10Prosecutor, JProsecutorScope).
-observe(JFused10Evidence, JFused10Record, JFused10Reader, JChallengeReaderScope).
 observe(JFused10Evidence, JFused10Record, JFused10Remedy, JRemedyScope).
 observe(JFused10Evidence, JFused10Record, JFused10Scope, JLegalScopeScope).
 observe(JFused10Evidence, JFused10Record, JFused10Subject, JSubjectScope).
@@ -1100,7 +1057,6 @@ observe(JFused10Adjudicator, JFused10Record, JFused10End, JSourceBoundEndScope).
 observe(JFused10Adjudicator, JFused10Record, JFused10Epoch, JEpochScope).
 observe(JFused10Adjudicator, JFused10Record, JFused10Executor, JExecutorScope).
 observe(JFused10Adjudicator, JFused10Record, JFused10Investigator, JInvestigatorScope).
-observe(JFused10Adjudicator, JFused10Record, JFused10Jurisdiction, JJurisdictionScope).
 observe(JFused10Adjudicator, JFused10Record, JFused10Operator, JOperatorScope).
 observe(JFused10Adjudicator, JFused10Record, JFused10OtherParty, JOtherPartyScope).
 observe(JFused10Adjudicator, JFused10Record, ReasonedChargeDecision, JChargeOutcomeScope).

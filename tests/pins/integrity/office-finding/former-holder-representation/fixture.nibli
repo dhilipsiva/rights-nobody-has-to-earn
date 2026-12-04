@@ -12,7 +12,6 @@ observe(FormerHolderCaseEvidence, FormerHolderCaseRecord, FormerHolderCaseVersio
 observe(FormerHolderCaseReview, FormerHolderCaseRecord, FormerHolderCaseVersion, IntegritySourceVersionScope).
 observe(FormerHolderCaseSource, FormerHolderCaseRecord, FormerHolderCaseJurisdiction, IntegrityJurisdictionScope).
 observe(FormerHolderCaseEvidence, FormerHolderCaseRecord, FormerHolderCaseJurisdiction, IntegrityJurisdictionScope).
-observe(FormerHolderCaseReview, FormerHolderCaseRecord, FormerHolderCaseJurisdiction, IntegrityJurisdictionScope).
 observe(FormerHolderCaseSource, FormerHolderCaseRecord, FormerHolderCaseLegalScope, IntegrityLegalScope).
 observe(FormerHolderCaseEvidence, FormerHolderCaseRecord, FormerHolderCaseLegalScope, IntegrityLegalScope).
 observe(FormerHolderCaseReview, FormerHolderCaseRecord, FormerHolderCaseLegalScope, IntegrityLegalScope).
@@ -26,10 +25,8 @@ observe(FormerHolderCaseSource, FormerHolderCaseRecord, IndependentlyReviewedEvi
 observe(FormerHolderCaseEvidence, FormerHolderCaseRecord, IndependentlyReviewedEvidence, IntegrityEvidenceDispositionScope).
 observe(FormerHolderCaseReview, FormerHolderCaseRecord, IndependentlyReviewedEvidence, IntegrityEvidenceDispositionScope).
 observe(FormerHolderCaseSource, FormerHolderCaseRecord, FormerHolderCaseReader, IntegrityReaderScope).
-observe(FormerHolderCaseEvidence, FormerHolderCaseRecord, FormerHolderCaseReader, IntegrityReaderScope).
 observe(FormerHolderCaseReview, FormerHolderCaseRecord, FormerHolderCaseReader, IntegrityReaderScope).
 observe(FormerHolderCaseSource, FormerHolderCaseRecord, FormerHolderCaseAlternate, IntegrityIndependentAlternateScope).
-observe(FormerHolderCaseEvidence, FormerHolderCaseRecord, FormerHolderCaseAlternate, IntegrityIndependentAlternateScope).
 observe(FormerHolderCaseReview, FormerHolderCaseRecord, FormerHolderCaseAlternate, IntegrityIndependentAlternateScope).
 observe(FormerHolderCaseSource, FormerHolderCaseRecord, FormerHolderCaseChallenge, IntegrityChallengeScope).
 observe(FormerHolderCaseEvidence, FormerHolderCaseRecord, FormerHolderCaseChallenge, IntegrityChallengeScope).

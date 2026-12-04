@@ -25,7 +25,6 @@ observe(FSBOD_31, ECFusedR0V163, ECFusedR0V171, ECTerritoryScope).
 observe(ECFusedR0V168, ECFusedR0V163, ECFusedR0V159, ECAffectedPopulationScope).
 observe(FSBOD_31, ECFusedR0V163, ECFusedR0V159, ECAffectedPopulationScope).
 observe(ECFusedR0V168, ECFusedR0V163, ECFusedR0V154, ECJurisdictionScope).
-observe(FSBOD_31, ECFusedR0V163, ECFusedR0V154, ECJurisdictionScope).
 observe(ECFusedR0V168, ECFusedR0V163, ECFusedR0V167, ECLegalScopeScope).
 observe(FSBOD_31, ECFusedR0V163, ECFusedR0V167, ECLegalScopeScope).
 observe(ECFusedR0V168, ECFusedR0V163, FSBOD_31, ECResponsibleActorScope).
@@ -168,7 +167,6 @@ observe(ECFusedR1V161, ECFusedR1V163, ECFusedR1V171, ECTerritoryScope).
 observe(ECFusedR1V168, ECFusedR1V163, ECFusedR1V159, ECAffectedPopulationScope).
 observe(ECFusedR1V161, ECFusedR1V163, ECFusedR1V159, ECAffectedPopulationScope).
 observe(ECFusedR1V168, ECFusedR1V163, ECFusedR1V154, ECJurisdictionScope).
-observe(ECFusedR1V161, ECFusedR1V163, ECFusedR1V154, ECJurisdictionScope).
 observe(ECFusedR1V168, ECFusedR1V163, ECFusedR1V167, ECLegalScopeScope).
 observe(ECFusedR1V161, ECFusedR1V163, ECFusedR1V167, ECLegalScopeScope).
 observe(ECFusedR1V168, ECFusedR1V163, FSBOD_31, ECResponsibleActorScope).
@@ -310,7 +308,6 @@ observe(ECFusedR2V170, ECFusedR2V163, ECFusedR2V171, ECTerritoryScope).
 observe(ECFusedR2V168, ECFusedR2V163, ECFusedR2V159, ECAffectedPopulationScope).
 observe(ECFusedR2V170, ECFusedR2V163, ECFusedR2V159, ECAffectedPopulationScope).
 observe(ECFusedR2V168, ECFusedR2V163, ECFusedR2V154, ECJurisdictionScope).
-observe(ECFusedR2V170, ECFusedR2V163, ECFusedR2V154, ECJurisdictionScope).
 observe(ECFusedR2V168, ECFusedR2V163, ECFusedR2V167, ECLegalScopeScope).
 observe(ECFusedR2V170, ECFusedR2V163, ECFusedR2V167, ECLegalScopeScope).
 observe(ECFusedR2V168, ECFusedR2V163, FSBOD_31, ECResponsibleActorScope).
@@ -452,7 +449,6 @@ observe(ECFusedR3V165, ECFusedR3V163, ECFusedR3V171, ECTerritoryScope).
 observe(ECFusedR3V0, ECFusedR3V163, ECFusedR3V159, ECAffectedPopulationScope).
 observe(ECFusedR3V165, ECFusedR3V163, ECFusedR3V159, ECAffectedPopulationScope).
 observe(ECFusedR3V0, ECFusedR3V163, ECFusedR3V154, ECJurisdictionScope).
-observe(ECFusedR3V165, ECFusedR3V163, ECFusedR3V154, ECJurisdictionScope).
 observe(ECFusedR3V0, ECFusedR3V163, ECFusedR3V167, ECLegalScopeScope).
 observe(ECFusedR3V165, ECFusedR3V163, ECFusedR3V167, ECLegalScopeScope).
 observe(ECFusedR3V0, ECFusedR3V163, FSBOD_31, ECResponsibleActorScope).

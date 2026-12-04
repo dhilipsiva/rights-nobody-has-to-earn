@@ -6,8 +6,6 @@ authorized(JRestorationReader, JChallengeReaderAuthority, JRestorationRecord).
 authorized(JRestorationReview, JIndependentReviewAuthority, JRestorationRecord).
 authorized(JRestorationSource, JSourceAuthority, JRestorationRecord).
 observe(JRestorationEvidence, JRestorationRecord, JRestorationAgreement, JAgreementScope).
-observe(JRestorationEvidence, JRestorationRecord, JRestorationAlternate, JAlternateReaderScope).
-observe(JRestorationEvidence, JRestorationRecord, JRestorationAuditor, JAuditReaderScope).
 observe(JRestorationEvidence, JRestorationRecord, JRestorationBasis, JEvidenceRecordScope).
 observe(JRestorationEvidence, JRestorationRecord, JRestorationCase, JCaseScope).
 observe(JRestorationEvidence, JRestorationRecord, JRestorationChallenge, JChallengeScope).
@@ -19,7 +17,6 @@ observe(JRestorationEvidence, JRestorationRecord, JRestorationJurisdiction, JJur
 observe(JRestorationEvidence, JRestorationRecord, JRestorationOperator, JOperatorScope).
 observe(JRestorationEvidence, JRestorationRecord, JRestorationOtherParty, JOtherPartyScope).
 observe(JRestorationEvidence, JRestorationRecord, JRestorationParticipants, JParticipantRecordScope).
-observe(JRestorationEvidence, JRestorationRecord, JRestorationReader, JChallengeReaderScope).
 observe(JRestorationEvidence, JRestorationRecord, JRestorationRemedy, JRemedyScope).
 observe(JRestorationEvidence, JRestorationRecord, JRestorationScope, JLegalScopeScope).
 observe(JRestorationEvidence, JRestorationRecord, JRestorationSubject, JSubjectScope).
@@ -46,7 +43,6 @@ observe(JRestorationReview, JRestorationRecord, JRestorationCorrection, JCorrect
 observe(JRestorationReview, JRestorationRecord, CivilJustice, JDomainScope).
 observe(JRestorationReview, JRestorationRecord, JRestorationEnd, JSourceBoundEndScope).
 observe(JRestorationReview, JRestorationRecord, JRestorationEpoch, JEpochScope).
-observe(JRestorationReview, JRestorationRecord, JRestorationJurisdiction, JJurisdictionScope).
 observe(JRestorationReview, JRestorationRecord, JRestorationOperator, JOperatorScope).
 observe(JRestorationReview, JRestorationRecord, JRestorationOtherParty, JOtherPartyScope).
 observe(JRestorationReview, JRestorationRecord, JRestorationParticipants, JParticipantRecordScope).

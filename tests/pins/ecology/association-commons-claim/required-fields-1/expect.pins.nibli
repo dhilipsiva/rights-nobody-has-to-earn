@@ -6,21 +6,21 @@
 # Withhold one required observation: observe($review, $record, $evidence_version, ECEvidenceVersionScope).
 ? complete(ECOmitF1Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF2Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF3Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF4Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF5Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $project, ECChallengedActivityScope).
 ? complete(ECOmitF6Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $project, ECChallengedActivityScope).
+# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
 ? complete(ECOmitF7Record, ECAssociationCommonsClaim, ECOmitSharedV25).
 # => FALSE

@@ -35,30 +35,17 @@ Where more than one role writes exactly the same fields onto one record, the att
 - **AMENDMENT-ENACTMENT** — evidence attester + independent reviewer: oversight 1
 - **ARTICLES** — independent reviewer + independent reviewer: oversight 1
 - **ARTICLES** — independent reviewer + source: institutional 1
-- **DEMOCRATIC-INTEGRITY** — evidence attester + independent reviewer + source: adverse 5, beneficial 1, institutional 2, oversight 2
-- **ECOLOGICAL-ANIMAL** — completeness assurer + decision administrator + result service; independent reviewer + source: institutional 4
-- **ECOLOGICAL-ANIMAL** — ethical reviewer + scientific reviewer; independent reviewer + source: adverse 1
-- **ECOLOGICAL-ANIMAL** — independent reviewer + source: adverse 64, beneficial 17, institutional 12, oversight 6, power-over-others 5
-- **ECOLOGICAL-ANIMAL** — replay registry + replay reviewer: institutional 1
+- **ECOLOGICAL-ANIMAL** — completeness assurer + decision administrator + result service: institutional 4
+- **ECOLOGICAL-ANIMAL** — ethical reviewer + scientific reviewer: adverse 1
 - **ECONOMIC-CONSTITUTION** — acting body + audit reader + evidence attester + final reviewer + independent reviewer + source: adverse 20, institutional 7, power-over-others 1
 - **ECONOMIC-CONSTITUTION** — acting body + audit reader + final reviewer; independent reviewer + source: adverse 20, institutional 7, power-over-others 1
 - **ECONOMIC-CONSTITUTION** — independent reviewer + source: institutional 3
 - **ECONOMIC-CONSTITUTION** — record reviewer + source: adverse 20, institutional 10, power-over-others 1
-- **FAMILY-LIFE-ORDINARY** — evidence attester + independent reviewer + source: beneficial 6, oversight 2, power-over-others 8
-- **KNOWLEDGE-AND-FREE-FIELD** — evidence attester + independent reviewer + source: adverse 5, beneficial 6, oversight 3
-- **MOBILITY-PLURALITY** — completeness assurer + decision administrator + evidence attester + independent reviewer + result service + source: institutional 1
-- **MOBILITY-PLURALITY** — evidence attester + independent reviewer + source: adverse 9, beneficial 2, institutional 7, oversight 2, power-over-others 7
-- **NON-CARCERAL-JUSTICE** — evidence attester + independent reviewer + source: adverse 4, beneficial 11, oversight 7
-- **OFFICIAL-STATISTICS** — independent reviewer + method reviewer + source: adverse 3, beneficial 1, institutional 3, oversight 4
-- **PUBLIC-SAFETY** — authorising body + evidence attester + independent reviewer + source: adverse 25, institutional 12, oversight 7, power-over-others 12
-- **PUBLIC-SAFETY** — independent reviewer + source: beneficial 2, oversight 1
-- **RECORD-POWER** — evidence attester + record reviewer + source: adverse 6, beneficial 3, oversight 2
-- **SCARCITY-AND-CONFLICT** — evidence attester + independent reviewer + source: adverse 5, beneficial 1, oversight 3
+- **MOBILITY-PLURALITY** — completeness assurer + decision administrator + result service + source: institutional 1
 - **STATE-FORM** — acting body + independent reviewer: adverse 2, institutional 11, oversight 5, power-over-others 13
 - **STATE-FORM** — acting body + independent reviewer; completeness assurer + decision administrator + evidence attester + result service: adverse 1, institutional 14, power-over-others 5
 - **STATE-FORM** — independent reviewer + source: adverse 2, institutional 13, oversight 5, power-over-others 16
 - **STATE-FORM** — record reviewer + source: institutional 1
-- **SUBSTANTIVE-EQUALITY-ORDINARY** — evidence attester + independent reviewer + source: adverse 6, beneficial 3, oversight 2
 
 ## Beneficial effects
 
@@ -73,66 +60,66 @@ Ruling D6 lets an act that only gives or preserves something for its subject tak
 | DELIVERY-RECEIPT | `healthy` | 1 | 1 | witness |  |
 | DELIVERY-RECEIPT | `meets` | 1 | 1 | witness |  |
 | DELIVERY-RECEIPT | `suffice` | 1 | 1 | witness |  |
-| DEMOCRATIC-INTEGRITY | RecordedOppositionPosition | 5 | 3 | evidence attester, finding reader, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
+| DEMOCRATIC-INTEGRITY | RecordedOppositionPosition | 5 | 3 | evidence attester, finding reader, independent alternate, independent reviewer, source |  |
 | DEMOCRATIC-INTEGRITY | `permits` ConstitutionalCourtChallenge | 4–5 | 0 | evidence attester, finding reader, independent alternate, independent reviewer, source |  |
 | DEMOCRATIC-INTEGRITY | `permits` ElectoralAdministrationChallenge | 4–5 | 0 | evidence attester, finding reader, independent alternate, independent reviewer, source |  |
 | DEMOCRATIC-INTEGRITY | `permits` EqualAssemblyInformation | 4–5 | 0 | evidence attester, finding reader, independent alternate, independent reviewer, source |  |
-| ECOLOGICAL-ANIMAL | ECAffectedHumanAnimalProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECAlternateAnimalAdvocateProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECAnimalAdvocateProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECAnimalFoodFloorAndCareContinuity | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECAssociationAnimalProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECAssociationCommonsClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECChosenSupporterAnimalProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECDualFloorAndCeilingContinuity | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECEnvironmentalRightClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECGuardianCommonsClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECPresentPersonCommonsClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECProfessionalAnimalProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECPublicRestorationContinuity | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECRegulatorAnimalProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECRightsAdvocateCommonsClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | ECUrgentPlausibleAnimalProtection | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| ECOLOGICAL-ANIMAL | `permits` ECOnlyReviewedReversibleEssentialContinuity | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| FAMILY-LIFE-ORDINARY | LifeCourseCareContinuity | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| FAMILY-LIFE-ORDINARY | OwnOriginAndIdentityRecordAccess | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| FAMILY-LIFE-ORDINARY | ReviewedParticipationOfTheAffectedPerson | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| FAMILY-LIFE-ORDINARY | ReviewedReproductiveAndBodilyCareAutonomy | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| FAMILY-LIFE-ORDINARY | `permits` $request_kind | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| FAMILY-LIFE-ORDINARY | `permits` ParticipateInTheAffectedLifeCourseDecision | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
+| ECOLOGICAL-ANIMAL | ECAffectedHumanAnimalProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECAlternateAnimalAdvocateProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECAnimalAdvocateProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECAnimalFoodFloorAndCareContinuity | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECAssociationAnimalProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECAssociationCommonsClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECChosenSupporterAnimalProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECDualFloorAndCeilingContinuity | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECEnvironmentalRightClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECGuardianCommonsClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECPresentPersonCommonsClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECProfessionalAnimalProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECPublicRestorationContinuity | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECRegulatorAnimalProtectionClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECRightsAdvocateCommonsClaim | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | ECUrgentPlausibleAnimalProtection | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| ECOLOGICAL-ANIMAL | `permits` ECOnlyReviewedReversibleEssentialContinuity | 6 | 2 | acting body, audit reader, challenge reader, independent alternate, independent reviewer, source |  |
+| FAMILY-LIFE-ORDINARY | LifeCourseCareContinuity | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| FAMILY-LIFE-ORDINARY | OwnOriginAndIdentityRecordAccess | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| FAMILY-LIFE-ORDINARY | ReviewedParticipationOfTheAffectedPerson | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| FAMILY-LIFE-ORDINARY | ReviewedReproductiveAndBodilyCareAutonomy | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| FAMILY-LIFE-ORDINARY | `permits` $request_kind | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| FAMILY-LIFE-ORDINARY | `permits` ParticipateInTheAffectedLifeCourseDecision | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
 | INCOME-SECURITY | `insure` | 1 | 1 | adjudicator |  |
-| KNOWLEDGE-AND-FREE-FIELD | ReviewedAccessibleCommunicationDuty | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| KNOWLEDGE-AND-FREE-FIELD | ReviewedInquiryAndCreationAutonomy | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| KNOWLEDGE-AND-FREE-FIELD | ReviewedPublicInformationDuty | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| KNOWLEDGE-AND-FREE-FIELD | UnrestrictedKnowledgeActivity | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| KNOWLEDGE-AND-FREE-FIELD | `permits` $request_kind | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| KNOWLEDGE-AND-FREE-FIELD | `permits` PublishInquiryOrCreationWithoutApproval | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| MOBILITY-PLURALITY | MobilityNationalityRecognition | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| MOBILITY-PLURALITY | PluralityCulturalProtection | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | JusticeAccessibleProcess | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | JusticeConfidentialDefence | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | JusticeCustodialSafeguards | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | JusticeFairHearing | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | JusticeIndependentAppeal | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | JusticeIndependentAssistance | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | JusticeReleaseContinuity | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | JusticeReleaseReview | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | JusticeSurvivorProtection | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | JusticeVoluntaryRestoration | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| NON-CARCERAL-JUSTICE | `permits` FacilitateSpecifiedVoluntaryRestoration | 5–6 | 1–3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| OFFICIAL-STATISTICS | `permits` $request_kind | 5 | 3 | challenge reader, independent alternate, independent reviewer, method reviewer, source | independent reviewer + method reviewer + source |
-| PUBLIC-SAFETY | PSPositiveActualPublicHoldingFinding | 4 | 2 | challenge reader, independent alternate, independent reviewer, source | independent reviewer + source |
-| PUBLIC-SAFETY | PSProtectedPublicInterestDisclosureFinding | 5 | 2 | challenge reader, disclosure recipient, independent alternate, independent reviewer, source | independent reviewer + source |
+| KNOWLEDGE-AND-FREE-FIELD | ReviewedAccessibleCommunicationDuty | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| KNOWLEDGE-AND-FREE-FIELD | ReviewedInquiryAndCreationAutonomy | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| KNOWLEDGE-AND-FREE-FIELD | ReviewedPublicInformationDuty | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| KNOWLEDGE-AND-FREE-FIELD | UnrestrictedKnowledgeActivity | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| KNOWLEDGE-AND-FREE-FIELD | `permits` $request_kind | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| KNOWLEDGE-AND-FREE-FIELD | `permits` PublishInquiryOrCreationWithoutApproval | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| MOBILITY-PLURALITY | MobilityNationalityRecognition | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| MOBILITY-PLURALITY | PluralityCulturalProtection | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | JusticeAccessibleProcess | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | JusticeConfidentialDefence | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | JusticeCustodialSafeguards | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | JusticeFairHearing | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | JusticeIndependentAppeal | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | JusticeIndependentAssistance | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | JusticeReleaseContinuity | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | JusticeReleaseReview | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | JusticeSurvivorProtection | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | JusticeVoluntaryRestoration | 6 | 3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| NON-CARCERAL-JUSTICE | `permits` FacilitateSpecifiedVoluntaryRestoration | 5–6 | 1–3 | audit reader, challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| OFFICIAL-STATISTICS | `permits` $request_kind | 5 | 3 | challenge reader, independent alternate, independent reviewer, method reviewer, source |  |
+| PUBLIC-SAFETY | PSPositiveActualPublicHoldingFinding | 4 | 2 | challenge reader, independent alternate, independent reviewer, source |  |
+| PUBLIC-SAFETY | PSProtectedPublicInterestDisclosureFinding | 5 | 2 | challenge reader, disclosure recipient, independent alternate, independent reviewer, source |  |
 | PUBLIC-SAFETY | `person` | 2–4 | 2–4 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
 | QUALIFICATIONS-COMPENSATION | `grant` $function | 1 | 0 | certifier |  |
 | QUALIFICATIONS-COMPENSATION | `provide` $kind | 1 | 0 | attester |  |
-| RECORD-POWER | ReviewedSubjectAccessAndCorrection | 5 | 3 | challenge reader, evidence attester, independent alternate, record reviewer, source | evidence attester + record reviewer + source |
-| RECORD-POWER | `permits` $request_kind | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, record reviewer, source | evidence attester + record reviewer + source |
-| RECORD-POWER | `permits` ContestAutomatedSupport | 5 | 3 | challenge reader, evidence attester, independent alternate, record reviewer, source | evidence attester + record reviewer + source |
-| SCARCITY-AND-CONFLICT | ReviewedScarcityShortfall | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| SUBSTANTIVE-EQUALITY-ORDINARY | ReviewedReasonableAccommodation | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| SUBSTANTIVE-EQUALITY-ORDINARY | `permits` PursueTheRemedialEqualityProceeding | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
-| SUBSTANTIVE-EQUALITY-ORDINARY | `permits` UseTheRightServiceRoleOrProcedureWithTheAdjustment | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, independent reviewer, source | evidence attester + independent reviewer + source |
+| RECORD-POWER | ReviewedSubjectAccessAndCorrection | 5 | 3 | challenge reader, evidence attester, independent alternate, record reviewer, source |  |
+| RECORD-POWER | `permits` $request_kind | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, record reviewer, source |  |
+| RECORD-POWER | `permits` ContestAutomatedSupport | 5 | 3 | challenge reader, evidence attester, independent alternate, record reviewer, source |  |
+| SCARCITY-AND-CONFLICT | ReviewedScarcityShortfall | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| SUBSTANTIVE-EQUALITY-ORDINARY | ReviewedReasonableAccommodation | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| SUBSTANTIVE-EQUALITY-ORDINARY | `permits` PursueTheRemedialEqualityProceeding | 5 | 3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
+| SUBSTANTIVE-EQUALITY-ORDINARY | `permits` UseTheRightServiceRoleOrProcedureWithTheAdjustment | 4–5 | 1–3 | challenge reader, evidence attester, independent alternate, independent reviewer, source |  |
 
 ## Every effect
 
@@ -172,16 +159,16 @@ Ruling D6 lets an act that only gives or preserves something for its subject tak
 |---|---|---|---|---|---|---|
 | `authority` ElectoralDistrictPlan | institutional | Certifies or configures an electoral, collective or institutional result. | 5 | 0 |  | — |
 | `authority` InternalDemocraticCandidateSelection | institutional | Certifies or configures an electoral, collective or institutional result. | 5 | 0 |  | — |
-| AppointmentControlIncompatibilityFinding | adverse | Finds against an office-holder, candidate, association or coordinated actor. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| CoordinatedOperationFinding | adverse | Finds against an office-holder, candidate, association or coordinated actor. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ForbiddenDistrictingPurposeFinding | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| InternalDemocraticMinimumFailureFinding | adverse | Finds against an office-holder, candidate, association or coordinated actor. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| OfficeIntegrityIncompatibilityFinding | adverse | Finds against an office-holder, candidate, association or coordinated actor. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| OppositionRightWithholdingFinding | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| PoliticalFinanceIncompatibilityFinding | adverse | Finds against an office-holder, candidate, association or coordinated actor. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| RecordedOppositionPosition | beneficial | Records a member's opposition, which gives them opposition rights. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedElectoralDistrictPlan | institutional | Certifies or configures an electoral, collective or institutional result. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedInternalDemocraticSelection | institutional | Certifies or configures an electoral, collective or institutional result. | 5 | 3 | evidence attester + independent reviewer + source | — |
+| AppointmentControlIncompatibilityFinding | adverse | Finds against an office-holder, candidate, association or coordinated actor. | 5 | 3 |  | — |
+| CoordinatedOperationFinding | adverse | Finds against an office-holder, candidate, association or coordinated actor. | 5 | 3 |  | — |
+| ForbiddenDistrictingPurposeFinding | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 |  | — |
+| InternalDemocraticMinimumFailureFinding | adverse | Finds against an office-holder, candidate, association or coordinated actor. | 5 | 3 |  | — |
+| OfficeIntegrityIncompatibilityFinding | adverse | Finds against an office-holder, candidate, association or coordinated actor. | 5 | 3 |  | — |
+| OppositionRightWithholdingFinding | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 |  | — |
+| PoliticalFinanceIncompatibilityFinding | adverse | Finds against an office-holder, candidate, association or coordinated actor. | 5 | 3 |  | — |
+| RecordedOppositionPosition | beneficial | Records a member's opposition, which gives them opposition rights. | 5 | 3 |  | — |
+| ReviewedElectoralDistrictPlan | institutional | Certifies or configures an electoral, collective or institutional result. | 5 | 3 |  | — |
+| ReviewedInternalDemocraticSelection | institutional | Certifies or configures an electoral, collective or institutional result. | 5 | 3 |  | — |
 | `permits` ConstitutionalCourtChallenge | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 4–5 | 0 |  | — |
 | `permits` ElectoralAdministrationChallenge | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 4–5 | 0 |  | — |
 | `permits` EqualAssemblyInformation | beneficial | Records a member's opposition, which gives them opposition rights. | 4–5 | 0 |  | — |
@@ -190,116 +177,116 @@ Ruling D6 lets an act that only gives or preserves something for its subject tak
 
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
-| ECActualCollectiveConsentForEcologicalEffect | institutional | Records a collective's own consent, consultation or finding. | 6 | 2 | independent reviewer + source | 33 across 5 records |
-| ECActualPhysicalScarcityDuringDualFailure | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 17 across 3 records |
-| ECActualPriorCollectiveEcologicalConsultation | institutional | Records a collective's own consent, consultation or finding. | 6 | 2 | independent reviewer + source | 24 across 4 records |
-| ECAffectedHumanAnimalProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | — |
-| ECAlternateAnimalAdvocateProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | 44 across 7 records |
-| ECAlternateAnimalInformationFunction | adverse | Demands information or evidence from others. | 6 | 2 | independent reviewer + source | 44 across 7 records |
-| ECAlternateGuardianInformationFunction | adverse | Demands information or evidence from others. | 6 | 2 | independent reviewer + source | 44 across 7 records |
-| ECAnimalActivityLicenceOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalAdvocateAppointment | power-over-others | Selects, appoints, seats or replaces an office-holder or public body. | 6 | 2 | independent reviewer + source | 23 across 4 records |
-| ECAnimalAdvocateCollegialResult | institutional | An independent office's collective result or exercise of its function. | 9 | 5 | completeness assurer + decision administrator + result service; independent reviewer + source | 29 across 5 records |
-| ECAnimalAdvocateInformationFunction | adverse | Demands information or evidence from others. | 6 | 2 | independent reviewer + source | 38 across 6 records |
-| ECAnimalAdvocateProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | 38 across 6 records |
-| ECAnimalAlternateAppointment | power-over-others | Selects, appoints, seats or replaces an office-holder or public body. | 6 | 2 | independent reviewer + source | 23 across 4 records |
-| ECAnimalAlternateCollegialResult | institutional | An independent office's collective result or exercise of its function. | 9 | 5 | completeness assurer + decision administrator + result service; independent reviewer + source | 29 across 5 records |
-| ECAnimalAlternateFunction | institutional | An independent office's collective result or exercise of its function. | 6 | 2 | independent reviewer + source | 38 across 6 records |
-| ECAnimalCareRestitutionOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalCategoricalRefusal | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 | independent reviewer + source | 12 across 2 records |
-| ECAnimalCessationOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalCustodyOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalFoodFloorAndCareContinuity | beneficial | Preserves the floor, care or restoration while a failure is repaired. | 6 | 2 | independent reviewer + source | — |
-| ECAnimalHabitatRestorationOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalMonitoringOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalNonRepetitionOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalRecordCorrectionOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalRehabilitationOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalRehomingOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalRescueOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalSanctuaryOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalStructuralRemedyOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalTaxonExtension | institutional | Extends the protected class to an animal or a taxon, which changes whose welfare duties apply. | 6 | 2 | independent reviewer + source | — |
-| ECAnimalUseDisqualificationOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAnimalVeterinaryOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECAssociationAnimalProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | — |
-| ECAssociationCommonsClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | — |
-| ECBoundedWildAnimalInterventionTest | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 12 across 2 records |
-| ECCaptiveWildAnimalProtection | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 | independent reviewer + source | 18 across 3 records |
-| ECCeilingLegalityReview | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 2 | independent reviewer + source | 26 across 5 records |
-| ECChosenSupporterAnimalProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | — |
-| ECContributionOrControlLiability | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECControlledAnimalWelfareDuties | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 | independent reviewer + source | 12 across 2 records |
-| ECCrediblySentientAnimalCoverage | institutional | Extends the protected class to an animal or a taxon, which changes whose welfare duties apply. | 6 | 2 | independent reviewer + source | 6 across 1 records |
-| ECCurrentLegalCeiling | adverse | Sets or applies a legal ecological ceiling or precaution that restricts activity. | 6 | 2 | independent reviewer + source | 14 across 3 records |
-| ECDomesticAnimalProtection | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 | independent reviewer + source | 18 across 3 records |
-| ECDualFloorAndCeilingContinuity | beneficial | Preserves the floor, care or restoration while a failure is repaired. | 6 | 2 | independent reviewer + source | — |
-| ECEcologicalNonEvasionProtection | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 | independent reviewer + source | — |
-| ECEnhancedAnimalUseTest | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 18 across 3 records |
-| ECEnvironmentalRightClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | — |
-| ECFarmedAnimalProtection | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 | independent reviewer + source | 18 across 3 records |
-| ECFinalGuardianMerits | adverse | Sets or applies a legal ecological ceiling or precaution that restricts activity. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECGraveAnimalRiskResponseTest | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 12 across 2 records |
-| ECGuardianAlternateAppointment | power-over-others | Selects, appoints, seats or replaces an office-holder or public body. | 6 | 2 | independent reviewer + source | 23 across 4 records |
-| ECGuardianAlternateCollegialResult | institutional | An independent office's collective result or exercise of its function. | 9 | 5 | completeness assurer + decision administrator + result service; independent reviewer + source | 29 across 5 records |
-| ECGuardianAlternateFunction | institutional | An independent office's collective result or exercise of its function. | 6 | 2 | independent reviewer + source | 38 across 6 records |
-| ECGuardianAppointment | power-over-others | Selects, appoints, seats or replaces an office-holder or public body. | 6 | 2 | independent reviewer + source | 23 across 4 records |
-| ECGuardianCollegialResult | institutional | An independent office's collective result or exercise of its function. | 9 | 5 | completeness assurer + decision administrator + result service; independent reviewer + source | 29 across 5 records |
-| ECGuardianCommonsClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | 38 across 6 records |
-| ECGuardianInformationFunction | adverse | Demands information or evidence from others. | 6 | 2 | independent reviewer + source | 38 across 6 records |
-| ECHazardousRestorationLiability | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECHighConsequenceAuthorizationBasis | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 26 across 5 records |
-| ECHistoricalGuardianFinalDisposition | institutional | Records scientific findings, compliance or finality with no individual subject. | 6 | 2 | replay registry + replay reviewer | — |
-| ECImmediateNoFaultProtection | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 | independent reviewer + source | — |
-| ECIndependentEcologicalAnimalCorrection | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 2 | independent reviewer + source | — |
-| ECIndependentEcologicalAnimalEndFinding | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 2 | independent reviewer + source | — |
-| ECIndependentEcologicalAnimalNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 6 | 2 | independent reviewer + source | — |
-| ECIndependentEcologicalAnimalRecordDefect | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 2 | independent reviewer + source | — |
-| ECIndependentGuardianAnimalConflictDecision | institutional | An independent office's collective result or exercise of its function. | 6 | 2 | independent reviewer + source | 59 across 9 records |
-| ECIndependentScientificFinding | institutional | Records scientific findings, compliance or finality with no individual subject. | 6 | 2 | independent reviewer + source | — |
-| ECNonfungibleProtectionFinding | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 | independent reviewer + source | — |
-| ECOrdinaryNaturalProcessBoundary | institutional | Records scientific findings, compliance or finality with no individual subject. | 6 | 2 | independent reviewer + source | — |
-| ECOutcomePreservingReplacement | institutional | Records scientific findings, compliance or finality with no individual subject. | 6 | 2 | independent reviewer + source | 20 across 4 records |
-| ECPresentPersonCommonsClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | — |
-| ECProfessionalAnimalProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | — |
-| ECProportionatePrecaution | adverse | Sets or applies a legal ecological ceiling or precaution that restricts activity. | 6 | 2 | independent reviewer + source | 6 across 1 records |
-| ECPublicRestorationContinuity | beneficial | Preserves the floor, care or restoration while a failure is repaired. | 6 | 2 | independent reviewer + source | — |
-| ECRegulatorAnimalProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | — |
-| ECReviewedAxisCompliance | institutional | Records scientific findings, compliance or finality with no individual subject. | 6 | 2 | independent reviewer + source | 20 across 4 records |
-| ECRightsAdvocateCommonsClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | — |
-| ECSeparateCollectiveEnvironmentalReparation | adverse | A remedy, reparation or relief that binds the party found responsible. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECSeparateHumanEnvironmentalReparation | adverse | A remedy, reparation or relief that binds the party found responsible. | 6 | 2 | independent reviewer + source | 8 across 2 records |
-| ECSeparateHumanJusticeForAnimalViolation | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 38 across 7 records |
-| ECStrictAllAnimalFoodTest | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 18 across 3 records |
-| ECStrictAllAnimalResearchTest | adverse | Tests or permits a use that can harm animals. | 8 | 4 | ethical reviewer + scientific reviewer; independent reviewer + source | 18 across 3 records |
-| ECSubstituteFinalGuardianMerits | adverse | Sets or applies a legal ecological ceiling or precaution that restricts activity. | 6 | 2 | independent reviewer + source | 41 across 7 records |
-| ECSubstituteReviewerAppointment | power-over-others | Selects, appoints, seats or replaces an office-holder or public body. | 6 | 2 | independent reviewer + source | 23 across 4 records |
-| ECSubstituteReviewerFunction | institutional | An independent office's collective result or exercise of its function. | 6 | 2 | independent reviewer + source | 29 across 5 records |
-| ECUnequalEnvironmentalExposure | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 2 | independent reviewer + source | 6 across 1 records |
-| ECUrgentPlausibleAnimalProtection | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 | independent reviewer + source | — |
-| ECWildHumanCausedAnimalHarm | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 | independent reviewer + source | 12 across 2 records |
-| ECWorkingAnimalCareAndExit | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 | independent reviewer + source | 18 across 3 records |
-| `interrupt` ECFinalJudicialProtection | adverse | Interrupts or pauses an authorised activity. | 6 | 2 | independent reviewer + source | 53 across 9 records |
-| `interrupt` ECGuardianAutomaticStay | adverse | Interrupts or pauses an authorised activity. | 6 | 2 | independent reviewer + source | 95 across 15 records |
-| `interrupt` ECJudicialInterimStay | adverse | Interrupts or pauses an authorised activity. | 6 | 2 | independent reviewer + source | 68 across 11 records |
-| `permits` ECExactHighConsequenceActivity | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 32 across 6 records |
-| `permits` ECOnlyBoundedEnhancedWildAnimalIntervention | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 30 across 5 records |
-| `permits` ECOnlyBoundedLowImpactWildAnimalIntervention | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 18 across 3 records |
-| `permits` ECOnlyEnhancedNonFoodNonResearchAnimalUse | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 24 across 4 records |
-| `permits` ECOnlyEnhancedNonlethalAnimalRiskResponse | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 30 across 5 records |
-| `permits` ECOnlyExactLawfulInformationAndReviewedEvidenceDemand | adverse | Demands information or evidence from others. | 6 | 2 | independent reviewer + source | 119 across 18 records |
-| `permits` ECOnlyExactLawfullyAccessibleAnimalInspection | adverse | Demands information or evidence from others. | 6 | 2 | independent reviewer + source | — |
-| `permits` ECOnlyExistingRightsPreservingPhysicalScarcityAllocation | adverse | Declares scarcity or allocates what is short, so some claims go unmet. | 6 | 2 | independent reviewer + source | 31 across 5 records |
-| `permits` ECOnlyLastResortLeastPainfulLethalAnimalRiskResponse | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 30 across 5 records |
-| `permits` ECOnlyLowImpactNonlethalAnimalRiskResponse | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 18 across 3 records |
-| `permits` ECOnlyOrdinaryLowHarmAnimalUse | adverse (inherited) | Imposes welfare duties on the custodians of animals. | 6 | 2 | independent reviewer + source | 18 across 3 records |
-| `permits` ECOnlyQualifiedLeastDistressingEuthanasia | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 24 across 4 records |
-| `permits` ECOnlyReviewedReversibleEssentialContinuity | beneficial | Preserves the floor, care or restoration while a failure is repaired. | 6 | 2 | independent reviewer + source | — |
-| `permits` ECOnlyStrictEnhancedAnimalFoodProduction | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 30 across 5 records |
-| `permits` ECOnlyStrictEnhancedAnimalResearchTestingOrEducation | adverse | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 32 across 5 records |
-| `permits` ECOnlyStrictLowImpactAnimalFoodProduction | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 24 across 4 records |
-| `permits` ECOnlyStrictLowImpactAnimalResearchTestingOrEducation | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 | independent reviewer + source | 26 across 4 records |
-| `permits` ECReplaceableResidualMeasure | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 | independent reviewer + source | — |
+| ECActualCollectiveConsentForEcologicalEffect | institutional | Records a collective's own consent, consultation or finding. | 6 | 2 |  | 33 across 5 records |
+| ECActualPhysicalScarcityDuringDualFailure | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 17 across 3 records |
+| ECActualPriorCollectiveEcologicalConsultation | institutional | Records a collective's own consent, consultation or finding. | 6 | 2 |  | 24 across 4 records |
+| ECAffectedHumanAnimalProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | — |
+| ECAlternateAnimalAdvocateProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | 44 across 7 records |
+| ECAlternateAnimalInformationFunction | adverse | Demands information or evidence from others. | 6 | 2 |  | 44 across 7 records |
+| ECAlternateGuardianInformationFunction | adverse | Demands information or evidence from others. | 6 | 2 |  | 44 across 7 records |
+| ECAnimalActivityLicenceOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalAdvocateAppointment | power-over-others | Selects, appoints, seats or replaces an office-holder or public body. | 6 | 2 |  | 23 across 4 records |
+| ECAnimalAdvocateCollegialResult | institutional | An independent office's collective result or exercise of its function. | 9 | 5 | completeness assurer + decision administrator + result service | 29 across 5 records |
+| ECAnimalAdvocateInformationFunction | adverse | Demands information or evidence from others. | 6 | 2 |  | 38 across 6 records |
+| ECAnimalAdvocateProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | 38 across 6 records |
+| ECAnimalAlternateAppointment | power-over-others | Selects, appoints, seats or replaces an office-holder or public body. | 6 | 2 |  | 23 across 4 records |
+| ECAnimalAlternateCollegialResult | institutional | An independent office's collective result or exercise of its function. | 9 | 5 | completeness assurer + decision administrator + result service | 29 across 5 records |
+| ECAnimalAlternateFunction | institutional | An independent office's collective result or exercise of its function. | 6 | 2 |  | 38 across 6 records |
+| ECAnimalCareRestitutionOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalCategoricalRefusal | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 |  | 12 across 2 records |
+| ECAnimalCessationOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalCustodyOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalFoodFloorAndCareContinuity | beneficial | Preserves the floor, care or restoration while a failure is repaired. | 6 | 2 |  | — |
+| ECAnimalHabitatRestorationOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalMonitoringOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalNonRepetitionOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalRecordCorrectionOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalRehabilitationOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalRehomingOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalRescueOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalSanctuaryOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalStructuralRemedyOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalTaxonExtension | institutional | Extends the protected class to an animal or a taxon, which changes whose welfare duties apply. | 6 | 2 |  | — |
+| ECAnimalUseDisqualificationOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAnimalVeterinaryOrder | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 8 across 2 records |
+| ECAssociationAnimalProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | — |
+| ECAssociationCommonsClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | — |
+| ECBoundedWildAnimalInterventionTest | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 12 across 2 records |
+| ECCaptiveWildAnimalProtection | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 |  | 18 across 3 records |
+| ECCeilingLegalityReview | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 2 |  | 26 across 5 records |
+| ECChosenSupporterAnimalProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | — |
+| ECContributionOrControlLiability | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 |  | 8 across 2 records |
+| ECControlledAnimalWelfareDuties | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 |  | 12 across 2 records |
+| ECCrediblySentientAnimalCoverage | institutional | Extends the protected class to an animal or a taxon, which changes whose welfare duties apply. | 6 | 2 |  | 6 across 1 records |
+| ECCurrentLegalCeiling | adverse | Sets or applies a legal ecological ceiling or precaution that restricts activity. | 6 | 2 |  | 14 across 3 records |
+| ECDomesticAnimalProtection | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 |  | 18 across 3 records |
+| ECDualFloorAndCeilingContinuity | beneficial | Preserves the floor, care or restoration while a failure is repaired. | 6 | 2 |  | — |
+| ECEcologicalNonEvasionProtection | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 |  | — |
+| ECEnhancedAnimalUseTest | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 18 across 3 records |
+| ECEnvironmentalRightClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | — |
+| ECFarmedAnimalProtection | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 |  | 18 across 3 records |
+| ECFinalGuardianMerits | adverse | Sets or applies a legal ecological ceiling or precaution that restricts activity. | 6 | 2 |  | 8 across 2 records |
+| ECGraveAnimalRiskResponseTest | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 12 across 2 records |
+| ECGuardianAlternateAppointment | power-over-others | Selects, appoints, seats or replaces an office-holder or public body. | 6 | 2 |  | 23 across 4 records |
+| ECGuardianAlternateCollegialResult | institutional | An independent office's collective result or exercise of its function. | 9 | 5 | completeness assurer + decision administrator + result service | 29 across 5 records |
+| ECGuardianAlternateFunction | institutional | An independent office's collective result or exercise of its function. | 6 | 2 |  | 38 across 6 records |
+| ECGuardianAppointment | power-over-others | Selects, appoints, seats or replaces an office-holder or public body. | 6 | 2 |  | 23 across 4 records |
+| ECGuardianCollegialResult | institutional | An independent office's collective result or exercise of its function. | 9 | 5 | completeness assurer + decision administrator + result service | 29 across 5 records |
+| ECGuardianCommonsClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | 38 across 6 records |
+| ECGuardianInformationFunction | adverse | Demands information or evidence from others. | 6 | 2 |  | 38 across 6 records |
+| ECHazardousRestorationLiability | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 |  | 8 across 2 records |
+| ECHighConsequenceAuthorizationBasis | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 26 across 5 records |
+| ECHistoricalGuardianFinalDisposition | institutional | Records scientific findings, compliance or finality with no individual subject. | 6 | 2 |  | — |
+| ECImmediateNoFaultProtection | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 |  | — |
+| ECIndependentEcologicalAnimalCorrection | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 2 |  | — |
+| ECIndependentEcologicalAnimalEndFinding | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 2 |  | — |
+| ECIndependentEcologicalAnimalNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 6 | 2 |  | — |
+| ECIndependentEcologicalAnimalRecordDefect | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 2 |  | — |
+| ECIndependentGuardianAnimalConflictDecision | institutional | An independent office's collective result or exercise of its function. | 6 | 2 |  | 59 across 9 records |
+| ECIndependentScientificFinding | institutional | Records scientific findings, compliance or finality with no individual subject. | 6 | 2 |  | — |
+| ECNonfungibleProtectionFinding | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 |  | — |
+| ECOrdinaryNaturalProcessBoundary | institutional | Records scientific findings, compliance or finality with no individual subject. | 6 | 2 |  | — |
+| ECOutcomePreservingReplacement | institutional | Records scientific findings, compliance or finality with no individual subject. | 6 | 2 |  | 20 across 4 records |
+| ECPresentPersonCommonsClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | — |
+| ECProfessionalAnimalProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | — |
+| ECProportionatePrecaution | adverse | Sets or applies a legal ecological ceiling or precaution that restricts activity. | 6 | 2 |  | 6 across 1 records |
+| ECPublicRestorationContinuity | beneficial | Preserves the floor, care or restoration while a failure is repaired. | 6 | 2 |  | — |
+| ECRegulatorAnimalProtectionClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | — |
+| ECReviewedAxisCompliance | institutional | Records scientific findings, compliance or finality with no individual subject. | 6 | 2 |  | 20 across 4 records |
+| ECRightsAdvocateCommonsClaim | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | — |
+| ECSeparateCollectiveEnvironmentalReparation | adverse | A remedy, reparation or relief that binds the party found responsible. | 6 | 2 |  | 8 across 2 records |
+| ECSeparateHumanEnvironmentalReparation | adverse | A remedy, reparation or relief that binds the party found responsible. | 6 | 2 |  | 8 across 2 records |
+| ECSeparateHumanJusticeForAnimalViolation | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 38 across 7 records |
+| ECStrictAllAnimalFoodTest | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 18 across 3 records |
+| ECStrictAllAnimalResearchTest | adverse | Tests or permits a use that can harm animals. | 8 | 4 | ethical reviewer + scientific reviewer | 18 across 3 records |
+| ECSubstituteFinalGuardianMerits | adverse | Sets or applies a legal ecological ceiling or precaution that restricts activity. | 6 | 2 |  | 41 across 7 records |
+| ECSubstituteReviewerAppointment | power-over-others | Selects, appoints, seats or replaces an office-holder or public body. | 6 | 2 |  | 23 across 4 records |
+| ECSubstituteReviewerFunction | institutional | An independent office's collective result or exercise of its function. | 6 | 2 |  | 29 across 5 records |
+| ECUnequalEnvironmentalExposure | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 2 |  | 6 across 1 records |
+| ECUrgentPlausibleAnimalProtection | beneficial | Opens a protection claim for a person, animal or the commons, restricting nobody by itself. | 6 | 2 |  | — |
+| ECWildHumanCausedAnimalHarm | adverse | An order against the person or body responsible for an animal or habitat. | 6 | 2 |  | 12 across 2 records |
+| ECWorkingAnimalCareAndExit | adverse | Imposes welfare duties on the custodians of animals. | 6 | 2 |  | 18 across 3 records |
+| `interrupt` ECFinalJudicialProtection | adverse | Interrupts or pauses an authorised activity. | 6 | 2 |  | 53 across 9 records |
+| `interrupt` ECGuardianAutomaticStay | adverse | Interrupts or pauses an authorised activity. | 6 | 2 |  | 95 across 15 records |
+| `interrupt` ECJudicialInterimStay | adverse | Interrupts or pauses an authorised activity. | 6 | 2 |  | 68 across 11 records |
+| `permits` ECExactHighConsequenceActivity | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 |  | 32 across 6 records |
+| `permits` ECOnlyBoundedEnhancedWildAnimalIntervention | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 30 across 5 records |
+| `permits` ECOnlyBoundedLowImpactWildAnimalIntervention | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 |  | 18 across 3 records |
+| `permits` ECOnlyEnhancedNonFoodNonResearchAnimalUse | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 |  | 24 across 4 records |
+| `permits` ECOnlyEnhancedNonlethalAnimalRiskResponse | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 30 across 5 records |
+| `permits` ECOnlyExactLawfulInformationAndReviewedEvidenceDemand | adverse | Demands information or evidence from others. | 6 | 2 |  | 119 across 18 records |
+| `permits` ECOnlyExactLawfullyAccessibleAnimalInspection | adverse | Demands information or evidence from others. | 6 | 2 |  | — |
+| `permits` ECOnlyExistingRightsPreservingPhysicalScarcityAllocation | adverse | Declares scarcity or allocates what is short, so some claims go unmet. | 6 | 2 |  | 31 across 5 records |
+| `permits` ECOnlyLastResortLeastPainfulLethalAnimalRiskResponse | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 30 across 5 records |
+| `permits` ECOnlyLowImpactNonlethalAnimalRiskResponse | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 |  | 18 across 3 records |
+| `permits` ECOnlyOrdinaryLowHarmAnimalUse | adverse (inherited) | Imposes welfare duties on the custodians of animals. | 6 | 2 |  | 18 across 3 records |
+| `permits` ECOnlyQualifiedLeastDistressingEuthanasia | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 |  | 24 across 4 records |
+| `permits` ECOnlyReviewedReversibleEssentialContinuity | beneficial | Preserves the floor, care or restoration while a failure is repaired. | 6 | 2 |  | — |
+| `permits` ECOnlyStrictEnhancedAnimalFoodProduction | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 30 across 5 records |
+| `permits` ECOnlyStrictEnhancedAnimalResearchTestingOrEducation | adverse | Tests or permits a use that can harm animals. | 6 | 2 |  | 32 across 5 records |
+| `permits` ECOnlyStrictLowImpactAnimalFoodProduction | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 |  | 24 across 4 records |
+| `permits` ECOnlyStrictLowImpactAnimalResearchTestingOrEducation | adverse (inherited) | Tests or permits a use that can harm animals. | 6 | 2 |  | 26 across 4 records |
+| `permits` ECReplaceableResidualMeasure | adverse | Imposes liability or a duty to cease, restore or pay. | 6 | 2 |  | — |
 
 ### ECONOMIC-CONSTITUTION
 
@@ -400,22 +387,22 @@ Ruling D6 lets an act that only gives or preserves something for its subject tak
 
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
-| `authority` $role_kind | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| `authority` $support_kind | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| BoundedBestInterpretationRoute | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 | evidence attester + independent reviewer + source | 5 across 1 records |
-| IndependentLifeCourseRecordDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| IndependentlyEvidencedLifeCourseNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| LifeCourseCareContinuity | beneficial | Continuing care or bodily autonomy for the person concerned. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| OwnOriginAndIdentityRecordAccess | beneficial | Gives a person access to or correction of their own record. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedAssistanceInitiation | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedDecisionSupportArrangement | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedLifeCourseRole | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedParticipationOfTheAffectedPerson | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 5 | 3 | evidence attester + independent reviewer + source | 5 across 1 records |
-| ReviewedReproductiveAndBodilyCareAutonomy | beneficial | Continuing care or bodily autonomy for the person concerned. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedTreatmentChoiceOrder | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| `permits` $request_kind | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 4–5 | 1–3 | evidence attester + independent reviewer + source | — |
-| `permits` ActOnTheBoundedBestInterpretation | power-over-others (inherited) | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 | evidence attester + independent reviewer + source | 5 across 1 records |
-| `permits` ParticipateInTheAffectedLifeCourseDecision | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 4–5 | 1–3 | evidence attester + independent reviewer + source | 5 across 1 records |
+| `authority` $role_kind | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 |  | — |
+| `authority` $support_kind | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 |  | — |
+| BoundedBestInterpretationRoute | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 |  | 5 across 1 records |
+| IndependentLifeCourseRecordDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 |  | — |
+| IndependentlyEvidencedLifeCourseNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 |  | — |
+| LifeCourseCareContinuity | beneficial | Continuing care or bodily autonomy for the person concerned. | 5 | 3 |  | — |
+| OwnOriginAndIdentityRecordAccess | beneficial | Gives a person access to or correction of their own record. | 5 | 3 |  | — |
+| ReviewedAssistanceInitiation | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 |  | — |
+| ReviewedDecisionSupportArrangement | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 |  | — |
+| ReviewedLifeCourseRole | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 |  | — |
+| ReviewedParticipationOfTheAffectedPerson | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 5 | 3 |  | 5 across 1 records |
+| ReviewedReproductiveAndBodilyCareAutonomy | beneficial | Continuing care or bodily autonomy for the person concerned. | 5 | 3 |  | — |
+| ReviewedTreatmentChoiceOrder | power-over-others | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 |  | — |
+| `permits` $request_kind | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 4–5 | 1–3 |  | — |
+| `permits` ActOnTheBoundedBestInterpretation | power-over-others (inherited) | Lets someone act for, decide with, or hold a role over another person. | 5 | 3 |  | 5 across 1 records |
+| `permits` ParticipateInTheAffectedLifeCourseDecision | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 4–5 | 1–3 |  | 5 across 1 records |
 
 ### INCOME-SECURITY
 
@@ -427,161 +414,161 @@ Ruling D6 lets an act that only gives or preserves something for its subject tak
 
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
-| `authority` $restriction_kind | adverse | Restricts or enforces a restriction on learning, speech or association. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| CertifiedKnowledgeReaderNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedAccessibleCommunicationDuty | beneficial | Owes accessible communication, public information or creative autonomy to people. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedCommunicationConcentrationFinding | adverse | Finds against a concentrated communication actor. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedInquiryAndCreationAutonomy | beneficial | Owes accessible communication, public information or creative autonomy to people. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedKnowledgeRecordDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedKnowledgeRestriction | adverse | Restricts or enforces a restriction on learning, speech or association. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedKnowledgeRestrictionEnforcement | adverse | Restricts or enforces a restriction on learning, speech or association. | 5 | 3 | evidence attester + independent reviewer + source | 5 across 1 records |
-| ReviewedPublicInformationDuty | beneficial | Owes accessible communication, public information or creative autonomy to people. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| UnrestrictedKnowledgeActivity | beneficial | Owes accessible communication, public information or creative autonomy to people. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| `permits` $request_kind | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 4–5 | 1–3 | evidence attester + independent reviewer + source | — |
-| `permits` EnforceReviewedKnowledgeRestriction | adverse (inherited) | Restricts or enforces a restriction on learning, speech or association. | 5 | 3 | evidence attester + independent reviewer + source | 5 across 1 records |
-| `permits` InitiateIndependentPluralityReview | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| `permits` PublishInquiryOrCreationWithoutApproval | beneficial | Owes accessible communication, public information or creative autonomy to people. | 4–5 | 1–3 | evidence attester + independent reviewer + source | — |
+| `authority` $restriction_kind | adverse | Restricts or enforces a restriction on learning, speech or association. | 5 | 3 |  | — |
+| CertifiedKnowledgeReaderNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 |  | — |
+| ReviewedAccessibleCommunicationDuty | beneficial | Owes accessible communication, public information or creative autonomy to people. | 5 | 3 |  | — |
+| ReviewedCommunicationConcentrationFinding | adverse | Finds against a concentrated communication actor. | 5 | 3 |  | — |
+| ReviewedInquiryAndCreationAutonomy | beneficial | Owes accessible communication, public information or creative autonomy to people. | 5 | 3 |  | — |
+| ReviewedKnowledgeRecordDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 |  | — |
+| ReviewedKnowledgeRestriction | adverse | Restricts or enforces a restriction on learning, speech or association. | 5 | 3 |  | — |
+| ReviewedKnowledgeRestrictionEnforcement | adverse | Restricts or enforces a restriction on learning, speech or association. | 5 | 3 |  | 5 across 1 records |
+| ReviewedPublicInformationDuty | beneficial | Owes accessible communication, public information or creative autonomy to people. | 5 | 3 |  | — |
+| UnrestrictedKnowledgeActivity | beneficial | Owes accessible communication, public information or creative autonomy to people. | 5 | 3 |  | — |
+| `permits` $request_kind | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 4–5 | 1–3 |  | — |
+| `permits` EnforceReviewedKnowledgeRestriction | adverse (inherited) | Restricts or enforces a restriction on learning, speech or association. | 5 | 3 |  | 5 across 1 records |
+| `permits` InitiateIndependentPluralityReview | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 |  | — |
+| `permits` PublishInquiryOrCreationWithoutApproval | beneficial | Owes accessible communication, public information or creative autonomy to people. | 4–5 | 1–3 |  | — |
 
 ### MOBILITY-PLURALITY
 
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
-| `authority` BoundedMinorityTerritorialGovernment | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 | evidence attester + independent reviewer + source | 6 across 1 records |
-| `authority` IndigenousInternalAndLocalGovernment | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 | evidence attester + independent reviewer + source | 6 across 1 records |
-| `authority` RightsBoundedInternalDecision | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 | evidence attester + independent reviewer + source | 6 across 1 records |
-| ExternalArrangementCompatibility | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| MobilityFairDetermination | adverse | Determines a claim whose outcome can go against the claimant. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| MobilityNationalityRecognition | beneficial | Recognises a person's nationality. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| MobilityPluralityNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| MobilityPluralityReviewedDefect | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| MobilityRemovalCompatibility | adverse | An individual coercive order or measure against a person. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| PluralityActualConsent | institutional | Records a collective's own consent, consultation or finding. | 9 | 6 | completeness assurer + decision administrator + evidence attester + independent reviewer + result service + source | 18 across 3 records |
-| PluralityBoundedCommunityFinding | institutional | Records a collective's own consent, consultation or finding. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| PluralityConsentedEffectCompatibility | institutional | Records a collective's own consent, consultation or finding. | 6 | 3 | evidence attester + independent reviewer + source | 27 across 4 records |
-| PluralityConsultedEffectCompatibility | adverse | Permits an effect on a collective or its land without its consent. | 6 | 3 | evidence attester + independent reviewer + source | 24 across 4 records |
-| PluralityCulturalProtection | beneficial | Protects a collective's culture or title. | 6 | 3 | evidence attester + independent reviewer + source | 6 across 1 records |
-| PluralityEvacuationCompatibility | adverse | Permits an effect on a collective or its land without its consent. | 6 | 3 | evidence attester + independent reviewer + source | 12 across 2 records |
-| PluralityIndigenousSelfGovernment | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 | evidence attester + independent reviewer + source | 6 across 1 records |
-| PluralityInternalDecision | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 | evidence attester + independent reviewer + source | 6 across 1 records |
-| PluralityLawfulRepresentation | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 | evidence attester + independent reviewer + source | 6 across 1 records |
-| PluralityMembershipOccurrence | institutional | Records a collective's own consent, consultation or finding. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| PluralityMinorityTerritorialGovernment | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 | evidence attester + independent reviewer + source | 6 across 1 records |
-| PluralityPriorConsultation | institutional | Records a collective's own consent, consultation or finding. | 6 | 3 | evidence attester + independent reviewer + source | 18 across 3 records |
-| PluralityPrivateEvidenceAccess | adverse | Opens private evidence to inspection. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| PluralityProtectedTitle | adverse | Determines protected title, which binds competing claimants. | 6 | 3 | evidence attester + independent reviewer + source | 6 across 1 records |
-| PluralityRightsBoundedRemedy | adverse | A remedy, reparation or relief that binds the party found responsible. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| `permits` InspectExactPrivatePluralityEvidence | adverse | Opens private evidence to inspection. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| `permits` RelyOnConsentForExactCollectiveEffect | institutional (inherited) | Records a collective's own consent, consultation or finding. | 6 | 3 | evidence attester + independent reviewer + source | 27 across 4 records |
-| `permits` RelyOnConsultationForExactCollectiveEffect | adverse | Permits an effect on a collective or its land without its consent. | 6 | 3 | evidence attester + independent reviewer + source | 24 across 4 records |
-| `permits` RelyOnExactExternalCompatibilityFinding | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 6 | 3 | evidence attester + independent reviewer + source | — |
+| `authority` BoundedMinorityTerritorialGovernment | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 |  | 6 across 1 records |
+| `authority` IndigenousInternalAndLocalGovernment | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 |  | 6 across 1 records |
+| `authority` RightsBoundedInternalDecision | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 |  | 6 across 1 records |
+| ExternalArrangementCompatibility | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 6 | 3 |  | — |
+| MobilityFairDetermination | adverse | Determines a claim whose outcome can go against the claimant. | 6 | 3 |  | — |
+| MobilityNationalityRecognition | beneficial | Recognises a person's nationality. | 6 | 3 |  | — |
+| MobilityPluralityNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 6 | 3 |  | — |
+| MobilityPluralityReviewedDefect | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 3 |  | — |
+| MobilityRemovalCompatibility | adverse | An individual coercive order or measure against a person. | 6 | 3 |  | — |
+| PluralityActualConsent | institutional | Records a collective's own consent, consultation or finding. | 9 | 6 | completeness assurer + decision administrator + result service + source | 18 across 3 records |
+| PluralityBoundedCommunityFinding | institutional | Records a collective's own consent, consultation or finding. | 6 | 3 |  | — |
+| PluralityConsentedEffectCompatibility | institutional | Records a collective's own consent, consultation or finding. | 6 | 3 |  | 27 across 4 records |
+| PluralityConsultedEffectCompatibility | adverse | Permits an effect on a collective or its land without its consent. | 6 | 3 |  | 24 across 4 records |
+| PluralityCulturalProtection | beneficial | Protects a collective's culture or title. | 6 | 3 |  | 6 across 1 records |
+| PluralityEvacuationCompatibility | adverse | Permits an effect on a collective or its land without its consent. | 6 | 3 |  | 12 across 2 records |
+| PluralityIndigenousSelfGovernment | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 |  | 6 across 1 records |
+| PluralityInternalDecision | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 |  | 6 across 1 records |
+| PluralityLawfulRepresentation | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 |  | 6 across 1 records |
+| PluralityMembershipOccurrence | institutional | Records a collective's own consent, consultation or finding. | 6 | 3 |  | — |
+| PluralityMinorityTerritorialGovernment | power-over-others | Confers governing or representative authority within a collective. | 6 | 3 |  | 6 across 1 records |
+| PluralityPriorConsultation | institutional | Records a collective's own consent, consultation or finding. | 6 | 3 |  | 18 across 3 records |
+| PluralityPrivateEvidenceAccess | adverse | Opens private evidence to inspection. | 6 | 3 |  | — |
+| PluralityProtectedTitle | adverse | Determines protected title, which binds competing claimants. | 6 | 3 |  | 6 across 1 records |
+| PluralityRightsBoundedRemedy | adverse | A remedy, reparation or relief that binds the party found responsible. | 6 | 3 |  | — |
+| `permits` InspectExactPrivatePluralityEvidence | adverse | Opens private evidence to inspection. | 6 | 3 |  | — |
+| `permits` RelyOnConsentForExactCollectiveEffect | institutional (inherited) | Records a collective's own consent, consultation or finding. | 6 | 3 |  | 27 across 4 records |
+| `permits` RelyOnConsultationForExactCollectiveEffect | adverse | Permits an effect on a collective or its land without its consent. | 6 | 3 |  | 24 across 4 records |
+| `permits` RelyOnExactExternalCompatibilityFinding | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 6 | 3 |  | — |
 
 ### NON-CARCERAL-JUSTICE
 
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
-| JusticeAccessibleProcess | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeCaseSpecificRelief | oversight | Case relief for a person that finds a public or coercive act unlawful. | 6 | 3 | evidence attester + independent reviewer + source | 14 across 3 records |
-| JusticeChargingProcedure | adverse | Charges, investigates or enforces against a person. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeConfidentialDefence | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeConstitutionalInvalidation | oversight | Invalidates or reviews a law or procedure. | 6 | 3 | evidence attester + independent reviewer + source | 8 across 2 records |
-| JusticeCustodialSafeguards | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeEstablishedNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeFairHearing | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeIndependentAppeal | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeIndependentAssistance | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeInvestigationProcedure | adverse | Charges, investigates or enforces against a person. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeNoncoerciveEnforcement | adverse | Charges, investigates or enforces against a person. | 6 | 3 | evidence attester + independent reviewer + source | 20 across 4 records |
-| JusticeReleaseContinuity | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeReleaseReview | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeReviewedDefect | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeSurvivorProtection | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| JusticeUninvolvedCompositionReview | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 3 | evidence attester + independent reviewer + source | 8 across 2 records |
-| JusticeVoluntaryRestoration | beneficial | Gives a remedy or relief to the person harmed. | 6 | 3 | evidence attester + independent reviewer + source | — |
-| `permits` FacilitateSpecifiedVoluntaryRestoration | beneficial | Gives a remedy or relief to the person harmed. | 5–6 | 1–3 | evidence attester + independent reviewer + source | — |
-| `permits` ImplementSpecifiedNoncoerciveRemedy | adverse | Charges, investigates or enforces against a person. | 6 | 3 | evidence attester + independent reviewer + source | 20 across 4 records |
-| `permits` RelyOnSpecifiedCaseRelief | oversight | Case relief for a person that finds a public or coercive act unlawful. | 6 | 3 | evidence attester + independent reviewer + source | 14 across 3 records |
-| `permits` RelyOnSpecifiedConstitutionalInvalidation | oversight (inherited) | Invalidates or reviews a law or procedure. | 6 | 3 | evidence attester + independent reviewer + source | 8 across 2 records |
+| JusticeAccessibleProcess | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 |  | — |
+| JusticeCaseSpecificRelief | oversight | Case relief for a person that finds a public or coercive act unlawful. | 6 | 3 |  | 14 across 3 records |
+| JusticeChargingProcedure | adverse | Charges, investigates or enforces against a person. | 6 | 3 |  | — |
+| JusticeConfidentialDefence | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 |  | — |
+| JusticeConstitutionalInvalidation | oversight | Invalidates or reviews a law or procedure. | 6 | 3 |  | 8 across 2 records |
+| JusticeCustodialSafeguards | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 |  | — |
+| JusticeEstablishedNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 6 | 3 |  | — |
+| JusticeFairHearing | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 |  | — |
+| JusticeIndependentAppeal | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 |  | — |
+| JusticeIndependentAssistance | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 |  | — |
+| JusticeInvestigationProcedure | adverse | Charges, investigates or enforces against a person. | 6 | 3 |  | — |
+| JusticeNoncoerciveEnforcement | adverse | Charges, investigates or enforces against a person. | 6 | 3 |  | 20 across 4 records |
+| JusticeReleaseContinuity | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 |  | — |
+| JusticeReleaseReview | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 |  | — |
+| JusticeReviewedDefect | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 3 |  | — |
+| JusticeSurvivorProtection | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 6 | 3 |  | — |
+| JusticeUninvolvedCompositionReview | oversight | Finds a public act or record defective, unsupported or ended. | 6 | 3 |  | 8 across 2 records |
+| JusticeVoluntaryRestoration | beneficial | Gives a remedy or relief to the person harmed. | 6 | 3 |  | — |
+| `permits` FacilitateSpecifiedVoluntaryRestoration | beneficial | Gives a remedy or relief to the person harmed. | 5–6 | 1–3 |  | — |
+| `permits` ImplementSpecifiedNoncoerciveRemedy | adverse | Charges, investigates or enforces against a person. | 6 | 3 |  | 20 across 4 records |
+| `permits` RelyOnSpecifiedCaseRelief | oversight | Case relief for a person that finds a public or coercive act unlawful. | 6 | 3 |  | 14 across 3 records |
+| `permits` RelyOnSpecifiedConstitutionalInvalidation | oversight (inherited) | Invalidates or reviews a law or procedure. | 6 | 3 |  | 8 across 2 records |
 
 ### OFFICIAL-STATISTICS
 
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
-| `authority` $purpose | adverse | Holds, processes, retains or uses records about people. | 5 | 3 | independent reviewer + method reviewer + source | — |
-| CertifiedStatisticsReaderNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 | independent reviewer + method reviewer + source | — |
-| RebuttableAggregateEqualityPresumption | oversight | Raises a presumption against a public body in an equality proceeding. | 5 | 3 | independent reviewer + method reviewer + source | 5 across 1 records |
-| ReviewedAggregatePresumptionRebuttal | institutional | Releases or rebuts aggregate statistics with no individual subject. | 5 | 3 | independent reviewer + method reviewer + source | — |
-| ReviewedStatisticalEvidenceAccess | adverse | Opens private evidence to inspection. | 5 | 3 | independent reviewer + method reviewer + source | — |
-| ReviewedStatisticalRelease | institutional | Releases or rebuts aggregate statistics with no individual subject. | 5 | 3 | independent reviewer + method reviewer + source | 5 across 1 records |
-| ReviewedStatisticalUse | adverse | Holds, processes, retains or uses records about people. | 5 | 3 | independent reviewer + method reviewer + source | — |
-| ReviewedStatisticalUseDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 | independent reviewer + method reviewer + source | — |
-| `permits` $request_kind | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 5 | 3 | independent reviewer + method reviewer + source | — |
-| `permits` InitiateIndependentSystemicEqualityAudit | oversight | Raises a presumption against a public body in an equality proceeding. | 5 | 3 | independent reviewer + method reviewer + source | 5 across 1 records |
-| `permits` PublishPrivacySafeStatistics | institutional | Releases or rebuts aggregate statistics with no individual subject. | 5 | 3 | independent reviewer + method reviewer + source | 5 across 1 records |
+| `authority` $purpose | adverse | Holds, processes, retains or uses records about people. | 5 | 3 |  | — |
+| CertifiedStatisticsReaderNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 |  | — |
+| RebuttableAggregateEqualityPresumption | oversight | Raises a presumption against a public body in an equality proceeding. | 5 | 3 |  | 5 across 1 records |
+| ReviewedAggregatePresumptionRebuttal | institutional | Releases or rebuts aggregate statistics with no individual subject. | 5 | 3 |  | — |
+| ReviewedStatisticalEvidenceAccess | adverse | Opens private evidence to inspection. | 5 | 3 |  | — |
+| ReviewedStatisticalRelease | institutional | Releases or rebuts aggregate statistics with no individual subject. | 5 | 3 |  | 5 across 1 records |
+| ReviewedStatisticalUse | adverse | Holds, processes, retains or uses records about people. | 5 | 3 |  | — |
+| ReviewedStatisticalUseDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 |  | — |
+| `permits` $request_kind | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 5 | 3 |  | — |
+| `permits` InitiateIndependentSystemicEqualityAudit | oversight | Raises a presumption against a public body in an equality proceeding. | 5 | 3 |  | 5 across 1 records |
+| `permits` PublishPrivacySafeStatistics | institutional | Releases or rebuts aggregate statistics with no individual subject. | 5 | 3 |  | 5 across 1 records |
 
 ### PUBLIC-SAFETY
 
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
-| PSActualConstitutionalCourtGeneralRemedy | oversight | Finds a public act or record defective, unsupported or ended. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 14 across 3 records |
-| PSActualCourtBoundCaseRemedy | oversight | Case relief for a person that finds a public or coercive act unlawful. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 20 across 4 records |
-| PSAdjudicationMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSAssemblyAuthorisedForceAbroad | power-over-others | Declares, renews or acts under an emergency or armed-response power. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 32 across 4 records |
-| PSAssemblyBoundedDefenceStructure | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 8 across 1 records |
-| PSBoundedExternalTradeOrSanctionsMeasure | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 6 across 1 records |
-| PSBoundedMutualLegalAssistance | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 8 across 1 records |
-| PSCollectiveLifeSavingEvacuationMeasure | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 74 across 10 records |
-| PSCompensatedRequisitionMeasure | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 48 across 6 records |
-| PSConstitutionallyBoundedTreatyRatification | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSConstitutionallyBoundedTreatyWithdrawal | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSCustodialExecutionMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSExpressBoundedCommonCompetence | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSExternalDefenceMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSFirstOpportunityAlternateRatification | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSFirstOpportunitySubstituteRatification | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSFreshEmergencyRenewal | power-over-others | Declares, renews or acts under an emergency or armed-response power. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 40 across 5 records |
-| PSImmediateDangerSearchException | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 8 across 1 records |
-| PSImmediateResponseToActualArmedAttack | power-over-others | Declares, renews or acts under an emergency or armed-response power. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 48 across 6 records |
-| PSIndependentProtectiveDefectFinding | oversight | Finds a public act or record defective, unsupported or ended. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSIndependentlyEvidencedCyberAttackEquivalence | power-over-others | Declares, renews or acts under an emergency or armed-response power. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSIndependentlyEvidencedProtectiveNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSIndividualAdultBorderHold | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 22 across 3 records |
-| PSIndividualAdultPreExpulsionDetention | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 22 across 3 records |
-| PSIndividualArrestOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 8 across 1 records |
-| PSIndividualExpulsionOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 20 across 3 records |
-| PSIndividualHazardRestrictionMeasure | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 56 across 7 records |
-| PSIndividualInternationalTransferOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 22 across 3 records |
-| PSIndividualProtectiveExclusionOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 8 across 1 records |
-| PSIndividualQuarantineOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 8 across 1 records |
-| PSIndividualSearchOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 16 across 2 records |
-| PSIndividualSeizureOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 16 across 2 records |
-| PSIndividualSurveillanceOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 16 across 2 records |
-| PSLifeProtectingLethalForceOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 16 across 2 records |
-| PSNonDerogatingEmergencyDeclaration | power-over-others | Declares, renews or acts under an emergency or armed-response power. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 32 across 4 records |
-| PSNonLethalForceOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 16 across 2 records |
-| PSPolicingMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSPositiveActualPublicHoldingFinding | beneficial | Finds that a person is held, which obliges care, voice and review for them. | 4 | 2 | independent reviewer + source | — |
-| PSPositiveProtectiveIncidentFinding | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 2 | independent reviewer + source | — |
-| PSPredeclaredAlternateAuthorization | power-over-others | Confers a protective mandate on a public function. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSPredeclaredIndependentSubstituteReview | oversight | Finds a public act or record defective, unsupported or ended. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSPretrialDetentionOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 22 across 3 records |
-| PSProceduralAccelerationMeasure | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 48 across 6 records |
-| PSProsecutionMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSProtectedPublicInterestDisclosureFinding | beneficial | Protects a person who disclosed wrongdoing. | 5 | 2 | independent reviewer + source | — |
-| PSPublicActorForceNecessityFinding | adverse | Finds force necessary, which permits harm. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSPublicResourceRedirectionMeasure | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 48 across 6 records |
-| PSRecordedProtectiveAuthorityEnd | oversight | Finds a public act or record defective, unsupported or ended. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSReviewedArmsTransfer | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSRightsContinuousExitWithActualCollectiveConsent | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 44 across 7 records |
-| PSRightsContinuousExternalExitSettlement | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 11 across 2 records |
-| PSSecurityIntelligenceMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | — |
-| PSUnarmedCivilAssistance | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 8 across 1 records |
-| PSUninvolvedProtectiveCompositionRemedy | oversight | Finds a public act or record defective, unsupported or ended. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 14 across 3 records |
+| PSActualConstitutionalCourtGeneralRemedy | oversight | Finds a public act or record defective, unsupported or ended. | 8 | 4 |  | 14 across 3 records |
+| PSActualCourtBoundCaseRemedy | oversight | Case relief for a person that finds a public or coercive act unlawful. | 8 | 4 |  | 20 across 4 records |
+| PSAdjudicationMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 |  | — |
+| PSAssemblyAuthorisedForceAbroad | power-over-others | Declares, renews or acts under an emergency or armed-response power. | 8 | 4 |  | 32 across 4 records |
+| PSAssemblyBoundedDefenceStructure | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | 8 across 1 records |
+| PSBoundedExternalTradeOrSanctionsMeasure | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 6 across 1 records |
+| PSBoundedMutualLegalAssistance | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 8 across 1 records |
+| PSCollectiveLifeSavingEvacuationMeasure | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 74 across 10 records |
+| PSCompensatedRequisitionMeasure | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 48 across 6 records |
+| PSConstitutionallyBoundedTreatyRatification | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | — |
+| PSConstitutionallyBoundedTreatyWithdrawal | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | — |
+| PSCustodialExecutionMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 |  | — |
+| PSExpressBoundedCommonCompetence | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | — |
+| PSExternalDefenceMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 |  | — |
+| PSFirstOpportunityAlternateRatification | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | — |
+| PSFirstOpportunitySubstituteRatification | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | — |
+| PSFreshEmergencyRenewal | power-over-others | Declares, renews or acts under an emergency or armed-response power. | 8 | 4 |  | 40 across 5 records |
+| PSImmediateDangerSearchException | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 8 across 1 records |
+| PSImmediateResponseToActualArmedAttack | power-over-others | Declares, renews or acts under an emergency or armed-response power. | 8 | 4 |  | 48 across 6 records |
+| PSIndependentProtectiveDefectFinding | oversight | Finds a public act or record defective, unsupported or ended. | 8 | 4 |  | — |
+| PSIndependentlyEvidencedCyberAttackEquivalence | power-over-others | Declares, renews or acts under an emergency or armed-response power. | 8 | 4 |  | — |
+| PSIndependentlyEvidencedProtectiveNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 8 | 4 |  | — |
+| PSIndividualAdultBorderHold | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 22 across 3 records |
+| PSIndividualAdultPreExpulsionDetention | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 22 across 3 records |
+| PSIndividualArrestOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 8 across 1 records |
+| PSIndividualExpulsionOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 20 across 3 records |
+| PSIndividualHazardRestrictionMeasure | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 56 across 7 records |
+| PSIndividualInternationalTransferOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 22 across 3 records |
+| PSIndividualProtectiveExclusionOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 8 across 1 records |
+| PSIndividualQuarantineOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 8 across 1 records |
+| PSIndividualSearchOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 16 across 2 records |
+| PSIndividualSeizureOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 16 across 2 records |
+| PSIndividualSurveillanceOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 16 across 2 records |
+| PSLifeProtectingLethalForceOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 16 across 2 records |
+| PSNonDerogatingEmergencyDeclaration | power-over-others | Declares, renews or acts under an emergency or armed-response power. | 8 | 4 |  | 32 across 4 records |
+| PSNonLethalForceOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 16 across 2 records |
+| PSPolicingMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 |  | — |
+| PSPositiveActualPublicHoldingFinding | beneficial | Finds that a person is held, which obliges care, voice and review for them. | 4 | 2 |  | — |
+| PSPositiveProtectiveIncidentFinding | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 2 |  | — |
+| PSPredeclaredAlternateAuthorization | power-over-others | Confers a protective mandate on a public function. | 8 | 4 |  | — |
+| PSPredeclaredIndependentSubstituteReview | oversight | Finds a public act or record defective, unsupported or ended. | 8 | 4 |  | — |
+| PSPretrialDetentionOrder | adverse | An individual coercive order or measure against a person. | 8 | 4 |  | 22 across 3 records |
+| PSProceduralAccelerationMeasure | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | 48 across 6 records |
+| PSProsecutionMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 |  | — |
+| PSProtectedPublicInterestDisclosureFinding | beneficial | Protects a person who disclosed wrongdoing. | 5 | 2 |  | — |
+| PSPublicActorForceNecessityFinding | adverse | Finds force necessary, which permits harm. | 8 | 4 |  | — |
+| PSPublicResourceRedirectionMeasure | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | 48 across 6 records |
+| PSRecordedProtectiveAuthorityEnd | oversight | Finds a public act or record defective, unsupported or ended. | 8 | 4 |  | — |
+| PSReviewedArmsTransfer | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | — |
+| PSRightsContinuousExitWithActualCollectiveConsent | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | 44 across 7 records |
+| PSRightsContinuousExternalExitSettlement | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | 11 across 2 records |
+| PSSecurityIntelligenceMandate | power-over-others | Confers a protective mandate on a public function. | 8 | 4 |  | — |
+| PSUnarmedCivilAssistance | institutional | Treaty, trade, defence structure or exit settlement, deciding nothing for an individual. | 8 | 4 |  | 8 across 1 records |
+| PSUninvolvedProtectiveCompositionRemedy | oversight | Finds a public act or record defective, unsupported or ended. | 8 | 4 |  | 14 across 3 records |
 | `person` | beneficial | Recognises a person's standing. | 2–4 | 2–4 |  | — |
-| `restrain` FreeMovement | adverse | Restrains a person or their property. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 188 across 25 records |
-| `restrain` SpecifiedCommunicationPrivacy | adverse | Restrains a person or their property. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 24 across 3 records |
-| `restrain` SpecifiedPhysicalAutonomy | adverse | Restrains a person or their property. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 88 across 11 records |
-| `restrain` SpecifiedPrivacy | adverse | Restrains a person or their property. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 32 across 4 records |
-| `restrain` SpecifiedPropertyUse | adverse | Restrains a person or their property. | 8 | 4 | authorising body + evidence attester + independent reviewer + source | 80 across 10 records |
+| `restrain` FreeMovement | adverse | Restrains a person or their property. | 8 | 4 |  | 188 across 25 records |
+| `restrain` SpecifiedCommunicationPrivacy | adverse | Restrains a person or their property. | 8 | 4 |  | 24 across 3 records |
+| `restrain` SpecifiedPhysicalAutonomy | adverse | Restrains a person or their property. | 8 | 4 |  | 88 across 11 records |
+| `restrain` SpecifiedPrivacy | adverse | Restrains a person or their property. | 8 | 4 |  | 32 across 4 records |
+| `restrain` SpecifiedPropertyUse | adverse | Restrains a person or their property. | 8 | 4 |  | 80 across 10 records |
 
 ### QUALIFICATIONS-COMPENSATION
 
@@ -595,31 +582,31 @@ Ruling D6 lets an act that only gives or preserves something for its subject tak
 
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
-| `authority` $purpose | adverse | Holds, processes, retains or uses records about people. | 5 | 3 | evidence attester + record reviewer + source | — |
-| CertifiedRecordReaderNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 | evidence attester + record reviewer + source | — |
-| ReviewedAutomatedDecisionSupport | adverse | Holds, processes, retains or uses records about people. | 5 | 3 | evidence attester + record reviewer + source | 5 across 1 records |
-| ReviewedRecordHolding | adverse | Holds, processes, retains or uses records about people. | 5 | 3 | evidence attester + record reviewer + source | — |
-| ReviewedRecordProcessing | adverse | Holds, processes, retains or uses records about people. | 5 | 3 | evidence attester + record reviewer + source | 5 across 1 records |
-| ReviewedRecordUseDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 | evidence attester + record reviewer + source | — |
-| ReviewedRetentionAndDeletion | adverse | Holds, processes, retains or uses records about people. | 5 | 3 | evidence attester + record reviewer + source | — |
-| ReviewedSubjectAccessAndCorrection | beneficial | Gives a person access to or correction of their own record. | 5 | 3 | evidence attester + record reviewer + source | — |
-| `permits` $processing_kind | adverse (inherited) | Holds, processes, retains or uses records about people. | 5 | 3 | evidence attester + record reviewer + source | 5 across 1 records |
-| `permits` $request_kind | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 4–5 | 1–3 | evidence attester + record reviewer + source | — |
-| `permits` ContestAutomatedSupport | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 5 | 3 | evidence attester + record reviewer + source | — |
+| `authority` $purpose | adverse | Holds, processes, retains or uses records about people. | 5 | 3 |  | — |
+| CertifiedRecordReaderNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 |  | — |
+| ReviewedAutomatedDecisionSupport | adverse | Holds, processes, retains or uses records about people. | 5 | 3 |  | 5 across 1 records |
+| ReviewedRecordHolding | adverse | Holds, processes, retains or uses records about people. | 5 | 3 |  | — |
+| ReviewedRecordProcessing | adverse | Holds, processes, retains or uses records about people. | 5 | 3 |  | 5 across 1 records |
+| ReviewedRecordUseDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 |  | — |
+| ReviewedRetentionAndDeletion | adverse | Holds, processes, retains or uses records about people. | 5 | 3 |  | — |
+| ReviewedSubjectAccessAndCorrection | beneficial | Gives a person access to or correction of their own record. | 5 | 3 |  | — |
+| `permits` $processing_kind | adverse (inherited) | Holds, processes, retains or uses records about people. | 5 | 3 |  | 5 across 1 records |
+| `permits` $request_kind | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 4–5 | 1–3 |  | — |
+| `permits` ContestAutomatedSupport | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 5 | 3 |  | — |
 
 ### SCARCITY-AND-CONFLICT
 
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
-| `authority` AdministerPhysicalScarcity | adverse | Declares scarcity or allocates what is short, so some claims go unmet. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| CertifiedScarcityReaderNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedCrossDomainConflict | adverse | Resolves a conflict between protected claims, so one side yields. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedFalseScarcityFinding | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedPhysicalScarcityFinding | adverse | Declares scarcity or allocates what is short, so some claims go unmet. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedScarcityAllocation | adverse | Declares scarcity or allocates what is short, so some claims go unmet. | 5 | 3 | evidence attester + independent reviewer + source | 5 across 1 records |
-| ReviewedScarcityDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedScarcityShortfall | beneficial | Records an unmet claim, which obliges repair without finding against anyone. | 5 | 3 | evidence attester + independent reviewer + source | 5 across 1 records |
-| `permits` AllocateUnderPhysicalScarcity | adverse (inherited) | Declares scarcity or allocates what is short, so some claims go unmet. | 5 | 3 | evidence attester + independent reviewer + source | 5 across 1 records |
+| `authority` AdministerPhysicalScarcity | adverse | Declares scarcity or allocates what is short, so some claims go unmet. | 5 | 3 |  | — |
+| CertifiedScarcityReaderNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 |  | — |
+| ReviewedCrossDomainConflict | adverse | Resolves a conflict between protected claims, so one side yields. | 5 | 3 |  | — |
+| ReviewedFalseScarcityFinding | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 |  | — |
+| ReviewedPhysicalScarcityFinding | adverse | Declares scarcity or allocates what is short, so some claims go unmet. | 5 | 3 |  | — |
+| ReviewedScarcityAllocation | adverse | Declares scarcity or allocates what is short, so some claims go unmet. | 5 | 3 |  | 5 across 1 records |
+| ReviewedScarcityDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 |  | — |
+| ReviewedScarcityShortfall | beneficial | Records an unmet claim, which obliges repair without finding against anyone. | 5 | 3 |  | 5 across 1 records |
+| `permits` AllocateUnderPhysicalScarcity | adverse (inherited) | Declares scarcity or allocates what is short, so some claims go unmet. | 5 | 3 |  | 5 across 1 records |
 
 ### STATE-FORM
 
@@ -733,18 +720,18 @@ Ruling D6 lets an act that only gives or preserves something for its subject tak
 
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
-| `authority` $measure_kind | adverse | A positive measure that allocates chances between people. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| IndependentEqualityRecordDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| IndependentlyEvidencedEqualityNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedMeasureContinuationFinding | adverse | A positive measure that allocates chances between people. | 5 | 3 | evidence attester + independent reviewer + source | 5 across 1 records |
-| ReviewedPositiveMeasure | adverse | A positive measure that allocates chances between people. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedReasonableAccommodation | beneficial | An accommodation for the person who needs it. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| ReviewedRemedialEqualityProceeding | adverse | A remedial equality proceeding against a respondent. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| `permits` ApplyTheBoundedPositiveMeasure | adverse | A positive measure that allocates chances between people. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| `permits` ContinueTheBoundedPositiveMeasure | adverse (inherited) | A positive measure that allocates chances between people. | 5 | 3 | evidence attester + independent reviewer + source | 5 across 1 records |
-| `permits` PursueTheRemedialEqualityProceeding | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 5 | 3 | evidence attester + independent reviewer + source | — |
-| `permits` UseTheRightServiceRoleOrProcedureWithTheAdjustment | beneficial | An accommodation for the person who needs it. | 4–5 | 1–3 | evidence attester + independent reviewer + source | — |
+| `authority` $measure_kind | adverse | A positive measure that allocates chances between people. | 5 | 3 |  | — |
+| IndependentEqualityRecordDefect | oversight | Finds a public act or record defective, unsupported or ended. | 5 | 3 |  | — |
+| IndependentlyEvidencedEqualityNonresponse | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 5 | 3 |  | — |
+| ReviewedMeasureContinuationFinding | adverse | A positive measure that allocates chances between people. | 5 | 3 |  | 5 across 1 records |
+| ReviewedPositiveMeasure | adverse | A positive measure that allocates chances between people. | 5 | 3 |  | — |
+| ReviewedReasonableAccommodation | beneficial | An accommodation for the person who needs it. | 5 | 3 |  | — |
+| ReviewedRemedialEqualityProceeding | adverse | A remedial equality proceeding against a respondent. | 5 | 3 |  | — |
+| `permits` ApplyTheBoundedPositiveMeasure | adverse | A positive measure that allocates chances between people. | 5 | 3 |  | — |
+| `permits` ContinueTheBoundedPositiveMeasure | adverse (inherited) | A positive measure that allocates chances between people. | 5 | 3 |  | 5 across 1 records |
+| `permits` PursueTheRemedialEqualityProceeding | beneficial | Lets a person make a request, contest or challenge, binding nobody to grant it. | 5 | 3 |  | — |
+| `permits` UseTheRightServiceRoleOrProcedureWithTheAdjustment | beneficial | An accommodation for the person who needs it. | 4–5 | 1–3 |  | — |
 
 ## Outside this table
 
-Duties are owed rather than taking effect, and barriers read no authorised role, so neither is listed: 707 rules conclude a duty (`obliged`) and 546 conclude a barrier (`prevents`). Where a duty accompanies a restriction, the restriction is measured through the conclusion that takes effect, such as the `interrupt` stays in the ecological family.
+Duties are owed rather than taking effect, and barriers read no authorised role, so neither is listed: 713 rules conclude a duty (`obliged`) and 546 conclude a barrier (`prevents`). Where a duty accompanies a restriction, the restriction is measured through the conclusion that takes effect, such as the `interrupt` stays in the ecological family.

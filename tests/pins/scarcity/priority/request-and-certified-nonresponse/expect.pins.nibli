@@ -29,7 +29,6 @@ observe(ScarcityRequestEvidence, ScarcityRequestRecord, ScarcityRequestPeriod, S
 observe(ScarcityRequestReview, ScarcityRequestRecord, ScarcityRequestPeriod, ScarcityEvidencePeriodScope).
 observe(ScarcityRequestSource, ScarcityRequestRecord, ScarcityRequestJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityRequestEvidence, ScarcityRequestRecord, ScarcityRequestJurisdiction, ScarcityJurisdictionScope).
-observe(ScarcityRequestReview, ScarcityRequestRecord, ScarcityRequestJurisdiction, ScarcityJurisdictionScope).
 observe(ScarcityRequestSource, ScarcityRequestRecord, ScarcityRequestScope, ScarcityLegalScope).
 observe(ScarcityRequestEvidence, ScarcityRequestRecord, ScarcityRequestScope, ScarcityLegalScope).
 observe(ScarcityRequestReview, ScarcityRequestRecord, ScarcityRequestScope, ScarcityLegalScope).
@@ -40,10 +39,8 @@ observe(ScarcityRequestSource, ScarcityRequestRecord, CurrentReconciledScarcityR
 observe(ScarcityRequestEvidence, ScarcityRequestRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityRequestReview, ScarcityRequestRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityRequestSource, ScarcityRequestRecord, ScarcityRequestReader, ScarcityChallengeReaderScope).
-observe(ScarcityRequestEvidence, ScarcityRequestRecord, ScarcityRequestReader, ScarcityChallengeReaderScope).
 observe(ScarcityRequestReview, ScarcityRequestRecord, ScarcityRequestReader, ScarcityChallengeReaderScope).
 observe(ScarcityRequestSource, ScarcityRequestRecord, ScarcityRequestAlternate, ScarcityIndependentAlternateScope).
-observe(ScarcityRequestEvidence, ScarcityRequestRecord, ScarcityRequestAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityRequestReview, ScarcityRequestRecord, ScarcityRequestAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityRequestSource, ScarcityRequestRecord, ScarcityRequestChallenge, ScarcityChallengeScope).
 observe(ScarcityRequestEvidence, ScarcityRequestRecord, ScarcityRequestChallenge, ScarcityChallengeScope).

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $auditor, ECAuditReaderScope).
+# Withhold one required observation: observe($source, $record, $biodiversity_end, ECDependencyBiodiversityEndScope).
 ? complete(ECOmitF0Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $biodiversity_condition, ECBiodiversityProtectedConditionScope).
+# Withhold one required observation: observe($source, $record, $biodiversity_evaluation, ECDependencyBiodiversityEvaluationScope).
 ? complete(ECOmitF1Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $biodiversity_end, ECDependencyBiodiversityEndScope).
+# Withhold one required observation: observe($source, $record, $biodiversity_evidence_record, ECDependencyBiodiversityEvidenceRecordScope).
 ? complete(ECOmitF2Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $biodiversity_evaluation, ECDependencyBiodiversityEvaluationScope).
+# Withhold one required observation: observe($source, $record, $biodiversity_evidence_version, ECDependencyBiodiversityEvidenceVersionScope).
 ? complete(ECOmitF3Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $biodiversity_evidence_record, ECDependencyBiodiversityEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $biodiversity_method, ECDependencyBiodiversityMethodVersionScope).
 ? complete(ECOmitF4Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $biodiversity_evidence_version, ECDependencyBiodiversityEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $biodiversity_operator, ECDependencyBiodiversityActorScope).
 ? complete(ECOmitF5Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $biodiversity_method, ECDependencyBiodiversityMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $biodiversity_record, ECDependencyBiodiversityRecordScope).
 ? complete(ECOmitF6Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $biodiversity_operator, ECDependencyBiodiversityActorScope).
+# Withhold one required observation: observe($source, $record, $biodiversity_review, ECDependencyBiodiversityReviewerScope).
 ? complete(ECOmitF7Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE

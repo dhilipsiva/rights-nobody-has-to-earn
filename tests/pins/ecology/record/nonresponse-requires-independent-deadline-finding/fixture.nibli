@@ -24,7 +24,6 @@ observe(ECUnansweredRecordV22, ECUnansweredRecordV17, ECReviewableRetentionDelet
 observe(ECUnansweredRecordV22, ECUnansweredRecordV17, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
 observe(ECUnansweredRecordV22, ECUnansweredRecordV17, ECUnansweredRecordV0, ECAlternateReaderScope).
 observe(ECUnansweredRecordV22, ECUnansweredRecordV17, ECUnansweredRecordV1, ECAuditReaderScope).
-observe(ECUnansweredRecordV22, ECUnansweredRecordV17, ECUnansweredRecordV10, ECJurisdictionScope).
 observe(ECUnansweredRecordV22, ECUnansweredRecordV17, ECUnansweredRecordV11, ECMethodVersionScope).
 observe(ECUnansweredRecordV22, ECUnansweredRecordV17, ECUnansweredRecordV12, ECResponsibleActorScope).
 observe(ECUnansweredRecordV22, ECUnansweredRecordV17, ECUnansweredRecordV13, ECPlaceScope).

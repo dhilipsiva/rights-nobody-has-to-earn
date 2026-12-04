@@ -38,10 +38,8 @@ observe(ScarcityCaseSource, ScarcityCaseRecord, CurrentReconciledScarcityRecord,
 observe(ScarcityCaseEvidence, ScarcityCaseRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityCaseReview, ScarcityCaseRecord, CurrentReconciledScarcityRecord, ScarcityCurrentDispositionScope).
 observe(ScarcityCaseSource, ScarcityCaseRecord, ScarcityCaseReader, ScarcityChallengeReaderScope).
-observe(ScarcityCaseEvidence, ScarcityCaseRecord, ScarcityCaseReader, ScarcityChallengeReaderScope).
 observe(ScarcityCaseReview, ScarcityCaseRecord, ScarcityCaseReader, ScarcityChallengeReaderScope).
 observe(ScarcityCaseSource, ScarcityCaseRecord, ScarcityCaseAlternate, ScarcityIndependentAlternateScope).
-observe(ScarcityCaseEvidence, ScarcityCaseRecord, ScarcityCaseAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityCaseReview, ScarcityCaseRecord, ScarcityCaseAlternate, ScarcityIndependentAlternateScope).
 observe(ScarcityCaseSource, ScarcityCaseRecord, ScarcityCaseChallenge, ScarcityChallengeScope).
 observe(ScarcityCaseEvidence, ScarcityCaseRecord, ScarcityCaseChallenge, ScarcityChallengeScope).

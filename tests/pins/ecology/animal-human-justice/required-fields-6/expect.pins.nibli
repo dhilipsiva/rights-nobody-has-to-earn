@@ -12,15 +12,15 @@
 # Withhold one required observation: observe($review, $record, $external_humanrelief_window, ECExternalHumanReliefWindowScope).
 ? complete(ECOmitF3Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalHumanAppealJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF4Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalHumanAssistanceJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF5Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalHumanDefenceJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? complete(ECOmitF6Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECExternalHumanReliefJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF7Record, ECSeparateHumanJusticeForAnimalViolation, ECOmitSharedV120).
 # => FALSE

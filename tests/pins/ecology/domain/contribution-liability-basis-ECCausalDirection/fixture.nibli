@@ -286,7 +286,6 @@ observe(ECDomainChoiceV42, ECDomainChoiceV40, ECDomainChoiceV48, ECTerritoryScop
 observe(ECDomainChoiceV45, ECDomainChoiceV40, ECDomainChoiceV37, ECAffectedPopulationScope).
 observe(ECDomainChoiceV42, ECDomainChoiceV40, ECDomainChoiceV37, ECAffectedPopulationScope).
 observe(ECDomainChoiceV45, ECDomainChoiceV40, ECDomainChoiceV33, ECJurisdictionScope).
-observe(ECDomainChoiceV42, ECDomainChoiceV40, ECDomainChoiceV33, ECJurisdictionScope).
 observe(ECDomainChoiceV45, ECDomainChoiceV40, ECDomainChoiceV44, ECLegalScopeScope).
 observe(ECDomainChoiceV42, ECDomainChoiceV40, ECDomainChoiceV44, ECLegalScopeScope).
 observe(ECDomainChoiceV45, ECDomainChoiceV40, FSBOD_17, ECResponsibleActorScope).
@@ -376,7 +375,6 @@ observe(ECDomainChoiceV42, ECDomainChoiceV40, ECDomainChoiceV16, ECExternalCourt
 observe(ECDomainChoiceV45, ECDomainChoiceV40, ECDomainChoiceV15, ECExternalCourtEndScope).
 observe(ECDomainChoiceV42, ECDomainChoiceV40, ECDomainChoiceV15, ECExternalCourtEndScope).
 observe(ECDomainChoiceV45, ECDomainChoiceV40, ECDomainChoiceV33, ECExternalCourtJurisdictionScope).
-observe(ECDomainChoiceV42, ECDomainChoiceV40, ECDomainChoiceV33, ECExternalCourtJurisdictionScope).
 observe(ECDomainChoiceV45, ECDomainChoiceV40, ECDomainChoiceV44, ECExternalCourtLegalScopeScope).
 observe(ECDomainChoiceV42, ECDomainChoiceV40, ECDomainChoiceV44, ECExternalCourtLegalScopeScope).
 observe(ECDomainChoiceV45, ECDomainChoiceV40, ECDomainChoiceV4, ECExternalCourtCaseScope).

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $habitat_method, ECDependencyHabitatMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $habitat_record, ECDependencyHabitatRecordScope).
 ? complete(ECOmitF0Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $habitat_operator, ECDependencyHabitatActorScope).
+# Withhold one required observation: observe($source, $record, $habitat_review, ECDependencyHabitatReviewerScope).
 ? complete(ECOmitF1Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $habitat_record, ECDependencyHabitatRecordScope).
+# Withhold one required observation: observe($source, $record, $habitat_revision, ECDependencyHabitatRevisionScope).
 ? complete(ECOmitF2Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $habitat_review, ECDependencyHabitatReviewerScope).
+# Withhold one required observation: observe($source, $record, $habitat_source, ECDependencyHabitatWriterScope).
 ? complete(ECOmitF3Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $habitat_revision, ECDependencyHabitatRevisionScope).
+# Withhold one required observation: observe($source, $record, $habitat_start, ECDependencyHabitatStartScope).
 ? complete(ECOmitF4Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $habitat_source, ECDependencyHabitatWriterScope).
+# Withhold one required observation: observe($source, $record, $habitat_window, ECDependencyHabitatWindowScope).
 ? complete(ECOmitF5Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $habitat_start, ECDependencyHabitatStartScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyAirJurisdictionScope).
 ? complete(ECOmitF6Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $habitat_window, ECDependencyHabitatWindowScope).
+# Withhold one required observation: observe($source, $record, $jurisdiction, ECDependencyBiodiversityJurisdictionScope).
 ? complete(ECOmitF7Record, ECHighConsequenceAuthorizationBasis, ECOmitSharedV541).
 # => FALSE

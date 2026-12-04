@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $version, ECConstitutionVersionScope).
+# Withhold one required observation: observe($source, $record, $version, ECDependencyScienceConstitutionVersionScope).
 ? complete(ECOmitF0Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $version, ECDependencyScienceConstitutionVersionScope).
+# Withhold one required observation: observe($source, $record, $window, ECWindowScope).
 ? complete(ECOmitF1Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $window, ECWindowScope).
+# Withhold one required observation: observe($source, $record, Class9Precaution, ECDirectEffectClassScope).
 ? complete(ECOmitF2Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, Class9Precaution, ECDirectEffectClassScope).
+# Withhold one required observation: observe($source, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 ? complete(ECOmitF3Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($source, $record, ECBurdenOnProposedAuthorityNotPersonalGuilt, ECBurdenLimitScope).
 ? complete(ECOmitF4Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECBurdenOnProposedAuthorityNotPersonalGuilt, ECBurdenLimitScope).
+# Withhold one required observation: observe($source, $record, ECCrediblePlausibleThreatNotUncertaintyAsSafety, ECThreatEvidenceScope).
 ? complete(ECOmitF5Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECCrediblePlausibleThreatNotUncertaintyAsSafety, ECThreatEvidenceScope).
+# Withhold one required observation: observe($source, $record, ECFeasibleLessHarmfulAlternativesIncludingNotProceeding, ECAlternativesScope).
 ? complete(ECOmitF6Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECFeasibleLessHarmfulAlternativesIncludingNotProceeding, ECAlternativesScope).
+# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF7Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE

@@ -38,10 +38,8 @@ observe(KnowledgeCaseSource, KnowledgeCaseRecord, CurrentReconciledKnowledgeReco
 observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, CurrentReconciledKnowledgeRecord, KnowledgeCurrentDispositionScope).
 observe(KnowledgeCaseReview, KnowledgeCaseRecord, CurrentReconciledKnowledgeRecord, KnowledgeCurrentDispositionScope).
 observe(KnowledgeCaseSource, KnowledgeCaseRecord, KnowledgeCaseReader, KnowledgeChallengeReaderScope).
-observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, KnowledgeCaseReader, KnowledgeChallengeReaderScope).
 observe(KnowledgeCaseReview, KnowledgeCaseRecord, KnowledgeCaseReader, KnowledgeChallengeReaderScope).
 observe(KnowledgeCaseSource, KnowledgeCaseRecord, KnowledgeCaseAlternate, KnowledgeIndependentAlternateScope).
-observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, KnowledgeCaseAlternate, KnowledgeIndependentAlternateScope).
 observe(KnowledgeCaseReview, KnowledgeCaseRecord, KnowledgeCaseAlternate, KnowledgeIndependentAlternateScope).
 observe(KnowledgeCaseSource, KnowledgeCaseRecord, KnowledgeCaseChallenge, KnowledgeChallengeScope).
 observe(KnowledgeCaseEvidence, KnowledgeCaseRecord, KnowledgeCaseChallenge, KnowledgeChallengeScope).

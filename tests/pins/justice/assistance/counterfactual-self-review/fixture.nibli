@@ -5,8 +5,6 @@ authorized(JCaseEvidence, JEvidenceAuthority, JCaseRecord).
 authorized(JCaseReader, JChallengeReaderAuthority, JCaseRecord).
 authorized(JCaseSource, JIndependentReviewAuthority, JCaseRecord).
 authorized(JCaseSource, JSourceAuthority, JCaseRecord).
-observe(JCaseEvidence, JCaseRecord, JCaseAlternate, JAlternateReaderScope).
-observe(JCaseEvidence, JCaseRecord, JCaseAuditor, JAuditReaderScope).
 observe(JCaseEvidence, JCaseRecord, JCaseBasis, JEvidenceRecordScope).
 observe(JCaseEvidence, JCaseRecord, JCaseCase, JCaseScope).
 observe(JCaseEvidence, JCaseRecord, JCaseChallenge, JChallengeScope).
@@ -18,7 +16,6 @@ observe(JCaseEvidence, JCaseRecord, JCaseEpoch, JEpochScope).
 observe(JCaseEvidence, JCaseRecord, JCaseJurisdiction, JJurisdictionScope).
 observe(JCaseEvidence, JCaseRecord, JCaseOperator, JOperatorScope).
 observe(JCaseEvidence, JCaseRecord, JCaseOtherParty, JOtherPartyScope).
-observe(JCaseEvidence, JCaseRecord, JCaseReader, JChallengeReaderScope).
 observe(JCaseEvidence, JCaseRecord, JCaseRemedy, JRemedyScope).
 observe(JCaseEvidence, JCaseRecord, JCaseScope, JLegalScopeScope).
 observe(JCaseEvidence, JCaseRecord, JCaseSubject, JSubjectScope).
@@ -45,7 +42,6 @@ observe(JCaseSource, JCaseRecord, JCaseDefender, JDefenderScope).
 observe(JCaseSource, JCaseRecord, CivilJustice, JDomainScope).
 observe(JCaseSource, JCaseRecord, JCaseEnd, JSourceBoundEndScope).
 observe(JCaseSource, JCaseRecord, JCaseEpoch, JEpochScope).
-observe(JCaseSource, JCaseRecord, JCaseJurisdiction, JJurisdictionScope).
 observe(JCaseSource, JCaseRecord, JCaseOperator, JOperatorScope).
 observe(JCaseSource, JCaseRecord, JCaseOtherParty, JOtherPartyScope).
 observe(JCaseSource, JCaseRecord, JCaseReader, JChallengeReaderScope).

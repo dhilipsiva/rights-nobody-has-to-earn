@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $place, ECDependencyCeilingPlaceScope).
+# Withhold one required observation: observe($source, $record, $population, ECAffectedPopulationScope).
 ? complete(ECOmitF0Record, ECCeilingLegalityReview, ECOmitSharedV107).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($source, $record, $population, ECDependencyCeilingAffectedPopulationScope).
 ? complete(ECOmitF1Record, ECCeilingLegalityReview, ECOmitSharedV107).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($source, $record, $reader, ECChallengeReaderScope).
 ? complete(ECOmitF2Record, ECCeilingLegalityReview, ECOmitSharedV107).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $population, ECDependencyCeilingAffectedPopulationScope).
+# Withhold one required observation: observe($source, $record, $reason, ECPublicReasonsScope).
 ? complete(ECOmitF3Record, ECCeilingLegalityReview, ECOmitSharedV107).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $reader, ECChallengeReaderScope).
+# Withhold one required observation: observe($source, $record, $remedy, ECRemedyRouteScope).
 ? complete(ECOmitF4Record, ECCeilingLegalityReview, ECOmitSharedV107).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $reason, ECPublicReasonsScope).
+# Withhold one required observation: observe($source, $record, $revision, ECRevisionScope).
 ? complete(ECOmitF5Record, ECCeilingLegalityReview, ECOmitSharedV107).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $remedy, ECRemedyRouteScope).
+# Withhold one required observation: observe($source, $record, $revision, ECSelectedRevisionScope).
 ? complete(ECOmitF6Record, ECCeilingLegalityReview, ECOmitSharedV107).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $revision, ECRevisionScope).
+# Withhold one required observation: observe($source, $record, $scope, ECDependencyCeilingLegalScopeScope).
 ? complete(ECOmitF7Record, ECCeilingLegalityReview, ECOmitSharedV107).
 # => FALSE

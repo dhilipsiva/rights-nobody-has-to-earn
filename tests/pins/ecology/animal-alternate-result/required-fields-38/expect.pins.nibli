@@ -1,20 +1,17 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-:expect-pins 6
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+:expect-pins 5
+# Withhold one required observation: observe($source, $record, ECPublishedReasonsMinorityPositionsAndCorrection, ECCollegialReasonsScope).
 ? complete(ECOmitF0Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPublishedReasonsMinorityPositionsAndCorrection, ECCollegialReasonsScope).
+# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
 ? complete(ECOmitF1Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF2Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
+# Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
 ? complete(ECOmitF3Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
-? complete(ECOmitF4Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
-# => FALSE
 # Withhold one required observation: observe($source, $record, ECUniqueCompleteAuthenticSubmissionsForThisExactDecision, ECSubmissionFindingScope).
-? complete(ECOmitF5Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
+? complete(ECOmitF4Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE

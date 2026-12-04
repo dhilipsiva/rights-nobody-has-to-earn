@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, ECCredibleUrgentThreatWhereCoveredAnimalInterestPlausiblyExists, ECPlausibleProtectedInterestScope).
+# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF0Record, ECUrgentPlausibleAnimalProtection, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($source, $record, ECNecessaryLeastHarmRescueVeterinaryCareShelterAndContinuityRoute, ECUrgentAnimalResponseScope).
 ? complete(ECOmitF1Record, ECUrgentPlausibleAnimalProtection, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNecessaryLeastHarmRescueVeterinaryCareShelterAndContinuityRoute, ECUrgentAnimalResponseScope).
+# Withhold one required observation: observe($source, $record, ECNeitherOwnerConsentNorFinalFaultDeterminationPrerequisite, ECUrgentNoOwnerVetoScope).
 ? complete(ECOmitF2Record, ECUrgentPlausibleAnimalProtection, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNeitherOwnerConsentNorFinalFaultDeterminationPrerequisite, ECUrgentNoOwnerVetoScope).
+# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF3Record, ECUrgentPlausibleAnimalProtection, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECNoSearchEntrySeizureHumanCustodyOrPunishmentPowerFromThisFinding, ECUrgentNoCoerciveShortcutScope).
 ? complete(ECOmitF4Record, ECUrgentPlausibleAnimalProtection, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoSearchEntrySeizureHumanCustodyOrPunishmentPowerFromThisFinding, ECUrgentNoCoerciveShortcutScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF5Record, ECUrgentPlausibleAnimalProtection, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF6Record, ECUrgentPlausibleAnimalProtection, ECOmitSharedV23).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECPromptIndependentReviewAndSeparateHumanDueProcessForCoerciveSteps, ECUrgentReviewBoundaryScope).
 ? complete(ECOmitF7Record, ECUrgentPlausibleAnimalProtection, ECOmitSharedV23).
 # => FALSE

@@ -16,11 +16,8 @@ challenge(MPNonresponseRequester, MPNonresponseReader, MPNonresponseTarget).
 observe(MPNonresponseEvidence, MPNonresponseRecord, AffirmativeCaseBoundIndependenceAndConflictReview, MPIndependenceScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, CurrentReconciledFinding, MPCurrentDispositionScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
-observe(MPNonresponseEvidence, MPNonresponseRecord, IndependentAlternateForUnavailableConflictedOrNonrespondingReader, MPAlternateBasisScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseAlternate, MPAlternateReaderScope).
-observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseAuditor, MPAuditReaderScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseBasis, MPEvidenceRecordScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseChallenge, MPChallengeScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseCorrection, MPCorrectionScope).
@@ -31,7 +28,6 @@ observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseHolder, MPHolde
 observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseJurisdiction, MPJurisdictionScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseObject, MPObjectScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseOperator, MPOperatorScope).
-observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseReader, MPChallengeReaderScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseRemedy, MPRemedyScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseScope, MPLegalScopeScope).
 observe(MPNonresponseEvidence, MPNonresponseRecord, MPNonresponseTarget, MPAffectedRequestScope).
@@ -57,7 +53,6 @@ observe(MPNonresponseReview, MPNonresponseRecord, MPNonresponseDeadline, MPRespo
 observe(MPNonresponseReview, MPNonresponseRecord, MPNonresponseEnd, MPSourceBoundEndScope).
 observe(MPNonresponseReview, MPNonresponseRecord, MPNonresponseEpoch, MPEpochScope).
 observe(MPNonresponseReview, MPNonresponseRecord, MPNonresponseHolder, MPHolderScope).
-observe(MPNonresponseReview, MPNonresponseRecord, MPNonresponseJurisdiction, MPJurisdictionScope).
 observe(MPNonresponseReview, MPNonresponseRecord, MPNonresponseObject, MPObjectScope).
 observe(MPNonresponseReview, MPNonresponseRecord, MPNonresponseOperator, MPOperatorScope).
 observe(MPNonresponseReview, MPNonresponseRecord, MPNonresponseReader, MPChallengeReaderScope).

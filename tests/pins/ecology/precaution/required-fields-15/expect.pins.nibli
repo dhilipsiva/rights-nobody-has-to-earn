@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF0Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECNoZeroRiskRuleOrFloorWithholding, ECOrdinaryLifeAndFloorScope).
 ? complete(ECOmitF1Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoZeroRiskRuleOrFloorWithholding, ECOrdinaryLifeAndFloorScope).
+# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
 ? complete(ECOmitF2Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPositiveConflictRecusalAndIndependenceReview, ECIndependenceScope).
+# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
 ? complete(ECOmitF3Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECPreserveUrgentProtectionAndRemedyDuringRecordFailure, ECContinuityScope).
+# Withhold one required observation: observe($source, $record, ECProponentDisclosesEvidenceAndMaterialLimits, ECProponentEvidenceScope).
 ? complete(ECOmitF4Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECProponentDisclosesEvidenceAndMaterialLimits, ECProponentEvidenceScope).
+# Withhold one required observation: observe($source, $record, ECProportionatePrecaution, ECKindScope).
 ? complete(ECOmitF5Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECProportionatePrecaution, ECKindScope).
+# Withhold one required observation: observe($source, $record, ECProportionatePrecautionTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF6Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECProportionatePrecautionTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($source, $record, ECProportionateToConsequenceReversibilityExposureAndControl, ECProportionalityScope).
 ? complete(ECOmitF7Record, ECProportionatePrecaution, ECOmitSharedV46).
 # => FALSE

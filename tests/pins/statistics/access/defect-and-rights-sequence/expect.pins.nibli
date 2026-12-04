@@ -34,7 +34,6 @@ observe(StatisticsDefectEvidence, StatisticsDefectRecord, StatisticsSequencePeri
 observe(StatisticsDefectReview, StatisticsDefectRecord, StatisticsSequencePeriod, StatisticsEvidencePeriodScope).
 observe(StatisticsDefectSource, StatisticsDefectRecord, StatisticsSequenceJurisdiction, StatisticsJurisdictionScope).
 observe(StatisticsDefectEvidence, StatisticsDefectRecord, StatisticsSequenceJurisdiction, StatisticsJurisdictionScope).
-observe(StatisticsDefectReview, StatisticsDefectRecord, StatisticsSequenceJurisdiction, StatisticsJurisdictionScope).
 observe(StatisticsDefectSource, StatisticsDefectRecord, StatisticsSequenceScope, StatisticsLegalScope).
 observe(StatisticsDefectEvidence, StatisticsDefectRecord, StatisticsSequenceScope, StatisticsLegalScope).
 observe(StatisticsDefectReview, StatisticsDefectRecord, StatisticsSequenceScope, StatisticsLegalScope).
@@ -45,10 +44,8 @@ observe(StatisticsDefectSource, StatisticsDefectRecord, CurrentReconciledStatist
 observe(StatisticsDefectEvidence, StatisticsDefectRecord, CurrentReconciledStatisticsRecord, StatisticsCurrentDispositionScope).
 observe(StatisticsDefectReview, StatisticsDefectRecord, CurrentReconciledStatisticsRecord, StatisticsCurrentDispositionScope).
 observe(StatisticsDefectSource, StatisticsDefectRecord, StatisticsDefectReader, StatisticsChallengeReaderScope).
-observe(StatisticsDefectEvidence, StatisticsDefectRecord, StatisticsDefectReader, StatisticsChallengeReaderScope).
 observe(StatisticsDefectReview, StatisticsDefectRecord, StatisticsDefectReader, StatisticsChallengeReaderScope).
 observe(StatisticsDefectSource, StatisticsDefectRecord, StatisticsDefectAlternate, StatisticsIndependentAlternateScope).
-observe(StatisticsDefectEvidence, StatisticsDefectRecord, StatisticsDefectAlternate, StatisticsIndependentAlternateScope).
 observe(StatisticsDefectReview, StatisticsDefectRecord, StatisticsDefectAlternate, StatisticsIndependentAlternateScope).
 observe(StatisticsDefectSource, StatisticsDefectRecord, StatisticsDefectChallenge, StatisticsChallengeScope).
 observe(StatisticsDefectEvidence, StatisticsDefectRecord, StatisticsDefectChallenge, StatisticsChallengeScope).

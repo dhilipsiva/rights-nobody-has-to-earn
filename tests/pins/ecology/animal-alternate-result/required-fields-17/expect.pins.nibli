@@ -12,15 +12,15 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyAnimalAlternateAppointmentJurisdictionScope).
 ? complete(ECOmitF3Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $mandate_set, ECCompleteCurrentMemberMandateSetScope).
 ? complete(ECOmitF4Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $mandate_set, ECCompleteCurrentMemberMandateSetScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? complete(ECOmitF5Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $office, ECDecisionInstitutionScope).
 ? complete(ECOmitF6Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $office, ECDecisionInstitutionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? complete(ECOmitF7Record, ECAnimalAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE

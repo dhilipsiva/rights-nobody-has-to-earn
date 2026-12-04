@@ -1,14 +1,11 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-:expect-pins 4
-# Withhold one required observation: observe($source, $record, ECPurposeLimitedNecessaryPrivateEvidenceAndIndependentAccess, ECPrivacyScope).
+:expect-pins 3
+# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
 ? complete(ECOmitF0Record, ECDomesticAnimalProtection, ECOmitSharedV70).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECReviewableRetentionDeletionCorrectionAndLawfulHistory, ECRecordControlScope).
+# Withhold one required observation: observe($source, $record, ECSameDirectCoreRegardlessOfOwnershipFoodLabourLicenceOrConservationLabel, ECAnimalContextNoExemptionScope).
 ? complete(ECOmitF1Record, ECDomesticAnimalProtection, ECOmitSharedV70).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECSameDirectCoreRegardlessOfOwnershipFoodLabourLicenceOrConservationLabel, ECAnimalContextNoExemptionScope).
-? complete(ECOmitF2Record, ECDomesticAnimalProtection, ECOmitSharedV70).
-# => FALSE
 # Withhold one required observation: observe($source, $record, ECStartBeforeEndAndEvaluationWithinOwnWindow, ECTemporalFindingScope).
-? complete(ECOmitF3Record, ECDomesticAnimalProtection, ECOmitSharedV70).
+? complete(ECOmitF2Record, ECDomesticAnimalProtection, ECOmitSharedV70).
 # => FALSE

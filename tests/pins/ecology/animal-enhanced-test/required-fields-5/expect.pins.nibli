@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $revision, ECRevisionScope).
+# Withhold one required observation: observe($review, $record, $revision, ECSelectedRevisionScope).
 ? complete(ECOmitF0Record, ECEnhancedAnimalUseTest, ECOmitSharedV74).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $revision, ECSelectedRevisionScope).
+# Withhold one required observation: observe($review, $record, $scope, ECDependencyAnimalWelfareLegalScopeScope).
 ? complete(ECOmitF1Record, ECEnhancedAnimalUseTest, ECOmitSharedV74).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECDependencyAnimalWelfareLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
 ? complete(ECOmitF2Record, ECEnhancedAnimalUseTest, ECOmitSharedV74).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $scope, ECLegalScopeScope).
+# Withhold one required observation: observe($review, $record, $start, ECStartScope).
 ? complete(ECOmitF3Record, ECEnhancedAnimalUseTest, ECOmitSharedV74).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $start, ECStartScope).
+# Withhold one required observation: observe($review, $record, $subject, ECDependencyAnimalWelfareSubjectScope).
 ? complete(ECOmitF4Record, ECEnhancedAnimalUseTest, ECOmitSharedV74).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $subject, ECDependencyAnimalWelfareSubjectScope).
+# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
 ? complete(ECOmitF5Record, ECEnhancedAnimalUseTest, ECOmitSharedV74).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
+# Withhold one required observation: observe($review, $record, $territory, ECDependencyAnimalWelfareTerritoryScope).
 ? complete(ECOmitF6Record, ECEnhancedAnimalUseTest, ECOmitSharedV74).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $territory, ECDependencyAnimalWelfareTerritoryScope).
+# Withhold one required observation: observe($review, $record, $territory, ECTerritoryScope).
 ? complete(ECOmitF7Record, ECEnhancedAnimalUseTest, ECOmitSharedV74).
 # => FALSE

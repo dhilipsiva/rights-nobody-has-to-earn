@@ -10,8 +10,6 @@ observe(MPUnknownKindEvidence, MPUnknownKindRecord, CurrentReconciledFinding, MP
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, FreshExactSourceAndWindowNoAutomaticCarry, MPCarryScope).
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
-observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindAlternate, MPAlternateReaderScope).
-observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindAuditor, MPAuditReaderScope).
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindBasis, MPEvidenceRecordScope).
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindChallenge, MPChallengeScope).
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindCorrection, MPCorrectionScope).
@@ -21,7 +19,6 @@ observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindHolder, MPHolde
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindJurisdiction, MPJurisdictionScope).
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindObject, MPObjectScope).
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindOperator, MPOperatorScope).
-observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindReader, MPChallengeReaderScope).
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindRemedy, MPRemedyScope).
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindScope, MPLegalScopeScope).
 observe(MPUnknownKindEvidence, MPUnknownKindRecord, MPUnknownKindTarget, MPAffectedRecordScope).
@@ -45,7 +42,6 @@ observe(MPUnknownKindReview, MPUnknownKindRecord, MPUnknownKindCorrection, MPCor
 observe(MPUnknownKindReview, MPUnknownKindRecord, MPUnknownKindEnd, MPSourceBoundEndScope).
 observe(MPUnknownKindReview, MPUnknownKindRecord, MPUnknownKindEpoch, MPEpochScope).
 observe(MPUnknownKindReview, MPUnknownKindRecord, MPUnknownKindHolder, MPHolderScope).
-observe(MPUnknownKindReview, MPUnknownKindRecord, MPUnknownKindJurisdiction, MPJurisdictionScope).
 observe(MPUnknownKindReview, MPUnknownKindRecord, MPUnknownKindObject, MPObjectScope).
 observe(MPUnknownKindReview, MPUnknownKindRecord, MPUnknownKindOperator, MPOperatorScope).
 observe(MPUnknownKindReview, MPUnknownKindRecord, MPUnknownKindReader, MPChallengeReaderScope).

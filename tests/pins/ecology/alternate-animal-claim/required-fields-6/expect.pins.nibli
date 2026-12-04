@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($review, $record, ECAlternateAnimalAdvocateProtectionClaim, ECKindScope).
 ? complete(ECOmitF0Record, ECAlternateAnimalAdvocateProtectionClaim, ECOmitSharedV192).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAlternateAnimalAdvocateProtectionClaim, ECKindScope).
+# Withhold one required observation: observe($review, $record, ECAlternateAnimalAdvocateProtectionClaimTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF1Record, ECAlternateAnimalAdvocateProtectionClaim, ECOmitSharedV192).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAlternateAnimalAdvocateProtectionClaimTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($review, $record, ECAnimalDirectInterestAndAffectedHumanCollectiveRightsRemainDistinct, ECAnimalRepresentationBoundaryScope).
 ? complete(ECOmitF2Record, ECAlternateAnimalAdvocateProtectionClaim, ECOmitSharedV192).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECAnimalDirectInterestAndAffectedHumanCollectiveRightsRemainDistinct, ECAnimalRepresentationBoundaryScope).
+# Withhold one required observation: observe($review, $record, ECCurrentPredeclaredIndependentAnimalAlternateFunction, ECAnimalInitiatorQualificationScope).
 ? complete(ECOmitF3Record, ECAlternateAnimalAdvocateProtectionClaim, ECOmitSharedV192).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECCurrentPredeclaredIndependentAnimalAlternateFunction, ECAnimalInitiatorQualificationScope).
+# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF4Record, ECAlternateAnimalAdvocateProtectionClaim, ECOmitSharedV192).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($review, $record, ECLawfulInformationInspectionEvidenceReviewInterimRescueCessationAndRemedyRequests, ECAnimalClaimRoutesScope).
 ? complete(ECOmitF5Record, ECAlternateAnimalAdvocateProtectionClaim, ECOmitSharedV192).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECLawfulInformationInspectionEvidenceReviewInterimRescueCessationAndRemedyRequests, ECAnimalClaimRoutesScope).
+# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF6Record, ECAlternateAnimalAdvocateProtectionClaim, ECOmitSharedV192).
 # => FALSE
-# Withhold one required observation: observe($review, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($review, $record, ECNoExclusiveOwnerStandingWaiverSettlementOfAnimalInterestsOrOwnerVeto, ECAnimalClaimNoOwnerControlScope).
 ? complete(ECOmitF7Record, ECAlternateAnimalAdvocateProtectionClaim, ECOmitSharedV192).
 # => FALSE

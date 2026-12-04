@@ -1,0 +1,85 @@
+# SPDX-License-Identifier: MIT OR Apache-2.0
+# Workstream 1 (2026-12-04):
+# 1. Audit-certified systematic single-actor defect pattern suspends an
+#    office's D6 single-actor authority until independently recertified
+#    (zero hard-coded percentages).
+# 2. Single-actor provisional oversight preservation/pause notice obliges an
+#    immediate pause pending prompt independent review, switches off on
+#    withdrawal or audit suspension, and recovers on recertification.
+# 3. Legacy STATE-FORM and ECONOMIC-CONSTITUTION challenge-reader + certified-
+#    nonresponse independent-alternate handover.
+:expect-pins 14
+
+# Provisional oversight pause notice works on one authorised oversight actor.
+authorized(OversightOffice, ProvisionalOversightAuthority, PauseNotice_1).
+authorized(OversightReview, IndependentProvisionalOversightReviewAuthority, PauseNotice_1).
+observe(OversightOffice, PauseNotice_1, AdverseAgency, ProvisionalOversightTargetScope).
+observe(OversightOffice, PauseNotice_1, IrreversibleHarmOrFloorFailureRisk, ProvisionalOversightGroundScope).
+
+? obliged(AdverseAgency, PauseIrreversibleAdverseActPendingPromptReview, PauseNotice_1).
+# => TRUE
+? obliged(OversightReview, ReviewTheSingleActorRecordPromptly, PauseNotice_1).
+# => TRUE
+
+# Independent audit certifies a systematic single-actor defect pattern against
+# OversightOffice: single-actor authority is suspended immediately.
+authorized(AuditBody, IndependentSingleActorAuditAuthority, AuditReport_1).
+authorized(AuditReview, IndependentSingleActorAuditReviewAuthority, AuditReport_1).
+observe(AuditBody, AuditReport_1, OversightOffice, SingleActorAuditedOfficeScope).
+observe(AuditReview, AuditReport_1, OversightOffice, SingleActorAuditedOfficeScope).
+observe(AuditBody, AuditReport_1, SystematicSingleActorDefectPattern, SingleActorAuditFindingScope).
+observe(AuditReview, AuditReport_1, SystematicSingleActorDefectPattern, SingleActorAuditFindingScope).
+
+? problem(OversightOffice, SingleActorAuthoritySuspended).
+# => TRUE
+? obliged(AdverseAgency, PauseIrreversibleAdverseActPendingPromptReview, PauseNotice_1).
+# => FALSE
+? obliged(OversightReview, ReviewTheSingleActorRecordPromptly, PauseNotice_1).
+# => FALSE
+
+# Independent recertification clears the audit suspension, restoring D6.
+authorized(RecertSource, SingleActorRecertificationAuthority, RecertRecord_1).
+authorized(RecertReview, IndependentSingleActorRecertificationReviewAuthority, RecertRecord_1).
+observe(RecertSource, RecertRecord_1, OversightOffice, SingleActorRecertifiedOfficeScope).
+observe(RecertReview, RecertRecord_1, OversightOffice, SingleActorRecertifiedOfficeScope).
+observe(RecertSource, RecertRecord_1, AuditReport_1, SingleActorClearedAuditScope).
+observe(RecertReview, RecertRecord_1, AuditReport_1, SingleActorClearedAuditScope).
+
+? problem(OversightOffice, SingleActorAuthoritySuspended).
+# => FALSE
+? obliged(AdverseAgency, PauseIrreversibleAdverseActPendingPromptReview, PauseNotice_1).
+# => TRUE
+
+# Withdrawal on prompt review switches the provisional notice off.
+observe(OversightReview, PauseNotice_1, SingleActorEffectWithdrawnOnReview, SingleActorReviewScope).
+? obliged(AdverseAgency, PauseIrreversibleAdverseActPendingPromptReview, PauseNotice_1).
+# => FALSE
+
+# Legacy STATE-FORM and ECONOMIC-CONSTITUTION challenge-reader + alternate handover.
+challenge(Citizen_SF, SFReader, SFChallengeReq).
+authorized(SFReader, StateFormChallengeReaderAuthority, SFChallengeReq).
+authorized(SFAlternate, StateFormAlternateReviewAuthority, SFChallengeReq).
+? obliged(SFReader, ReviewStateFormChallengeAndPreserveRecord, SFChallengeReq).
+# => TRUE
+? obliged(SFAlternate, ReviewStateFormChallengeInPlaceOfSilentReader, SFChallengeReq).
+# => FALSE
+authorized(SFNonrespEv, StateFormNonresponseEvidenceAuthority, SFChallengeReq).
+authorized(SFNonrespRev, IndependentStateFormNonresponseReviewAuthority, SFChallengeReq).
+observe(SFNonrespEv, SFChallengeReq, SFReader, StateFormNonresponseScope).
+observe(SFNonrespRev, SFChallengeReq, SFReader, StateFormNonresponseScope).
+? obliged(SFAlternate, ReviewStateFormChallengeInPlaceOfSilentReader, SFChallengeReq).
+# => TRUE
+
+challenge(Citizen_EC, ECReader, ECChallengeReq).
+authorized(ECReader, EconomicChallengeReaderAuthority, ECChallengeReq).
+authorized(ECAlternate, EconomicAlternateReviewAuthority, ECChallengeReq).
+? obliged(ECReader, ReviewEconomicConstitutionChallengeAndPreserveRecord, ECChallengeReq).
+# => TRUE
+? obliged(ECAlternate, ReviewEconomicConstitutionChallengeInPlaceOfSilentReader, ECChallengeReq).
+# => FALSE
+authorized(ECNonrespEv, EconomicNonresponseEvidenceAuthority, ECChallengeReq).
+authorized(ECNonrespRev, IndependentEconomicNonresponseReviewAuthority, ECChallengeReq).
+observe(ECNonrespEv, ECChallengeReq, ECReader, EconomicNonresponseScope).
+observe(ECNonrespRev, ECChallengeReq, ECReader, EconomicNonresponseScope).
+? obliged(ECAlternate, ReviewEconomicConstitutionChallengeInPlaceOfSilentReader, ECChallengeReq).
+# => TRUE

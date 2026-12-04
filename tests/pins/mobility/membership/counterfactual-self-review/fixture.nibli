@@ -11,8 +11,6 @@ observe(MPCaseEvidence, MPCaseRecord, FreshExactSourceAndWindowNoAutomaticCarry,
 observe(MPCaseEvidence, MPCaseRecord, IndependentConstitutionalCourtReviewOrLawfulSubstitute, MPFinalReviewScope).
 observe(MPCaseEvidence, MPCaseRecord, IndividualStandingFloorLibertyEqualityVoiceBallotAndRemedyIntact, MPCorridorScope).
 observe(MPCaseEvidence, MPCaseRecord, KnowableLawfulAcceptanceWithContinuityAndNondiscrimination, MPAcceptanceScope).
-observe(MPCaseEvidence, MPCaseRecord, MPCaseAlternate, MPAlternateReaderScope).
-observe(MPCaseEvidence, MPCaseRecord, MPCaseAuditor, MPAuditReaderScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseBasis, MPEvidenceRecordScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseChallenge, MPChallengeScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseCorrection, MPCorrectionScope).
@@ -22,7 +20,6 @@ observe(MPCaseEvidence, MPCaseRecord, MPCaseHolder, MPHolderScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseJurisdiction, MPJurisdictionScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseObject, MPObjectScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseOperator, MPOperatorScope).
-observe(MPCaseEvidence, MPCaseRecord, MPCaseReader, MPChallengeReaderScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseRemedy, MPRemedyScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseScope, MPLegalScopeScope).
 observe(MPCaseEvidence, MPCaseRecord, MPCaseSelfRecord, MPSelfIdentificationRecordScope).

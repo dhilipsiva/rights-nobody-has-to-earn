@@ -3,9 +3,6 @@
 # Withhold one required observation: observe($review, $record, $evidence_version, ECEvidenceVersionScope).
 ? narrow(ECOmitSharedV26, ECOmitSharedV28, ECAnimalTaxonPresumption).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
-? narrow(ECOmitSharedV26, ECOmitSharedV28, ECAnimalTaxonPresumption).
-# => FALSE
 # Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? narrow(ECOmitSharedV26, ECOmitSharedV28, ECAnimalTaxonPresumption).
 # => FALSE
@@ -22,5 +19,8 @@
 ? narrow(ECOmitSharedV26, ECOmitSharedV28, ECAnimalTaxonPresumption).
 # => FALSE
 # Withhold one required observation: observe($review, $record, $prior_finding, ECPriorExactTaxonPresumptionRecordScope).
+? narrow(ECOmitSharedV26, ECOmitSharedV28, ECAnimalTaxonPresumption).
+# => FALSE
+# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
 ? narrow(ECOmitSharedV26, ECOmitSharedV28, ECAnimalTaxonPresumption).
 # => FALSE

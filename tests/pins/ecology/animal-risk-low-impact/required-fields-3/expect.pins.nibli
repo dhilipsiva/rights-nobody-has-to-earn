@@ -3,24 +3,24 @@
 # Withhold one required observation: observe($review, $record, $jurisdiction, ECDependencyAnimalGraveRiskTestJurisdictionScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF0Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $jurisdiction, ECJurisdictionScope).
+# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF1Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $method, ECMethodVersionScope).
+# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF2Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $operator, ECResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $place, ECDependencyAnimalGraveRiskTestPlaceScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF3Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECDependencyAnimalGraveRiskTestPlaceScope).
+# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF4Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $place, ECPlaceScope).
+# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF5Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $population, ECDependencyAnimalGraveRiskTestAffectedPopulationScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF6Record).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $population, ECDependencyAnimalGraveRiskTestAffectedPopulationScope).
+# Withhold one required observation: observe($review, $record, $reader, ECChallengeReaderScope).
 ? permits(ECOmitSharedV50, ECOnlyLowImpactNonlethalAnimalRiskResponse, ECOmitF7Record).
 # => FALSE

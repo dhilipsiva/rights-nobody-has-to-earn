@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $evidence_record, ECEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
 ? complete(ECOmitF0Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $evidence_version, ECEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_case, ECDependencyGuardianAlternateAppointmentCaseScope).
 ? complete(ECOmitF1Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_case, ECDependencyGuardianAlternateAppointmentCaseScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_end, ECDependencyGuardianAlternateAppointmentEndScope).
 ? complete(ECOmitF2Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_end, ECDependencyGuardianAlternateAppointmentEndScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_evaluation, ECDependencyGuardianAlternateAppointmentEvaluationScope).
 ? complete(ECOmitF3Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_evaluation, ECDependencyGuardianAlternateAppointmentEvaluationScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_evidence_record, ECDependencyGuardianAlternateAppointmentEvidenceRecordScope).
 ? complete(ECOmitF4Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_evidence_record, ECDependencyGuardianAlternateAppointmentEvidenceRecordScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_evidence_version, ECDependencyGuardianAlternateAppointmentEvidenceVersionScope).
 ? complete(ECOmitF5Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_evidence_version, ECDependencyGuardianAlternateAppointmentEvidenceVersionScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_method, ECDependencyGuardianAlternateAppointmentMethodVersionScope).
 ? complete(ECOmitF6Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_method, ECDependencyGuardianAlternateAppointmentMethodVersionScope).
+# Withhold one required observation: observe($source, $record, $guardian_alternate_appointment_operator, ECDependencyGuardianAlternateAppointmentActorScope).
 ? complete(ECOmitF7Record, ECGuardianAlternateCollegialResult, ECOmitSharedV146).
 # => FALSE

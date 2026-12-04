@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $version, ECConstitutionVersionScope).
+# Withhold one required observation: observe($source, $record, $window, ECWindowScope).
 ? complete(ECOmitF0Record, ECIndependentEcologicalAnimalNonresponse, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $window, ECWindowScope).
+# Withhold one required observation: observe($source, $record, Class7PositiveNonresponseAndAlternateDuty, ECDirectEffectClassScope).
 ? complete(ECOmitF1Record, ECIndependentEcologicalAnimalNonresponse, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, Class7PositiveNonresponseAndAlternateDuty, ECDirectEffectClassScope).
+# Withhold one required observation: observe($source, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
 ? complete(ECOmitF2Record, ECIndependentEcologicalAnimalNonresponse, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECAccessibleReasonsUncertaintyAndSourceLimitations, ECDisclosureScope).
+# Withhold one required observation: observe($source, $record, ECIndependentEcologicalAnimalNonresponse, ECKindScope).
 ? complete(ECOmitF3Record, ECIndependentEcologicalAnimalNonresponse, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentEcologicalAnimalNonresponse, ECKindScope).
+# Withhold one required observation: observe($source, $record, ECIndependentEcologicalAnimalNonresponseTemporalContract, ECTemporalContractKindScope).
 ? complete(ECOmitF4Record, ECIndependentEcologicalAnimalNonresponse, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentEcologicalAnimalNonresponseTemporalContract, ECTemporalContractKindScope).
+# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
 ? complete(ECOmitF5Record, ECIndependentEcologicalAnimalNonresponse, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECIndependentlyEstablishedCurrentWindow, ECCurrentDispositionScope).
+# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
 ? complete(ECOmitF6Record, ECIndependentEcologicalAnimalNonresponse, ECOmitSharedV27).
 # => FALSE
-# Withhold one required observation: observe($source, $record, ECNoCarryAcrossVersionScopeSubjectOrWindow, ECCarryScope).
+# Withhold one required observation: observe($source, $record, ECNoSilenceApprovalAutomaticStayNewAuthorityIndefiniteHoldOrCareSuspension, ECNonresponseLimitsScope).
 ? complete(ECOmitF7Record, ECIndependentEcologicalAnimalNonresponse, ECOmitSharedV27).
 # => FALSE

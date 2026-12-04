@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
-:expect-pins 8
+:expect-pins 6
 ? complete(ECConflictF0Record, ECStrictAllAnimalFoodTest, ECConflictSharedV71).
 # => FALSE
 ? related(ECConflictF0Record, ECRecordAmbiguity).
@@ -11,8 +11,4 @@
 ? complete(ECConflictF2Record, ECStrictAllAnimalFoodTest, ECConflictSharedV71).
 # => FALSE
 ? related(ECConflictF2Record, ECRecordAmbiguity).
-# => TRUE
-? complete(ECConflictF3Record, ECStrictAllAnimalFoodTest, ECConflictSharedV71).
-# => FALSE
-? related(ECConflictF3Record, ECRecordAmbiguity).
 # => TRUE

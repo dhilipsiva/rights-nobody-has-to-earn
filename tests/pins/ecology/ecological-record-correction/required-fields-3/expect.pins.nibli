@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($review, $record, $subject, ECSubjectScope).
+# Withhold one required observation: observe($review, $record, $target, ECAffectedRecordScope).
 ? complete(ECOmitF0Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $target, ECAffectedRecordScope).
+# Withhold one required observation: observe($review, $record, $target_end, ECAffectedRecordEndScope).
 ? complete(ECOmitF1Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $target_end, ECAffectedRecordEndScope).
+# Withhold one required observation: observe($review, $record, $target_evidence, ECAffectedEvidenceRecordScope).
 ? complete(ECOmitF2Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $target_evidence, ECAffectedEvidenceRecordScope).
+# Withhold one required observation: observe($review, $record, $target_evidence_version, ECAffectedEvidenceVersionScope).
 ? complete(ECOmitF3Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $target_evidence_version, ECAffectedEvidenceVersionScope).
+# Withhold one required observation: observe($review, $record, $target_kind, ECAffectedRecordKindScope).
 ? complete(ECOmitF4Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $target_kind, ECAffectedRecordKindScope).
+# Withhold one required observation: observe($review, $record, $target_operator, ECAffectedResponsibleActorScope).
 ? complete(ECOmitF5Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $target_operator, ECAffectedResponsibleActorScope).
+# Withhold one required observation: observe($review, $record, $target_review, ECAffectedRecordReviewerScope).
 ? complete(ECOmitF6Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE
-# Withhold one required observation: observe($review, $record, $target_review, ECAffectedRecordReviewerScope).
+# Withhold one required observation: observe($review, $record, $target_revision, ECAffectedRecordRevisionScope).
 ? complete(ECOmitF7Record, ECIndependentEcologicalAnimalCorrection, ECOmitSharedV26).
 # => FALSE

@@ -1,26 +1,26 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 :expect-pins 8
-# Withhold one required observation: observe($source, $record, $ceiling_revision, ECDependencyCeilingRevisionScope).
+# Withhold one required observation: observe($source, $record, $ceiling_source, ECDependencyCeilingWriterScope).
 ? complete(ECOmitF0Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $ceiling_source, ECDependencyCeilingWriterScope).
+# Withhold one required observation: observe($source, $record, $ceiling_start, ECDependencyCeilingStartScope).
 ? complete(ECOmitF1Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $ceiling_start, ECDependencyCeilingStartScope).
+# Withhold one required observation: observe($source, $record, $ceiling_window, ECDependencyCeilingWindowScope).
 ? complete(ECOmitF2Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $ceiling_window, ECDependencyCeilingWindowScope).
+# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
 ? complete(ECOmitF3Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $challenge, ECChallengeRouteScope).
+# Withhold one required observation: observe($source, $record, $comparison, ECOutcomeComparisonEvidenceScope).
 ? complete(ECOmitF4Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $comparison, ECOutcomeComparisonEvidenceScope).
+# Withhold one required observation: observe($source, $record, $condition, ECProtectedConditionScope).
 ? complete(ECOmitF5Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $condition, ECProtectedConditionScope).
+# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
 ? complete(ECOmitF6Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
-# Withhold one required observation: observe($source, $record, $correction, ECCorrectionRouteScope).
+# Withhold one required observation: observe($source, $record, $end, ECEndScope).
 ? complete(ECOmitF7Record, ECOutcomePreservingReplacement, ECOmitSharedV90).
 # => FALSE
