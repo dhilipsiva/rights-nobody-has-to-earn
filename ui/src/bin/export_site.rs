@@ -288,7 +288,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         let page = book().pages.iter().find(|p| p.path == route);
         let title = format!("{} · {}", route_title(&route), book().title);
         let description = page.map(|p| p.description.clone()).unwrap_or_else(|| match route.strip_prefix(PREFIX).unwrap_or("") {
-            "" => "Pick a person, walk their forks, and execute each record locally against the full constitutional design. Read the complete Book 1.",
+            "" => "A constitution designed from the person with nothing, argued in plain language, with every rule published so you can test it locally in your browser.",
             "map/" => "26 questions about personhood, the unconditional floor, ordinary life and public power, with a glossary and routes into Book 1.",
             "walkthrough/food-delivery/" => "Follow six delivery records. Explore why a receipt and an independent witness derive a conclusion, and what that conclusion cannot prove.",
             "about/" => "Authorship, sources, licensing, privacy and the limits of the executable Book 1 companion.",
@@ -317,7 +317,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         let html = format!(
             r#"<!doctype html>
 <html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:,"><title>{title}</title><meta name="description" content="{description}"><meta name="author" content="dhilipsiva">{robots}
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0c10'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='monospace' font-size='38' font-weight='700' fill='%23f95738'%3E%C2%A7%3C/text%3E%3C/svg%3E"><title>{title}</title><meta name="description" content="{description}"><meta name="author" content="dhilipsiva">{robots}
 <link rel="canonical" href="{ORIGIN}{route}"><meta property="og:type" content="book"><meta property="og:title" content="{title}"><meta property="og:description" content="{description}"><meta property="og:url" content="{ORIGIN}{route}">
 <link rel="alternate" type="text/markdown" href="{route}index.md"><link rel="describedby" href="{PREFIX}llms.txt"><link rel="sitemap" type="application/xml" href="{PREFIX}sitemap.xml">
 <link rel="stylesheet" href="{PREFIX}assets/fonts.css"><link rel="stylesheet" href="{PREFIX}assets/quine.css"><link rel="stylesheet" href="{PREFIX}assets/app.css">

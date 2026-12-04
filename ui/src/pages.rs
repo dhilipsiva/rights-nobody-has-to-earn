@@ -137,54 +137,97 @@ fn family_label(family: &str) -> String {
 #[component]
 pub fn Constitution() -> Element {
     let doc = articles();
+    let mut filter = use_signal(String::new);
+    let mut core_only = use_signal(|| false);
+    let needle = filter().trim().to_lowercase();
+    let only_core = core_only();
+    let matches = |article: &Article| -> bool {
+        if only_core && article.core.is_empty() {
+            return false;
+        }
+        if needle.is_empty() {
+            return true;
+        }
+        article.title.to_lowercase().contains(&needle)
+            || format!("article {}", article.number).contains(&needle)
+            || article
+                .text
+                .iter()
+                .any(|t| t.to_lowercase().contains(&needle))
+            || article.novelty.to_lowercase().contains(&needle)
+    };
+    let visible_count = doc.articles.iter().filter(|a| matches(a)).count();
     let blob = |path: &str| format!("{REPOSITORY}/blob/main/{path}");
     rsx! { div { class: "container page",
         PageHeading { eyebrow: "the plain-language constitution", title: "{doc.title}", p { "{doc.note}" } }
+        div { class: "filter-bar q-card pad",
+            label { r#for: "constitution-filter", class: "sr-only", "Filter articles" }
+            input {
+                id: "constitution-filter",
+                class: "search-input",
+                r#type: "search",
+                value: "{filter}",
+                placeholder: "Filter articles by keyword or number…",
+                oninput: move |event| filter.set(event.value()),
+                autocomplete: "off"
+            }
+            button {
+                class: if only_core { "q-btn q-btn--primary" } else { "q-btn q-btn--secondary" },
+                aria_pressed: only_core,
+                onclick: move |_| core_only.set(!only_core),
+                "Unamendable core only"
+            }
+            span { class: "filter-count", role: "status", aria_live: "polite", "{visible_count} of {doc.articles.len()} articles" }
+        }
         nav { aria_label: "Articles", class: "q-card pad",
             for (index, part) in doc.parts.iter().enumerate() {
-                h2 { class: "toc-part", "{part}" }
-                ol { class: "toc-list", start: "{doc.articles.iter().find(|a| a.part == index + 1).map(|a| a.number).unwrap_or(1)}",
-                    for article in doc.articles.iter().filter(|a| a.part == index + 1) {
-                        li { a { href: "#article-{article.number}", "Article {article.number}. {article.title}" } }
+                if doc.articles.iter().any(|a| a.part == index + 1 && matches(a)) {
+                    h2 { class: "toc-part", "{part}" }
+                    ol { class: "toc-list", start: "{doc.articles.iter().find(|a| a.part == index + 1 && matches(a)).map(|a| a.number).unwrap_or(1)}",
+                        for article in doc.articles.iter().filter(|a| a.part == index + 1 && matches(a)) {
+                            li { a { href: "#article-{article.number}", "Article {article.number}. {article.title}" } }
+                        }
                     }
                 }
             }
         }
         for (index, part) in doc.parts.iter().enumerate() {
-            section { aria_label: "{part}",
-                h2 { "{part}" }
-                for article in doc.articles.iter().filter(|a| a.part == index + 1) {
-                    article { id: "article-{article.number}", class: "q-card pad article",
-                        h3 { "Article {article.number}. {article.title}" }
-                        if article.core == "whole" { p { class: "eyebrow", "Protected core: beyond amendment." } }
-                        else if let Some(scope) = article.core.strip_prefix("part: ") { p { class: "eyebrow", "Protected core in part: {scope}." } }
-                        ol { for clause in article.text.iter() { li { "{clause}" } } }
-                        if let Some(gap) = &article.gap { p { class: "note-text", strong { "Not formal in part. " } "{gap}" } }
-                        details {
-                            summary { "Where it comes from, and what it adds" }
-                            p { "Argued in " for (i, n) in article.chapters.iter().enumerate() {
-                                if i > 0 { ", " }
-                                NavLink { to: chapter(*n).path.clone(), "Chapter {n}" }
-                            } "." }
-                            p { "Rule families in the " a { href: blob("book-1/source/constitution.nibli"), "formal source" } ": " for (i, family) in article.families.iter().enumerate() {
-                                if i > 0 { ", " }
-                                "{family_label(family)}"
-                            } "." }
-                            p { "Governed by: " for (i, record) in article.records.iter().enumerate() {
-                                if i > 0 { "; " }
-                                a { href: blob(record), "{record}" }
-                            } "." }
-                            p { "Tested by: " for (i, pin) in article.pins.iter().enumerate() {
-                                if i > 0 { "; " }
-                                a { href: blob(pin), "{pin}" }
-                            } "." }
-                            if !article.lineage.is_empty() {
-                                p { "Compare, through the Constitute Project:" }
-                                ul { for c in article.lineage.iter() {
-                                    li { a { href: "{c.url}", "{c.constitution}, {c.provision}" } ": “{c.quote}”" }
-                                } }
+            if doc.articles.iter().any(|a| a.part == index + 1 && matches(a)) {
+                section { aria_label: "{part}",
+                    h2 { "{part}" }
+                    for article in doc.articles.iter().filter(|a| a.part == index + 1 && matches(a)) {
+                        article { id: "article-{article.number}", class: "q-card pad article",
+                            h3 { "Article {article.number}. {article.title}" }
+                            if article.core == "whole" { p { class: "eyebrow", "Protected core: beyond amendment." } }
+                            else if let Some(scope) = article.core.strip_prefix("part: ") { p { class: "eyebrow", "Protected core in part: {scope}." } }
+                            ol { for clause in article.text.iter() { li { "{clause}" } } }
+                            if let Some(gap) = &article.gap { p { class: "note-text", strong { "Not formal in part. " } "{gap}" } }
+                            details {
+                                summary { "Where it comes from, and what it adds" }
+                                p { "Argued in " for (i, n) in article.chapters.iter().enumerate() {
+                                    if i > 0 { ", " }
+                                    NavLink { to: chapter(*n).path.clone(), "Chapter {n}" }
+                                } "." }
+                                p { "Rule families in the " a { href: blob("book-1/source/constitution.nibli"), "formal source" } ": " for (i, family) in article.families.iter().enumerate() {
+                                    if i > 0 { ", " }
+                                    "{family_label(family)}"
+                                } "." }
+                                p { "Governed by: " for (i, record) in article.records.iter().enumerate() {
+                                    if i > 0 { "; " }
+                                    a { href: blob(record), "{record}" }
+                                } "." }
+                                p { "Tested by: " for (i, pin) in article.pins.iter().enumerate() {
+                                    if i > 0 { "; " }
+                                    a { href: blob(pin), "{pin}" }
+                                } "." }
+                                if !article.lineage.is_empty() {
+                                    p { "Compare, through the Constitute Project:" }
+                                    ul { for c in article.lineage.iter() {
+                                        li { a { href: "{c.url}", "{c.constitution}, {c.provision}" } ": “{c.quote}”" }
+                                    } }
+                                }
+                                p { "{article.novelty}" }
                             }
-                            p { "{article.novelty}" }
                         }
                     }
                 }
@@ -437,36 +480,94 @@ pub fn Design() -> Element {
     } }
 }
 /// One index of the reconsider page, its groups in order.
-fn reconsider_groups(id: &str, heading: &str, groups: &'static [ReconsiderGroup]) -> Element {
+fn reconsider_groups(
+    id: &str,
+    heading: &str,
+    groups: &'static [ReconsiderGroup],
+    needle: &str,
+) -> Element {
     rsx! {
         section { id: "{id}", class: "q-card pad", aria_label: "{heading}",
             h2 { "{heading}" }
-            for group in groups.iter() {
-                h3 { id: "{group.id}", class: "design-commitment", "{group.title}" }
-                ul { class: "reconsider-entries",
-                    for entry in group.entries.iter() {{
-                        let stem = entry.file.trim_start_matches("book-1/").trim_end_matches(".md").to_owned();
-                        let link = section_link(&stem, &entry.heading).unwrap_or_else(|| chapter(entry.chapter).path.clone());
-                        rsx! { li { "data-entry": "{entry.chapter}",
-                            blockquote { p { "{entry.text}" } }
-                            p { class: "design-source", a { href: "{link}", "Chapter {entry.chapter}: {entry.title}" } }
-                        } }
-                    }}
+            nav { class: "jump-chips", aria_label: "{heading} groups",
+                for group in groups.iter() {
+                    a { href: "#{group.id}", "{group.title} ({group.entries.len()})" }
                 }
             }
+            for group in groups.iter() {{
+                let matching: Vec<_> = group.entries.iter().filter(|e| {
+                    needle.is_empty()
+                        || e.text.to_lowercase().contains(needle)
+                        || e.title.to_lowercase().contains(needle)
+                        || group.title.to_lowercase().contains(needle)
+                        || format!("chapter {}", e.chapter).contains(needle)
+                }).collect();
+                if matching.is_empty() { return rsx! {}; }
+                rsx! {
+                    h3 { id: "{group.id}", class: "design-commitment", "{group.title}" }
+                    ul { class: "reconsider-entries",
+                        for entry in matching {{
+                            let stem = entry.file.trim_start_matches("book-1/").trim_end_matches(".md").to_owned();
+                            let link = section_link(&stem, &entry.heading).unwrap_or_else(|| chapter(entry.chapter).path.clone());
+                            rsx! { li { "data-entry": "{entry.chapter}",
+                                blockquote { p { "{entry.text}" } }
+                                p { class: "design-source", a { href: "{link}", "Chapter {entry.chapter}: {entry.title}" } }
+                            } }
+                        }}
+                    }
+                }
+            }}
         }
     }
 }
 #[component]
 pub fn Reconsider() -> Element {
     let doc = reconsider();
+    let mut filter = use_signal(String::new);
+    let needle = filter().trim().to_lowercase();
+    let total: usize = doc
+        .conditions
+        .iter()
+        .chain(doc.costs.iter())
+        .map(|g| g.entries.len())
+        .sum();
+    let shown: usize = doc
+        .conditions
+        .iter()
+        .chain(doc.costs.iter())
+        .map(|g| {
+            g.entries
+                .iter()
+                .filter(|e| {
+                    needle.is_empty()
+                        || e.text.to_lowercase().contains(&needle)
+                        || e.title.to_lowercase().contains(&needle)
+                        || g.title.to_lowercase().contains(&needle)
+                        || format!("chapter {}", e.chapter).contains(&needle)
+                })
+                .count()
+        })
+        .sum();
     rsx! { div { class: "container page assurance-page",
         PageHeading { eyebrow: "the arguments' own conditions", title: "{doc.title}",
             p { "{doc.note}" }
             p { a { href: "#conditions", "What would change a choice" } " · " a { href: "#costs", "Who bears the costs" } }
         }
-        {reconsider_groups("conditions", "What would change a choice", &doc.conditions)}
-        {reconsider_groups("costs", "Who bears the costs", &doc.costs)}
+        div { class: "filter-bar q-card pad",
+            label { r#for: "reconsider-filter", class: "sr-only", "Filter conditions and costs" }
+            input {
+                id: "reconsider-filter",
+                class: "search-input",
+                r#type: "search",
+                value: "{filter}",
+                placeholder: "Filter by keyword, group or chapter…",
+                oninput: move |event| filter.set(event.value()),
+                autocomplete: "off"
+            }
+            span { class: "filter-count", role: "status", aria_live: "polite", "{shown} of {total} entries" }
+        }
+        {reconsider_groups("conditions", "What would change a choice", &doc.conditions, &needle)}
+        {reconsider_groups("costs", "Who bears the costs", &doc.costs, &needle)}
         nav { class: "q-card pad", aria_label: "Where next",
             h2 { "Where next" }
             ul {

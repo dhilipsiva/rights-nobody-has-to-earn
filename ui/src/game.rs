@@ -283,10 +283,15 @@ pub fn Game() -> Element {
                 },"Reset game ↻"}
             }}
             section{class:"hero game-hero",div{class:"hero__grid"}div{class:"container",
-                div{class:"hero__eyebrow",span{class:"eyebrow","// one person, four lenses"}span{class:"q-badge engine-status","engine · {s.phase.label()}"}}
-                h1{"Pick a person. Walk their " em{"forks"} "."}
-                p{class:"hero__tagline","Each fork asks what this design does for a person — through their life, an adversary, an office or a changed rule. The tally scores the design, never the person."}
-                div{class:"game-meta",NavLink{to:format!("{PREFIX}read/"),"Read the book →"}a{href:REPOSITORY,"Inspect the source ↗"}span{"Local execution · Nibli " {&cases().engine_revision[..12]}}}
+                div{class:"hero__eyebrow",span{class:"eyebrow","// the rights nobody has to earn · book 1"}span{class:"q-badge engine-status","engine · {s.phase.label()}"}}
+                h1{"Test the " em{"constitution"} " live."}
+                p{class:"hero__tagline","A constitution designed from the person with nothing, argued in plain language, with every rule published so you can test it. Pick a person, walk their forks, and watch the rules run on your own device."}
+                div{class:"actions",
+                    NavLink{to:format!("{PREFIX}read/"),class:"q-btn q-btn--primary","Read the book →"}
+                    NavLink{to:format!("{PREFIX}design/"),class:"q-btn q-btn--secondary","The design in 10 minutes →"}
+                    NavLink{to:format!("{PREFIX}start/"),class:"q-btn q-btn--ghost","Guided first run →"}
+                }
+                div{class:"game-meta",a{href:REPOSITORY,"Inspect the source ↗"}span{"Local execution · Nibli " {&cases().engine_revision[..12]}}span{"The tally scores the design, never the person."}}
                 noscript{p{class:"note","Gameplay requires JavaScript and local engine execution. The complete book, chapter links, sources and Markdown remain available without JavaScript."}}
             }}
             div{class:"container game-body",
@@ -320,7 +325,7 @@ pub fn Game() -> Element {
                         }}
                         div{class:"play-body",
                             p{class:"run-message",role:"status",aria_live:"polite","{s.message}"}
-                            if matches!(s.phase,Phase::Loading)||working {div{class:"pending",role:"status","◌ " if s.phase==Phase::Loading{"Loading engine resources…"}else{"Running the record…"}}button{class:"q-btn q-btn--secondary",onclick:move |_|{
+                            if matches!(s.phase,Phase::Loading)||working {div{class:"pending",role:"status","◌ " if s.phase==Phase::Loading{span{class:"engine-progress","Loading engine resources…"}}else{"Running the record…"}}button{class:"q-btn q-btn--secondary",onclick:move |_|{
                                 reasoning::cancel(&cancellation.peek());let mut s=state.write();s.request+=1;s.active=false;s.pending=None;s.phase=Phase::Cancelled;s.restore_paused=true;s.message="Cancelled. This move has no result. Retry starts a fresh knowledge base.".into();
                             },"Cancel"}}
                             for (i,outcome) in s.displayed.iter().enumerate() {{

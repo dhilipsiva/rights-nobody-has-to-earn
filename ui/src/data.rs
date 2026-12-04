@@ -385,7 +385,7 @@ pub fn route_title(path: &str) -> String {
         return p.label.clone();
     }
     match path.strip_prefix(PREFIX).unwrap_or("404") {
-        "" => "Pick a person. Walk their forks.",
+        "" => "Test the constitution live",
         "map/" => "Reader’s map",
         "walkthrough/food-delivery/" => "Does a receipt prove I was fed?",
         "about/" => "About the book and companion",

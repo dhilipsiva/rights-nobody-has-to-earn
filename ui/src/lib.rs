@@ -151,13 +151,13 @@ pub fn App() -> Element {
             }, "Skip to content" }
             header { class: "book-bar",
                 div { class: "container",
-                    NavLink { to: PREFIX, class: "book-brand", "the rights nobody has to earn " span { "· book 1" } }
+                    NavLink { to: PREFIX, class: "book-brand", span { class: "brand-title", "the rights nobody has to earn" } span { "· book 1" } }
                     nav { class: "book-nav", aria_label: "Book",
                         if cfg!(feature="desktop") {
                             button { class: "q-btn q-btn--ghost", aria_label: "Book back", disabled: history.read().is_empty(), onclick: move |_| session.back(), "←" }
                             button { class: "q-btn q-btn--ghost", aria_label: "Book forward", disabled: future.read().is_empty(), onclick: move |_| session.forward(), "→" }
                         }
-                        for (route, label) in [("", "play"), ("start", "start"), ("read", "read"), ("constitution", "constitution"), ("cases", "cases"), ("limits", "limits"), ("search", "search")] {
+                        for (route, label) in [("", "play"), ("start", "start"), ("design", "summary"), ("read", "read"), ("constitution", "constitution"), ("cases", "cases"), ("limits", "limits"), ("reconsider", "reconsider"), ("search", "search")] {
                             NavLink { to: format!("{PREFIX}{}", if route.is_empty() { String::new() } else { format!("{route}/") }), current: if section == route { "page" } else { "" }, "{label}" }
                         }
                         NavLink { to: format!("{PREFIX}#dossier"), "dossier" }

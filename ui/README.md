@@ -225,16 +225,14 @@ Browser screenshots and results are in `ui/artifacts/browser/`.
 
 On 2026-10-26, Chrome 155.0.8059.84 exceeded its worker call stack in the
 materializer's recursive join for `river:0` and `river:1`. Converting
-`eval_rule` in Nibli (`nibli-reason/src/materialize.rs`, branch
-`fix/iterative-materialize-join`, commit `b2e1bc1`) from mutual recursion to an
-explicit heap frame stack resolves the overflow: measured on 2026-12-03 in
+`eval_rule` in Nibli (`nibli-reason/src/materialize.rs`, merged to `nibli`
+`main` at `1faf82cf25ca` and pinned in `engine.pin`) from mutual recursion to
+an explicit heap frame stack resolves the overflow: measured on 2026-12-03 in
 Chrome 156.0.8078.79, the browser Web Worker completed `river:0` (23 queries
 in 6.386s) and `river:1` (21 queries in 6.156s) with every verdict matching
 `tests/expectations.json`, and `ui/tests/browser.py --skip-reasoning` passed
 all 50 routes, 40 reading inputs, worker reuse, and contrast/accessibility
-checks. Note: until that Nibli branch is merged into `nibli`'s `main` and
-`engine.pin` is updated, builds against the older pinned engine `a490996` still
-carry the recursive join.
+checks.
 
 The development-only `desktop-check` executable tests the actual native WebView,
 all executable records through the production background adapter, offline

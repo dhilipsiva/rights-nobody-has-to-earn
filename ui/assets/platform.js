@@ -36,10 +36,41 @@
       if (!resource) {
         download=new AbortController();
         const timer=setTimeout(()=>download?.abort(),180000);
-        resource = fetch('/rights-nobody-has-to-earn/assets/engine/constitution.bin.gz',{signal:download.signal}).then(r=>{
-        if (!r.ok) throw new Error(`Constitution download failed (${r.status})`);
-        return r.arrayBuffer();
-      }).catch(error=>{resource=null;throw error;}).finally(()=>{clearTimeout(timer);download=null;});
+        const setProgress = text => {
+          document.querySelectorAll('.engine-progress').forEach(el => { el.textContent = text; });
+        };
+        setProgress('Downloading constitution…');
+        resource = fetch('/rights-nobody-has-to-earn/assets/engine/constitution.bin.gz',{signal:download.signal}).then(async r=>{
+          if (!r.ok) throw new Error(`Constitution download failed (${r.status})`);
+          const total = Number(r.headers.get('content-length') || 0);
+          if (!r.body || !r.body.getReader) {
+            const buf = await r.arrayBuffer();
+            setProgress('Initializing local engine…');
+            return buf;
+          }
+          const reader = r.body.getReader();
+          const chunks = [];
+          let loaded = 0;
+          for (;;) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            chunks.push(value);
+            loaded += value.byteLength;
+            const mb = (loaded / 1048576).toFixed(1);
+            if (total > 0) {
+              const tot = (total / 1048576).toFixed(1);
+              const pct = Math.min(100, Math.round((loaded / total) * 100));
+              setProgress(`Downloading constitution · ${mb} / ${tot} MB (${pct}%)`);
+            } else {
+              setProgress(`Downloading constitution · ${mb} MB`);
+            }
+          }
+          setProgress('Decompressing and starting local engine…');
+          const out = new Uint8Array(loaded);
+          let offset = 0;
+          for (const chunk of chunks) { out.set(chunk, offset); offset += chunk.byteLength; }
+          return out.buffer;
+        }).catch(error=>{resource=null;setProgress('');throw error;}).finally(()=>{clearTimeout(timer);download=null;});
       }
       starting=(async()=>{
         try {

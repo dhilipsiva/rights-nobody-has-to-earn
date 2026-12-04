@@ -8,4 +8,4 @@
 # Change it in the same commit that records a measurement against the new
 # engine, so the number in README.md and the revision here never disagree.
 repository https://github.com/dhilipsiva/nibli.git
-revision   a4909963639b6633afb984701cb490c6e3a63a34
+revision   1faf82cf25ca63a7ac0a2e51b37c401e90935281

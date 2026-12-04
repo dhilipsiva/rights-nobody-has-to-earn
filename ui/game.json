@@ -119,7 +119,7 @@
       "person": "Marisol",
       "chapter": 4,
       "title": "Feed Marisol yourself. Write nothing else.",
-      "role": "you are Provender, the kitchen",
+      "role": "you are the food provider",
       "source": "book-1/04-whether-it-arrived.pins.nibli",
       "steps": [
         {
@@ -562,7 +562,7 @@
         },
         {
           "id": "nell:1",
-          "move": "Provender delivers. Ledgerwitness watches.",
+          "move": "A food provider delivers. An independent witness signs.",
           "queries": [
             {
               "text": "eats(Nell).",
@@ -1156,7 +1156,7 @@
       "steps": [
         {
           "id": "marisol-witness:0",
-          "move": "Ledgerwitness is authorised to witness deliveries to you.",
+          "move": "An independent witness is authorised for deliveries to you.",
           "queries": [
             {
               "text": "eats(Marisol).",
@@ -1168,7 +1168,7 @@
         },
         {
           "id": "marisol-witness:1",
-          "move": "Ledgerwitness observes this delivery, of this food, to you.",
+          "move": "The independent witness observes this delivery of food to you.",
           "queries": [
             {
               "text": "eats(Marisol).",
@@ -1360,7 +1360,7 @@
       "steps": [
         {
           "id": "bela-work:0",
-          "move": "Take unrelated care work at the Foundry.",
+          "move": "Take unrelated care work with an employer.",
           "queries": [
             {
               "text": "false(Bela).",
