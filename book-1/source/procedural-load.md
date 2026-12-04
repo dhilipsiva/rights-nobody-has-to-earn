@@ -20,10 +20,10 @@ What has to act before each effect in the constitution takes effect: every compl
 
 | Class | Effects | Inherited from a record they read |
 |---|---|---|
-| adverse | 202 | 35 |
-| beneficial | 67 | 0 |
-| institutional | 126 | 33 |
-| oversight | 53 | 6 |
+| adverse | 203 | 35 |
+| beneficial | 68 | 0 |
+| institutional | 129 | 33 |
+| oversight | 54 | 6 |
 | power-over-others | 71 | 20 |
 
 ## Duplicated steps
@@ -33,8 +33,9 @@ Where more than one role writes exactly the same fields onto one record, the att
 - **AMENDMENT-ENACTMENT** — effect reviewer + publisher: institutional 1
 - **AMENDMENT-ENACTMENT** — effect reviewer + source: institutional 1
 - **AMENDMENT-ENACTMENT** — evidence attester + independent reviewer: oversight 1
+- **ARTICLES** — effect reviewer + source: institutional 1
 - **ARTICLES** — independent reviewer + independent reviewer: oversight 1
-- **ARTICLES** — independent reviewer + source: institutional 1
+- **ARTICLES** — independent reviewer + source: adverse 1, beneficial 1, institutional 2, oversight 1
 - **ECOLOGICAL-ANIMAL** — completeness assurer + decision administrator + result service: institutional 4
 - **ECOLOGICAL-ANIMAL** — ethical reviewer + scientific reviewer: adverse 1
 - **ECONOMIC-CONSTITUTION** — acting body + audit reader + evidence attester + final reviewer + independent reviewer + source: adverse 20, institutional 7, power-over-others 1
@@ -53,6 +54,7 @@ Ruling D6 lets an act that only gives or preserves something for its subject tak
 
 | Family | Effect | Roles on its own record | Acting before effect | Functions | Repeated attestation |
 |---|---|---|---|---|---|
+| ARTICLES | FloorPreservingOpenStandardFinding | 2 | 2 | independent reviewer, source | independent reviewer + source |
 | ARTICLES | `decide` | 1 | 1 | early-decision authority |  |
 | ARTICLES | `person` | 1–2 | 1–2 | independent reviewer, standing witness, witness |  |
 | DELIVERY-RECEIPT | `dwell` | 1 | 1 | witness |  |
@@ -137,9 +139,15 @@ Ruling D6 lets an act that only gives or preserves something for its subject tak
 | Effect | Class | Why | Roles on its own record | Acting before effect | Repeated attestation | Roles across its prerequisites |
 |---|---|---|---|---|---|---|
 | `agree` | adverse | Qualifies a proposed credibility finding against a person. | 2 | 2 |  | — |
+| CertifiedMacroeconomicShockProvisioningOrder | institutional | Raises, appropriates, spends, borrows or regulates money or payment. | 3 | 2 |  | — |
+| FloorPreservingOpenStandardFinding | beneficial | Gives a person access, assistance, a hearing, an appeal or continuity. | 2 | 2 | independent reviewer + source | — |
+| ReasonedRestrictiveOpenStandardFinding | adverse | Determines a claim whose outcome can go against the claimant. | 2 | 2 | independent reviewer + source | — |
+| SortitionCitizenOversightSeat | institutional | Selects, appoints, seats or replaces an office-holder or public body. | 2 | 2 | independent reviewer + source | — |
+| Tier2IntergenerationalAmendmentCandidate | institutional | Certifies, publishes or selects a constitutional version. | 2 | 2 | effect reviewer + source | — |
 | `decide` | beneficial | Concludes a person's ballot. | 1 | 1 |  | — |
 | `permits` IssueOrRefusePreCloseCustodyRenewal | oversight | Certifies that a public body did not respond, moving its duty to an alternate. | 2 | 2 | independent reviewer + independent reviewer | — |
 | `permits` SitUnderCaretakerLimitsUntilTheSuccessorFirstMeets | institutional | Keeps a chamber whose term has ended able to sit under caretaker limits until its successor meets. | 2 | 2 | independent reviewer + source | — |
+| `permits` StepInAsPublicReceiverForEssentialFloorContinuity | oversight | Preserves the floor, care or restoration while a failure is repaired. | 2 | 2 | independent reviewer + source | — |
 | `person` | beneficial | Recognises a person's standing. | 1–2 | 1–2 |  | — |
 | `prisoner` | adverse | Confines a person under a conviction. | 1–5 | 1–5 |  | — |
 
@@ -734,4 +742,4 @@ Ruling D6 lets an act that only gives or preserves something for its subject tak
 
 ## Outside this table
 
-Duties are owed rather than taking effect, and barriers read no authorised role, so neither is listed: 713 rules conclude a duty (`obliged`) and 546 conclude a barrier (`prevents`). Where a duty accompanies a restriction, the restriction is measured through the conclusion that takes effect, such as the `interrupt` stays in the ecological family.
+Duties are owed rather than taking effect, and barriers read no authorised role, so neither is listed: 728 rules conclude a duty (`obliged`) and 549 conclude a barrier (`prevents`). Where a duty accompanies a restriction, the restriction is measured through the conclusion that takes effect, such as the `interrupt` stays in the ecological family.

@@ -1,0 +1,146 @@
+# SPDX-License-Identifier: MIT OR Apache-2.0
+# Workstream 5 (2026-12-04, Option 5B):
+# 1. Cross-body interlock bar across linked office/reviewer/alternate chain.
+# 2. Sortition citizen oversight panels, aggregate outcome publication by
+#    appointing source, and randomised case assignment.
+# 3. Speech-safe civic information commons (provenance attribution without
+#    speaker licensing or viewpoint censorship).
+# 4. Three-Tier Intergenerational Amendment Ladder (Option 5B): requires two
+#    distinct consecutive Assemblies separated by a general election, a
+#    national referendum, independent impact review, and preservation of all
+#    Tier 1 protections.
+:expect-pins 14
+
+# 1. Cross-body interlock finding withdraws DemocraticIntegrityAuthorization.
+authorized(ILSource, CrossBodyInterlockSourceAuthority, Interlock_1).
+authorized(ILReview, IndependentCrossBodyInterlockReviewAuthority, Interlock_1).
+observe(ILSource, Interlock_1, DominantCoalition, InterlockControllingCoalitionScope).
+observe(ILReview, Interlock_1, DominantCoalition, InterlockControllingCoalitionScope).
+observe(ILSource, Interlock_1, CapturedOffice, InterlockLinkedOfficeScope).
+observe(ILReview, Interlock_1, CapturedOffice, InterlockLinkedOfficeScope).
+observe(ILSource, Interlock_1, CapturedReviewer, InterlockLinkedReviewerScope).
+observe(ILReview, Interlock_1, CapturedReviewer, InterlockLinkedReviewerScope).
+observe(ILSource, Interlock_1, CapturedAlternate, InterlockLinkedAlternateScope).
+observe(ILReview, Interlock_1, CapturedAlternate, InterlockLinkedAlternateScope).
+observe(ILSource, Interlock_1, MajorityControlAcrossLinkedOversightChain, InterlockFindingScope).
+observe(ILReview, Interlock_1, MajorityControlAcrossLinkedOversightChain, InterlockFindingScope).
+
+? contradict(CapturedOffice, DemocraticIntegrityAuthorization).
+# => TRUE
+? obliged(FSBOD_18, SeverInterlockedAppointmentControlAndRestoreIndependentReview, Interlock_1).
+# => TRUE
+
+# 2. Sortition citizen oversight seat and anti-capture duties.
+authorized(SortSource, SortitionPanelSourceAuthority, CitizenPanel_1).
+authorized(SortReview, IndependentSortitionPanelReviewAuthority, CitizenPanel_1).
+observe(SortSource, CitizenPanel_1, FSBOD_19, SortitionOversightBodyScope).
+observe(SortReview, CitizenPanel_1, FSBOD_19, SortitionOversightBodyScope).
+observe(SortSource, CitizenPanel_1, LotterySelectedRotatedCompensatedCitizenPanel, SortitionSelectionModeScope).
+observe(SortReview, CitizenPanel_1, LotterySelectedRotatedCompensatedCitizenPanel, SortitionSelectionModeScope).
+observe(SortSource, CitizenPanel_1, IndependentStaffSupportAndFullAuditAccess, SortitionSupportScope).
+observe(SortReview, CitizenPanel_1, IndependentStaffSupportAndFullAuditAccess, SortitionSupportScope).
+
+? complete(CitizenPanel_1, SortitionCitizenOversightSeat, FSBOD_19).
+# => TRUE
+? obliged(FSBOD_19, SeatSortitionCitizenPanelOnAuditAppointmentAndOpenStandardReview, CitizenPanel_1).
+# => TRUE
+? obliged(FSBOD_19, PublishAggregateOutcomeDistributionByAppointingSourceWithoutPersonalScores, CitizenPanel_1).
+# => TRUE
+? obliged(FSBOD_19, AssignCasesRandomlyAcrossQualifiedIndependentReviewerPool, CitizenPanel_1).
+# => TRUE
+
+# 3. Speech-safe civic information commons.
+? prevents(Adam, SpeakerLicensingOrViewpointCensorshipUnderCivicInformationCommons).
+# => TRUE
+? obliged(CommonTier, FundPluralIndependentlyGovernedPublicInterestInformationCommons, Adam).
+# => TRUE
+
+authorized(CampSource, CivicCampaignAttributionSourceAuthority, Campaign_1).
+authorized(CampReview, IndependentCivicCampaignAttributionReviewAuthority, Campaign_1).
+observe(CampSource, Campaign_1, PaidOrCoordinatedInstitutionalCampaign, CivicCampaignKindScope).
+observe(CampReview, Campaign_1, PaidOrCoordinatedInstitutionalCampaign, CivicCampaignKindScope).
+observe(CampSource, Campaign_1, ElectionReferendumOrConstitutionalReviewTarget, CivicCampaignTargetScope).
+observe(CampReview, Campaign_1, ElectionReferendumOrConstitutionalReviewTarget, CivicCampaignTargetScope).
+? obliged(Campaign_1, PublishControllingFundingAndProvenanceAttributionWithoutSpeechLicensing, Campaign_1).
+# => TRUE
+
+# 4. Tier 2 Intergenerational Amendment Candidate:
+#    Same assembly voting twice fails (~($first_assembly = $second_assembly)).
+authorized(T2Binder, AmendmentSourceBindingAuthority, T2SameRec).
+authorized(T2Review, IndependentAmendmentEffectReviewAuthority, T2SameRec).
+observe(T2Binder, T2SameRec, ConstBase_1, AmendmentBaseScope).
+observe(T2Review, T2SameRec, ConstBase_1, AmendmentBaseScope).
+observe(T2Binder, T2SameRec, ConstCand_1, AmendmentCandidateScope).
+observe(T2Review, T2SameRec, ConstCand_1, AmendmentCandidateScope).
+observe(T2Binder, T2SameRec, Tier2DispensableAnimalPurposeList, AmendmentTier2ProvisionScope).
+observe(T2Review, T2SameRec, Tier2DispensableAnimalPurposeList, AmendmentTier2ProvisionScope).
+observe(T2Binder, T2SameRec, AssemblySession_1, AmendmentFirstAssemblyTwoThirdsScope).
+observe(T2Review, T2SameRec, AssemblySession_1, AmendmentFirstAssemblyTwoThirdsScope).
+observe(T2Binder, T2SameRec, GeneralElection_1, AmendmentInterveningGeneralElectionScope).
+observe(T2Review, T2SameRec, GeneralElection_1, AmendmentInterveningGeneralElectionScope).
+observe(T2Binder, T2SameRec, AssemblySession_1, AmendmentSecondAssemblyTwoThirdsScope).
+observe(T2Review, T2SameRec, AssemblySession_1, AmendmentSecondAssemblyTwoThirdsScope).
+observe(T2Binder, T2SameRec, NatReferendum_1, AmendmentNationalReferendumScope).
+observe(T2Review, T2SameRec, NatReferendum_1, AmendmentNationalReferendumScope).
+observe(T2Binder, T2SameRec, ImpactReport_1, AmendmentIndependentImpactReviewScope).
+observe(T2Review, T2SameRec, ImpactReport_1, AmendmentIndependentImpactReviewScope).
+observe(T2Binder, T2SameRec, PreservesAllTier1UnamendableCoreProtections, AmendmentTier1PreservationScope).
+observe(T2Review, T2SameRec, PreservesAllTier1UnamendableCoreProtections, AmendmentTier1PreservationScope).
+
+? complete(T2SameRec, Tier2IntergenerationalAmendmentCandidate, ConstCand_1).
+# => FALSE
+
+# Attempting Tier 2 route on a Tier 1 provision fails (not in Tier 2 vocab).
+authorized(T2Binder, AmendmentSourceBindingAuthority, T2Tier1Rec).
+authorized(T2Review, IndependentAmendmentEffectReviewAuthority, T2Tier1Rec).
+observe(T2Binder, T2Tier1Rec, ConstBase_1, AmendmentBaseScope).
+observe(T2Review, T2Tier1Rec, ConstBase_1, AmendmentBaseScope).
+observe(T2Binder, T2Tier1Rec, ConstCand_2, AmendmentCandidateScope).
+observe(T2Review, T2Tier1Rec, ConstCand_2, AmendmentCandidateScope).
+observe(T2Binder, T2Tier1Rec, CorridorUniversalStanding, AmendmentTier2ProvisionScope).
+observe(T2Review, T2Tier1Rec, CorridorUniversalStanding, AmendmentTier2ProvisionScope).
+observe(T2Binder, T2Tier1Rec, AssemblySession_1, AmendmentFirstAssemblyTwoThirdsScope).
+observe(T2Review, T2Tier1Rec, AssemblySession_1, AmendmentFirstAssemblyTwoThirdsScope).
+observe(T2Binder, T2Tier1Rec, GeneralElection_1, AmendmentInterveningGeneralElectionScope).
+observe(T2Review, T2Tier1Rec, GeneralElection_1, AmendmentInterveningGeneralElectionScope).
+observe(T2Binder, T2Tier1Rec, AssemblySession_2, AmendmentSecondAssemblyTwoThirdsScope).
+observe(T2Review, T2Tier1Rec, AssemblySession_2, AmendmentSecondAssemblyTwoThirdsScope).
+observe(T2Binder, T2Tier1Rec, NatReferendum_1, AmendmentNationalReferendumScope).
+observe(T2Review, T2Tier1Rec, NatReferendum_1, AmendmentNationalReferendumScope).
+observe(T2Binder, T2Tier1Rec, ImpactReport_1, AmendmentIndependentImpactReviewScope).
+observe(T2Review, T2Tier1Rec, ImpactReport_1, AmendmentIndependentImpactReviewScope).
+observe(T2Binder, T2Tier1Rec, PreservesAllTier1UnamendableCoreProtections, AmendmentTier1PreservationScope).
+observe(T2Review, T2Tier1Rec, PreservesAllTier1UnamendableCoreProtections, AmendmentTier1PreservationScope).
+
+? complete(T2Tier1Rec, Tier2IntergenerationalAmendmentCandidate, ConstCand_2).
+# => FALSE
+
+# Distinct consecutive Assemblies + general election + referendum + impact
+# review + Tier 1 preservation completes a valid Tier 2 candidate.
+authorized(T2Binder, AmendmentSourceBindingAuthority, T2ValidRec).
+authorized(T2Review, IndependentAmendmentEffectReviewAuthority, T2ValidRec).
+observe(T2Binder, T2ValidRec, ConstBase_1, AmendmentBaseScope).
+observe(T2Review, T2ValidRec, ConstBase_1, AmendmentBaseScope).
+observe(T2Binder, T2ValidRec, ConstCand_3, AmendmentCandidateScope).
+observe(T2Review, T2ValidRec, ConstCand_3, AmendmentCandidateScope).
+observe(T2Binder, T2ValidRec, Tier2BoundedEmergencyPowerAdjustmentOutsideTier1, AmendmentTier2ProvisionScope).
+observe(T2Review, T2ValidRec, Tier2BoundedEmergencyPowerAdjustmentOutsideTier1, AmendmentTier2ProvisionScope).
+observe(T2Binder, T2ValidRec, AssemblySession_1, AmendmentFirstAssemblyTwoThirdsScope).
+observe(T2Review, T2ValidRec, AssemblySession_1, AmendmentFirstAssemblyTwoThirdsScope).
+observe(T2Binder, T2ValidRec, GeneralElection_1, AmendmentInterveningGeneralElectionScope).
+observe(T2Review, T2ValidRec, GeneralElection_1, AmendmentInterveningGeneralElectionScope).
+observe(T2Binder, T2ValidRec, AssemblySession_2, AmendmentSecondAssemblyTwoThirdsScope).
+observe(T2Review, T2ValidRec, AssemblySession_2, AmendmentSecondAssemblyTwoThirdsScope).
+observe(T2Binder, T2ValidRec, NatReferendum_1, AmendmentNationalReferendumScope).
+observe(T2Review, T2ValidRec, NatReferendum_1, AmendmentNationalReferendumScope).
+observe(T2Binder, T2ValidRec, ImpactReport_1, AmendmentIndependentImpactReviewScope).
+observe(T2Review, T2ValidRec, ImpactReport_1, AmendmentIndependentImpactReviewScope).
+observe(T2Binder, T2ValidRec, PreservesAllTier1UnamendableCoreProtections, AmendmentTier1PreservationScope).
+observe(T2Review, T2ValidRec, PreservesAllTier1UnamendableCoreProtections, AmendmentTier1PreservationScope).
+
+? complete(T2ValidRec, Tier2IntergenerationalAmendmentCandidate, ConstCand_3).
+# => TRUE
+? member(Tier2DispensableAnimalPurposeList, AmendmentTier2ProvisionVocabulary).
+# => TRUE
+? member(Tier2BoundedEmergencyPowerAdjustmentOutsideTier1, AmendmentTier2ProvisionVocabulary).
+# => TRUE

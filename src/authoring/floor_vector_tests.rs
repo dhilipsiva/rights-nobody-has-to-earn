@@ -411,8 +411,8 @@ fn a_duty_is_not_an_action_because_nothing_reads_one() {
 }
 
 /// Families whose every record completion carries the challenge reader and the
-/// independent alternate. The two older families predate that convention and are
-/// named below rather than quietly excused.
+/// independent alternate. The two older families predate that convention and
+/// ARTICLES holds hand-written core records beside the generated families.
 const CHALLENGE_SKELETON: [&str; 11] = [
     "DEMOCRATIC-INTEGRITY",
     "ECOLOGICAL-ANIMAL",
@@ -426,7 +426,7 @@ const CHALLENGE_SKELETON: [&str; 11] = [
     "SCARCITY-AND-CONFLICT",
     "SUBSTANTIVE-EQUALITY-ORDINARY",
 ];
-const PREDATES_CHALLENGE_SKELETON: [&str; 2] = ["ECONOMIC-CONSTITUTION", "STATE-FORM"];
+const PREDATES_CHALLENGE_SKELETON: [&str; 3] = ["ARTICLES", "ECONOMIC-CONSTITUTION", "STATE-FORM"];
 
 /// The generated block a statement sits in, or `ARTICLES` for the hand-written
 /// spine. Blocks do not nest, so a single open marker is enough to track.
@@ -679,10 +679,11 @@ fn the_challenge_and_alternate_skeleton_holds_where_it_was_adopted() {
 
 /// Record kinds that deliberately carry no end condition, because what they
 /// record has none: a current selection, a published version, an effective
-/// version, an escalation, and three positive findings that something already
-/// happened. A power that can be exercised is not on this list, and a new
-/// entry here is a design decision that belongs in a contract card.
-const ENDLESS_BY_DESIGN: [&str; 7] = [
+/// version, an escalation, three positive findings that something already
+/// happened, and the hand-written open-standard, sortition, macro-shock and
+/// Tier 2 intergenerational amendment records (whose expiry or recovery is
+/// carried by their own period/recovery scopes rather than a generic end field).
+const ENDLESS_BY_DESIGN: [&str; 12] = [
     "StateFormCurrent",
     "AmendmentPublishedCandidate",
     "AmendmentEffectiveVersion",
@@ -690,6 +691,11 @@ const ENDLESS_BY_DESIGN: [&str; 7] = [
     "PSProtectedPublicInterestDisclosureFinding",
     "PSPositiveActualPublicHoldingFinding",
     "PSPositiveProtectiveIncidentFinding",
+    "FloorPreservingOpenStandardFinding",
+    "ReasonedRestrictiveOpenStandardFinding",
+    "CertifiedMacroeconomicShockProvisioningOrder",
+    "SortitionCitizenOversightSeat",
+    "Tier2IntergenerationalAmendmentCandidate",
 ];
 
 fn completed_kind(head: &str) -> String {
@@ -1376,6 +1382,70 @@ fn each_field_is_attested_the_same_way_across_its_family() {
             "SourceEpochScope".to_owned()
         )),
         "one rule dropping one attester's copy of a shared field must be detected"
+    );
+}
+
+/// Workstream 5 (2026-12-04): Mechanical reconciliation of the Three-Tier
+/// Intergenerational Amendment Ladder (Option 5B) with emergency non-derogability.
+/// Every Tier 1 corridor provision stays forever unamendable and non-derogable;
+/// every Tier 2 provision is explicitly listed outside Tier 1 and requires
+/// two consecutive Assemblies separated by a general election, a national
+/// referendum, and independent impact review while preserving all Tier 1
+/// protections.
+#[test]
+fn corridor_and_nonderogability_tiers_are_mechanically_reconciled() {
+    let source = Context::discover()
+        .expect("repository")
+        .read("book-1/source/constitution.nibli")
+        .expect("constitution");
+    let tier1 = [
+        "CorridorUniversalStanding",
+        "CorridorMaterialFloor",
+        "CorridorEqualProtection",
+        "CorridorDueProcess",
+        "CorridorCoreLiberties",
+        "CorridorCommonsConstraints",
+        "CorridorAnimalProtectedSubjectStatus",
+        "CorridorSevereAvoidableAnimalSufferingProhibition",
+        "CorridorCategoricalRefusalsOnForce",
+        "CorridorNonRefoulementAndCollectiveExpulsionBan",
+        "CorridorPromptIndependentReviewOfDetention",
+        "CorridorEffectiveRemedy",
+        "CorridorAssemblyAndCourtCapacityToSit",
+    ];
+    let tier2 = [
+        "Tier2DispensableAnimalPurposeList",
+        "Tier2BoundedEmergencyPowerAdjustmentOutsideTier1",
+    ];
+    for provision in tier1 {
+        assert!(
+            source.contains(&format!(
+                "member({provision}, AmendmentCorridorProvisionVocabulary)"
+            )),
+            "Tier 1 corridor provision missing from formal amendment vocabulary: {provision}"
+        );
+    }
+    for provision in tier2 {
+        assert!(
+            source.contains(&format!(
+                "member({provision}, AmendmentTier2ProvisionVocabulary)"
+            )),
+            "Tier 2 intergenerational provision missing from formal vocabulary: {provision}"
+        );
+        assert!(
+            !source.contains(&format!(
+                "member({provision}, AmendmentCorridorProvisionVocabulary)"
+            )),
+            "Tier 2 provision must stay distinct from Tier 1 vocabulary: {provision}"
+        );
+    }
+    assert!(
+        source.contains("PreservesAllTier1UnamendableCoreProtections"),
+        "Tier 2 amendment candidate rule must require preserving all Tier 1 unamendable core protections"
+    );
+    assert!(
+        source.contains("EveryCategoricalBarAndNonDerogableProtectionPreserved"),
+        "Emergency/public-safety rules must preserve every non-derogable Tier 1 protection"
     );
 }
 

@@ -75,16 +75,24 @@ that uphold refusals whatever is submitted.
 The design keeps the burden on whoever would restrict. A restrictive conclusion
 needs complete positive evidence, an absent entry extends no power, and a
 finding comes with reasons that a challenge can test before a separate
-responding office, with an alternate behind one that stays silent. Where a
-threshold could be written as a number, such as an ecological ceiling, the
-constitution leaves it to democratic law inside an independently reviewed
-envelope, so that at least the choice is public. The companion's plain-language
-constitution states, as [Article
+responding office, with an alternate behind one that stays silent. Findings of
+a meaningful exit, a reasonably available alternative or an adequate substitute
+require positive independent attestation that the option preserves the full
+nine-item floor and is actually reachable by the subject. Restrictive findings
+of unreasonable accommodation, necessity or a severe-harm exception require
+attesting both the evidence weighed and the rejected less-restrictive
+alternative, withholding completion when unreasoned. A certified pattern of
+budget-driven narrow reading obliges the Constitutional Court to decide on an
+interpretive remedy and, upon declaration, obliges the Assembly to clarify the
+statute and the office to publish its outcome distribution. Where a threshold
+could be written as a number, such as an ecological ceiling, the constitution
+leaves it to democratic law inside an independently reviewed envelope, so that
+at least the choice is public. The companion's plain-language constitution
+states, as [Article
 31](https://dhilipsiva.dev/rights-nobody-has-to-earn/constitution/#article-31),
 that where a standard is open the reading more protective of the floor and of
-liberty prevails. That is a principle of interpretation, which the formal
-source cannot state, so the article marks it as beyond what the rules can
-check.
+liberty prevails. That general principle of interpretation remains beyond what
+formal rules alone can settle, even with the structural premises above.
 
 A fix would take outcome data for each open standard, so that a reading
 drifting narrow despite that article becomes visible. Where readings drift
@@ -106,15 +114,22 @@ matching attestations that later prove false together.
 The design divides appointment sources, staggers nonrenewable terms and limits
 removal to stated cause. Majority control of appointments by one government,
 chamber, coalition, profession or appointing source is a legal incompatibility,
-and an independently reviewed finding of appointment control, or a contrary
-record from one of a selection's own attesters, withholds the selection.
-Attesters, a responding office and an alternate must be distinct, the duty of a
-responding office that stays silent moves to the alternate, and a scarcity
-allocation's attesters must stand apart from the claimants it compares. These
-raise the price of a false record. They leave its possibility: three attesters
-who agree on a lie complete a record exactly as three who agree on the truth,
-and the rules check that each held an authorisation, not that each was
-independent in fact.
+and a cross-body interlock bar extends that incompatibility across linked
+office, primary-reviewer and independent-alternate chains, obliging the
+Constitutional Court to sever interlocked control. Lottery-selected, rotated,
+compensated citizen oversight panels with independent staff sit on audit,
+appointment-integrity and open-standard reviews, accompanied by published
+aggregate outcome distributions by appointing source (never personal scores),
+randomised case assignment across reviewer pools, and a speech-safe civic
+information commons funding plural public-interest journalism and requiring
+provenance attribution for paid or coordinated institutional campaigns without
+speaker licensing or viewpoint censorship. Attesters, a responding office and
+an alternate must be distinct, the duty of a responding office that stays
+silent moves to the alternate, and a scarcity allocation's attesters must stand
+apart from the claimants it compares. These raise the price of a false record.
+They leave its possibility: three attesters who agree on a lie complete a
+record exactly as three who agree on the truth, and the rules check that each
+held an authorisation, not that each was independent in fact.
 
 A fix would take evidence from outside the chain: audits by bodies with no
 stake in the result, published outcome data by reviewer and appointing source,
@@ -135,12 +150,17 @@ is authorised to attest the worker's pay, and interim protection that arrives
 after the harm it was meant to prevent.
 
 The design lets help take effect on the record of the one actor who gives it,
-with prompt review that can withdraw it, while adverse acts keep their full
-procedure. The duty to hear includes interim protection, a request needs no
-permission from the office it concerns, and the duty of a responding office
-that stays silent moves to an alternate. The method's account of what each act
-needs before it takes effect lists the steps every beneficial effect requires,
-so duplicated steps can be found and removed.
+with prompt review that can withdraw it and audit-certified suspension of an
+office's single-actor authority upon a systematic defect pattern until
+independently recertified, while adverse acts keep their full multi-role
+procedure with separated epistemic scopes across source, evidence attester and
+reviewer. Authorised oversight offices may also issue a single-actor provisional
+pause notice against irreversible harm or floor failure pending prompt
+independent review. The duty to hear includes interim protection, a request
+needs no permission from the office it concerns, and the duty of a responding
+office that stays silent moves to an alternate across every family. The
+method's account of what each act needs before it takes effect lists the steps
+every beneficial effect requires, so duplicated steps can be found and removed.
 
 A fix would take measured waits and costs, which the rules cannot supply: they
 state no deadline in days and advance no clock. With those measurements, a step

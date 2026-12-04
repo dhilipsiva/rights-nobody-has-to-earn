@@ -168,6 +168,14 @@
       "early-decision authority"
     ],
     [
+      "MacroShockCertification",
+      "final reviewer"
+    ],
+    [
+      "FiscalCouncil",
+      "independent reviewer"
+    ],
+    [
       "PoliticalHomeChoice",
       "the person choosing"
     ]
@@ -3221,6 +3229,48 @@
       "key": "IssueOrRefusePreCloseCustodyRenewal",
       "class": "oversight",
       "because": "nonresponse"
+    },
+    {
+      "family": "ARTICLES",
+      "head": "complete",
+      "key": "FloorPreservingOpenStandardFinding",
+      "class": "beneficial",
+      "because": "access"
+    },
+    {
+      "family": "ARTICLES",
+      "head": "complete",
+      "key": "ReasonedRestrictiveOpenStandardFinding",
+      "class": "adverse",
+      "because": "determination"
+    },
+    {
+      "family": "ARTICLES",
+      "head": "complete",
+      "key": "CertifiedMacroeconomicShockProvisioningOrder",
+      "class": "institutional",
+      "because": "fiscal"
+    },
+    {
+      "family": "ARTICLES",
+      "head": "permits",
+      "key": "StepInAsPublicReceiverForEssentialFloorContinuity",
+      "class": "oversight",
+      "because": "continuity"
+    },
+    {
+      "family": "ARTICLES",
+      "head": "complete",
+      "key": "SortitionCitizenOversightSeat",
+      "class": "institutional",
+      "because": "office"
+    },
+    {
+      "family": "ARTICLES",
+      "head": "complete",
+      "key": "Tier2IntergenerationalAmendmentCandidate",
+      "class": "institutional",
+      "because": "amendment"
     }
   ]
 }

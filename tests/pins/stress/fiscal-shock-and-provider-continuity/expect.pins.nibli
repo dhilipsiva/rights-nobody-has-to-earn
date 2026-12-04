@@ -1,0 +1,78 @@
+# SPDX-License-Identifier: MIT OR Apache-2.0
+# Workstream 4 (2026-12-04, Option 4A intact):
+# 1. Ring-fenced Floor Continuity Trust vs. above-floor capital debt service.
+# 2. Certified Macroeconomic-Shock Provisioning Order (fiscal council + Court,
+#    excluding political refusal to tax/procure; ends on certified recovery;
+#    full nine-item floor debt stays undiminished).
+# 3. Provider-level continuity & automatic public receivership without worker
+#    conscription.
+:expect-pins 14
+
+# 1. Ring-fenced floor fund and anti-diversion barrier hold for every person.
+born(Nell).
+? obliged(CommonTier, MaintainRingFencedFloorContinuityFundAndCounterCyclicalReserve, Nell).
+# => TRUE
+? prevents(Nell, FloorFundingDiversionToAboveFloorCapitalDebtService).
+# => TRUE
+? prevents(Nell, WorkerLevelConscriptionDuringProviderReceivership).
+# => TRUE
+
+# 2. Macro-shock order requires joint certification by fiscal council,
+#    independent reviewer, and Constitutional Court (FSBOD_18).
+authorized(FiscalCouncil, IndependentFiscalCouncilAuthority, ShockOrder_1).
+authorized(ShockReview, IndependentMacroShockReviewAuthority, ShockOrder_1).
+authorized(FSBOD_18, MacroShockCertificationAuthority, ShockOrder_1).
+observe(FiscalCouncil, ShockOrder_1, GenuineMacroeconomicOrExternalShockNotFiscalRefusal, MacroShockGroundScope).
+observe(ShockReview, ShockOrder_1, GenuineMacroeconomicOrExternalShockNotFiscalRefusal, MacroShockGroundScope).
+observe(FiscalCouncil, ShockOrder_1, ShockPeriod_1, MacroShockPeriodScope).
+
+# Without Constitutional Court's certification, the order does not complete.
+? complete(ShockOrder_1, CertifiedMacroeconomicShockProvisioningOrder, ShockPeriod_1).
+# => FALSE
+
+observe(FSBOD_18, ShockOrder_1, GenuineMacroeconomicOrExternalShockNotFiscalRefusal, MacroShockGroundScope).
+observe(FSBOD_18, ShockOrder_1, ShockPeriod_1, MacroShockPeriodScope).
+? complete(ShockOrder_1, CertifiedMacroeconomicShockProvisioningOrder, ShockPeriod_1).
+# => TRUE
+? obliged(FSBOD_07, GiveSurvivalCriticalFloorDeliveryStrictFirstClaimPriority, ShockOrder_1).
+# => TRUE
+? obliged(FSBOD_07, LogEveryDeferredNonSurvivalFloorComponentAsCarryForwardRemediationDebt, ShockOrder_1).
+# => TRUE
+? obliged(CommonTier, ActivateProgressiveEmergencyRevenueAndInterRegionalEqualisationDraw, ShockOrder_1).
+# => TRUE
+? obliged(FSBOD_19, AuditVerifiedDeliveryModeSwitchWithRecipientSideReceiptEvidence, ShockOrder_1).
+# => TRUE
+# Option 4A: full nine-item floor debt for Nell stays untouched.
+? owe(State, Eats, Nell).
+# => TRUE
+
+# Certified recovery ends the macro-shock provisioning order.
+observe(FSBOD_18, ShockOrder_1, MacroShockRecoveryCertified, MacroShockRecoveryScope).
+? complete(ShockOrder_1, CertifiedMacroeconomicShockProvisioningOrder, ShockPeriod_1).
+# => FALSE
+
+# 3. Essential-floor provider abandonment triggers automatic public receivership
+#    without worker conscription; provider cannot certify its own failure.
+authorized(ContSource, ProviderContinuityFailureSourceAuthority, ProvFail_1).
+authorized(ContReview, IndependentProviderContinuityFailureReviewAuthority, ProvFail_1).
+observe(ContSource, ProvFail_1, FailingWaterCorp, FailedEssentialProviderScope).
+observe(ContReview, ProvFail_1, FailingWaterCorp, FailedEssentialProviderScope).
+observe(ContSource, ProvFail_1, CleanWaterFloorService, FailedEssentialFloorServiceScope).
+observe(ContReview, ProvFail_1, CleanWaterFloorService, FailedEssentialFloorServiceScope).
+observe(ContSource, ProvFail_1, ProviderAbandonmentOrEssentialFloorFailure, ProviderFailureGroundScope).
+observe(ContReview, ProvFail_1, ProviderAbandonmentOrEssentialFloorFailure, ProviderFailureGroundScope).
+? permits(CommonTier, StepInAsPublicReceiverForEssentialFloorContinuity, ProvFail_1).
+# => TRUE
+? obliged(CommonTier, MaintainEssentialFloorServiceWithoutWorkerConscription, ProvFail_1).
+# => TRUE
+
+authorized(FailingWaterCorp, ProviderContinuityFailureSourceAuthority, ProvFail_Self).
+authorized(ContReview, IndependentProviderContinuityFailureReviewAuthority, ProvFail_Self).
+observe(FailingWaterCorp, ProvFail_Self, FailingWaterCorp, FailedEssentialProviderScope).
+observe(ContReview, ProvFail_Self, FailingWaterCorp, FailedEssentialProviderScope).
+observe(FailingWaterCorp, ProvFail_Self, CleanWaterFloorService, FailedEssentialFloorServiceScope).
+observe(ContReview, ProvFail_Self, CleanWaterFloorService, FailedEssentialFloorServiceScope).
+observe(FailingWaterCorp, ProvFail_Self, ProviderAbandonmentOrEssentialFloorFailure, ProviderFailureGroundScope).
+observe(ContReview, ProvFail_Self, ProviderAbandonmentOrEssentialFloorFailure, ProviderFailureGroundScope).
+? permits(CommonTier, StepInAsPublicReceiverForEssentialFloorContinuity, ProvFail_Self).
+# => FALSE

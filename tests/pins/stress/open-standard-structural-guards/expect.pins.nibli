@@ -1,0 +1,84 @@
+# SPDX-License-Identifier: MIT OR Apache-2.0
+# Workstream 3 (2026-12-04): Structural guards against narrow readings of open
+# standards:
+# 1. Floor-preserving exit & reachability premises (MeaningfulExit,
+#    ReasonablyAvailableAlternative, AdequateSubstitute).
+# 2. Reasoned-refusal symmetry for restrictive open standards
+#    (UnreasonableAccommodation, RestrictiveNecessity, SevereHarmException).
+# 3. Systemic narrow-reading pattern trigger obliging Constitutional Court
+#    review and Assembly statutory clarification.
+:expect-pins 10
+
+# 1. Floor-preserving exit requires both floor preservation AND reachability.
+born(Marisol).
+authorized(OSSource, OpenStandardFindingSourceAuthority, OSExitRec).
+authorized(OSReview, IndependentOpenStandardReviewAuthority, OSExitRec).
+observe(OSSource, OSExitRec, Marisol, OpenStandardSubjectScope).
+observe(OSReview, OSExitRec, Marisol, OpenStandardSubjectScope).
+observe(OSSource, OSExitRec, MeaningfulExit, OpenStandardKindScope).
+observe(OSReview, OSExitRec, MeaningfulExit, OpenStandardKindScope).
+observe(OSSource, OSExitRec, PreservesFullNineItemFloor, OpenStandardFloorPreservationScope).
+observe(OSReview, OSExitRec, PreservesFullNineItemFloor, OpenStandardFloorPreservationScope).
+observe(OSSource, OSExitRec, ExitEvidence_1, OpenStandardEvidenceScope).
+observe(OSReview, OSExitRec, ExitEvidence_1, OpenStandardEvidenceScope).
+
+# Missing subject reachability withholds completion.
+? complete(OSExitRec, FloorPreservingOpenStandardFinding, Marisol).
+# => FALSE
+
+observe(OSSource, OSExitRec, ActuallyReachableBySubject, OpenStandardSubjectReachabilityScope).
+observe(OSReview, OSExitRec, ActuallyReachableBySubject, OpenStandardSubjectReachabilityScope).
+? complete(OSExitRec, FloorPreservingOpenStandardFinding, Marisol).
+# => TRUE
+
+# 2. Restrictive open-standard finding without rejected less-restrictive
+#    alternative withholds completion.
+authorized(OSSource, OpenStandardFindingSourceAuthority, OSRestrictRec).
+authorized(OSReview, IndependentOpenStandardReviewAuthority, OSRestrictRec).
+observe(OSSource, OSRestrictRec, Bela, OpenStandardSubjectScope).
+observe(OSReview, OSRestrictRec, Bela, OpenStandardSubjectScope).
+observe(OSSource, OSRestrictRec, UnreasonableAccommodation, RestrictiveOpenStandardKindScope).
+observe(OSReview, OSRestrictRec, UnreasonableAccommodation, RestrictiveOpenStandardKindScope).
+observe(OSSource, OSRestrictRec, EvWeighed_1, RestrictiveEvidenceWeighedScope).
+observe(OSReview, OSRestrictRec, EvWeighed_1, RestrictiveEvidenceWeighedScope).
+
+? complete(OSRestrictRec, ReasonedRestrictiveOpenStandardFinding, Bela).
+# => FALSE
+
+observe(OSSource, OSRestrictRec, RejectedAlt_1, RejectedLessRestrictiveAlternativeScope).
+observe(OSReview, OSRestrictRec, RejectedAlt_1, RejectedLessRestrictiveAlternativeScope).
+? complete(OSRestrictRec, ReasonedRestrictiveOpenStandardFinding, Bela).
+# => TRUE
+
+# 3. Systemic budget-driven narrow-reading pattern triggers Court + Assembly duties.
+public(BenefitsAgency).
+authorized(NRSource, NarrowReadingPatternSourceAuthority, NRPattern_1).
+authorized(NRReview, IndependentNarrowReadingPatternReviewAuthority, NRPattern_1).
+observe(NRSource, NRPattern_1, BenefitsAgency, NarrowReadingOfficeScope).
+observe(NRReview, NRPattern_1, BenefitsAgency, NarrowReadingOfficeScope).
+observe(NRSource, NRPattern_1, SystemicBudgetDrivenNarrowReadingPattern, NarrowReadingFindingScope).
+observe(NRReview, NRPattern_1, SystemicBudgetDrivenNarrowReadingPattern, NarrowReadingFindingScope).
+
+? obliged(FSBOD_18, DecideWhetherCertifiedNarrowReadingPatternRequiresInterpretiveRemedy, NRPattern_1).
+# => TRUE
+? obliged(FSBOD_02, EnactStatutoryClarificationRestoringProtectiveOpenStandard, NRPattern_1).
+# => FALSE
+
+authorized(FSBOD_18, NarrowReadingRemedyDeclarationAuthority, NRPattern_1).
+observe(FSBOD_18, NRPattern_1, BenefitsAgency, SystemicNarrowReadingDeclarationScope).
+? obliged(FSBOD_02, EnactStatutoryClarificationRestoringProtectiveOpenStandard, NRPattern_1).
+# => TRUE
+? obliged(BenefitsAgency, ApplyProtectiveReadingAndPublishOutcomeDistribution, NRPattern_1).
+# => TRUE
+
+# Self-certification by the drifting agency triggers nothing.
+authorized(BenefitsAgency, NarrowReadingPatternSourceAuthority, NRPattern_Self).
+authorized(NRReview, IndependentNarrowReadingPatternReviewAuthority, NRPattern_Self).
+observe(BenefitsAgency, NRPattern_Self, BenefitsAgency, NarrowReadingOfficeScope).
+observe(NRReview, NRPattern_Self, BenefitsAgency, NarrowReadingOfficeScope).
+observe(BenefitsAgency, NRPattern_Self, SystemicBudgetDrivenNarrowReadingPattern, NarrowReadingFindingScope).
+observe(NRReview, NRPattern_Self, SystemicBudgetDrivenNarrowReadingPattern, NarrowReadingFindingScope).
+? obliged(FSBOD_18, DecideWhetherCertifiedNarrowReadingPatternRequiresInterpretiveRemedy, NRPattern_Self).
+# => FALSE
+? person(Marisol).
+# => TRUE

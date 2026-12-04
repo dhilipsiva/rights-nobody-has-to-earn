@@ -207456,6 +207456,36 @@
     {
       "base": "live",
       "edits": [],
+      "fixtures": [],
+      "id": "stress/open-standard-structural-guards",
+      "pins": [
+        "tests/pins/stress/open-standard-structural-guards/expect.pins.nibli"
+      ],
+      "scan": true
+    },
+    {
+      "base": "live",
+      "edits": [],
+      "fixtures": [],
+      "id": "stress/fiscal-shock-and-provider-continuity",
+      "pins": [
+        "tests/pins/stress/fiscal-shock-and-provider-continuity/expect.pins.nibli"
+      ],
+      "scan": true
+    },
+    {
+      "base": "live",
+      "edits": [],
+      "fixtures": [],
+      "id": "stress/anti-capture-and-tier2-amendment",
+      "pins": [
+        "tests/pins/stress/anti-capture-and-tier2-amendment/expect.pins.nibli"
+      ],
+      "scan": true
+    },
+    {
+      "base": "live",
+      "edits": [],
       "fixtures": [
         "tests/pins/independence/knowledge-reader-is-the-actor/fixture.nibli"
       ],

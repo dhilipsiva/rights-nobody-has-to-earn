@@ -154,6 +154,21 @@ legislation to decide under those conditions: the current text itself bars
 writing a balanced-budget rule or a numeric debt ceiling into the constitution,
 a bar that lies outside the protected core and that an amendment could change.
 
+The common tier funds the floor through a ring-fenced floor continuity fund and
+counter-cyclical reserve separated from above-floor capital debt service, so
+above-floor borrowing carries clear seniority while floor funding cannot be
+diverted to creditors. Where an independent fiscal council, an independent
+reviewer and the Constitutional Court jointly certify a genuine macroeconomic
+or external shock rather than fiscal refusal, a provisioning order gives
+survival-critical floor delivery first-claim priority, logs any deferred
+component as a carry-forward remediation debt without shrinking the legal
+entitlement, activates emergency progressive revenue and inter-regional
+equalisation draws, and requires audited recipient-side receipt evidence for
+any delivery-mode switch until recovery is certified. When an independent
+source and reviewer certify that an essential-floor provider has abandoned or
+failed delivery, the common tier holds public-receiver step-in authority to
+maintain continuity without worker-level conscription.
+
 The common tier's economic functions are enumerated like its others, among them
 floor finance, equalisation and portability, and the rest of economic policy is
 regional or local. Regions may protect more strongly but must keep rights

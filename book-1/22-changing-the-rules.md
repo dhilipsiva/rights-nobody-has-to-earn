@@ -73,18 +73,24 @@ version changes.
 
 ## The protected core
 
-The protected core is what every amendment must preserve, and the rules name
-its provisions in a closed list: universal standing, the floor, equal
-protection, due process, core liberties, the constraints protecting the
-commons, the categorical refusals on the use of force, the bans on sending
-anyone into persecution or torture and on collective expulsion, prompt
-independent review of detention, a remedy that works, and the capacity of the
-Assembly and the Constitutional Court to sit. Three protections for animals
-complete it: a credibly sentient animal's direct protected-subject status, the
-ban on severe avoidable suffering, and the ban on killing solely for one of the
-dispensable purposes the rules list. The food rule and the detailed standards
-are constitutional law that an amendment may change inside those three, and a
-food purpose authorises no avoidable suffering.
+The constitution separates amendments into three tiers. The first tier is the
+protected core that every amendment must preserve, named in a closed list:
+universal standing, the floor, equal protection, due process, core liberties,
+the constraints protecting the commons, the categorical refusals on the use of
+force, the bans on sending anyone into persecution or torture and on collective
+expulsion, prompt independent review of detention, a remedy that works, and the
+capacity of the Assembly and the Constitutional Court to sit, together with a
+credibly sentient animal's direct protected-subject status and the ban on
+severe avoidable suffering. The second tier is an intergenerational route
+requiring two distinct consecutive Assemblies separated by a general election,
+each voting by two-thirds of full membership, a national referendum, an
+independent impact review and positive preservation of every first-tier
+protection; it governs the closed list of dispensable animal-killing purposes
+and narrowly bounded emergency-power adjustments outside the first tier. The
+third tier is the standard two-thirds Assembly and national referendum route,
+which governs everything else, including economic instruments above the floor
+and the animal food-alternative standard, where a food purpose still authorises
+no avoidable suffering.
 
 The economic constitution entrenches no single ownership form, provider mix,
 market share, profit, bailout, immunity or monopoly. Democratic law may change
