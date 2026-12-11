@@ -18,7 +18,7 @@ Earn*, is the destination.
 
 | Path | Purpose |
 |---|---|
-| `book-1/source/constitution.nibli` | The executable constitution, in [Nibli](https://github.com/dhilipsiva/nibli). |
+| `book-1/source/constitution.nibli` | The executable constitution, in [Nibli](https://github.com/dhilipsiva/nibli) (the reasoning engine featured in [*Ultimate Neuro-Symbolic Reasoning for AI Engineers*](https://dhilipsiva.dev/books/ultimate-neuro-symbolic-reasoning/), Orange AVA). |
 | `book-1/` | Reader-facing chapters and their companion `.pins.nibli` tests. |
 | `tests/pins/suites.json` | The executable case inventory: live rules, fixture inputs, pin files, and explicit counterfactual edits. |
 | `tests/pins/` | Record, amendment, placement, temporal, state-form, obligations, and other substantive examples. |
